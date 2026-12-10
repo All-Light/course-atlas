@@ -1,8 +1,7 @@
 # course-atlas
 
 Open, versioned data about courses, programmes and curricula (Sweden first), and the
-pipeline that builds it. Tools such as AI tutors read it to know what a course requires,
-which syllabus version applies, and which grading criteria hold.
+pipeline that builds it.
 
 ```
 data/se/_national/skolverket/   national school syllabi (grundskolan, gymnasiet)
