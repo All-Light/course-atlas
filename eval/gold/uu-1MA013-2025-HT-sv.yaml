@@ -1,0 +1,45 @@
+id: uu-1MA013-2025-HT-sv
+institution: uu
+adapter: uu
+course_credits: 10.0
+verified: 'pending: prepared from the official page by the pipeline author; a human should confirm'
+input: tests/fixtures/uu_1MA013_sv.json
+lang: sv
+source: https://www.uu.se/utbildning/kursplan?query=50939
+expected:
+  valid_from: 2025-HT
+  credits: 10.0
+  grading: U-3-4-5
+  learning_outcomes:
+  - text: redogöra för begreppen gränsvärde, kontinuitet, derivata och integral
+  - text: använda deriveringsreglerna och kunna använda sig av derivatan för beräkning av extremvärden
+  - text: återge ett antal standardgränsvärden och använda dem för gränsvärdesberäkningar
+  - text: använda olika integrationstekniker för att beräkna integraler
+  - text: använda integraler för beräkning av areor, volymer och båglängder
+  - text: redogöra för och använda grundläggande begrepp inom teorin för oändliga serier
+  - text: beräkna elementära funktioners Taylorutveckling
+  - text: lösa linjära differentialekvationer med konstanta koefficienter, linjära differentialekvationer
+      av första ordningen med hjälp av integrerande faktor samt separabla differentialekvationer
+  - text: exemplifiera och tolka viktiga begrepp i konkreta situationer
+  - text: översätta problem från relevanta tillämpningsområden till för matematisk behandling lämplig
+      form
+  - text: presentera matematiska resonemang för andra
+  modules:
+  - name: Skriftligt prov vid kursens slut
+    credits: 8.0
+  - name: Skriftliga och muntliga redovisningsuppgifter
+    credits: 2.0
+  prerequisites:
+    requirements:
+      alternatives:
+      - all_of:
+        - any_of:
+          - kind: course
+            title: Baskurs i matematik
+          - kind: course
+            code: 1MA348
+            title: Grundläggande algebra
+          - kind: course
+            title: Algebra och vektorgeometri
+          - kind: course
+            title: Algebra och geometri

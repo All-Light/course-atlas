@@ -1,0 +1,368 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://course-atlas.example/schema/syllabus.schema.json",
+  "title": "Syllabus version",
+  "type": "object",
+  "properties": {
+    "course": {
+      "type": "string"
+    },
+    "institution": {
+      "type": "string"
+    },
+    "lang": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$"
+    },
+    "valid_from": {
+      "type": "string",
+      "pattern": "^\\d{4}-(VT|HT)$"
+    },
+    "variant": {
+      "type": "integer",
+      "minimum": 2
+    },
+    "title": {
+      "type": "string"
+    },
+    "credits": {
+      "type": "number",
+      "minimum": 0
+    },
+    "level": {
+      "type": "object",
+      "properties": {
+        "cycle": {
+          "enum": [
+            "first",
+            "second",
+            "third"
+          ]
+        },
+        "main_fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "field": {
+                "type": "string"
+              },
+              "progression": {
+                "type": "string",
+                "pattern": "^(G1N|G1F|G1E|G2F|G2E|GXX|A1N|A1F|A1E|A2E|AXX)$"
+              }
+            },
+            "required": [
+              "field"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "progression": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "grading": {
+      "enum": [
+        "U-G",
+        "U-G-VG",
+        "U-3-4-5",
+        "A-F"
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "properties": {
+        "by": {
+          "type": "string"
+        },
+        "on": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "learning_outcomes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^LO\\d+$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "enum": [
+              "knowledge",
+              "skills",
+              "judgement"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/module"
+      }
+    },
+    "prerequisites": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "requirements": {
+          "type": "object",
+          "properties": {
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "all_of": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "any_of": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/$defs/leaf"
+                          }
+                        }
+                      },
+                      "required": [
+                        "any_of"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "all_of"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "equivalent_ok": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "alternatives"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "extraction": {
+      "type": "object",
+      "properties": {
+        "pipeline": {
+          "type": "string"
+        },
+        "structure": {
+          "enum": [
+            "structured",
+            "headings",
+            "flat"
+          ]
+        },
+        "status": {
+          "enum": [
+            "accepted",
+            "provisional",
+            "needs_review",
+            "reviewed"
+          ]
+        },
+        "fields": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "method": {
+                "type": "string",
+                "pattern": "^(rule|source|llm:.+|human)$"
+              },
+              "score": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "decision": {
+                "enum": [
+                  "accept",
+                  "provisional",
+                  "review"
+                ]
+              },
+              "reasons": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "method",
+              "score",
+              "decision"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "pipeline",
+        "status",
+        "fields"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "course",
+    "institution",
+    "lang",
+    "source",
+    "extraction"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "leaf": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "course",
+            "school_course",
+            "credits",
+            "degree",
+            "program",
+            "basic_eligibility",
+            "area_eligibility",
+            "language",
+            "other"
+          ]
+        },
+        "code": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unresolved": {
+          "type": "boolean",
+          "description": "named in the text but not found in the catalogue"
+        },
+        "concurrent_ok": {
+          "type": "boolean"
+        },
+        "credits": {
+          "type": "number",
+          "description": "size of a named course"
+        },
+        "min": {
+          "type": "number",
+          "description": "minimum credits"
+        },
+        "field": {
+          "type": "string"
+        },
+        "quote": {
+          "type": "string",
+          "description": "exact source span, when the name adds context (e.g. an inherited subject)"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "module": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "credits": {
+          "type": "number",
+          "minimum": 0
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/module"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "credits"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

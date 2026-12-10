@@ -1,0 +1,100 @@
+course: 1BG222
+institution: uu
+lang: sv
+valid_from: 2022-VT
+title: Faunistik, vertebrater
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-06-09'
+learning_outcomes:
+- id: LO1
+  text: känna igen de flesta svenska ryggradsdjuren, vilket innefattar både artkunskap och fördjupade
+    färdigheter i fältbestämning
+- id: LO2
+  text: redogöra för svenska ryggradsdjurs habitatkrav, ekologi och utbredning samt grundläggande systematik
+    och morfologi
+- id: LO3
+  text: beskriva hur dessa färdigheter tillämpas i naturvårdsarbete inom företag och myndigheter
+prerequisites:
+  text: 60 hp biologi samt 3 hp faunistik eller zoologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: faunistik
+sections:
+  entry_requirements: 60 hp biologi samt 3 hp faunistik eller zoologi.
+  learning_outcomes: |-
+    Kursens målsättning är att ge en god kunskap om diversiteten hos fåglar, fiskar, groddjur, kräldjur och däggdjur, samt hur kunskaper om dessa organismer kan användas i naturvårds- och miljöarbete.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - känna igen de flesta svenska ryggradsdjuren, vilket innefattar både artkunskap och fördjupade färdigheter i fältbestämning.
+    - redogöra för svenska ryggradsdjurs habitatkrav, ekologi och utbredning samt grundläggande systematik och morfologi.
+    - beskriva hur dessa färdigheter tillämpas i naturvårdsarbete inom företag och myndigheter.
+  content: Kursen är uppdelad i fyra delar med avseende på djurgrupper (fiskar, grod- och kräldjur, däggdjur
+    samt fåglar). Identifiering av arter omfattar utseende samt i vissa fall även läten, spår och spårtecken.
+  instruction: Undervisningen utformas som exkursioner i Uppsala med omgivningar, museistudier, föreläsningar,
+    lektioner och demonstrationer, bestämningsövningar och tillämpningsuppgifter.
+  assessment: |-
+    För att bli godkänd på kursen krävs godkänt prov på samtliga delkurser; Fåglar motsvarande 3 hp; Fiskar motsvarande 2 hp; Grod- och kräldjur motsvarande 1 hp; Däggdjur motsvarande 2 hp och godkänd inlämningsuppgift motsvarande 1 hp och minst 50 % närvaro på fältmoment motsvarande 1 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45961
+  sha256: 6b65ce77ab4026372e7b358daba6181eef2a69793f8d9c2ef13e2901b75fdc93
+  id: '45961'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 8.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

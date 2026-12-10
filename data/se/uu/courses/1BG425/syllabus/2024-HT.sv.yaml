@@ -1,0 +1,104 @@
+course: 1BG425
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Bioinformatik på nätet
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-09'
+learning_outcomes:
+- id: LO1
+  text: söka efter biologisk information på webben
+- id: LO2
+  text: använda enkla datorbaserade verktyg för studier av DNA-sekvenser och proteinstrukturer
+- id: LO3
+  text: lösa biologiska problem med hjälp av bioinformatiska verktyg
+- id: LO4
+  text: tolka resultat vid användning av datorbaserade metoder
+modules:
+- name: Problembaserade datorövningar
+  credits: 3.0
+- name: Dessutom anordnas ett övergripande prov vid slutet av kursen
+  credits: 2.0
+prerequisites:
+  text: 60 hp biologi alternativt 45 hp biologi och 15 hp kemi eller geovetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi alternativt 45 hp biologi
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: kemi
+sections:
+  entry_requirements: 60 hp biologi alternativt 45 hp biologi och 15 hp kemi eller geovetenskap.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - söka efter biologisk information på webben.
+    - använda enkla datorbaserade verktyg för studier av DNA-sekvenser och proteinstrukturer.
+    - lösa biologiska problem med hjälp av bioinformatiska verktyg.
+    - tolka resultat vid användning av datorbaserade metoder.
+  content: 'Följande problemområden ingår: Sammanställning av sekvensdata. Grundläggande sekvensanalys.
+    Databaser och databassökningar. Mönster i DNA-sekvenser. Sekundärstrukturer. Proteiners tredimensionella
+    strukturer. Linjeringar. Fylogenetiska rekonstruktioner. Metaboliska rekonstruktioner.'
+  instruction: Undervisningen ges i form av en serie problembaserade datorövningar.
+  assessment: |-
+    Problembaserade datorövningar (3 hp). Dessutom anordnas ett övergripande prov vid slutet av kursen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1MB438.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50185
+  sha256: 55c952d639f3d0c0748cbb6ae59d0f2f43e75faa1d1b361a30e7c468cb297424
+  id: '50185'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

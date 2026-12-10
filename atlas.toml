@@ -1,0 +1,32 @@
+# Pipeline configuration. Paths are relative to the repository root.
+
+[http]
+# Identify the project, not a person. Add a contact URL for your fork if you run it at scale.
+user_agent = "course-atlas/0.1 (open course data project)"
+# Per-host politeness limit.
+requests_per_second = 1.0
+cache_dir = ".cache"
+
+[router]
+# Field confidence at or above `accept` is accepted without escalation.
+accept = 0.85
+# Below `provisional`, a field that no tier could improve is sent to human review.
+provisional = 0.6
+
+[llm]
+# Off by default: the deterministic tier runs everywhere (CI included) for free.
+# Turn on locally, or in CI with secrets, to escalate fields the rules cannot settle.
+enabled = false
+
+# Tiers are tried in order, only for fields the previous tier could not settle.
+[[llm.tiers]]
+name = "small"
+backend = "openai-compatible"        # Ollama, llama.cpp server, vLLM, LM Studio ...
+base_url = "http://localhost:11434/v1"
+model = "qwen2.5:7b-instruct"        # any 3-8B instruct model with JSON-schema output
+
+[[llm.tiers]]
+name = "large"
+backend = "anthropic"                # needs: uv sync --extra claude, and `ant auth login` or ANTHROPIC_API_KEY
+model = "claude-opus-5-5"
+effort = "medium"

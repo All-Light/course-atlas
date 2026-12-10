@@ -1,0 +1,126 @@
+course: 1BG024
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Naturkunskap och didaktik
+credits: 15.0
+level:
+  cycle: first
+grading: U-3-4-5
+decision:
+  by: Utbildningsvetenskapliga fakultetsnämnden
+  'on': '2011-11-16'
+learning_outcomes:
+- id: LO1
+  text: organisera och genomföra tematiskt och ämnesövergripande undervisning inom de naturvetenskapliga
+    ämnen
+- id: LO2
+  text: anpassa naturvetenskapligt ämnesinnehåll efter en specifik målgrupp t.ex. frisör-, fordonsteknik-
+    eller omvårdnadselever
+- id: LO3
+  text: förklara hur kroppens olika organsystem fungerar och samarbetar med varandra
+- id: LO4
+  text: förstå och kunna problematisera normer, lust, relationer och sexualitet i undervisning
+- id: LO5
+  text: genomföra undervisning inom området hållbar utveckling
+prerequisites:
+  text: Biologi A - mönster, processer och didaktik, 22,5 hp, Grundläggande kemi, 10 hp, Kemiska principer
+    II, 5 hp, Organisk kemi I, 10 hp, Biokemi I, 5 hp eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+      - any_of:
+        - kind: course
+          title: Grundläggande kemi
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Kemiska principer II
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Organisk kemi I
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Biokemi I
+          code: 1KB408
+          credits: 5.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Biologi A - mönster, processer och didaktik, 22,5 hp, Grundläggande kemi, 10 hp,
+    Kemiska principer II, 5 hp, Organisk kemi I, 10 hp, Biokemi I, 5 hp eller motsvarande.
+  learning_outcomes: |-
+    Syftet med kursen är att tydliggöra samband och beröringspunkter mellan de naturvetenskapliga ämnena och ge kunskap och verktyg att kunna arbeta med dem tematiskt och ämnesövergripande.
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - organisera och genomföra tematiskt och ämnesövergripande undervisning inom de naturvetenskapliga ämnen
+
+    - anpassa naturvetenskapligt ämnesinnehåll efter en specifik målgrupp t.ex. frisör-, fordonsteknik- eller omvårdnadselever
+
+    - förklara hur kroppens olika organsystem fungerar och samarbetar med varandra
+
+    - förstå och kunna problematisera normer, lust, relationer och sexualitet i undervisning
+
+    - genomföra undervisning inom området hållbar utveckling
+  content: Hållbar utveckling, människokroppens funktioner, miljöproblem med huvudfokus på konsekvenser
+    av kemikalieanvändning, ämnesdidaktik och ämnesmetodik med särskilt fokus på naturvetenskaplig ämnesintegrering
+  instruction: |-
+    Undervisningen, som är ämnesöverskridande sker i form av föreläsningar, laborationer, projektarbeten, gruppvisa redovisningar/seminarier samt exkursioner och fältmoment.
+
+    Praktiska moment är en viktig del av undervisningen och studenterna kommer att ges möjligheter att praktisera sina färdigheter och idéer på elever från inbjudna skolklasser.
+  assessment: 'Skriftliga, muntliga och praktiska prov anordnas under kursens gång. För att kursen skall
+    bedömas som minst godkänd fordras: godkänt resultat på prov, laborationer och projektarbeten. De praktiska
+    undervisningsmomenten med skolklasser redovisas skriftligt och muntligt.'
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24234
+  sha256: e3a7028462dae8e95830512bcaf4ec4bb2171f6d2cad4ebe49b61ba2bfe05bec
+  id: '24234'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.539
+      decision: review
+      reasons:
+      - score 0.539 < 0.85 (residual_ratio 0.174)

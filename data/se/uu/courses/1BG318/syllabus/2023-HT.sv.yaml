@@ -1,0 +1,140 @@
+course: 1BG318
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Bevarandebiologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-14'
+learning_outcomes:
+- id: LO1
+  text: analysera orsakerna bakom populationers sårbarhet och utdöenderisker
+- id: LO2
+  text: tillämpa sårbarhetsanalyser som tar hänsyn till både demografi och genetisk variation i populationer
+- id: LO3
+  text: självständigt och kritiskt utvärdera samt muntligt och skriftligt diskutera befintliga bevarandeåtgärder
+- id: LO4
+  text: identifiera och diskutera etiska argument som rör bevarandebiologi
+modules:
+- name: 'Delkurser: Teori'
+  credits: 11.0
+- name: Projekt
+  credits: 4.0
+prerequisites:
+  text: Avklarade kurser om 150 hp inklusive (1) 60 hp biologi samt 30 hp kemi eller 30 hp geovetenskap,
+    eller (2) 90 hp biologi. I båda fallen minst 6 hp från endera av fortsättningskurserna Ekologi, 15
+    hp, eller Limnologi, 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Avklarade kurser om
+          unresolved: true
+          credits: 150.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+        - kind: credits
+          min: 90.0
+          field: biologi
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates:
+          - 1BG200
+          - 1BG606
+          credits: 15.0
+        - kind: course
+          title: Limnologi
+          code: 1BG227
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Avklarade kurser om 150 hp inklusive (1) 60 hp biologi samt 30 hp kemi eller 30
+    hp geovetenskap, eller (2) 90 hp biologi. I båda fallen minst 6 hp från endera av fortsättningskurserna
+    Ekologi, 15 hp, eller Limnologi, 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera orsakerna bakom populationers sårbarhet och utdöenderisker
+    - tillämpa sårbarhetsanalyser som tar hänsyn till både demografi och genetisk variation i populationer
+    - självständigt och kritiskt utvärdera samt muntligt och skriftligt diskutera befintliga bevarandeåtgärder
+    - identifiera och diskutera etiska argument som rör bevarandebiologi.
+  content: |-
+    Kursen omfattar teorier och begrepp av betydelse för att kunna skatta hotbilden för växt- och djurpopulationer. Särskild vikt läggs vid effekter av populationsstorlek på demografiska och genetiska processer som påverkar utdöenderisk. Dessa processer inkluderar överlevnad, fekunditet, stokastisk och täthetsberoende demografi, genetisk drift, inavel och naturlig selektion. Kursen fokuserar även på populationsmodeller av relevans för bevarandebiologisk problematik. Under ett projektarbete kommer studenterna att analysera en befintlig bevarandeåtgärd, exempelvis åtgärdsprogram för hotade arter eller miljöer, eller ex-situ bevarandeprogram.
+
+    Kursen bygger på studenternas tidigare kunskaper i ekologi och genetik. Progressionen och yrkeslivsanknytningen säkerställs genom ökat djup och självständighet samt vid övningar där studenterna tillämpar kunskaperna i arbete med naturvård och hållbar utveckling.
+  instruction: Undervisningen ges i form av föreläsningar, diskussionsseminarier, datorlaborationer, räkneövningar,
+    exkursioner, samt ett längre projektarbete. Deltagande i seminarier, datorlaborationer, räkneövningar,
+    exkursioner och projektarbete är obligatoriskt.
+  assessment: |-
+    Delkurser: Teori 11 hp; Projekt 4 hp
+
+    Teoridelen omfattas av ett skriftligt prov. Projektdelen innefattar aktivt deltagande i projektarbete, exkursioner, seminarier, datalaborationer samt räkneövningar och examineras genom muntliga och skriftliga redovisningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47440
+  sha256: 558290806a3247c028d5069ccb2cfe596aa2fc8632d34101148313b04d2529e9
+  id: '47440'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.542
+      decision: review
+      reasons:
+      - score 0.542 < 0.85 (residual_ratio 0.205)

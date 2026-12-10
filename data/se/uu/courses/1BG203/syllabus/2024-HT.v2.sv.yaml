@@ -1,0 +1,148 @@
+course: 1BG203
+institution: uu
+lang: sv
+valid_from: 2024-HT
+variant: 2
+title: Djurens struktur och funktion
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-09'
+learning_outcomes:
+- id: LO1
+  text: beskriva och känna till hur några utvalda organismer har anpassats morfologiskt och fysiologiskt
+    till ett speciellt levnadssätt
+- id: LO2
+  text: beskriva de viktigaste organsystemen, samt redogöra för deras funktioner
+- id: LO3
+  text: dra slutsatser om släktskap och evolution genom jämförande anatomi och morfologi
+- id: LO4
+  text: praktiskt utföra detaljerade dissektioner av utvalda djurgrupper
+- id: LO5
+  text: identifiera och strukturerat diskutera etiska aspekter kopplade till djurförsök och andra sätt
+    att använda djur i undervisning och forskning
+modules:
+- name: 'Evertebrater: laborationer och fältkurs'
+  credits: 2.0
+- name: Seminarier
+  credits: 4.0
+- name: 'Vertebrater: laborationer, exkursioner, seminarier och presentationer'
+  credits: 3.0
+- name: Skriftlig tentamen
+  credits: 6.0
+prerequisites:
+  text: '60 hp biologi inklusive 1) Organismernas evolution och mångfald, 15 hp och Fysiologi 15 hp, eller
+    2) Biologi A: mönster och processer, 22,5 hp, alternativt Biologi A: mönster, processer och didaktik,
+    22,5 hp, och Fysiologi, 15 hp.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: course
+          title: Organismernas evolution och mångfald
+          code: 1BG100
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+          credits: 15.0
+        - kind: school_course
+          name: Biologi A
+      - any_of:
+        - kind: credits
+          min: 22.5
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Biologi A
+      - any_of:
+        - kind: credits
+          min: 22.5
+      - any_of:
+        - kind: course
+          title: Fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+          credits: 15.0
+sections:
+  entry_requirements: '60 hp biologi inklusive 1) Organismernas evolution och mångfald, 15 hp och Fysiologi
+    15 hp, eller 2) Biologi A: mönster och processer, 22,5 hp, alternativt Biologi A: mönster, processer
+    och didaktik, 22,5 hp, och Fysiologi, 15 hp.'
+  learning_outcomes: |-
+    Kursen avser att ge fördjupade kunskaper om djurs morfologi och anatomi, och på så sätt skapa förståelse för djur som integrerade biomekaniska och fysiologiska organismer ur ett evolutionärt perspektiv.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva och känna till hur några utvalda organismer har anpassats morfologiskt och fysiologiskt till ett speciellt levnadssätt
+    - beskriva de viktigaste organsystemen, samt redogöra för deras funktioner
+    - dra slutsatser om släktskap och evolution genom jämförande anatomi och morfologi
+    - praktiskt utföra detaljerade dissektioner av utvalda djurgrupper
+    - identifiera och strukturerat diskutera etiska aspekter kopplade till djurförsök och andra sätt att använda djur i undervisning och forskning.
+  content: |-
+    Kursen utforskar kopplingarna mellan jämförande morfologi, histologi, biomekanik och fysiologi. Informationen läggs fram inom ett fylogenetiskt ramverk. Fokus ligger på hur struktur och funktion är integrerade hos organismen, och hur de skiljer sig mellan djur med olika livsstilar. Evertebrater (ryggradslösa djur) och vertebrater (ryggradsdjur) kommer att studeras, med tyngdpunkt på de senare.
+
+    Fördjupade studier av djurens struktur genom en systematisk genomgång av olika djurgrupper, deras organsystem och vävnadstyper. Genomgång av djurens evolution.
+  instruction: Den teoretiska undervisningen sker i form av föreläsningar och seminarier. Den praktiska
+    undervisningen kommer att innefatta en fältkurs och en serie laborationer baserade på dissektioner.
+    Deltagande i laborationer, fältkurs och seminarier är obligatoriskt.
+  assessment: |-
+    Evertebrater: laborationer och fältkurs 2 hp, samt seminarier 4 hp. Vertebrater: laborationer, exkursioner, seminarier och presentationer 3 hp, samt skriftlig tentamen 6 hp. Samtliga moment kräver aktivt deltagande.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50233
+  sha256: d3ed5e00282a8421a526e9079b4c20d04d8acdd37c5d831fe59fe7322f181eb4
+  id: '50233'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.591
+      decision: review
+      reasons:
+      - score 0.591 < 0.85 (residual_ratio 0.172)

@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://course-atlas.example/schema/school-subject.schema.json",
+  "title": "National school subject syllabus (Skolverket)",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string"
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "sv": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sv"
+      ],
+      "additionalProperties": false
+    },
+    "school_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "syllabus_type": {
+      "type": "string"
+    },
+    "reform": {
+      "type": "string"
+    },
+    "version": {
+      "type": "integer"
+    },
+    "valid": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "canceled": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "skolfs": {
+      "type": "object",
+      "properties": {
+        "base": {
+          "type": "string"
+        },
+        "amendment": {
+          "type": "string"
+        },
+        "canceled": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "modified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "grade_scale": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "central_content": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "grading_criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "grade": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "courses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "points": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "code",
+    "name",
+    "source"
+  ],
+  "additionalProperties": false
+}

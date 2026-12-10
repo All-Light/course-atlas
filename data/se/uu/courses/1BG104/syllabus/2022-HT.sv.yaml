@@ -1,0 +1,154 @@
+course: 1BG104
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Kvantitativ biologi
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: tillämpa matematik och statistik för att beskriva och lösa biologiska problem
+- id: LO2
+  text: formulera, värdera och analysera biologiska modeller
+- id: LO3
+  text: redovisa resultat och slutsatser såväl muntligt som skriftligt
+modules:
+- name: Aktivt deltagande på seminarier, muntlig presentation av grupparbete och skriftliga prov
+  credits: 5.0
+prerequisites:
+  text: |-
+    Alternativ 1: Biologi 2, Matematik 4/Matematik D, samt 60 hp inom programmet och genomgångna kurser Organismernas evolution och mångfald 15 hp, Molekylärbiologi och genetik 10 hp, och Mikroorganismernas liv och interaktioner 5 hp.
+
+    Alternativ 2: Biovetenskap 30 hp, samt ytterligare 30 hp inom programmet och genomgångna kurser Organismernas evolution och mångfald 15 hp, Molekylärbiologi och genetik 10 hp, och Mikroorganismernas liv och interaktioner 5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Biologi 2
+      - any_of:
+        - kind: school_course
+          code: MATMAT04
+          name: Matematik 4
+        - kind: school_course
+          name: Matematik D
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: programmet
+      - any_of:
+        - kind: course
+          title: Organismernas evolution och mångfald
+          code: 1BG100
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Molekylärbiologi och genetik
+          code: 1BG113
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Mikroorganismernas liv och interaktioner
+          unresolved: true
+          credits: 5.0
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Biovetenskap
+          unresolved: true
+          credits: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: programmet
+      - any_of:
+        - kind: course
+          title: Organismernas evolution och mångfald
+          code: 1BG100
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Molekylärbiologi och genetik
+          code: 1BG113
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Mikroorganismernas liv och interaktioner
+          unresolved: true
+          credits: 5.0
+sections:
+  entry_requirements: |-
+    Alternativ 1: Biologi 2, Matematik 4/Matematik D, samt 60 hp inom programmet och genomgångna kurser Organismernas evolution och mångfald 15 hp, Molekylärbiologi och genetik 10 hp, och Mikroorganismernas liv och interaktioner 5 hp.
+
+    Alternativ 2: Biovetenskap 30 hp, samt ytterligare 30 hp inom programmet och genomgångna kurser Organismernas evolution och mångfald 15 hp, Molekylärbiologi och genetik 10 hp, och Mikroorganismernas liv och interaktioner 5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa matematik och statistik för att beskriva och lösa biologiska problem
+    - formulera, värdera och analysera biologiska modeller
+    - redovisa resultat och slutsatser såväl muntligt som skriftligt.
+  content: Samband mellan organismers massa och volym, kroppsarea och volym samt metabolisk hastighet
+    och kroppsstorlek. Fyllotaxi och gyllene snittet. Deterministisk och stokastisk populationsdynamik
+    för en art i diskret respektive kontinuerlig tid. Dynamik i strukturerade populationer. Predator-bytemodeller.
+    Biokemisk kinetik och cellcykeln. Beskriva och analysera biologisk variation med statistiska modeller.
+    Utifrån biologiska problemställningar välja metoder för hypotesprövning, samt att göra biologiskt
+    adekvata tolkningar av resultat därav.
+  instruction: Undervisningen sker i form av föreläsningar, datorbaserade laborationers, seminarier och
+    grupparbeten. Deltagande i samtliga seminarier och grupparbeten är obligatoriskt.
+  assessment: |-
+    Kursen examineras genom aktivt deltagande på seminarier, muntlig presentation av grupparbete och skriftliga prov (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen schemaläggs tillsamman med en kurs om 10 hp i matematik och statitstik för
+    biologier. Kurserna ges parallellt under studieperioden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45338
+  sha256: 23b375da3dc7e225bf74021c18ff06b527c9f01538e2b9e48bc423d0c283fac8
+  id: '45338'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.772
+      decision: provisional
+      reasons:
+      - score 0.772 < 0.85 (residual_ratio 0.019)

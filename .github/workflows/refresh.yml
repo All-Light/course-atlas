@@ -1,0 +1,62 @@
+name: refresh data
+
+# Weekly: sync the catalogue and national syllabi, re-extract syllabi whose catalogue
+# record changed, and open a pull request with the diff. Model tiers stay off here unless
+# atlas.toml enables them (the large tier then needs an ANTHROPIC_API_KEY secret).
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Re-extract syllabi of courses changed since (YYYY-MM-DD); default 8 days ago"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv sync --extra claude
+      - name: Restore HTTP snapshots and model cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: atlas-cache-${{ github.run_id }}
+          restore-keys: atlas-cache-
+      - name: Catalogue (Susa-navet) for institutions already in the repository
+        run: uv run atlas sync susa-navet
+      - name: National school syllabi (Skolverket)
+        run: uv run atlas sync skolverket-syllabus
+      - name: Syllabi of changed courses
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          since="${{ github.event.inputs.since }}"
+          since="${since:-$(date -u -d '8 days ago' +%F)}"
+          for file in data/se/*/institution.yaml; do
+            id=$(basename "$(dirname "$file")")
+            uv run atlas syllabi "$id" --changed-since "$since" --latest-only
+          done
+      - name: Validate
+        run: uv run atlas validate
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data/refresh
+          delete-branch: true
+          commit-message: "Data refresh"
+          title: "Data refresh"
+          body: |
+            Automated weekly refresh from Susa-navet, the Skolverket Syllabus API and
+            institution syllabus pages. Review records with `uv run atlas review`.
+          add-paths: data/

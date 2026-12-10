@@ -1,0 +1,21 @@
+id: uu-1MA013-2007-HT-sv
+institution: uu
+adapter: uu
+course_credits: 10.0
+verified: 'pending: prepared from the official page by the pipeline author; a human should confirm'
+input: tests/fixtures/uu_1MA013_sv2007.json
+lang: sv
+source: https://www.uu.se/utbildning/kursplan?query=10045
+note: 'Known hard case: ''either one exam or two partial exams of 5 hp each'' has no fixed module breakdown.'
+expected:
+  valid_from: 2007-HT
+  credits: 10.0
+  grading: U-3-4-5
+  modules: []
+  prerequisites:
+    requirements:
+      alternatives:
+      - all_of:
+        - any_of:
+          - kind: course
+            title: Baskurs i matematik

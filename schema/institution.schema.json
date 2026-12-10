@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://course-atlas.example/schema/institution.schema.json",
+  "title": "Institution",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$"
+    },
+    "name": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z]{2}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "responsible_body": {
+      "enum": [
+        "statlig",
+        "enskild",
+        "region",
+        "kommunal",
+        "annan"
+      ]
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "adapter": {
+      "type": "string"
+    },
+    "syllabus_text_policy": {
+      "enum": [
+        "verbatim",
+        "facts-only"
+      ],
+      "description": "verbatim: official texts are stored (not covered by copyright); facts-only: structured fields and short quotes, link to the source"
+    },
+    "sources": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "id",
+    "country",
+    "name",
+    "adapter",
+    "syllabus_text_policy"
+  ],
+  "additionalProperties": false
+}

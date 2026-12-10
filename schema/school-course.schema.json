@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://course-atlas.example/schema/school-course.schema.json",
+  "title": "National school course or subject level (Skolverket)",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string"
+    },
+    "name": {
+      "type": "object",
+      "properties": {
+        "sv": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sv"
+      ],
+      "additionalProperties": false
+    },
+    "points": {
+      "type": "integer"
+    },
+    "syllabus_type": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "valid": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "canceled": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "skolfs": {
+      "type": "object",
+      "properties": {
+        "base": {
+          "type": "string"
+        },
+        "amendment": {
+          "type": "string"
+        },
+        "canceled": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": {
+      "type": "string"
+    },
+    "central_content": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "grading_criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "grade": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "code",
+    "name",
+    "source"
+  ],
+  "additionalProperties": false
+}
