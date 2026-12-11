@@ -1,0 +1,115 @@
+course: 1FA352
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Quantum Mechanics, Advanced Course
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+  - field: Quantum Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: perform theoretical studies and calculations with applications on atomic and subatomic phenomena
+- id: LO2
+  text: evaluate experimental results in terms of quantum mechanics
+- id: LO3
+  text: account for its potential applications in emerging technologies
+prerequisites:
+  text: 120 credits with Quantum Physics or an equivalent introductory course in quantum physics/mechanics,
+    Linear Algebra and Multidimensional Analysis.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+        - kind: course
+          title: quantum physics
+          code: 1FA521
+        - kind: course
+          title: mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with Quantum Physics or an equivalent introductory course in quantum
+    physics/mechanics, Linear Algebra and Multidimensional Analysis.
+  learning_outcomes: |-
+    After completed course, the student should master the formalism and methods of quantum mechanics in order to
+
+    - perform theoretical studies and calculations with applications on atomic and subatomic phenomena.
+    - evaluate experimental results in terms of quantum mechanics
+    - account for its potential applications in emerging technologies
+  content: |-
+    Advanced study in quantum mechanics based on the Dirac formalism with bra and ket vectors, operators and observables. Position and momentum space representations. Schrödinger and Heisenberg pictures. The harmonic oscillator with creation and annihilation operators. Operators for translation, time evolution and rotation. Quantisation and addition of angular momenta. Tensor operators. Symmetries and gauge transformations.
+
+    Time-independent and time-dependent perturbation theory. Basic scattering theory. Applications in nuclear and particle physics, and in neutron and synchrotron light scattering and its importance for modern materials analysis. Basic interpretation of quantum mechanics with its experimental verification via Bell's inequality and violation against Einstein's local realism and theories with hidden variables. Entangled states. Quantum technology now and in the the future, quantum information and quantum optics (qubits, quantum computers and algorithms).
+
+    Laboratory exercises / miniprojects within for example:
+
+    1. Spectroscopy on molecules (for example with ESCA).
+
+    2. Simulation and graphical visualisation with MATLAB of scattering processes.
+
+    3. Quantum technology.
+
+    4. Numerical solution of atomic radial wave functions with MATLAB.
+  instruction: |-
+    Lectures and classes. Guest lectures on quantum mechanics in emerging technologies.
+
+    Lab exercises in connection to above theoretical parts.
+  assessment: Written exam at end of course with theory and calculation problems. To pass the course also
+    requires accepted laboratory exercises / projects.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19982
+  sha256: a10be92c8cfaa38a70717778fe09d314cc50192c310b049f07a89790ca284695
+  id: '19982'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

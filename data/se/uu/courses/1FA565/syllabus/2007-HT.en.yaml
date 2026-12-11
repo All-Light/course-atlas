@@ -1,0 +1,75 @@
+course: 1FA565
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Advanced Physics - Project Course
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+prerequisites:
+  text: Admitted to the Master of Science Program in Physics or a similar exchange programme.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Admitted to the Master of Science Program in Physics or a similar exchange programme.
+  learning_outcomes: The student should be able to combine the knowledge from various areas of physics
+    in order to construct and evaluate experimental measurements and/or theoretical calculations/simulation
+    as well as to be able to report on the results in written and oral form.
+  content: The content is defined together with the program coordinator and program advisor to promote
+    further studies within a particular specialisation of the Master programme in Physics.
+  instruction: Self studies and a project work. Reading a course in another subject may be part of the
+    project.
+  assessment: Written and oral examination of the project performed by the program coordinator and a teacher
+    with the necessary specialisation.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12868
+  sha256: 42232bea3ef0916027cab76899c943eba67fcb1bf448e3c1974ebb88c03cded2
+  id: '12868'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.571)

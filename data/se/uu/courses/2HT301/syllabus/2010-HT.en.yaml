@@ -1,0 +1,72 @@
+course: 2HT301
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Textile Studies A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textile Studies
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Board of the Department of Art History
+  'on': '2009-10-16'
+prerequisites:
+  text: History A, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20093
+  sha256: fcb39b6230aca8d13fc1a0e1a79ac415bc033b2f87fc471a5dc9c6c2bf6fb559
+  id: '20093'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

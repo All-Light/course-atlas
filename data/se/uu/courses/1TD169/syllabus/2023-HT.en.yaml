@@ -1,0 +1,150 @@
+course: 1TD169
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Data Engineering I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: use public and private cloud infrastructure
+- id: LO2
+  text: discuss key concepts in cloud computing such as Infrastructure as a Service (IaaS), Platform as
+    a service (PaaS) och Software as a Service (SaaS)
+- id: LO3
+  text: apply cloud security best practices in solutions
+- id: LO4
+  text: use modern systems for handling massive datasets
+- id: LO5
+  text: analyse properties of data-intensive applications and based on this suggest suitable strategies
+    and architectures to meet application needs
+- id: LO6
+  text: implement software based on analysis as in the previous point and using technology presented in
+    the course
+- id: LO7
+  text: critically analyse, discuss and present solutions and implementations in writing and orally
+prerequisites:
+  text: 120 credits in science/engineering including 50 credits in computer science and mathematics, of
+    which at least 20 credits in computer science and 20 credits in mathematics. Computer science is to
+    include at least 10 credits programming and participation in Database Design I. Mathematics is to
+    include linear algebra and probability and statistics. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Database Design I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: probability and statistics
+          code: 1MS005
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including 50 credits in computer science and
+    mathematics, of which at least 20 credits in computer science and 20 credits in mathematics. Computer
+    science is to include at least 10 credits programming and participation in Database Design I. Mathematics
+    is to include linear algebra and probability and statistics. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - use public and private cloud infrastructure;
+    - discuss key concepts in cloud computing such as Infrastructure as a Service (IaaS), Platform as a service (PaaS) och Software as a Service (SaaS);
+    - apply cloud security best practices in solutions;
+    - use modern systems for handling massive datasets;
+    - analyse properties of data-intensive applications and based on this suggest suitable strategies and architectures to meet application needs;
+    - implement software based on analysis as in the previous point and using technology presented in the course;
+    - critically analyse, discuss and present solutions and implementations in writing and orally.
+  content: The course is an application-oriented introduction to cloud computing and data engineering.
+    Basic concepts in cloud computing, such as virtualization, service layers, and basic security. Practical
+    use of cloud infrastructure. Different storage management solutions and their advantages and disadvantages,
+    including cloud-based dynamic allocation of volumes, object storage, distributed file systems and
+    SQL and NoSQL databases. Design and development of batch analysis pipelines for large datasets. The
+    MapReduce programming model and applications based on frameworks such as Apache Hadoop and Apache
+    Spark. Evaluation and analysis of scalability, including concepts such as horizontal and vertical
+    scaling, and strong and weak scaling.
+  instruction: Lectures, seminars, guest lectures and laboratory work. Participants work both in groups
+    and individually.
+  assessment: |-
+    Oral and written presentation on assignments. Written report on software project. Active participation in seminars.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47724
+  sha256: 801abdd3ce06008c76c0c88c25883cd4991912ee87754a42816b9fd908fd9fb0
+  id: '47724'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.543
+      decision: review
+      reasons:
+      - score 0.543 < 0.85 (residual_ratio 0.271)

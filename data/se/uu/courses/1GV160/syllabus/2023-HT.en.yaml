@@ -1,0 +1,142 @@
+course: 1GV160
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Specialisation in Wind Resource Assessment
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Wind Power Project Management
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-09'
+learning_outcomes:
+- id: LO1
+  text: Apply meteorological theory in order to determine wind resources
+- id: LO2
+  text: Apply fluid mechanics and numeric methods to determine wind resources and optimise a site
+- id: LO3
+  text: Conduct wind resource assessment with advanced modelling methods and analyze numerical reliability
+- id: LO4
+  text: Demonstrate an extensive understanding for the choice of methods as well as the releability of
+    simple and advance industrial calculation methods
+- id: LO5
+  text: Demonstrate a deep understanding of site optimisation
+modules:
+- name: Written assignments, active participation at seminars as well as oral presentations
+  credits: 3.0
+- name: Written exam
+  credits: 6.0
+- name: Project work
+  credits: 6.0
+prerequisites:
+  text: 'A Bachelor''s degree in engineering, science or social science. Also required is 60 credits at
+    Master''s level in wind power project management including Project Course: Feasibility Study of a
+    Wind Power Project, 10 credits, and Wind Resource Assessment, 5 credits, as well as 30 credits in
+    mathematics, and 15 credits in Physics and/or Mechanics. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+        - kind: course
+          title: project management
+          code: 1TG318
+      - any_of:
+        - kind: course
+          title: 'Project Course: Feasibility Study of a Wind Power Project'
+          code: 1GV222
+          credits: 10.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Physics
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: 'A Bachelor''s degree in engineering, science or social science. Also required is
+    60 credits at Master''s level in wind power project management including Project Course: Feasibility
+    Study of a Wind Power Project, 10 credits, and Wind Resource Assessment, 5 credits, as well as 30
+    credits in mathematics, and 15 credits in Physics and/or Mechanics. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.'
+  learning_outcomes: |-
+    After having passed the course the student should be able to:
+
+    - Apply meteorological theory in order to determine wind resources
+    - Apply fluid mechanics and numeric methods to determine wind resources and optimise a site
+    - Conduct wind resource assessment with advanced modelling methods and analyze numerical reliability
+    - Demonstrate an extensive understanding for the choice of methods as well as the releability of simple and advance industrial calculation methods
+    - Demonstrate a deep understanding of site optimisation
+  content: The course focuses on wind resources and combines theory with practice. The theory is studied
+    in terms of meteorology and fluid mechanics. In the portion concerning fluid mechanics, the essential
+    theoretical background for numerical methods as well as the uncertainty of the modelling resultat
+    is covered. The applied portion contains a measurement campaign, which gives knowledge about equipment
+    and data storage, analysis and filtration, and a simulation task which is solved using computational
+    fluid dynamics (CFD).
+  instruction: Lectures, seminars, laboratory classes and group work.
+  assessment: |-
+    Written assignments, active participation at seminars as well as oral presentations (3 credits)
+
+    Written exam (6 credits)
+
+    Project work (6 credits)
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48750
+  sha256: d2d8c34a47f2023398664fec07e2a2e844b3c9542be57022a7810787dec7ae94
+  id: '48750'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

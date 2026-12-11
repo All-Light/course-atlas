@@ -1,0 +1,74 @@
+course: 5RY031
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: Russian Text
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Slavic Languages
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-05-06'
+prerequisites:
+  text: 120 credits of which at least 105 credits in Russian including Russian D1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 105 credits in Russian
+      - any_of:
+        - kind: course
+          title: Russian D1
+          code: 5RY018
+sections:
+  entry_requirements: 120 credits of which at least 105 credits in Russian including Russian D1.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51967
+  sha256: 68d98faeca2f3514e8118743e4e7f5836436efcfb34c89123eb8434ceeada1df
+  id: '51967'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

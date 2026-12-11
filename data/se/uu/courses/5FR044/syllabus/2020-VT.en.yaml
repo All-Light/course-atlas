@@ -1,0 +1,76 @@
+course: 5FR044
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Practical French
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: French
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-10-31'
+prerequisites:
+  text: General entry requirements and French 3, English 6 or French, stage 3, English B, or Introductory
+    Course in French A11+A12
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: Introductory Course in French A11
+          code: 5FR000
+sections:
+  entry_requirements: General entry requirements and French 3, English 6 or French, stage 3, English B,
+    or Introductory Course in French A11+A12
+source:
+  url: https://www.uu.se/en/study/syllabus?query=43293
+  sha256: c682fb4548278d3c1a0ae1247268e7b625b4610342282ca9a7f45b2910c8c09b
+  id: '43293'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

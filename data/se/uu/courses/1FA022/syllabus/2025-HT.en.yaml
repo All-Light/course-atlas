@@ -1,0 +1,74 @@
+course: 1FA022
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Reactor Physics with Nuclear Thermohydraulics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-25'
+prerequisites:
+  text: 60 credits in physics/engineering. A basic course in calculus.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: physics/engineering
+sections:
+  entry_requirements: 60 credits in physics/engineering. A basic course in calculus.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50979
+  sha256: 327ae0a2897bc8afbd58dfa7ca9d2d5eaec3f3a8e74fae31ad8dcbb1de68e89c
+  id: '50979'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

@@ -1,0 +1,78 @@
+course: 5HD401
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Hindi D
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indology
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-09-06'
+prerequisites:
+  text: Hindi A, Hindi B and at least 22.5 credits from Hindi C
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Hindi A
+          code: 5HD101
+      - any_of:
+        - kind: course
+          title: Hindi B
+          code: 5HD201
+      - any_of:
+        - kind: course
+          title: Hindi C
+          code: 5HD301
+sections:
+  entry_requirements: Hindi A, Hindi B and at least 22.5 credits from Hindi C
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41024
+  sha256: 5d4e9e993f4718c9c5ee7ff455b487665e714bda8a2848e5e49c0c4572ec45a0
+  id: '41024'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

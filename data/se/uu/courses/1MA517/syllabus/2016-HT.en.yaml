@@ -1,0 +1,70 @@
+course: 1MA517
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Introduction to Studies in Mathematics, Lower and Upper Secondary School
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2016-03-16'
+prerequisites:
+  text: General entry requirements and Mathematics 4 or Mathematics D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 4 or Mathematics D
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32179
+  sha256: 79ddb303b152899342db1b09a51f00060bc32827b20638aed87236d48ac0f076
+  id: '32179'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

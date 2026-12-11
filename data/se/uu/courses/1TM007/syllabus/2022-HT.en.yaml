@@ -1,0 +1,89 @@
+course: 1TM007
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Project Course in Tribological Materials
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-02'
+modules:
+- name: Written experimental plan
+  credits: 1.0
+- name: Oral presentation
+  credits: 4.0
+- name: Final written report
+  credits: 5.0
+prerequisites:
+  text: 130 credits in science/engineering. Tribological Materials. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Tribological Materials
+          code: 1TE022
+    equivalent_ok: true
+sections:
+  entry_requirements: 130 credits in science/engineering. Tribological Materials. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  instruction: Project meetings with teachers. Seminars. Instructions for use of test equipment.
+  assessment: Written experimental plan (1 credits), oral presentation (4 credits) and final written report
+    (5 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45944
+  sha256: 5033163e923455ddcea0fc17cbe78baac906ebdb6388a7e6c7df21c54b2042d7
+  id: '45944'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

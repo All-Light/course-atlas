@@ -1,0 +1,126 @@
+course: 2IS232
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Software Engineering Fundamentals
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1N
+  - field: Software Engineering
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-11-03'
+learning_outcomes:
+- id: LO1
+  text: Explain the architecture and function of computer systems
+- id: LO2
+  text: Account for digital representation of text, image, sounds and documents
+- id: LO3
+  text: Be able to account for various types of software and explain their role in computers
+- id: LO4
+  text: Carry out common arithmetic and logical operations on binary, octal and hexadecimal numbers
+- id: LO5
+  text: Systematically apply problem solving methodology
+- id: LO6
+  text: Develop structured problem descriptions and model algorithms
+- id: LO7
+  text: Relate conceptual models of algorithms to their implementations
+prerequisites:
+  text: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2 or English
+    B, Mathematics C, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2
+    or English B, Mathematics C, Civics A
+  learning_outcomes: |-
+    Regarding knowledge and understanding the student is expected to be able to on completion of the course:
+
+    - Explain the architecture and function of computer systems
+    - Account for digital representation of text, image, sounds and documents
+    - Be able to account for various types of software and explain their role in computers
+
+    Regarding competence and skills the student is expected to be able to on completion of the course
+
+    - Carry out common arithmetic and logical operations on binary, octal and hexadecimal numbers
+    - Systematically apply problem solving methodology
+    - Develop structured problem descriptions and model algorithms
+
+    Regarding judgement and approach the student is expected to be able to on completion of the course:
+
+    - Relate conceptual models of algorithms to their implementations
+  content: |-
+    The course gives an introduction to central concepts in the area of software engineering:
+
+    - Hardware components in a computer system
+    - Different forms of software including compilers
+    - Binary, octal and hexadecimal numbers
+    - Algorithms and representations of algorithms
+    - Data types and operators
+    - Standards for representation of text, image, sounds and documents
+
+    *Component 1:* *Machine and software, 2.5 credits* The component generally deals with how computers function as a system of interacting components, as well as give insight in the function of the micro processor. Various types of software are discussed. Further, the concepts of high level programming language, compilation and machine code to illustrate how software, software development and execution of machine code in the micro processor are linked.
+
+    *Part 2:* *Data representation, 2.5 credits* This component focuses on how text, image, sounds and documents are represented in the memory of the computer. The starting point for the component is training in the binary number system including basic arithmetic and logical operations on binary numbers. Also hexadecimal and octal numbers are used to give the students a more general understanding of positioning systems. Further, the concept data type as well as different data types and related operators are included.
+
+    *Part 3:* *Algorithms and problem-solving, 2.5 credits* Based on micro processor's working method (component 1) and representation of data (component 2) students work with different methods to interpret and model algorithms. In this part, a reflection between conceptual representations of algorithms are included and related to implementations in high level language. The work with algorithms is dealt with as part of a general problem solving methodology where a structured problem is formulated from natural language problems and later modelled into an algorithm that solves the problem.
+  instruction: The teaching is given as lectures and teaching sessions.
+  assessment: The course is examined through individual written assignments and written exam.
+  other_directives: The course is given on Campus Gotland and as a distance course
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35533
+  sha256: 07c6866f4e3720a8673fa8a5b811fa1c1d37a64ee7fde53c916af86e0ed301dd
+  id: '35533'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.751
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding competence and skills the student is expected to be able to on complet'
+      - 'unparsed line: Regarding judgement and approach the student is expected to be able to on comple'
+      - score 0.751 < 0.85 (unexplained_ratio 0.249)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''*Component 1:* *Machine and software'''
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

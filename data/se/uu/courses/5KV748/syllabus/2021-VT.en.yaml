@@ -1,0 +1,76 @@
+course: 5KV748
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Building Documentation and Studies in Building History
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Conservation
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-01-23'
+prerequisites:
+  text: General entry requirements and Mathematics 2a/2b/2c, Science Studies 1b/1a1+1a2, Social Studies
+    1b/1a1+1a2 or Mathematics B, Science Studies A, Civics A or 15 credits in conservation
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: conservation
+sections:
+  entry_requirements: General entry requirements and Mathematics 2a/2b/2c, Science Studies 1b/1a1+1a2,
+    Social Studies 1b/1a1+1a2 or Mathematics B, Science Studies A, Civics A or 15 credits in conservation
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42883
+  sha256: 493e7c4636b8950bdc3b267096a50be5722930e2be9c238d7b276096d60ba90b
+  id: '42883'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

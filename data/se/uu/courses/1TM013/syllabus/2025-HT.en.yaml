@@ -1,0 +1,117 @@
+course: 1TM013
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Solid State Physics F
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-01-31'
+learning_outcomes:
+- id: LO1
+  text: explain the basic concepts and models used to describe the structure of crystalline substances
+    and their thermal, electronic and optical properties
+- id: LO2
+  text: use physical models to perform calculations of the properties of crystalline substances
+- id: LO3
+  text: give an overview of any area of application of the phenomena dealt with in the course
+modules:
+- name: Written examination
+  credits: 4.0
+- name: Written presentation of project work
+  credits: 1.0
+prerequisites:
+  text: 60 credits in science/engineering. Participation in Technical Thermodynamics. Participation in
+    Quantum Physics (can be taken in parallel).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Technical Thermodynamics
+          code: 1FA527
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+          concurrent_ok: true
+sections:
+  entry_requirements: 60 credits in science/engineering. Participation in Technical Thermodynamics. Participation
+    in Quantum Physics (can be taken in parallel).
+  learning_outcomes: |-
+    After completion of the course the student should:
+
+    - explain the basic concepts and models used to describe the structure of crystalline substances and their thermal, electronic and optical properties,
+    - use physical models to perform calculations of the properties of crystalline substances,
+    - give an overview of any area of application of the phenomena dealt with in the course.
+  content: |-
+    The periodic table, structure of crystals: Lattice, crystal structure, reciprocal lattice, and Brillouin zones, electron, X-ray, and neutron diffraction, phonons, state density, specific heat, and thermal conductivity.
+
+    Electron theory: Free electron model, basic band theory for 2D and 3D materials, metals, semiconductors, electrical conductivity, doping, pn junctions.
+
+    Project work: Lattice dynamics; Electron band structure.
+
+    Examples of applications for the subject.
+  instruction: Lectures, lessons, and project work.
+  assessment: |-
+    Written examination (4 credits). Written presentation of project work (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51555
+  sha256: 0e5f6ac81650c1ad90382ae8298b247f4bf5b09b5944207a03a07ffdae20a378
+  id: '51555'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.685
+      decision: provisional
+      reasons:
+      - score 0.685 < 0.85 (residual_ratio 0.176)

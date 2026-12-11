@@ -1,0 +1,71 @@
+course: 5HE106
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Biblical Hebrew II
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Semitic Languages
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-10-31'
+prerequisites:
+  text: Biblical Hebrew, 7.5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+sections:
+  entry_requirements: Biblical Hebrew, 7.5 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35360
+  sha256: 36bf6e1f56969fd9fa426ef8cb6d1e8694ae446437b93cf9cbaea830e6400c05
+  id: '35360'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

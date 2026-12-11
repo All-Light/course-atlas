@@ -1,0 +1,78 @@
+course: 5EG560
+institution: uu
+lang: en
+valid_from: 2015-VT
+variant: 2
+title: Egyptology B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Egyptology
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-12-08'
+prerequisites:
+  text: Egyptology A, 30 credits, or Ancient Egyptian Culture and Language, Basic Course A, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Egyptology A
+          code: 5EG550
+          credits: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Egyptology A, 30 credits, or Ancient Egyptian Culture and Language, Basic Course
+    A, 30 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30874
+  sha256: fd6e5ac23b7b5c30a5674367af405eb24186ed6b7af82a98405d686f429ae426
+  id: '30874'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.373
+      decision: review
+      reasons:
+      - score 0.373 < 0.85 (residual_ratio 0.385)

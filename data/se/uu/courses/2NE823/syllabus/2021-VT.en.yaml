@@ -1,0 +1,105 @@
+course: 2NE823
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Policy Evaluation
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1F
+decision:
+  by: The Department Board
+  'on': '2019-05-14'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 60 credits in economics and 15 credits in statistics (or a closely related
+    subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 60 credits in economics and 15 credits in statistics (or a
+    closely related subject).
+  learning_outcomes: After completing the course, the student is expected to have a good knowledge of
+    various methods for evaluating the effects of politically determined reforms and measures, and of
+    the strengths and limitations of the methods.
+  content: 'Content: This course aims at describing and problematising those methods that are used in
+    order to find out whether political decisions have intended (or unintended) effects on different phenomena
+    in society. In particular, the different microeconometric methods for evaluation that have emerged
+    in the last 15 years are being discussed. The course aims at illustrating the "basic problem of evaluation",
+    i.e. that we can observe what happens after a reform, but not what would have happened if the same
+    reform had not been implemented. Taking this as a starting point, the various methods used are explained
+    in order to find out what are the effects of different kinds of measures and reforms, despite this
+    basic problem. In particular, the intention is to show what the strengths and weaknesses of various
+    methods are by using real examples from different areas of research. Examples of questions that can
+    be analysed using these methods are how the number of students in a class affects the study results
+    of the students, how sickness absence is affected by requirements for a doctor''s certificate or how
+    the time parents spend with their children is affected by the introduction of daddy-months.'
+  instruction: The course consists of lectures.
+  assessment: The examination of the course consists of take-home assignments and a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42840
+  sha256: 767b966eaf9e5644a19db3b82a0bf1a0d5cae24dba4618603fc5f8ba72e4e2cf
+  id: '42840'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.588
+      decision: review
+      reasons:
+      - score 0.588 < 0.85 (residual_ratio 0.241)

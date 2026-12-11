@@ -1,0 +1,75 @@
+course: 3NR018
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Global and Environmental Aspects on Neurohealth
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Medical Science
+    progression: G2F
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2023-02-28'
+prerequisites:
+  text: 120 credits from a medical, nursing, physiotherapist, biomedicine, pharmacy, or biology programme
+    or other courses providing equivalent knowledge
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: a medical
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits from a medical, nursing, physiotherapist, biomedicine, pharmacy, or
+    biology programme or other courses providing equivalent knowledge
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48814
+  sha256: ffa8aed47d992cb05d925d960a774282a6fa49d2d94dda0de4746999f9190479
+  id: '48814'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.244
+      decision: review
+      reasons:
+      - score 0.244 < 0.85 (residual_ratio 0.471)

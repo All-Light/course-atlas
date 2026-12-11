@@ -1,0 +1,71 @@
+course: 5NS093
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Icelandic 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-07-23'
+prerequisites:
+  text: A basic course in Icelandic of at least 6 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 6.0
+sections:
+  entry_requirements: A basic course in Icelandic of at least 6 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35104
+  sha256: 1a30c0c2cff9839d8c29aec014aff1ed324456262bc91b7aba024d38c6717e5b
+  id: '35104'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

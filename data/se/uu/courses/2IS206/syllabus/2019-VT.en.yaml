@@ -1,0 +1,114 @@
+course: 2IS206
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Algorithms and Data Structures
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Software Engineering
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: Describe basic data structures and algorithms
+- id: LO2
+  text: Describe typical algorithmic solutions in relation to time complexity
+- id: LO3
+  text: Explain general principles for design and implementation of algorithms
+- id: LO4
+  text: Based on problem descriptions implement simple algorithms and use appropriate data structures
+prerequisites:
+  text: Programming, 7.5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+          credits: 7.5
+sections:
+  entry_requirements: Programming, 7.5 credits
+  learning_outcomes: |-
+    Regarding knowledge and understanding the student is expected to be able to on completion of the course:
+
+    - Describe basic data structures and algorithms
+    - Describe typical algorithmic solutions in relation to time complexity
+    - Explain general principles for design and implementation of algorithms
+
+    Regarding competence and skills the student is expected to be able to on completion of the course:
+
+    - Based on problem descriptions implement simple algorithms and use appropriate data structures
+  content: |-
+    The course uses the Java programming language and focus on algorithmic problem-solving and data structures. Basic data structures such as linked lists and trees are covered with focus both on understanding how the data structures are constructed and on how to use them. Further, algorithms such as sorting algorithms and searches in trees are covered. Here, focus lies both on understanding general principles of algorithms such as divide and conquer and backtracking and on how to implement own algorithms. The course covers the advantages and disadvantages of algorithms with regard to basic understanding of time complexity.
+
+    Component 1: Introduction 2 credits
+
+    The component introduces the field with a focus on to implement simple algorithms based on pseudo code together with data structures from Java's class library.
+
+    Component 2: Problem-solving 2 credits
+
+    The component deepens the understanding of how algorithms are a part of problem-solving in software development based on general principles of design of algorithms such as divide and conquer and backtracking.
+
+    Component 3: Application 3.5 credits
+
+    The component focuses on analysis, design and implementation of algorithms based on general problem descriptions.
+  instruction: The course is given in the form of lectures and exercises.
+  assessment: |-
+    The course is examined through written assignments and written exam.
+
+    For the grade Pass in the whole course, it is required that all components are passed. To pass with distinction is required furthermore passed with distinction in written examination.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator or a decision by the department's working group for study matters.
+  other_directives: The course is given on Campus Gotland and as a distance course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38588
+  sha256: 72373884eba8d2c4f0b7bf41011ad054be2be71f1bb14a2d01908f9cc901f05c
+  id: '38588'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.789
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding competence and skills the student is expected to be able to on complet'
+      - score 0.789 < 0.85 (unexplained_ratio 0.201)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Component 1: Introduction'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

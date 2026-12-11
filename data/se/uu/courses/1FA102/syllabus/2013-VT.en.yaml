@@ -1,0 +1,122 @@
+course: 1FA102
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Mechanics II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: review fundamental quantities for rigid body kinematics and dynamics
+- id: LO2
+  text: review the theory for rigid body mechanics, built from relations between fundamental quantities
+    starting from Eulers I and II laws
+- id: LO3
+  text: review kinematics and dynamics in non-inertial systems and the theory of vibrations
+- id: LO4
+  text: review the basic concepts for materials elastic properties
+- id: LO5
+  text: apply the theories by analysing the physical process and formulate the mathematical models for
+    the motion of different bodies and technical systems
+- id: LO6
+  text: show analytical problem solving skills for mechanical and engineering applications
+- id: LO7
+  text: carry out physical experiments, explain and justify the results in writing and orally
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Lab course
+  credits: 1.0
+prerequisites:
+  text: Linear Algebra and geometry I, Multivariable analysis, general course. Mechanics I. Or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: Linear Algebra and geometry I, Multivariable analysis, general course. Mechanics
+    I. Or equivalent.
+  learning_outcomes: |-
+    Mechanics constitutes the basis for classical physics and has many applications in, for example, engineering.
+
+    After completing the course the student should be able to:
+
+    - review fundamental quantities for rigid body kinematics and dynamics.
+    - review the theory for rigid body mechanics, built from relations between fundamental quantities starting from Eulers I and II laws.
+    - review kinematics and dynamics in non-inertial systems and the theory of vibrations.
+    - review the basic concepts for materials elastic properties.
+    - apply the theories by analysing the physical process and formulate the mathematical models for the motion of different bodies and technical systems.
+    - show analytical problem solving skills for mechanical and engineering applications.
+    - carry out physical experiments, explain and justify the results in writing and orally
+  content: |-
+    Planar kinematics and dynamics of rigid bodies. Force, momentum, moment (torque), angular momentum, moment of inertia.
+
+    Eulers laws for planar motion, translation and rotation. Work and energy. Statics for rigid bodies.
+
+    Accelerated reference frames. Vibrations.
+
+    Elasticity and mechanical waves. Models for the motion of rigid bodies and applications. Experimental work, labs, oral and written presentation.
+  instruction: Lectures, problem solving sessions and laboratory work.
+  assessment: |-
+    Written examination at the end of the course (4 credits).
+
+    During the course a mid-course test that give bonus at the final exam are offered.
+
+    Lab course (1 credit).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27684
+  sha256: 897fad5fddf4728eed557f71fc7514cf658b1738ba9227db0284d4b60b2b77f5
+  id: '27684'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.258
+      decision: review
+      reasons:
+      - score 0.258 < 0.85 (residual_ratio 0.462)

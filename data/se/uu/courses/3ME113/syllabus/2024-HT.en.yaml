@@ -1,0 +1,78 @@
+course: 3ME113
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: 'Health Economics: Optimising Health Within Our Economic and Ethical Frameworks'
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Caring Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Medicine
+  'on': '2024-03-06'
+prerequisites:
+  text: 180 credits including 7.5 credits in total in statistics, quantitative methods and/or mathematics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: total in statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits including 7.5 credits in total in statistics, quantitative methods and/or
+    mathematics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50035
+  sha256: a3afbf5f3363e4b56086efa00c11208ebd3efd74b5d50d081f82f81577627e6f
+  id: '50035'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.363
+      decision: review
+      reasons:
+      - score 0.363 < 0.85 (residual_ratio 0.391)

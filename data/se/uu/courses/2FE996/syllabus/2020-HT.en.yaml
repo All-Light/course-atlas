@@ -1,0 +1,78 @@
+course: 2FE996
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: 'Organisation Studies II: The Organisation and its Environment'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Business Studies
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-02-05'
+prerequisites:
+  text: Completed 15 credits from basic courses (A-level) in business studies, and registered for another
+    15 credits at the same level.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: basic courses
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at the same level
+sections:
+  entry_requirements: Completed 15 credits from basic courses (A-level) in business studies, and registered
+    for another 15 credits at the same level.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42791
+  sha256: 67baae9c72a18a88ed78d3ff7108b9dee996ad2c8f33a9c53ba90d914c14a6b3
+  id: '42791'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

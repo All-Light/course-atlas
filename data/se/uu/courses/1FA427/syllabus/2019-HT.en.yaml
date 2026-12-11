@@ -1,0 +1,74 @@
+course: 1FA427
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Nuclear Power Operation
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-10-26'
+prerequisites:
+  text: 110 credits within a Bachelor's or Master's programme in mechanical or electrical engineering.
+    Light Water Reactor Technology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 110.0
+          field: a Bachelor's
+sections:
+  entry_requirements: 110 credits within a Bachelor's or Master's programme in mechanical or electrical
+    engineering. Light Water Reactor Technology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37702
+  sha256: c36186855a63f168465a1eb74fcdafd17b7aee23afec7e46a9efd95570d52dea
+  id: '37702'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

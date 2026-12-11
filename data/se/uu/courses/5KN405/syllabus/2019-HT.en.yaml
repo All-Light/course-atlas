@@ -1,0 +1,78 @@
+course: 5KN405
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Chinese D1, Studies Abroad
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chinese
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-09-06'
+prerequisites:
+  text: Chinese A, Chinese B, and at least 22.5 credits from Chinese C
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Chinese A
+          code: 5KN121
+      - any_of:
+        - kind: course
+          title: Chinese B
+          code: 5KN211
+      - any_of:
+        - kind: course
+          title: Chinese C
+          code: 5KN301
+sections:
+  entry_requirements: Chinese A, Chinese B, and at least 22.5 credits from Chinese C
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39097
+  sha256: c031cf2ba054a4dacffeb24828e69d657da8fb4d8f4a8a27f2de4fdccfb7a4ee
+  id: '39097'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

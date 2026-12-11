@@ -1,0 +1,88 @@
+course: 1RT999
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Introduction to Process Control
+credits: 4.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-05-10'
+prerequisites:
+  text: A Bachelor's degree of at least 180 credits with at least 90 credits in science/engineering, including
+    20 credits in mathematics and a basic course in programming. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: with at least 90 credits in science/engineering
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree of at least 180 credits with at least 90 credits in science/engineering,
+    including 20 credits in mathematics and a basic course in programming. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45183
+  sha256: 297717edad221bbc76266147525ff7bd0d72c84ef997d3e8a935e813dbff67db
+  id: '45183'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.658
+      decision: provisional
+      reasons:
+      - score 0.658 < 0.85 (residual_ratio 0.194)

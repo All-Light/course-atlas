@@ -1,0 +1,70 @@
+course: 5EN121
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: English B1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: English
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-03-03'
+prerequisites:
+  text: English A1
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: English A1
+          code: 5EN114
+sections:
+  entry_requirements: English A1
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44743
+  sha256: 4849ef0bf1284710eba5a9c05f4d780323def9c3503a6eece1d80b3e8dd43a47
+  id: '44743'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

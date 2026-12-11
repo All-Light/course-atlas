@@ -1,0 +1,76 @@
+course: 1FA428
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Future Nuclear Energy Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-11-28'
+prerequisites:
+  text: 110 credits within a Bachelor's or Master's programme in mechanical or electrical engineering.
+    Participation in Light Water Reactor Technology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 110.0
+          field: a Bachelor's
+sections:
+  entry_requirements: 110 credits within a Bachelor's or Master's programme in mechanical or electrical
+    engineering. Participation in Light Water Reactor Technology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48491
+  sha256: 2da7b87caa4a44cb97c7208777f1fb1f7c2a80d8b96cbc625d61bef9e57b911b
+  id: '48491'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

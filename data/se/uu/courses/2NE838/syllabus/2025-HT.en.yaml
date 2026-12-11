@@ -1,0 +1,124 @@
+course: 2NE838
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Macroeconomic Policy
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1F
+decision:
+  by: The Department Board
+  'on': '2025-02-04'
+learning_outcomes:
+- id: LO1
+  text: understand which factors drive short-run fluctuations in inflation and output ii. how monetary
+    and fiscal policy affect the economy
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 60 credits in economics and 15 credits in statistics (or a closely related
+    subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 60 credits in economics and 15 credits in statistics (or a
+    closely related subject).
+  learning_outcomes: |-
+    The core goal of the course is to obtain the relevant methodological knowledge for macroeconomic analysis. Specifically, the course goals are:
+
+    1.
+
+    Show an understanding of, and be able to derive simple general equilibrium models of the business cycle.
+
+    2.
+
+    Simulate and interpret this type of models in Matlab/Dynare.
+
+    3.
+
+    The end goal of mastering these methods is to:
+
+    i. understand which factors drive short-run fluctuations in inflation and output
+
+    ii. how monetary and fiscal policy affect the economy.
+
+    4.
+
+    Be able to verbally present economic analysis, such as scientific articles, policy reports and results from economic models.
+  content: |-
+    The course consists of different topics. Examples include:
+
+    - Business cycles
+    - Unemployment fluctuations
+    - Stabilization policy using monetary and fiscal policy
+  instruction: The course consists of lectures as well as student presentations.
+  assessment: The assessment consists of student presentations as well as a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51731
+  sha256: 2b51bacf11f5e9b2d1481e0598baeb9e741fd6a8598491e8029e799eadff3d1b
+  id: '51731'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.787
+      decision: provisional
+      reasons:
+      - 'unparsed line: 4.'
+      - 'unparsed line: Be able to verbally present economic analysis, such as scientific articles, poli'
+      - score 0.787 < 0.85 (unexplained_ratio 0.204)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.588
+      decision: review
+      reasons:
+      - score 0.588 < 0.85 (residual_ratio 0.241)

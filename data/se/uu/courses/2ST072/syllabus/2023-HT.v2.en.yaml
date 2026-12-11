@@ -1,0 +1,117 @@
+course: 2ST072
+institution: uu
+lang: en
+valid_from: 2023-HT
+variant: 2
+title: Analysis of Survival Data
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-03-02'
+learning_outcomes:
+- id: LO1
+  text: have basic knowledge of the most common methods for the analysis of survival data
+- id: LO2
+  text: be able to apply these methods on data from the medical field and other subject areas
+- id: LO3
+  text: be able to assimilate the content of scientific articles based on survival data
+- id: LO4
+  text: have the ability to both orally and in written form account for results of analyses based on methods
+    for survival data
+prerequisites:
+  text: 120 credits including 90 credits in statistics, or 120 credits including 60 credits in statistics
+    and 30 credits in mathematics and/or computer science.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistics
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+sections:
+  entry_requirements: 120 credits including 90 credits in statistics, or 120 credits including 60 credits
+    in statistics and 30 credits in mathematics and/or computer science.
+  learning_outcomes: |-
+    **Learning outcomes**
+
+    After completing the course, the student is expected to
+
+    - have basic knowledge of the most common methods for the analysis of survival data,
+
+    - be able to apply these methods on data from the medical field and other subject areas,
+
+    - be able to assimilate the content of scientific articles based on survival data,
+
+    - have the ability to both orally and in written form account for results of analyses based on methods for survival data.
+  content: 'Censuring and truncation. Hazard and survival function, cumulative incidence. Estimation of
+    the survival function: Kaplan-Meier method, Nelson-Aalen method. Methods for comparison of two or
+    more survival curves. Analysis of the relationship between explanatory variables and survival time
+    (regression): Non-parametric methods especially the Cox PH model, parametric models. Methods for dealing
+    with competing risks.'
+  instruction: Instruction is given in form of lectures, computer exercises and/or seminars.
+  assessment: The examination takes place through a written examination at the end of the course and/or
+    through oral and written presentations of compulsory take-home assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48913
+  sha256: fbc397ec8da3524cfdcb5b236aa88d0227ade40fcc2d1b38795f7113f5c5b923
+  id: '48913'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.792
+      decision: provisional
+      reasons:
+      - score 0.792 < 0.85 (residual_ratio 0.105)

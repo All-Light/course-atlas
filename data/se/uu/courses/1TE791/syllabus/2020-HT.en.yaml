@@ -1,0 +1,118 @@
+course: 1TE791
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Electrical Power Engineering with Experiments
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-10-03'
+learning_outcomes:
+- id: LO1
+  text: calculate active and reactive effects in electrical networks
+- id: LO2
+  text: account for the structure of the three-phase system, including components and their function,
+    such as measurement transformers, synchronous generators, conductors, switches and separators
+- id: LO3
+  text: perform measurements and calculations of losses and power flows in transmission lines
+- id: LO4
+  text: perform measurements and calculations of losses and power flows in single phase and three-phase
+    transformers
+- id: LO5
+  text: perform measurements and calculations of losses and power flows for synchronous generators
+- id: LO6
+  text: account for ethical aspects of the generation and consumption of electricity
+modules:
+- name: Written exam
+  credits: 3.0
+- name: PM and laboratory work
+  credits: 2.0
+prerequisites:
+  text: '60 credits within Science and Technology. Basics of Electrical Engineering II: Electric Circuit
+    Theory. Basics of Electrical Engineering III: Field Theory. Transform Methods should have been attended.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Science
+      - any_of:
+        - kind: course
+          title: 'Basics of Electrical Engineering III: Field Theory'
+          code: 1TE669
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+sections:
+  entry_requirements: '60 credits within Science and Technology. Basics of Electrical Engineering II:
+    Electric Circuit Theory. Basics of Electrical Engineering III: Field Theory. Transform Methods should
+    have been attended.'
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - calculate active and reactive effects in electrical networks,
+    - account for the structure of the three-phase system, including components and their function, such as measurement transformers, synchronous generators, conductors, switches and separators,
+    - perform measurements and calculations of losses and power flows in transmission lines,
+    - perform measurements and calculations of losses and power flows in single phase and three-phase transformers,
+    - perform measurements and calculations of losses and power flows for synchronous generators,
+    - account for ethical aspects of the generation and consumption of electricity.
+  content: |-
+    Electrical power system: Three-phase system and AC transmission of electric power. Equivalents of constituent components:
+
+    transformers, rotary machines (motors and generators), switchgear (mearement transformers, diverters, switches, separators), transmission lines and cables as well as accessories. Ethical aspects of generation and consumption of electricity. Laboratory work.
+  instruction: Lectures, calculations and laboratory exercises.
+  assessment: |-
+    Written exam (3 credits). PM and laboratory work (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41896
+  sha256: 043b6f8ab485ab2d835318331aa7b71aa1d3384c72ff4444c24a40f054ecd16e
+  id: '41896'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.315
+      decision: review
+      reasons:
+      - score 0.315 < 0.85 (residual_ratio 0.423)

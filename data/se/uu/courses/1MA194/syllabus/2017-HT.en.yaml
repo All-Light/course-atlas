@@ -1,0 +1,72 @@
+course: 1MA194
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Affine and Projective Geometry
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-05-18'
+prerequisites:
+  text: Algebra I and Linear algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Algebra I and Linear algebra II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34844
+  sha256: d06e8f059333916934c81c7c32de485b98f5c0dcf85b662bf003b6407e61e634
+  id: '34844'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

@@ -1,0 +1,102 @@
+course: 1MI170
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Solid Mechanics with Finite Element Methods
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-04-28'
+learning_outcomes:
+- id: LO1
+  text: calculate principal stresses and strains, and their directions, for a general three-dimensional
+    case
+- id: LO2
+  text: calculate effective stresses using von Mises and Tresca’s criteria to judge limit states (i.e.
+    plasticity)
+- id: LO3
+  text: use the basic features of a commercial Finite Element program
+- id: LO4
+  text: to critically judge computed results
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: 30 credits including a basic course in solid mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: solid mechanics
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+sections:
+  entry_requirements: 30 credits including a basic course in solid mechanics.
+  learning_outcomes: |-
+    After a successfully completed course the student will be able to:
+
+    - calculate principal stresses and strains, and their directions, for a general three-dimensional case,
+    - calculate effective stresses using von Mises and Tresca’s criteria to judge limit states (i.e. plasticity),
+    - use the basic features of a commercial Finite Element program,
+    - to critically judge computed results.
+  content: 'Two- and three-dimensional stresses and deformations: generalised Hooke''s law: elastic energy.
+    Strength and design criteria. FEM calculations.'
+  instruction: Lectures, lessons and FEM exercises.
+  assessment: Written examination (3 credits) and assignments (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34689
+  sha256: 0f7a5f10afcd591f95d4938bd42b9fcbc48bf13639dcd5810c59645c2e0f729c
+  id: '34689'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.712
+      decision: provisional
+      reasons:
+      - score 0.712 < 0.85 (residual_ratio 0.125)

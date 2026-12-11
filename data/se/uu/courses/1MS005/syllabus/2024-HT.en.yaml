@@ -1,0 +1,114 @@
+course: 1MS005
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Probability and Statistics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-17'
+learning_outcomes:
+- id: LO1
+  text: conduct simple calculations of probabilities and conditional probabilities, in particular by using
+    methods for independent events
+- id: LO2
+  text: give an account of basic properties for random variables and for the most common probability distributions,
+    as well as calculations of expectations and variances for these distributions
+- id: LO3
+  text: explain the law of large numbers and the central limit theorem, and conduct approximate calculations
+    of probabilities based on these, in particular by using normal distribution methods
+- id: LO4
+  text: use probabilistic methods in some area of application
+- id: LO5
+  text: explain the basics of statistical surveys and for methods of descriptive statistics
+- id: LO6
+  text: construct point estimates and interval estimates in some typical statistical contexts
+- id: LO7
+  text: construct estimates in simple linear regression
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Assignments
+  credits: 1.0
+prerequisites:
+  text: Participation in Algebra and Geometry or Basic Course in Mathematics. Participation in Single
+    Variable Calculus which may also be taken in parallel with this course.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+          concurrent_ok: true
+sections:
+  entry_requirements: Participation in Algebra and Geometry or Basic Course in Mathematics. Participation
+    in Single Variable Calculus which may also be taken in parallel with this course.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - conduct simple calculations of probabilities and conditional probabilities, in particular by using methods for independent events;
+    - give an account of basic properties for random variables and for the most common probability distributions, as well as calculations of expectations and variances for these distributions;
+    - explain the law of large numbers and the central limit theorem, and conduct approximate calculations of probabilities based on these, in particular by using normal distribution methods;
+    - use probabilistic methods in some area of application;
+    - explain the basics of statistical surveys and for methods of descriptive statistics;
+    - construct point estimates and interval estimates in some typical statistical contexts;
+    - construct estimates in simple linear regression.
+  content: The probability concept. Independence, conditional probability. Random variables. Common probability
+    distributions. Expected value, variance. The law of large numbers. The central limit theorem. Applied
+    probability problems. Statistical investigations. Descriptive statistics. Point and interval estimation.
+    Regression analysis.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course (4 credits), assignments (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49381
+  sha256: b047512ed43bcfa153f0e546e4399bfb2caa903528fb9d4a03c8f232b4cde542
+  id: '49381'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.41
+      decision: review
+      reasons:
+      - score 0.41 < 0.85 (residual_ratio 0.36)

@@ -1,0 +1,94 @@
+course: 1FA121
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Mathematical Methods of Physics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+  - field: Physics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-10'
+prerequisites:
+  text: Several Variable Calculus, Linear Algebra II, Mechanics II/KF/Applied mechanics I or Mechanics.
+    Transform Methods is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: mechanics
+          code: 1FA104
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+sections:
+  entry_requirements: Several Variable Calculus, Linear Algebra II, Mechanics II/KF/Applied mechanics
+    I or Mechanics. Transform Methods is recommended.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42647
+  sha256: dfa6fcfb6fe67d011f654967aaf29a5dd7459b6f2fb5558e0c9f7d01b9c5e6cd
+  id: '42647'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

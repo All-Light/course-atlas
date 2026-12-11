@@ -1,0 +1,111 @@
+course: 1BG425
+institution: uu
+lang: en
+valid_from: 2011-VT
+title: Bioinformatics on the Web
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-11-11'
+learning_outcomes:
+- id: LO1
+  text: to search biological information on the web
+- id: LO2
+  text: to use basic software for studies of DNA sequences and protein structures
+- id: LO3
+  text: to use bioinformatics tools to solve biological problems
+- id: LO4
+  text: to interpret results from various computer based methods
+modules:
+- name: 'Modules: Theory'
+  credits: 2.0
+- name: Computer exercises
+  credits: 3.0
+prerequisites:
+  text: 60 credits in biology, or 45 credits in biology and 15 credits in chemistry or earth science
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+        - kind: credits
+          min: 45.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: chemistry
+sections:
+  entry_requirements: 60 credits in biology, or 45 credits in biology and 15 credits in chemistry or earth
+    science
+  learning_outcomes: |-
+    After the course the student should have the following skills;
+
+    - to search biological information on the web,
+    - to use basic software for studies of DNA sequences and protein structures,
+    - to use bioinformatics tools to solve biological problems, and
+    - to interpret results from various computer based methods.
+  content: Treated issues; Compile sequence data. Basic sequence analysis. Databases and search in databases.
+    Patterns in DNA sequences. Secondary structures. Three-dimensional structures of proteins. Alignments.
+    Phylogenetic reconstructions. Metabolic reconstructions.
+  instruction: Teaching consists of a series of problem-based computer exercises.
+  assessment: |-
+    Modules: Theory 2 credits; Computer exercises 3 credits.
+
+    To pass the course is required that all computer exercises equivalent to 3 credits is passed. The theory part is examined by a written examination equivalent to 2 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21988
+  sha256: 8be51c259622db9ac5338790293d142215ba76428deaf574d10df60905a9c90d
+  id: '21988'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - overview paragraph used; later paragraphs break it down
+      - score 0.736 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

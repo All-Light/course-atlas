@@ -1,0 +1,72 @@
+course: 5SV076
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: Swedish/Scandinavian Languages C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-06-04'
+prerequisites:
+  text: Swedish/Scandinavian Languages A and B or Swedish 1, 2 and 3.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Scandinavian Languages A
+          code: 5NS310
+sections:
+  entry_requirements: Swedish/Scandinavian Languages A and B or Swedish 1, 2 and 3.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50770
+  sha256: 038adba027d0f38cf1bfca2e6921c3745ee809a77677040a142ac75694923bfa
+  id: '50770'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

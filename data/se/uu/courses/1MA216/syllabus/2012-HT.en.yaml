@@ -1,0 +1,72 @@
+course: 1MA216
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Partial Differential Equations
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-03-08'
+prerequisites:
+  text: 120 credit points including 90 credit points of Mathematics. Real Analysis recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Real Analysis
+          code: 1MA362
+sections:
+  entry_requirements: 120 credit points including 90 credit points of Mathematics. Real Analysis recommended.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24301
+  sha256: bed2a5d694ade6b67244642657e7e0774c62ddfbef7ad3f838dcb360b3737908
+  id: '24301'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - score 0.05 < 0.85 (residual_ratio 0.6)

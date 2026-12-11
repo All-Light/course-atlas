@@ -1,0 +1,76 @@
+course: 1TV444
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: GIS for Water Resources
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-16'
+prerequisites:
+  text: 120 credits and Groundwater 5 credits and Runoff 5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Groundwater
+          code: 1TV442
+      - any_of:
+        - kind: course
+          title: Runoff
+          code: 1TV443
+          credits: 5.0
+sections:
+  entry_requirements: 120 credits and Groundwater 5 credits and Runoff 5 credits
+  learning_outcomes: After completion of the course the student should be able to
+  instruction: Lectures and computer exercises.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19951
+  sha256: 5e07e4d0f04e716ef1ce92eadd70221f34416d630a3a8802cb15d1857bd43537
+  id: '19951'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

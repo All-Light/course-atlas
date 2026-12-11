@@ -1,0 +1,76 @@
+course: 5AR111
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Archaeology, Basic Course A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Archaeology
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-01-27'
+prerequisites:
+  text: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or History A, Civics
+    A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or
+    History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42818
+  sha256: ac48d069bacf6200edd9922bf2f13cf42521bda8c140ed025c090e807ad4b885
+  id: '42818'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

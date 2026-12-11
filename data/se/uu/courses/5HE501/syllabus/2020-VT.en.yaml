@@ -1,0 +1,102 @@
+course: 5HE501
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: 'Hebrew: A Semitic Language'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitic Languages
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-12-20'
+prerequisites:
+  text: A Bachelor's degree with a language subject as the main field of study. Proficiency in Swedish
+    and English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree with a language subject as the main field of study. Proficiency
+    in Swedish and English equivalent to the general entry requirements for first-cycle (Bachelor's level)
+    studies.
+  learning_outcomes: |-
+    On completion of the course, to earn the grade Pass the student should at least be able to:
+
+    With respect to module 1: Classical Hebrew grammar and text in a Semitic perspective Carry out a contrastive description of the morphology or syntax against the background of other Central Semitic languages of the Hebrew and what is stated in the learning outcomes for the module Basic course in Hebrew within Hebrew A1.
+
+    With respect to module 2: Biblical Hebrew What is stated in the learning outcomes for the module Biblical Hebrew within Hebrew A1.
+  content: |-
+    Module 1:
+
+    Classical Hebrew grammar and text in a Semitic perspective, 5 credits
+
+    Module 2:
+
+    Biblical Hebrew, 10 credits
+  instruction: |-
+    Instruction consists of lectures, workshops and assessment.
+
+    The student's own learning activities are crucial for completion of the course.
+  assessment: |-
+    The comparative parts are examined in the form of an advanced assignment of about 5-10 pages that mainly treat one or several distinctive features of the Hebrew linguistic structure in a Semitic perspective. The examination is otherwise conducted in accordance with Biblical Hebrew I (5HE104), Biblical Hebrew II(5HE106), and Biblical Hebrew III(5HE107). For the grade Pass with distinction (VG) for the entire course, Pass with distinction is required in at least 10 hp of the courses.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+  other_directives: The course may not be included in a degree if equivalent parts have been read within
+    another course included in the degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41082
+  sha256: 43b8c50bcd40d1fe37909c7ed9dc1d381e1cb9f901e7c698adf6aed42bbe29ee
+  id: '41082'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 10.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.294
+      decision: review
+      reasons:
+      - score 0.294 < 0.85 (residual_ratio 0.438)

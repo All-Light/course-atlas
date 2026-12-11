@@ -1,0 +1,116 @@
+course: 1MS012
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Markov Processes
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: give an account of important concepts and definitions in the area of the course
+- id: LO2
+  text: exemplify and interpret important concepts in specific cases
+- id: LO3
+  text: use the theory, methods and techniques of the course to solve mathematical statistical problems
+- id: LO4
+  text: express problems from relevant areas of applications in a form suitable for further mathematical
+    statistical analysis, choose suitable models and solution techniques
+- id: LO5
+  text: interpret and asses results obtained
+- id: LO6
+  text: present mathematical statistical arguments to others
+prerequisites:
+  text: BSc, Inference Theory, or Probability and Statistics and Stochastic Modelling
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Inference
+          code: 2ST120
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+sections:
+  entry_requirements: BSc, Inference Theory, or Probability and Statistics and Stochastic Modelling
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of important concepts and definitions in the area of the course;
+
+    - exemplify and interpret important concepts in specific cases;
+
+    - use the theory, methods and techniques of the course to solve mathematical statistical problems;
+
+    - express problems from relevant areas of applications in a form suitable for further mathematical statistical analysis, choose suitable models and solution techniques;
+
+    - interpret and asses results obtained;
+
+    - present mathematical statistical arguments to others.
+
+    Higher grades, 4 or 5, require a higher level of proficiency. The student should be able to treat and solve problems of greater complexity, i.e. problems requiring a combination of ideas and methods for their solution, and be able to give a more detailed account of the proofs of important theorems and by examples and counter-examples be able to motivate the scope of various results.
+
+    Requirements concerning the student's ability to present arguments and reasoning are greater.
+  content: The Markov property. The Chapman-Kolmogorov relation, classification of Markov processes, transition
+    probability. Transition intensity, forward and backward equations. Stationary and asymptotic distribution.
+    Convergence of Markov chains. Birth-death processes. Absorption probabilities, absorption time. Brownian
+    motion and diffusion. Geometric Brownian motion. Generalised Markov models. Applications of Markov
+    chains.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written and, possibly, oral examination at the end of the course. Moreover, compulsory assignments
+    may be given during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10183
+  sha256: 255c81fd8ee5a069e826a5e85b4e5a2ef166a21873cde2b566a52a89841f918e
+  id: '10183'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.586
+      decision: review
+      reasons:
+      - 'unparsed line: Higher grades, 4 or 5, require a higher level of proficiency. The student should'
+      - 'unparsed line: Requirements concerning the student''s ability to present arguments and reasoning'
+      - score 0.586 < 0.85 (unexplained_ratio 0.455)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

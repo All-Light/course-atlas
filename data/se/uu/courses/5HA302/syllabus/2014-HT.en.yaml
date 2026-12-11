@@ -1,0 +1,76 @@
+course: 5HA302
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: History A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: History
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-06-23'
+prerequisites:
+  text: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or History A, Civics
+    A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or
+    History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30015
+  sha256: b7ea908c6199ae99f12d0b79ce0814434f0082c9562d4438aabc812f11bb9918
+  id: '30015'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

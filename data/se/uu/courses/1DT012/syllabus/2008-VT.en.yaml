@@ -1,0 +1,82 @@
+course: 1DT012
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: IT and Society
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Human-Computer Interaction
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-19'
+prerequisites:
+  text: Bachelor's degree including Information technology IT, Communication in society and the work place,
+    Human-Computer Interaction, Computer systems II, or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: course
+          title: Human-Computer Interaction
+          code: 1MD016
+    equivalent_ok: true
+sections:
+  entry_requirements: Bachelor's degree including Information technology IT, Communication in society
+    and the work place, Human-Computer Interaction, Computer systems II, or the equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=11605
+  sha256: a716b720be2c5a50b2e49f4786434e71076e652f1cf5a61fe06fff6a6412dcda
+  id: '11605'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

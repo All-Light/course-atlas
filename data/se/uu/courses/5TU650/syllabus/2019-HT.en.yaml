@@ -1,0 +1,104 @@
+course: 5TU650
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Independent Study in Turkic Linguistics and Philology
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Turkic Languages
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-09-06'
+learning_outcomes:
+- id: LO1
+  text: find, collect, read and analyse this literature
+- id: LO2
+  text: write summaries of this literature
+prerequisites:
+  text: A Bachelor's degree with Turkish as the main field of study, including an independent project
+    worth at least 15 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 15.0
+sections:
+  entry_requirements: A Bachelor's degree with Turkish as the main field of study, including an independent
+    project worth at least 15 credits.
+  learning_outcomes: |-
+    To earn the grade Pass, on completion of the course students must at least be able to:
+
+    - find, collect, read and analyse this literature;
+
+    - write summaries of this literature.
+  content: The course covers different methods of working with scientific literature as preparation for
+    a degree project in the Master's (120 credit) programme in Turkic languages. The course includes reading,
+    interpretation and translation of scientific literature and composing oral and written summaries of
+    the contents of the texts.
+  instruction: The instruction consists of lectures, exercises and assessment. Students' own learning
+    activities are crucial for their work during the course.
+  assessment: |-
+    The course has two assessment components:
+
+    1. continuous oral and written assignments;
+
+    2. take-home examination.
+
+    For the grade Pass, Pass is required in all components. For the grade Pass with distinction, Pass with distinction is furthermore required in component 2.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. Special circumstances can include notification of special educational support from the university disability coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41619
+  sha256: 1bc1f9e53453474f944946512e51db265fd6d692a959b00d1e6f501c735ba8ba
+  id: '41619'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''The course covers different methods of working with scientific
+        literature as pre'''
+      - 'modules_sum_to_credits: 120.0 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

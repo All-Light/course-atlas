@@ -1,0 +1,134 @@
+course: 1TE720
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Electric Measurement Techniques
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: select electronic measurement systems and sensors and conduct physical experiments inn order to
+    investigate a given problem
+- id: LO2
+  text: use and handle the most common electronic measurement instruments
+- id: LO3
+  text: connect and analyse basic electronic circuits based on a given schematic diagram
+- id: LO4
+  text: evaluate experiments based on known and estimated error sources and different types of measurements
+- id: LO5
+  text: analyse measurement data using Python or other software tools
+- id: LO6
+  text: basic skills in written communication
+- id: LO7
+  text: present and defend own experimental observations
+modules:
+- name: Written exam
+  credits: 3.0
+- name: On-site examination of laboratory exercises
+  credits: 1.0
+- name: Written report based on a set of laboratory exercises
+  credits: 1.0
+prerequisites:
+  text: Single Variable Calculus. Scientific Computing I or Computer Programming I. One of the courses
+    Linear Algebra and Geometry or Algebra and Geometry should have been attended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+        - kind: course
+          title: Linear Algebra and Geometry
+          unresolved: true
+        - kind: course
+          title: Algebra and Geometry
+          unresolved: true
+sections:
+  entry_requirements: Single Variable Calculus. Scientific Computing I or Computer Programming I. One
+    of the courses Linear Algebra and Geometry or Algebra and Geometry should have been attended.
+  learning_outcomes: |-
+    The aim of this course is to lay the foundation for later experimental studies in the fields of technology and physics.
+
+    On completion of the course, the student should be able to:
+
+    - select electronic measurement systems and sensors and conduct physical experiments inn order to investigate a given problem,
+    - use and handle the most common electronic measurement instruments,
+    - connect and analyse basic electronic circuits based on a given schematic diagram,
+    - evaluate experiments based on known and estimated error sources and different types of measurements,
+    - analyse measurement data using Python or other software tools,
+    - basic skills in written communication,
+    - present and defend own experimental observations.
+  content: |-
+    Basics of physical measurements, physical units of measurement and SI-units. Historical development of physical and engineering measurements towards today's electronic measurement techniques. Electronic measurement instruments (digital multimeter, oscilloscope) as well as other lab equipment.
+
+    Basic concepts in electronics and electrical engineering and their application: voltage, current, resistance/impedance och frequency.
+
+    Passive linear electronic devices: resistor, capacitor, inductor.
+
+    Basic circuit analysis applying Ohm's law and Kirchhoff's rules. Simple filter circuits, jω-method for the calculation of the complex, frequency-dependent impedance.
+
+    Application of electronic measurement techniques in industry, science and engineering, embedded and wireless systems.
+
+    Different types of sensors, their functional principles and applications.
+
+    Analysis of collected measurement data: curve fitting using physical models, measurement accuracy, error sources.
+  instruction: Class-room lectures, calculus exercises, mandatory laboratory exercises and computer laborations.
+  assessment: |-
+    Written exam (3 credits). On-site examination of laboratory exercises (1 credit).Written report based on a set of laboratory exercises (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48090
+  sha256: 73271ab4694938ebfd888eb96ea786c62d33d9652e72c455fb3e584473897ce9
+  id: '48090'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.504
+      decision: review
+      reasons:
+      - score 0.504 < 0.85 (residual_ratio 0.231)

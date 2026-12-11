@@ -1,0 +1,82 @@
+course: 3PT028
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: Physical Training in Cancer Rehabilitation
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Physiotherapy
+    progression: A1N
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2022-05-31'
+prerequisites:
+  text: 120 credits within physiotherapy programme, medicine, care and nursing, or sports and wellness,
+    provided that higher education credits are in anatomy, physiology and internal medicine (or equivalent).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: physiotherapy programme
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits within physiotherapy programme, medicine, care and nursing, or sports
+    and wellness, provided that higher education credits are in anatomy, physiology and internal medicine
+    (or equivalent).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47164
+  sha256: 4fc7a7b2a77a3f20551e2c82cf149135560dd2fbf35b3076c90c92ab6f41034e
+  id: '47164'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.5)

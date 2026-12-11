@@ -1,0 +1,72 @@
+course: 2ST072
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Analysis of Survival Data
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-01-29'
+prerequisites:
+  text: Statistics 90 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+sections:
+  entry_requirements: Statistics 90 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29329
+  sha256: 74bd2b95033c6e93cc7767fe3b9808c82433cf7c00c5efe6be4149c79a97089e
+  id: '29329'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,67 @@
+course: 2JS903
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: 'Law and Social Work: Introductory Course'
+credits: 14.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Educational Board of Law
+  'on': '2022-06-02'
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47308
+  sha256: 2e3ed1e005830f9df896dcb94dcacb704c9fcd972ea4878358562e5272bcf10e
+  id: '47308'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

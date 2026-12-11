@@ -1,0 +1,118 @@
+course: 2IS226
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Architecture and Design Patterns
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Software Engineering
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2016-11-24'
+learning_outcomes:
+- id: LO1
+  text: Account for basic design principles, architectural solutions and design patterns including their
+    possibilities and limitations
+- id: LO2
+  text: Apply design principles on architectural level and system level
+- id: LO3
+  text: Use design pattern to create object-oriented programmes that are simple to maintain and test
+- id: LO4
+  text: Evaluate system and architectural design based on design principles
+prerequisites:
+  text: 30 credits in software engineering or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: software engineering
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 credits in software engineering or equivalent
+  learning_outcomes: |-
+    Regarding knowledge and understanding be expected the students be able to on completion of the course:
+
+    • Account for basic design principles, architectural solutions and design patterns including their possibilities and limitations
+
+    Regarding skills and abilities the student is expected to be able to on completion of the course:
+
+    • Apply design principles on architectural level and system level
+
+    • Use design pattern to create object-oriented programmes that are simple to maintain and test
+
+    Regarding judgement and approach the student is expected to be able to on completion of the course:
+
+    • Evaluate system and architectural design based on design principles
+  content: |-
+    Software development often takes place in an existing information infrastructure. A central design issue is thereby, how different systems should interact with one another. In the course, two levels of system design are studied: 1) Architectural level that treats design of interaction between system. 2) System level that treats good properties in the internal design of a system. The course also covers design principles that can be applied on both architecture and system level.
+
+    Component 1: Design patterns, 3 credits
+
+    The component covers how object-oriented programmes are created that are simple to maintain and test by studying design principles such as Single responsibility principle, Open-closed principle and Dependency inversion principle that we apply through commonly occurring design patterns such as State, Observer and Command.
+
+    Component 2: Architecture, 2 credits
+
+    The component covers how systems and subsystems can be designed to be able to interact with one another and be simple to maintain at the same time and test. We build further on the general design principles and look closer on various types of software architectures with special focus on Service Oriented Architecture (SOA).
+
+    Component 3: Application, 2.5 credits
+
+    The component applies and deepens how general design principles can be used at design on system level and/or architectural level.
+  instruction: The course is given in the form of lectures and practical assignments.
+  assessment: |-
+    The components are examined through written assignments.
+
+    For the grade Pass in the whole course, it is required that all components are passed. For the grade Pass with distinction it is furthermore required that at least two components are passed with distinction.
+  other_directives: The course is given on Campus Gotland and as a distance course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33845
+  sha256: 26dd3d0ed35a4437f441aac744c722cdb3d09ae1889d10fcf1f496f36d33fdce
+  id: '33845'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding skills and abilities the student is expected to be able to on completi'
+      - 'unparsed line: Regarding judgement and approach the student is expected to be able to on comple'
+      - score 0.71 < 0.85 (unexplained_ratio 0.3)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Component 1: Design patterns'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

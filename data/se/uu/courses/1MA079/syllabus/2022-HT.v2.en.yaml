@@ -1,0 +1,91 @@
+course: 1MA079
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Degree Project C in Mathematics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-11'
+prerequisites:
+  text: 75 credits in mathematics including Several Variable Calculus M and Linear Algebra II and 15 credits
+    at G2F level. The courses at G2F level may be taken the same semester, prior to or concurrently with
+    the degree project. Admission requires a project plan accepted by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at G2F level
+sections:
+  entry_requirements: 75 credits in mathematics including Several Variable Calculus M and Linear Algebra
+    II and 15 credits at G2F level. The courses at G2F level may be taken the same semester, prior to
+    or concurrently with the degree project. Admission requires a project plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46816
+  sha256: fc8b9ccadc4ff318b7026708529ca8674d21baa877046de1ba65089e226e0b74
+  id: '46816'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.567
+      decision: review
+      reasons:
+      - score 0.567 < 0.85 (residual_ratio 0.255)

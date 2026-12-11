@@ -1,0 +1,109 @@
+course: 1EL104
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: All-Electric Powertrains
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-02'
+learning_outcomes:
+- id: LO1
+  text: describe and dimension the different parts of the all-electric powertrain
+- id: LO2
+  text: calculate the requirement of energy and power for a given vehicle
+- id: LO3
+  text: explain how a synchronous motor works, and how it can be controlled
+- id: LO4
+  text: explain how a number of findustrial sensors work
+- id: LO5
+  text: use a microcontroller for measurement and control of power electronics
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Written project report
+  credits: 1.0
+- name: Demonstration of project work
+  credits: 1.0
+prerequisites:
+  text: 60 credits in science/engineering. Power Electronics should have been attended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Power Electronics
+          code: 1TE300
+sections:
+  entry_requirements: 60 credits in science/engineering. Power Electronics should have been attended.
+  learning_outcomes: |-
+    The course cover the different components of all-electric powertrains. The course focuses on energy storage, the construction and control of the electric motor, as well as sensors. Upon completion of the course, the student should be able to:
+
+    - describe and dimension the different parts of the all-electric powertrain,
+    - calculate the requirement of energy and power for a given vehicle,
+    - explain how a synchronous motor works, and how it can be controlled,
+    - explain how a number of findustrial sensors work,
+    - use a microcontroller for measurement and control of power electronics.
+  content: Overview of the components of the all-electric powertrain and their function. How the total
+    amount of required stored energy can be calculated. How the required power from the motor can be calculated.
+    Function and control of (permanently magnetized) synchronous motors. PWM (Pulse Width Modulation)
+    as well as control of power electronics using microcontrollers. Industrial sensors for measurement
+    of rotational speed, current and magnetic fields. Analog to digital conversion.
+  instruction: Lectures, laboratory exercises and project supervision.
+  assessment: |-
+    Written exam (3 credits). Written project report (1 credit). Demonstration of project work (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44098
+  sha256: cafac5e9415a08f0be34f03cb8923b307b0b1f36c7fa4b89a4d4550ff429af01
+  id: '44098'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

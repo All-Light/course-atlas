@@ -1,0 +1,101 @@
+course: 3FK280
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Advanced Organic Chemistry and Drug Synthesis
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Drug Discovery and Development
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2016-05-26'
+prerequisites:
+  text: |-
+    For students in the Master of Science Programme in Pharmacy: At least 150 credits within the programme including Organic Chemistry with a specialisation in Drugs, Pharmaceutical Chemistry and Drug Synthesis.
+
+    For students taking the course as a single-subject course: At least 150 credits of which at least 90 credits including at least 15 credits in second-cycle courses in Pharmaceutical Chemistry, or the equivalent.
+
+    Proficiency in Swedish and English equivalent to that required for Swedish first-cycle programmes.
+
+    Admitted to the Master Programme in Drug Discovery and Development.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: the programme
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: of which at least 90 credits
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: second-cycle courses in Pharmaceutical Chemistry
+      - any_of:
+        - kind: course
+          title: Drug Discovery and Development
+          code: 3FK229
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    For students in the Master of Science Programme in Pharmacy: At least 150 credits within the programme including Organic Chemistry with a specialisation in Drugs, Pharmaceutical Chemistry and Drug Synthesis.
+
+    For students taking the course as a single-subject course: At least 150 credits of which at least 90 credits including at least 15 credits in second-cycle courses in Pharmaceutical Chemistry, or the equivalent.
+
+    Proficiency in Swedish and English equivalent to that required for Swedish first-cycle programmes.
+
+    Admitted to the Master Programme in Drug Discovery and Development.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33342
+  sha256: f7f370789bef6e5d6ce040ddad6b2320876b96fd237ecbc2215c67abca4df57e
+  id: '33342'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.403
+      decision: review
+      reasons:
+      - score 0.403 < 0.85 (residual_ratio 0.365)

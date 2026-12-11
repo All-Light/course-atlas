@@ -1,0 +1,144 @@
+course: 1BG319
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Behavioural Ecology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-15'
+learning_outcomes:
+- id: LO1
+  text: account for and critically evaluate theories and models for sexual selection, foraging, mating
+    and life history strategies, sociality, predation, speciation, personality and communication
+- id: LO2
+  text: handle and present current problems in behavioural ecology, in writing as well as orally
+- id: LO3
+  text: carry out and present practical studies in behavioural ecology
+- id: LO4
+  text: independently and critically review scientific texts and theories
+- id: LO5
+  text: identify and in a structured way discuss ethical issues related to animal testing
+modules:
+- name: 'Modules: Theory'
+  credits: 10.0
+- name: Exercise
+  credits: 5.0
+prerequisites:
+  text: 150 credits complete courses including alternative 1) 60 credits biology and 30 credits chemistry
+    or 30 credits earth sciences; alternative 2) 90 credits biology. In both cases, the biology should
+    contain 15 credits intermediate course in Ecology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: complete courses
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: complete courses
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 150 credits complete courses including alternative 1) 60 credits biology and 30
+    credits chemistry or 30 credits earth sciences; alternative 2) 90 credits biology. In both cases,
+    the biology should contain 15 credits intermediate course in Ecology.
+  learning_outcomes: |-
+    All animals are selected to pay close attention to the behaviour of others, be it conspecifics, prey or predators. The course treats these behaviours as evolved characters with a survival and a reproductive value. After completing the course, the student should be able to
+
+    - account for and critically evaluate theories and models for sexual selection, foraging, mating and life history strategies, sociality, predation, speciation, personality and communication
+    - handle and present current problems in behavioural ecology, in writing as well as orally
+    - carry out and present practical studies in behavioural ecology
+    - independently and critically review scientific texts and theories
+    - identify and in a structured way discuss ethical issues related to animal testing.
+  content: Sexual reproduction, ways of reproducing, and sexual selection. Models for sexual selection,
+    foraging, alternative mating and life history strategies, cooperation and personality. The relationship
+    between sexual selection and speciation, life history, sexual conflict and partner manipulation. The
+    relationship between life history theory, energy use, predation and survival. The evolution of communication
+    and design of signals. Orientation in current behavioural ecology research, with an aim to prepare
+    for research.
+  instruction: Teaching consists of lectures, group exercises (labs and computer exercises), group seminars
+    and group as well as independent literature assignments. Independent work as well as discussions and
+    group exercises make up an important part of the course. The course includes handling and presenting
+    behavioural ecology problems in writing as well as orally, and independently and critically reviewing
+    scientific texts and theories . Participation in group exercises, seminars and literature assignments
+    are compulsory. The course employs integrated communication training with feedback and self-assessment.
+  assessment: |-
+    Modules: Theory 10 credits; Exercise 5 credits.
+
+    The module exercises require an active participation in group as well as independent assignments. The course ends with a written examination.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31230
+  sha256: e992fd9eee252a7300469cb824edf4fa50f011fbcddd5db27e560097ace00e93
+  id: '31230'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.59
+      decision: review
+      reasons:
+      - score 0.59 < 0.85 (residual_ratio 0.207)

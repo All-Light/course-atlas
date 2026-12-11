@@ -1,0 +1,80 @@
+course: 2FE997
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Basic Corporate Finance
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Business Studies
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-02-09'
+prerequisites:
+  text: Completed 15 credits from basic courses (A-level) in business studies, and registered for another
+    15 credits at the same level.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: basic courses
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at the same level
+sections:
+  entry_requirements: Completed 15 credits from basic courses (A-level) in business studies, and registered
+    for another 15 credits at the same level.
+  other_directives: The course substitutes/overlaps among others Management Accounting and Management
+    Control 2FE254, Corporate Finance 2FE982, Corporate Finance 2FE213 and Corporate Finance 2FE253.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46413
+  sha256: 979fe3cfd385402c97330f3698e4cf6fba48863a4eedfc7584e5a290759915d9
+  id: '46413'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

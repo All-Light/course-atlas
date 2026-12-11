@@ -1,0 +1,100 @@
+course: 1MA211
+institution: uu
+lang: en
+valid_from: 2012-HT
+variant: 2
+title: Fourier Analysis
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: account for basic concepts and theorems within the Fourier analysis
+- id: LO2
+  text: demonstrate basic numeracy skill concerning the concepts in the previous point
+- id: LO3
+  text: use the numeracy skill at the solution of mathematical and physical problems formulated as ordinary
+    or partial differential equations
+prerequisites:
+  text: Several Variable Analysis or Geometry and Analysis III, and Linear Algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Geometry and Analysis III
+          code: 1MA212
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Several Variable Analysis or Geometry and Analysis III, and Linear Algebra II.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to
+
+    - account for basic concepts and theorems within the Fourier analysis;
+    - demonstrate basic numeracy skill concerning the concepts in the previous point;
+    - use the numeracy skill at the solution of mathematical and physical problems formulated as ordinary or partial differential equations.
+  content: |-
+    Fourier series in complex and trigonometric form. Pointwise and uniform convergence. The Dirichlet kernel. The Cesàro summability and the Fejér kernel. **L**2-theory: Orthogonality, completeness, ON systems. Applications to partial differential equations. Separation of variables. Something about Sturm-Liouville theory and eigenfunction expansions.
+
+    The Fourier transform and its properties. Convolution. The inversion formula. The Plancherel theorem.
+
+    The Laplace transform and its properties. Convolution. Applications to initial value problems and
+
+    integral equations.
+  instruction: Lessons in large and small groups.
+  assessment: Written examination at the end of the course.
+  other_directives: The course may not be included in higher education qualification together with Fourier
+    Analysis (1MA035), 5 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25828
+  sha256: fba6093715ff494a92c30d90ba28db8003b27a28c5a6254838c76a1541e28f02
+  id: '25828'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

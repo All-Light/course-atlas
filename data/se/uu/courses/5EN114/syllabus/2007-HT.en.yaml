@@ -1,0 +1,72 @@
+course: 5EN114
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: English A1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: English
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2006-12-07'
+prerequisites:
+  text: Swedish B/Swedish as a Second Language B, English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish as a Second Language B
+          code: 5NS187
+sections:
+  entry_requirements: Swedish B/Swedish as a Second Language B, English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10240
+  sha256: 63f1d0d3e4643289b4dc91941d7065b6751223ed080686a0bca4aa65534ce7ae
+  id: '10240'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

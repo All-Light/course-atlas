@@ -1,0 +1,71 @@
+course: 5JN707
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: 'Indology: Degree Project'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Indology
+    progression: A1E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-12-19'
+prerequisites:
+  text: A Bachelor's degree with Indology as the main field of study
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: A Bachelor's degree with Indology as the main field of study
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42103
+  sha256: fa20396d95d18f9df9be8a4665fec5f18475c8e9e241cbce749d88186e49aaad
+  id: '42103'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

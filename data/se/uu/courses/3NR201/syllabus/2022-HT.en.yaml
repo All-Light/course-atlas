@@ -1,0 +1,67 @@
+course: 3NR201
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Exploring the Brain I
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2021-09-06'
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45406
+  sha256: 8455f2b207f1898c705ef8d6c613bd312e733e868f599f2c16679d579a32e0fc
+  id: '45406'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

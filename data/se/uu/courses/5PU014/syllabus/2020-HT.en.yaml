@@ -1,0 +1,58 @@
+course: 5PU014
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Qualifying Course in Swedish as a Foreign Language (Level 3)
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2020-09-22'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44222
+  sha256: 022b8a3651b0b5f6dceb98f54316c190a342de5028bec6eeb1790040953d0313
+  id: '44222'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

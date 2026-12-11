@@ -1,0 +1,78 @@
+course: 1TE301
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Sensors and Measurement Technology
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-25'
+prerequisites:
+  text: '60 credits in science/engineering including Analogue Electronics as well as Basics of Electrical
+    Engineering II: Electric Circuit Theory.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Analogue Electronics
+          code: 1TE770
+sections:
+  entry_requirements: '60 credits in science/engineering including Analogue Electronics as well as Basics
+    of Electrical Engineering II: Electric Circuit Theory.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41982
+  sha256: 97ecf1db9ab4897e41b6c9b69e2d49b743c8e68f6f528e4f47239edb3b9b6d41
+  id: '41982'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.367
+      decision: review
+      reasons:
+      - score 0.367 < 0.85 (residual_ratio 0.389)

@@ -1,0 +1,70 @@
+course: 5TY000
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: German A1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: German
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-05-11'
+prerequisites:
+  text: General entry requirements and German 3 or Introductory Course I and II in German
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and German 3 or Introductory Course I and II in German
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46532
+  sha256: cdbc03d0aee0cb979683b1f65eb96212b65b8dfd586de6c534cf7d6c7ce88bc5
+  id: '46532'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

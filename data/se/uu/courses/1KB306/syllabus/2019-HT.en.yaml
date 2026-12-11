@@ -1,0 +1,75 @@
+course: 1KB306
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Chemistry in the Kitchen
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: General entry requirements and Chemistry 2 or Chemistry B, or a basic course in chemistry of at
+    least 5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: General entry requirements and Chemistry 2 or Chemistry B, or a basic course in
+    chemistry of at least 5 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38472
+  sha256: 560ab27563f3d52b01cebc9faf96d669121fc57d108036a91f72d85054d6f5c9
+  id: '38472'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

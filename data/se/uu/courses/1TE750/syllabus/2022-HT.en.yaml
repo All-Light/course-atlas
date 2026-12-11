@@ -1,0 +1,75 @@
+course: 1TE750
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Electromechanical Project
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: 120 credits within the Master's Programme in Engineering Physics. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the Master's Programme in Engineering Physics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits within the Master's Programme in Engineering Physics. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45094
+  sha256: 26bcd8a017fe6e0ea273b1a534636f4f4a5e9475cb12236aad6e4eccce326b51
+  id: '45094'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

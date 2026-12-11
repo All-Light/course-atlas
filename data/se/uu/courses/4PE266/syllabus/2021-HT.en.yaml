@@ -1,0 +1,58 @@
+course: 4PE266
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: 'Social and Political Studies D: Degree Project in Social Science Education'
+credits: 15.0
+level:
+  cycle: second
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2021-01-26'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44602
+  sha256: f2c8f64b34fab6226c8de822e301f6002c8d358ab3dd7ae410fdd1ee19599273
+  id: '44602'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

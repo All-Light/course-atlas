@@ -1,0 +1,77 @@
+course: 1MI077
+institution: uu
+lang: en
+valid_from: 2016-HT
+variant: 2
+title: Product Design II
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-21'
+prerequisites:
+  text: 90 credits including Computer Aided Design, Machine Elements and Product Design.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+      - any_of:
+        - kind: course
+          title: Machine Elements
+          code: 1TE790
+sections:
+  entry_requirements: 90 credits including Computer Aided Design, Machine Elements and Product Design.
+  instruction: Lectures, class sessions, seminars, regular assignments and project assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32909
+  sha256: 0253d6a4f51af110914a7e0a93fcf5f42126381f778d880edd9146273363edc6
+  id: '32909'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

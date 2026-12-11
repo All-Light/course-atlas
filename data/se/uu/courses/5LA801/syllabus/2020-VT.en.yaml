@@ -1,0 +1,104 @@
+course: 5LA801
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: 'Latin: Degree Project'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Latin
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-12-20'
+prerequisites:
+  text: 'Latin A, B, C and D, and three compulsory courses at the Master''s level (Latin Prose and Poetry
+    of the Pre-Classical Roman Period, Latin Prose of the Late Roman Republic and the Early Empire I,
+    and Latin Poetry of the Late Roman Republic and the Early Empire I) and Latin Prose and Poetry of
+    the Later Roman Period or Latin Prose and Poetry of the Middle Ages and the Early Modern Period or
+    equivalent, and at least one of the following methodology courses: Latin Palaeography with codicology
+    or Latin Epigraphy and Textual Criticism.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Latin A
+          code: 5LA105
+        - kind: course
+          title: Latin Prose and Poetry of the Pre-Classical Roman Period
+          code: 5LA808
+        - kind: course
+          title: Latin Prose of the Late Roman Republic and the Early Empire I
+          code: 5LA809
+        - kind: course
+          title: Latin Poetry of the Late Roman Republic and the Early Empire I
+          code: 5LA810
+        - kind: course
+          title: Latin Prose and Poetry of the Later Roman Period
+          code: 5LA811
+        - kind: course
+          title: Latin Prose and Poetry of the Middle Ages and the Early Modern Period
+          code: 5LA812
+        - kind: course
+          title: Latin Palaeography with codicology
+          code: 5LA050
+        - kind: course
+          title: Latin Epigraphy and Textual Criticism
+          unresolved: true
+    equivalent_ok: true
+sections:
+  entry_requirements: 'Latin A, B, C and D, and three compulsory courses at the Master''s level (Latin
+    Prose and Poetry of the Pre-Classical Roman Period, Latin Prose of the Late Roman Republic and the
+    Early Empire I, and Latin Poetry of the Late Roman Republic and the Early Empire I) and Latin Prose
+    and Poetry of the Later Roman Period or Latin Prose and Poetry of the Middle Ages and the Early Modern
+    Period or equivalent, and at least one of the following methodology courses: Latin Palaeography with
+    codicology or Latin Epigraphy and Textual Criticism.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42123
+  sha256: 290960a7acb8807a1bf2960432fbc0b9d1afa0504a25065947305591f80c8bbe
+  id: '42123'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.821
+      decision: provisional
+      reasons:
+      - score 0.821 < 0.85 (residual_ratio 0.053)

@@ -1,0 +1,112 @@
+course: 1ME416
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Numerical Modelling of the Atmosphere II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: describe dataassimilation methods used in forecast models
+- id: LO2
+  text: summarize the fundamentals of ensemble modelling
+- id: LO3
+  text: apply methods to evaluate ensemble forecasts
+- id: LO4
+  text: explain methods for seasonal forecasts and to critically analyse the skill of these forecasts
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Lab with hand in assignment
+  credits: 1.0
+- name: Seminars
+  credits: 1.0
+prerequisites:
+  text: 120 credits. Numerical Modelling of the Atmosphere, 10 credits. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Numerical Modelling of the Atmosphere
+          code: 1ME406
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits. Numerical Modelling of the Atmosphere, 10 credits. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion fo the course, the student shall be able to:
+
+    - describe dataassimilation methods used in forecast models
+    - summarize the fundamentals of ensemble modelling
+    - apply methods to evaluate ensemble forecasts
+    - explain methods for seasonal forecasts and to critically analyse the skill of these forecasts
+  content: |-
+    Empirical methods for data assimilation: successive correction, nudging, multivariate statistical dataassimilations methods: optimal interpolation, 3D-var, 4D-var, Kalman filtering
+
+    Fundamental theory for ensemble modelling: early methods and operational, error growth in forecasts and limit of predictability. Seasonal forecasts.
+
+    Methods to evaluate probability forecasts: spread and bias, Brier score, Brier skill score, spread-reliability, attribute/reliaility diagram
+  instruction: Lectures, computer labs and seminars.
+  assessment: |-
+    Written exam (3 hp). Lab with hand in assignment (1 hp). Seminars (1 hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45060
+  sha256: ba3e1430fcf59f665e22de729ac221d5d93a806023297de9336a4f1b25eb4e69
+  id: '45060'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

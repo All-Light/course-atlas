@@ -1,0 +1,116 @@
+course: 1TE624
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Electronics I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-29'
+learning_outcomes:
+- id: LO1
+  text: analyse frequency behaviour of passive and active filters and use Bode diagrams
+- id: LO2
+  text: design amplifiers using OP amplifiers
+- id: LO3
+  text: use diodes and transistors in basic circuits
+- id: LO4
+  text: design combinational logic circuits and sequential circuits using flip-flops
+- id: LO5
+  text: use simulation software for analysis and design of electronic circuits
+modules:
+- name: Written tests at the end of the course covering analogue electronics
+  credits: 2.0
+- name: Digital electronics
+  credits: 2.0
+- name: Laboratory work
+  credits: 1.0
+prerequisites:
+  text: 30 credits in science/engineering including Electric Measuring Techniques. Electromagnetism I
+    should have been attended. Parallel attendance of Transform Methods.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Measuring Techniques
+          code: 1FA513
+      - any_of:
+        - kind: course
+          title: Electromagnetism I
+          code: 1FA514
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+sections:
+  entry_requirements: 30 credits in science/engineering including Electric Measuring Techniques. Electromagnetism
+    I should have been attended. Parallel attendance of Transform Methods.
+  learning_outcomes: |-
+    After a successfully completed course the student should be able to:
+
+    - analyse frequency behaviour of passive and active filters and use Bode diagrams,
+    - design amplifiers using OP amplifiers,
+    - use diodes and transistors in basic circuits,
+    - design combinational logic circuits and sequential circuits using flip-flops,
+    - use simulation software for analysis and design of electronic circuits.
+  content: Thévenin’s and Norton’s theorems. Methods for circuit analysis. Transfer functions, cut-off
+    frequency, Bode diagrams. Operational amplifiers, feedback. Diode, field-effect and bipolar transistors.
+    Transistor amplifiers. Logic gates and flip-flops, Boolean algebra, Karnaugh maps. Analysis and design
+    of combinational and synchronous sequential logic circuits. Simulation of analogue and digital circuits.
+  instruction: Lectures, guest lectures, exercises and laboratory work.
+  assessment: Written tests at the end of the course covering analogue electronics (2 credits) and digital
+    electronics (2 credits), laboratory work (1 credit).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31488
+  sha256: ca91361728a614b4bd6819621c09470b27867bc4405b3a84944dc399ef85189a
+  id: '31488'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

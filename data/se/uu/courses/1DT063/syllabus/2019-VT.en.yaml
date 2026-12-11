@@ -1,0 +1,82 @@
+course: 1DT063
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Real Time Systems I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems or the equivalent. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems or the equivalent.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38779
+  sha256: 28af79381cae69801dd1f78788f533b401ab021a11a81ab2802d5be128df7aaf
+  id: '38779'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.379
+      decision: review
+      reasons:
+      - score 0.379 < 0.85 (residual_ratio 0.381)

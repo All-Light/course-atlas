@@ -1,0 +1,58 @@
+course: 5AL002
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: 'Mother Tongue Tuition: Albanian'
+credits: 30.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-02-14'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48860
+  sha256: c86673f3ba18133042efcf098e60ed4df04f7e8b8dde3787d200cc5c637d674b
+  id: '48860'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

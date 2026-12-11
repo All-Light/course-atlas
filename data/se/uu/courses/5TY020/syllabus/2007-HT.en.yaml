@@ -1,0 +1,93 @@
+course: 5TY020
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: German E
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: German
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2006-11-16'
+prerequisites:
+  text: At least 22.5 credits from German D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: German D
+sections:
+  entry_requirements: At least 22.5 credits from German D
+  learning_outcomes: 'Upon completing the course, students should: • be able to independently carry out
+    and present a study in writing with high aspirations regarding scientific method and approach • have
+    a very good knowledge of the linguistic or literary-critical subject area covered by the Master''s
+    thesis'
+  content: 'The course consists of: Degree Project (30 credits) An individual assignment on a theme in
+    German linguistics or literary criticism. The work is presented in the form of a thesis in German
+    of 50-60 pages. High requirements are set for both the contents and the scientific method and approach.
+    The work on the independently conducted assignment starts with compulsory seminars and concludes with
+    a seminar where the thesis is presented and discussed. Regular review sessions with the supervisor
+    are organised in the course of the semester. The student''s defence of their own work is compulsory.
+    In grading, both the contents and the student''s ability to apply a scientific working method are
+    assessed, as well as the formal and linguistic achievement. Account is also taken of review and defence.
+    Upon completing the course, students should: • be able independently to carry out and present in writing
+    a study in German linguistics or literary studies meeting high requirements for a scientific method
+    and approach. During the course, students should achieve the following: - good familiarity with and
+    a critical overview of a subject area - a good ability to engage in theoretical and methodological
+    reflection - a very good ability to seek information in the field of German linguistics or literary
+    studies - substantial independence in formulating questions, carrying out analysis and presenting
+    research results - an extensive mastery of the formal requirements that apply to a scientific presentation'
+  instruction: See above under Content.
+  assessment: The grading scale for the Master's thesis consists of the grades Pass with Distinction,
+    Pass or Fail.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12118
+  sha256: 1fd158a3cc62f620a3dd9128de6b9e9e55f2846c91f5a6dfa8ee2fc13ae18a10
+  id: '12118'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''The course consists of: Degree Project'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

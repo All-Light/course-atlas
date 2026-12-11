@@ -1,0 +1,119 @@
+course: 1DT106
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Programming Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Embedded Systems
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-07'
+learning_outcomes:
+- id: LO1
+  text: Develop low-level embedded software using high level programming, e.g., in C
+- id: LO2
+  text: Explain the most important features of real-time operating systems, and their use in embedded
+    software
+- id: LO3
+  text: Use programming patterns that take into account limitations of embedded hardware platforms, e.g.,
+    memory size, processor capacity, and bandwidth
+- id: LO4
+  text: Discuss basic mechanisms for establishing fault tolerance and recovery
+- id: LO5
+  text: Explain basic approaches in validating the functionality of embedded software
+modules:
+- name: Written exam
+  credits: 2.0
+- name: Written assignments with oral presentation
+  credits: 3.0
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems. Participation in Real Time
+    Systems. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Real Time Systems
+          code: 1DT004
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems. Participation
+    in Real Time Systems. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Develop low-level embedded software using high level programming, e.g., in C.
+    - Explain the most important features of real-time operating systems, and their use in embedded software.
+    - Use programming patterns that take into account limitations of embedded hardware platforms, e.g., memory size, processor capacity, and bandwidth.
+    - Discuss basic mechanisms for establishing fault tolerance and recovery.
+    - Explain basic approaches in validating the functionality of embedded software.
+  content: 'The course covers the following areas: development environments for embedded software, resource
+    aware programming, hardware programming, developing multi-threaded software, inter-process communication
+    with shared memory and message passing, programming using real time operating systems, fault detection
+    and testing, and fault tolerance and fault recovery.'
+  instruction: Lectures, lessons, assignments, and labs.
+  assessment: |-
+    Written exam (2 credits). Written assignments with oral presentation (3 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50169
+  sha256: d764701504d8c23719bf8b73099ffacde6c9594c5d898ab0b13b1b6f21780ac8
+  id: '50169'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.363
+      decision: review
+      reasons:
+      - score 0.363 < 0.85 (residual_ratio 0.391)

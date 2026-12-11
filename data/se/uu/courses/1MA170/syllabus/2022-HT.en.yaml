@@ -1,0 +1,114 @@
+course: 1MA170
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Graph Theory
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-22'
+learning_outcomes:
+- id: LO1
+  text: know some important classes of graph theoretic problems
+- id: LO2
+  text: be able to formulate and prove central theorems about trees, matching, connectivity, colouring
+    and planar graphs
+- id: LO3
+  text: be able to describe and apply some basic algorithms for graphs
+- id: LO4
+  text: be able to use graph theory as a modelling tool
+modules:
+- name: Written examination at the end of the course
+  credits: 2.0
+- name: Assignments
+  credits: 3.0
+prerequisites:
+  text: 30 credits in mathematics. Participation in Linear Algebra II. Participation in Probability and
+    Statistics or Probability Theory I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+        - kind: course
+          title: Probability Theory I
+          code: 1MS034
+sections:
+  entry_requirements: 30 credits in mathematics. Participation in Linear Algebra II. Participation in
+    Probability and Statistics or Probability Theory I.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - know some important classes of graph theoretic problems;
+    - be able to formulate and prove central theorems about trees, matching, connectivity, colouring and planar graphs;
+    - be able to describe and apply some basic algorithms for graphs;
+    - be able to use graph theory as a modelling tool.
+  content: 'Basic graph theoretical concepts: paths and cycles, connectivity, trees, spanning subgraphs,
+    bipartite graphs, Hamiltonian and Euler cycles. Algorithms for shortest path and spanning trees. Matching
+    theory. Planar graphs. Colouring. Flows in networks, the max-flow min-cut theorem. Erdös-Rényi random
+    graphs. Szemerédi´s regularity lemma. Infinite graphs. Applications in computer science. Extremal
+    graph theory.'
+  instruction: Lectures, lessons and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course (2 credits). Assignments (3 credits)
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45539
+  sha256: ca3aea87accbd01c0b30366ed9fb4b32dfb0a709a772f083cfbefca9406f75c3
+  id: '45539'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.774
+      decision: provisional
+      reasons:
+      - score 0.774 < 0.85 (residual_ratio 0.118)

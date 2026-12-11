@@ -1,0 +1,73 @@
+course: 5LN147
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: Linguistic Fieldwork
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: General Linguistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-08-20'
+prerequisites:
+  text: Fulfilment of the requirements for a Bachelor's degree with a language subject as the main field
+    of study.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: Fulfilment of the requirements for a Bachelor's degree with a language subject as
+    the main field of study.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29934
+  sha256: 8061dc34cfbcb93dc17820a75aace067d668fb0f0df21942a184801ffef9cfd5
+  id: '29934'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.397
+      decision: review
+      reasons:
+      - score 0.397 < 0.85 (residual_ratio 0.368)

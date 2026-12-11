@@ -1,0 +1,74 @@
+course: 5AB520
+institution: uu
+lang: en
+valid_from: 2024-VT
+title: Arabic D
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitic Languages
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-09-01'
+prerequisites:
+  text: Arabic A, Arabic B and at least 22.5 credits from Arabic C (not C2) or corresponding courses in
+    the Bachelor's Programme in Oriental Studies
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: Arabic C
+sections:
+  entry_requirements: Arabic A, Arabic B and at least 22.5 credits from Arabic C (not C2) or corresponding
+    courses in the Bachelor's Programme in Oriental Studies
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49339
+  sha256: 3769f8b669e5c734b4cca828d044b89cfc942c53f4fc7afd6855a4bf26bca48c
+  id: '49339'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.512
+      decision: review
+      reasons:
+      - score 0.512 < 0.85 (residual_ratio 0.292)

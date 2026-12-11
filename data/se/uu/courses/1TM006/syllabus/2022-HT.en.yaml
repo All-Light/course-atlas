@@ -1,0 +1,79 @@
+course: 1TM006
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Surface Engineering and Materials Selection for Function and Design
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-02'
+prerequisites:
+  text: 130 credits in science/engineering. Engineering Materials. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Engineering Materials
+          code: 1TM143
+    equivalent_ok: true
+sections:
+  entry_requirements: 130 credits in science/engineering. Engineering Materials. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45943
+  sha256: 11c01255b265d82a3cceede0ce4b5d612963e2ff431ce31b377caae6493088e1
+  id: '45943'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

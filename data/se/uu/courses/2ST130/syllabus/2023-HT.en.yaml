@@ -1,0 +1,72 @@
+course: 2ST130
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Time Series Econometrics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-02-10'
+prerequisites:
+  text: 30 credits of econometrics at Master's level
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: econometrics
+          code: 2ST092
+sections:
+  entry_requirements: 30 credits of econometrics at Master's level
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48795
+  sha256: 0a590915b6b5844d19d1dfb1eee3f302eb3c53e10234a29eeef566139e7950cf
+  id: '48795'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

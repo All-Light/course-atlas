@@ -1,0 +1,111 @@
+course: 5FP004
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Practical Philosophy C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Practical Philosophy
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-02-24'
+learning_outcomes:
+- id: LO1
+  text: a first training in doing their own research, presented in the form of an independently written
+    essay
+- id: LO2
+  text: in-depth knowledge of two different areas of philosophy
+prerequisites:
+  text: 52.5 credits from Practical Philosophy A, incl. the sub-course Critical Thinking, and Practical
+    Philosophy B, including the B essay sub-course
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Practical Philosophy A
+          code: 5FP006
+      - any_of:
+        - kind: course
+          title: Critical Thinking
+          code: 5FP018
+      - any_of:
+        - kind: course
+          title: Practical Philosophy B
+          code: 5FP003
+sections:
+  entry_requirements: 52.5 credits from Practical Philosophy A, incl. the sub-course Critical Thinking,
+    and Practical Philosophy B, including the B essay sub-course
+  learning_outcomes: |-
+    Upon completion of the course, the student is expected to have received:
+
+    - a first training in doing their own research, presented in the form of an independently written essay
+    - in-depth knowledge of two different areas of philosophy.
+  content: |-
+    The course consists of three parts:
+
+    - Elective sub-course 1 (7.5 credits)
+    - Elective sub-course 2 (7.5 credits)
+    - Sub-course 3: C essay (15 credits)
+
+    The elective sub-courses vary from semester to semester.
+  instruction: The instruction consists of lectures and seminars for the elective sub-courses and of supervision
+    and seminars for the essay course.
+  assessment: For the assessment of the elective sub-courses, see under Other Directives. The assessment
+    of the essay course (15 credits) is based upon the participation in supervision, the writing and defence
+    of a scientific essay, and upon a critical oral discussion of another student's essay.
+  other_directives: |-
+    The elective sub-courses exist as separate courses with their own syllabi. See these syllabi for regulations as to the sub-courses.
+
+    Exchange students whose home universities do not accept essays at this level may replace the essay/thesis course with two additional elective courses. However, with this option the exchange student will not qualify for a Swedish Bachelor's degree with Practical Philosophy as the main field of study.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51208
+  sha256: e9bf3940b3ec4ad385049da5d7be10f811947f246dc69ca39ae8933f5e7c91bb
+  id: '51208'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

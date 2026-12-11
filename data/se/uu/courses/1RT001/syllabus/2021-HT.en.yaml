@@ -1,0 +1,134 @@
+course: 1RT001
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Mathematical Modelling of Football
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Image Analysis and Machine Learning
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-10-19'
+learning_outcomes:
+- id: LO1
+  text: Identify statistical relationships and visualize football data with, for example, passing networks
+    and heatmaps
+- id: LO2
+  text: Develop and fit models of expected number of goals and action value models, using logistic regression,
+    neural networks and other classifiers
+- id: LO3
+  text: Implement simulations of football matches, including Poisson models of goals, Markov chain models
+    of player actions and self-propelled particle models of movement
+- id: LO4
+  text: Perform match analysis using position and velocity of players, team formations and models based
+    on tracking data
+- id: LO5
+  text: Perform tactical analysis using fitness data and workload monitoring
+prerequisites:
+  text: 120 credits including Probability and Statistics, Linear Algebra I, Single Variable Calculus and
+    a course in introductory programming. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linear Algebra I
+          code: 1MA350
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Probability and Statistics, Linear Algebra I, Single Variable
+    Calculus and a course in introductory programming. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Identify statistical relationships and visualize football data with, for example, passing networks and heatmaps.
+    - Develop and fit models of expected number of goals and action value models, using logistic regression, neural networks and other classifiers.
+    - Implement simulations of football matches, including Poisson models of goals, Markov chain models of player actions and self-propelled particle models of movement.
+    - Perform match analysis using position and velocity of players, team formations and models based on tracking data.
+    - Perform tactical analysis using fitness data and workload monitoring.
+  content: 'This course gives the required set of tools to work as a data scientist within a professional
+    football club, national body or the media. It covers the technical knowledge anyone working in this
+    area should have to contribute to a football organisation: The course covers basic statistical methods
+    and visualization; data sources and relevant cloud computing; standards for handling and storing data;
+    classification and regression; expected goals and action value models; logistic regression, neural
+    networks and other machine learning methods applied to football; basic analysis methods for tracking
+    data; simulation methods; and pitch control. The examples in the course are primarily from football,
+    with a focus on practical applications found within footballing organisations, focusing on creating
+    key performance indexs for players and teams. It shows how sata and models can be used to communicate
+    with coaches, scouts, sporting directors, players and fans'
+  instruction: Lectures, computer laboratory work, feedback on shorter exercises and supervision of group
+    project.
+  assessment: |-
+    Shorter exercises in computer laboratories, including creating a pre- and post- match report. Group project with oral examination.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44017
+  sha256: dd5f80c7c14667248b03374fa9a5a8496fd4d639f1d7ea710e04f57ab333a3bd
+  id: '44017'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

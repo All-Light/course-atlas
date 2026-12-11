@@ -1,0 +1,67 @@
+course: 2IS007
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: 'Information Systems A: Databases'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2010-08-26'
+prerequisites:
+  text: English B, Mathematics C, Civics A
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: English B, Mathematics C, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21850
+  sha256: 509f69ac2775b9cec3d5fb0d71c5c7031f9b4ead62635fe30351941173c829f0
+  id: '21850'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,92 @@
+course: 1KB570
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Design of Experiments, Data Handling and Statistical Analysis for Material Scientists
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-10-18'
+prerequisites:
+  text: 120 credits in science/engineering including 15 credits in mathematics, and Computer Programming
+    I, or Introduction to energy storage, or Introduction to Materials Science 10 credits. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+        - kind: course
+          title: Introduction to energy storage
+          code: 1KB744
+        - kind: credits
+          min: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including 15 credits in mathematics, and Computer
+    Programming I, or Introduction to energy storage, or Introduction to Materials Science 10 credits.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51103
+  sha256: b39f800b7c25c92c1d3df0034c30b470ee5272bbc1e99282a8d611b2efc69479
+  id: '51103'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.553
+      decision: review
+      reasons:
+      - score 0.553 < 0.85 (residual_ratio 0.265)

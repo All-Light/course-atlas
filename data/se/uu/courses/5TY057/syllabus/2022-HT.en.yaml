@@ -1,0 +1,70 @@
+course: 5TY057
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: German A5
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: German
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2022-01-27'
+prerequisites:
+  text: General entry requirements and German 3 or Introductory Course I and II in German
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and German 3 or Introductory Course I and II in German
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46534
+  sha256: 76ced3972a7b7d8a1ea2e3cfdaa74d97ee8c7b9c8cd676acf6cb65bbdea46a48
+  id: '46534'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

@@ -1,0 +1,76 @@
+course: 1TS312
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Project in Production Management
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-05'
+prerequisites:
+  text: 60 credits within engineering programs. Participation in Production Management I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: engineering programs
+      - any_of:
+        - kind: course
+          title: Production Management I
+          code: 1TS348
+sections:
+  entry_requirements: 60 credits within engineering programs. Participation in Production Management I.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45794
+  sha256: 3de52507459d434355e82d3f05d1c6bf72cb55bc7b78424d46ea695dfa48d99d
+  id: '45794'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

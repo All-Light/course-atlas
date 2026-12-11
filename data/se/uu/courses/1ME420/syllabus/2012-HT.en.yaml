@@ -1,0 +1,93 @@
+course: 1ME420
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Degree Project C in Meteorology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-12-09'
+prerequisites:
+  text: 60 credits in Physics including at least 10 credits in meteorology
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Physics
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: meteorology
+sections:
+  entry_requirements: 60 credits in Physics including at least 10 credits in meteorology
+  learning_outcomes: |-
+    After the course the student shall:
+
+    -Know how to seek, gather, value and critically examine relevant information for a certain problem and be able to critically discuss the topics of the subject.
+
+    -Show that they individually van identify, formulate and solve problems and to do that within a given time frame.
+
+    -Show ability to in orally and in text describe the given subject, and know how to discuss information and solutions with different groups.
+
+    -Show that they got what it takes to perform an individual degree project within the given program
+  content: Within the course the student will perform an individual degree project in physics, meteorology.
+    During the project the student will train and use abilities that are required for a B.Sc. degree in
+    Physics. Within the project the student shall apply its knowledge in physics and meteorology to solve
+    the problem. The project is normally designed as a research or of a develop type project.
+  instruction: The teaching is individual and depends on the form of the project. Individual supervision
+    but also other types of teaching may occur. The course ends with a seminary, where the student orally
+    present the project work.
+  assessment: The course is graded based on the written report and the oral presentation.
+  other_directives: Before the course result is registered the report must be printed and registered in
+    the database Diva.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24212
+  sha256: dad798876669a98212ed242602158fdbaaa537b9cfd56880c73bcfcb1363ed11
+  id: '24212'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

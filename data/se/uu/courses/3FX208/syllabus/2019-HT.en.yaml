@@ -1,0 +1,117 @@
+course: 3FX208
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Toxicology
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Pharmaceutical Sciences
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2019-04-25'
+prerequisites:
+  text: 30 credits in bioscience (e.g. biochemistry, cell biology, physiology, pharmacology, molecular
+    biology, microbiology).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: bioscience
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: course
+          title: microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+sections:
+  entry_requirements: 30 credits in bioscience (e.g. biochemistry, cell biology, physiology, pharmacology,
+    molecular biology, microbiology).
+  learning_outcomes: After the course, the students should be familiar with different modes of action
+    behind the potential toxic, carcinogenic, teratogenic and reproduction toxicological effects of drugs
+    and other chemicals. The students should also have good awareness of how toxicological risk assessment
+    and safety assessment is practised and be able to utilise this knowledge to assess reported clinical
+    adverse drug reactions and environmental related health risks in man. On completion of the course,
+    the student should have obtained a general knowledge about applied toxicology.
+  content: 'The course will mainly treat basic toxicology and toxicological risk assessment/safety assessment.
+    The following parts will then be included: Toxicological fundamental concepts; Toxicological aspects
+    on absorption, distribution and metabolism; Mechanisms for substances adverse effects in larger organ
+    systems; Genetic toxicology; Chemical carcinogenesis; Reproduction toxicity; Embryotoxicity/teratogenicity;
+    Immunotoxicity; Toxicological risk assessment/safety assessment.'
+  instruction: 'Teaching is given as lectures and seminars. Compulsory parts of the course: participating
+    in seminars and advanced assignment and presentation.'
+  assessment: Examination (individual written examination) takes place at the end of the course. To pass
+    the course is required, apart from passed examination (examination code), passed results of compulsory
+    parts (examination code). Possibility to supplement failed compulsory part can be given at the earliest
+    at next course and only in case of a vacancy.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41195
+  sha256: f3091268de4ab71566bf08c5cc49da0100cde8c8b46094a3e33d2024f403b6fc
+  id: '41195'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.569
+      decision: review
+      reasons:
+      - score 0.569 < 0.85 (residual_ratio 0.154)

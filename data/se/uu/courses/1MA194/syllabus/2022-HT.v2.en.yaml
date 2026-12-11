@@ -1,0 +1,83 @@
+course: 1MA194
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Affine and Projective Geometry
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-11'
+prerequisites:
+  text: 15 credits in mathematics. Participation in Algebra I, Algebra II, Linear Algebra II and Several
+    Variable Calculus M.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+sections:
+  entry_requirements: 15 credits in mathematics. Participation in Algebra I, Algebra II, Linear Algebra
+    II and Several Variable Calculus M.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46827
+  sha256: 3ead2dc05bf4657338e0f4f683c03ea0dd5a4ad1b112839df635aa53d61604fc
+  id: '46827'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.685
+      decision: provisional
+      reasons:
+      - score 0.685 < 0.85 (residual_ratio 0.176)

@@ -1,0 +1,60 @@
+course: 2PE381
+institution: uu
+lang: en
+valid_from: 2009-HT
+variant: 2
+title: Adult and Working Life Education B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Education
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Board of the Department of Education
+  'on': '2009-04-22'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19154
+  sha256: efe0cfb61f319c165ceb3f0f4db95a61a5bf9faf02edf76c47e6905c2364ce21
+  id: '19154'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

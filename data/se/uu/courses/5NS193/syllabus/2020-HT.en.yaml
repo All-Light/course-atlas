@@ -1,0 +1,70 @@
+course: 5NS193
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Second Language Learner's Literacy Development
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish as a Second Language
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-11-26'
+prerequisites:
+  text: At least 22.5 credits from Swedish as a Second Language A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish as a Second Language A
+          code: 5NS186
+sections:
+  entry_requirements: At least 22.5 credits from Swedish as a Second Language A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42785
+  sha256: 437f51e273b1754b743d3a119df681292777765b7e69e4d60754f5d4ea69a5e7
+  id: '42785'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

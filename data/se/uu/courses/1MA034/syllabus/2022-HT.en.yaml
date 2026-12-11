@@ -1,0 +1,123 @@
+course: 1MA034
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Transform Methods
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-11-09'
+learning_outcomes:
+- id: LO1
+  text: give an account of the definitions and properties of the Laplace transform, the z-transform and
+    the Fourier transform
+- id: LO2
+  text: use standard rules for transforms to compute transforms of elementary functions; and use tables
+    to compute inverse transforms
+- id: LO3
+  text: compute Fourier coefficients of periodic functions and apply some criterion for pointwise convergence
+    of a Fourier series
+- id: LO4
+  text: apply the theorems of Parseval and Plancherel
+- id: LO5
+  text: formulate important results and theorems covered by the course
+- id: LO6
+  text: use transforms as a technique for solving differential equations and difference equations
+- id: LO7
+  text: use transform methods in some area of applications that is characteristic for the education program
+    of the student and to demonstrate this ability by completing a minor project
+modules:
+- name: Written examination
+  credits: 4.0
+- name: Written project report
+  credits: 1.0
+prerequisites:
+  text: 5 credits mathematics. Participation in Single Variable Calculus and one of Linear Algebra and
+    Geometry I, Algebra and Geometry or Algebra and Vector Geometry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: 5 credits mathematics. Participation in Single Variable Calculus and one of Linear
+    Algebra and Geometry I, Algebra and Geometry or Algebra and Vector Geometry.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of the definitions and properties of the Laplace transform, the z-transform and the Fourier transform;
+    - use standard rules for transforms to compute transforms of elementary functions; and use tables to compute inverse transforms;
+    - compute Fourier coefficients of periodic functions and apply some criterion for pointwise convergence of a Fourier series;
+    - apply the theorems of Parseval and Plancherel;
+    - formulate important results and theorems covered by the course;
+    - use transforms as a technique for solving differential equations and difference equations;
+    - use transform methods in some area of applications that is characteristic for the education program of the student and to demonstrate this ability by completing a minor project.
+  content: |-
+    Fundamentals of Fourier series, Fourier-, Laplace- and z-transforms: linearity, shifting, damping, scaling, behaviour with respect to differentiation and integration. Convolution. Initial and Final Value Theorems. Applications to differential and difference equations.
+
+    Discrete and continuous linear time-invariant systems: causality and time invariance. Criteria for stability.
+
+    Partial differential equations: separation of variables.
+
+    Project with the purpose of deepening the understanding of the properties of transforms and their use in relevant areas of application.
+  instruction: Lectures and problem solving sessions. Laboratory work may occur as part of the project.
+    Moreover, compulsory assignments may be given during the course.
+  assessment: |-
+    Written examination (4 credit points) at the end of the course. Written project report (1 credit point).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45593
+  sha256: 8b21ecfdeb49bf58bbe56628188c4e78f1dbf8844f41246a9ce491322daec7fc
+  id: '45593'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.363
+      decision: review
+      reasons:
+      - score 0.363 < 0.85 (residual_ratio 0.391)

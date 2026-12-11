@@ -1,0 +1,59 @@
+course: 5PR009
+institution: uu
+lang: en
+valid_from: 2014-VT
+title: 'Research in Languages: Linguistic Methods'
+credits: 7.5
+level:
+  cycle: second
+grading: U-G-VG
+decision:
+  'on': '2012-09-12'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26352
+  sha256: 11208d910fd8482a6e5fb58cdc6189773ee5d97c658a363e9f96fd437e9ecd76
+  id: '26352'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

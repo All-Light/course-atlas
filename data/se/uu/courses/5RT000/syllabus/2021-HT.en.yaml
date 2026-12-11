@@ -1,0 +1,76 @@
+course: 5RT000
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Introductory Course in Religious Studies
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Religious Studies
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Theology
+  'on': '2021-02-16'
+prerequisites:
+  text: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or History A, Civics
+    A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or
+    History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44582
+  sha256: 5020b7cbdb3e5b7ff4e332319b32afd6e7d06178356e2b57dca4c8ab1f8089e6
+  id: '44582'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

@@ -1,0 +1,94 @@
+course: 1DT104
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Project in Computer Systems
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 150 credits in computer science/technology, including at least 30 credits at Master's level in
+    computer science. A second course in programming and a basic course in computer networks must be included.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: computer science/technology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level in computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits in computer science/technology, including at least 30 credits at Master's
+    level in computer science. A second course in programming and a basic course in computer networks
+    must be included. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  content: The beginning of the course consists of introduction to key areas that are related to the project
+    task, followed with a team-working and planning phase. After this, the project is carried out, and
+    demonstrated both internally and externally at the end of the semester.
+  instruction: Lectures, project work, supervision.
+  other_directives: This course can not be included in the same degree as any of the courses 1DT062,1DT054,
+    1IT170, 1DT021 or 1DT065.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38773
+  sha256: 5f295ed8291465aade01e2acc902a128308e6c1e4e63c7526613a925a577c22a
+  id: '38773'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.557
+      decision: review
+      reasons:
+      - score 0.557 < 0.85 (residual_ratio 0.262)

@@ -1,0 +1,121 @@
+course: 1FA526
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Condensed Matter Physics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-22'
+learning_outcomes:
+- id: LO1
+  text: relate crystal structure and degree of ordering to atom binding and packing
+- id: LO2
+  text: classify condensed matter upon its degree of order, with emphasis on scattering experiments
+- id: LO3
+  text: explain the thermal properties in solids in particular heat capacity
+- id: LO4
+  text: classify condensed matter upon its electrical and transport properties, based on its electronic
+    structure
+- id: LO5
+  text: apply the obtained concepts to challenges in condensed matter physics
+modules:
+- name: Assignments and laboratory reports
+  credits: 2.0
+- name: Oral exam
+  credits: 1.0
+- name: Project presentation and report
+  credits: 2.0
+prerequisites:
+  text: Quantum Physics, Statistical Mechanics and Scientific Computing I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+      - any_of:
+        - kind: course
+          title: Statistical Mechanics
+          code: 1FA140
+sections:
+  entry_requirements: Quantum Physics, Statistical Mechanics and Scientific Computing I.
+  learning_outcomes: |-
+    After finishing the course the student should be able to
+
+    - relate crystal structure and degree of ordering to atom binding and packing,
+    - classify condensed matter upon its degree of order, with emphasis on scattering experiments,
+    - explain the thermal properties in solids in particular heat capacity,
+    - classify condensed matter upon its electrical and transport properties, based on its electronic structure,
+    - apply the obtained concepts to challenges in condensed matter physics.
+  content: |-
+    Condensed matter
+
+    1. Structure: crystalline and amorphous materials
+    2. Binding: condensed matter classified by inter-atomic forces
+
+    Reciprocal space
+
+    1. Scattering: short and long range order
+    2. Reciprocal space and the Brillouin zones
+    3. Phonons, thermal properties
+
+    Electrons
+
+    1. The free electron Fermi gas
+    2. Energy bands
+    3. Classification of materials: Metals, semiconductors, insulators
+  instruction: Lectures, exercises, laboratory exercises and seminars. Project work on a current research
+    topic.
+  assessment: Assignments and laboratory reports (2 credits), oral exam (1 credit) and project presentation
+    and report (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31337
+  sha256: bb2744ecbef2c53e608a66b5a146724b5cdb5a809f68e0910bf092331a3cd07a
+  id: '31337'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

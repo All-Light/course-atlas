@@ -1,0 +1,80 @@
+course: 5NS114
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Functional Danish
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-11-26'
+prerequisites:
+  text: Danish 1, 7.5 credits, or The Languages of the Nordic Countries, in Particular Danish and Norwegian,
+    7.5 credits, or Danish and Norwegian, 7.5 credits, or the equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+      - any_of:
+        - kind: credits
+          min: 7.5
+      - any_of:
+        - kind: credits
+          min: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Danish 1, 7.5 credits, or The Languages of the Nordic Countries, in Particular Danish
+    and Norwegian, 7.5 credits, or Danish and Norwegian, 7.5 credits, or the equivalent
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42761
+  sha256: a988b5a18eb604fabfea096ea75ca7a32e3c4bde17a79d4f95910b844332f812
+  id: '42761'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.363
+      decision: review
+      reasons:
+      - score 0.363 < 0.85 (residual_ratio 0.391)

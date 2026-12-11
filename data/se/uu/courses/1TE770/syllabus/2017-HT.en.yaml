@@ -1,0 +1,112 @@
+course: 1TE770
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Analogue Electronics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: construct amplifiers and active filters with operational amplifiers (OA)
+- id: LO2
+  text: analyse and synthesize an amplifier with field effect and bipolar transistors
+- id: LO3
+  text: analyse and OA-amplify interconnections with the Bode diagram
+- id: LO4
+  text: describe and apply analog oscillator methods
+- id: LO5
+  text: design a linear power supply
+- id: LO6
+  text: basics of a printed circuit board (PCB) layout for analog circuits
+- id: LO7
+  text: using simulation software for analysis and design of electronic circuits
+modules:
+- name: Written examination
+  credits: 5.0
+- name: Written assignments
+  credits: 5.0
+prerequisites:
+  text: '30 credits in science/engineering including Electrical Engineering II: Electric Circuit Theory
+    as well as Calculus for Engineers/Single Variable Calculus.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: '30 credits in science/engineering including Electrical Engineering II: Electric
+    Circuit Theory as well as Calculus for Engineers/Single Variable Calculus.'
+  learning_outcomes: |-
+    After a successfull completed course the student should be able to:
+
+    - construct amplifiers and active filters with operational amplifiers (OA)
+    - analyse and synthesize an amplifier with field effect and bipolar transistors,
+    - analyse and OA-amplify interconnections with the Bode diagram,
+    - describe and apply analog oscillator methods,
+    - design a linear power supply,
+    - basics of a printed circuit board (PCB) layout for analog circuits,
+    - using simulation software for analysis and design of electronic circuits.
+  content: Operational amplifiers, diodes, bipolar and field-effect transistor (FET) transistors, transistor
+    amplifiers, analog oscillators, fins, frequency characteristics of basic electronic components and
+    circuits, fabrication of printed circuit boards, soldering circuit boards, regulatory requirements
+    for CE marking.
+  instruction: Lectures, laboratory exercises, supervision, group work and seminars.
+  assessment: Written examination (5 credits). Written assignments (5 credits).
+  other_directives: The course may not be included in a degree together with 1TE646 Electronics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33956
+  sha256: 73987e8fa66ae1e530281695c669283bed13e64f274b54727fe33590a6d8ab22
+  id: '33956'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.275
+      decision: review
+      reasons:
+      - score 0.275 < 0.85 (residual_ratio 0.45)

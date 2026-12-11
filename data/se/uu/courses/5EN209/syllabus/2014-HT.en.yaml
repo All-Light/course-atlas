@@ -1,0 +1,73 @@
+course: 5EN209
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: English for Primary School Teachers 4-6
+credits: 30.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2013-11-06'
+prerequisites:
+  text: 15 credits from term 1 of the Primary School Teacher Education Programme, Grades 4-6 of the Compulsory
+    School.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: term 1 of the Primary School Teacher Education Programme
+sections:
+  entry_requirements: 15 credits from term 1 of the Primary School Teacher Education Programme, Grades
+    4-6 of the Compulsory School.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29291
+  sha256: edb522a637a14a159d43964f21a009692b62df903542ecd3fd21fe79a4dab687
+  id: '29291'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

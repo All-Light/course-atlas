@@ -1,0 +1,81 @@
+course: 1MS005
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Probability and Statistics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: Single Variable Calculus or Derivatives and Integrals.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: Single Variable Calculus or Derivatives and Integrals.
+  learning_outcomes: 'On completion of the course, the student should be able to:'
+  content: The probability concept. Independence, conditional probability. Random variables. Common probability
+    distributions. Expected value, variance. The law of large numbers. The central limit theorem. Applied
+    probability problems. Statistical investigations. Descriptive statistics. Point and interval estimation.
+    Regression analysis.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course combined with assignments given during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39277
+  sha256: d170781fba3c95a33ae8bb11727050613242bf24e473ae77a659eef3634800d2
+  id: '39277'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

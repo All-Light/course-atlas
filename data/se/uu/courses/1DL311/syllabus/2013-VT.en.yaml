@@ -1,0 +1,104 @@
+course: 1DL311
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Semantics of Programming Languages
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-03-21'
+learning_outcomes:
+- id: LO1
+  text: explain and apply formal semantic descriptions of programming languages and other formal languages,
+    particularly in operational semantics
+- id: LO2
+  text: construct simple semantic descriptions in operational semantics
+- id: LO3
+  text: apply methods to prove basic properties of semantic descriptions
+prerequisites:
+  text: 60 credits in mathematics and computer science, including courses in algebra, logic, a second
+    programming course and programming in at least one functional and one imperative language.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: 60 credits in mathematics and computer science, including courses in algebra, logic,
+    a second programming course and programming in at least one functional and one imperative language.
+  learning_outcomes: |-
+    The aim of semantic descriptions is to give an exact definition of the implication of a programming language without uncertainties or ambiguities. This is useful when designing programs that use other programs as data, e.g. compilers, but also for programmers for reference.
+
+    After the course, the student should be able to
+
+    - explain and apply formal semantic descriptions of programming languages and other formal languages, particularly in operational semantics.
+    - construct simple semantic descriptions in operational semantics, and
+    - apply methods to prove basic properties of semantic descriptions.
+  content: |-
+    Use of formal semantics. Overview of semantic methods (operational, denotational and axiomatic semantics). Properties of semantic descriptions. Compositionality and structural induction. Structural operational semantics. Natural semantics.
+
+    Techniques for describing the operational semantics of programming language constructs. Applications of operational semantics.
+  instruction: Lectures, lessons and seminars. Labs may occur.
+  assessment: The course is examined by oral and written examination spread throughout the course and
+    active participation in seminars.
+  other_directives: The course cannot be included in a degree together with the course Semantics and principles
+    of programming languages (2AD514, 2AD516).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26565
+  sha256: 53b0dc1daa556235da96f4e73d437a709aa9a5b2d1fbfe66da031fbad6f6dad3
+  id: '26565'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

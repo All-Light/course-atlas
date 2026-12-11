@@ -1,0 +1,92 @@
+course: 1TE748
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Design of Wireless Interfaces for Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-20'
+prerequisites:
+  text: 120 credits in science/engineering including Applied Analogue Electronics (or Analogue Electronics),
+    Electronics I and Electromagnetism II. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Applied Analogue Electronics
+          code: 1TM012
+        - kind: course
+          title: Analogue Electronics
+          code: 1TE770
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Electromagnetism II
+          code: 1TE626
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Applied Analogue Electronics (or Analogue
+    Electronics), Electronics I and Electromagnetism II. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47690
+  sha256: a3cfac89d67c82215db44b085fad78c11c54ac84396ca971ae7f4c21fa53e762
+  id: '47690'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

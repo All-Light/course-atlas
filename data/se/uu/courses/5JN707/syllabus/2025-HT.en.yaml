@@ -1,0 +1,77 @@
+course: 5JN707
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: 'Indology: Degree Project'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Indology
+    progression: A1E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-10-11'
+prerequisites:
+  text: A Bachelor's degree with Indology as the main field of study and at least 15 credits in Indology
+    at advanced level
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Indology at advanced level
+sections:
+  entry_requirements: A Bachelor's degree with Indology as the main field of study and at least 15 credits
+    in Indology at advanced level
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51302
+  sha256: 6b549b11f5ed3a10d48cc853f52b99ca0ab7b18b5102b124e634cc86154a0e50
+  id: '51302'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

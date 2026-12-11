@@ -1,0 +1,98 @@
+course: 1MA020
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Combinatorics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-04-24'
+learning_outcomes:
+- id: LO1
+  text: give an account of basic combinatorial concepts and principles
+- id: LO2
+  text: use these to solve combinatorial problems
+- id: LO3
+  text: formulate important results and theorems covered by the course
+- id: LO4
+  text: describe the main features of the proofs of important theorems
+- id: LO5
+  text: present mathematical arguments to others
+prerequisites:
+  text: Single Variable Calculus or Series and Ordinary Differential Equations; Linear Algebra and Geometry
+    I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: Single Variable Calculus or Series and Ordinary Differential Equations; Linear Algebra
+    and Geometry I.
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of basic combinatorial concepts and principles;
+
+    - use these to solve combinatorial problems;
+
+    - formulate important results and theorems covered by the course;
+
+    - describe the main features of the proofs of important theorems;
+
+    - present mathematical arguments to others.
+  content: Fundamental enumeration principles. Permutations. Combinations. The Dirichlet box principle.
+    Inclusion-exclusion. Recursion. Generating functions. Classical probability theory.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written examination at the end of the course and assignments during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27410
+  sha256: b4e22757fa7b01f3fa423e2e9def16146b4b0c075f38ceef29ac9a9e221859c8
+  id: '27410'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,117 @@
+course: 1ME406
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Numerical Modelling of the Atmosphere
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Earth Science
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-22'
+learning_outcomes:
+- id: LO1
+  text: understand how motions systems in the atmosphere cam be simulate with a computer model
+- id: LO2
+  text: explain how the equations of motions can be approximated using numerical methods
+- id: LO3
+  text: analyze and describe the approximations of the atmospheric physics made in models
+- id: LO4
+  text: simulate atmospheric phenomena and critically analyze the outcome
+modules:
+- name: Written examination
+  credits: 4.0
+- name: Home assignments and exercises
+  credits: 2.0
+- name: Project work
+  credits: 4.0
+prerequisites:
+  text: 120 credits including 35 credits in mathematics and 35 credits in physics. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: physics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 35 credits in mathematics and 35 credits in physics. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should:
+
+    - understand how motions systems in the atmosphere cam be simulate with a computer model.
+    - explain how the equations of motions can be approximated using numerical methods
+    - analyze and describe the approximations of the atmospheric physics made in models
+    - simulate atmospheric phenomena and critically analyze the outcome
+  content: Numerical approximations of different terms in the equation of motion. Finite differences,
+    mapprojections, different coordinate systems, initial and boundary conditions of models. Different
+    numerical models (large eddy simulation, mesoscale weather prediction model, regional and global climate
+    models), characteristic features of the models. Parameterisations of different processes.
+  instruction: Lectures, computer exercises, seminars, home assignments and project work
+  assessment: |-
+    Written examination (4 credits), home assignments and exercises (2 credits) and project work (4 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46678
+  sha256: 9cf91ddca2a7bad86fae7a33c1f2eb9b30739d9e337ec04c8409ef798dcd1375
+  id: '46678'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

@@ -1,0 +1,106 @@
+course: 5HE501
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: 'Hebrew: A Semitic Language'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitic Languages
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2013-07-22'
+prerequisites:
+  text: A Bachelor's degree with a language subject as the main field of study. Proficiency in Swedish
+    and English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree with a language subject as the main field of study. Proficiency
+    in Swedish and English equivalent to the general entry requirements for first-cycle (Bachelor's level)
+    studies.
+  learning_outcomes: |-
+    On completion of the course, to earn the grade Pass the student should at least be able to:
+
+    With respect to module 1: Classical Hebrew grammar and text in a Semitic perspective Carry out a contrastive description of the morphology or syntax against the background of other Central Semitic languages of the Hebrew and what is stated in the learning outcomes for the module Basic course in Hebrew within Hebrew A1
+
+    With respect to module 2: Biblical Hebrew I What is stated in the learning outcomes for the module Biblical Hebrew within Hebrew A1
+
+    With respect to module 3: Biblical Hebrew II What is stated in the learning outcomes for the module Biblical Hebrew II within Hebrew A1
+  content: |-
+    Module 1:
+
+    Classical Hebrew grammar and text in a Semitic perspective, 5 credits
+
+    Module 2:
+
+    Biblical Hebrew I, 5 credits
+
+    Module 3:
+
+    Biblical Hebrew II, 5 credits
+  instruction: |-
+    Instruction consists of lectures, workshops and assessment.
+
+    The student's own learning activities are crucial for completion of the course.
+  assessment: |-
+    The comparative parts are examined in the form of an advanced assignment of about 5-10 pages that mainly treat one or several distinctive features of the Hebrew linguistic structure in a Semitic perspective. The students show the results of their learning through a combination of different forms of assessment, which can be either oral or written. They can take place at scheduled time and location (for instance within the framework of regular teaching), or be such that the student carry out alone. Information regarding assessment will be announced at the beginning of the course. To receive the grade Pass with distinction, Pass with distinction in at least two of the included modules is required.
+
+    Specialisation in relation to degree requirements: The course may not be included in a degree if equivalent parts have been read within another course included in the degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=28297
+  sha256: b7b71fd6c89db9952a612e589f808f9846bd1fc198d39465d24de8c42185efdb
+  id: '28297'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Classical Hebrew grammar and text in a Semitic perspective'''
+    prerequisites:
+      method: rule
+      score: 0.294
+      decision: review
+      reasons:
+      - score 0.294 < 0.85 (residual_ratio 0.438)

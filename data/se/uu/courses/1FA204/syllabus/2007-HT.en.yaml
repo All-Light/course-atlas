@@ -1,0 +1,99 @@
+course: 1FA204
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Astrophysics I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: account for the modern astronomical conception of the world and modern astronomical research
+- id: LO2
+  text: understand and explain the mechanism behind certain astronomical phenomenon
+- id: LO3
+  text: perform astrophysical calculations of fundamental character
+modules:
+- name: Written examination at the end of the course, corresponding to
+  credits: 4.0
+- name: Passed hand in exercises, corresponding to
+  credits: 1.0
+prerequisites:
+  text: 30 ECTS credits of mathematics and 60 ECTS credits of physics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: credits of mathematics
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: credits of physics
+sections:
+  entry_requirements: 30 ECTS credits of mathematics and 60 ECTS credits of physics.
+  learning_outcomes: |-
+    After the finished course the student is expected to
+
+    * account for the modern astronomical conception of the world and modern astronomical research
+
+    * understand and explain the mechanism behind certain astronomical phenomenon
+
+    * perform astrophysical calculations of fundamental character
+  content: Planetary systems - our own and others. Stellar brightnesses, colours, distances and masses.
+    Spectral classification. The HR-diagram. The Sun. Energy production in stars. Stellar evolution. Stellar
+    remnants. The interstellar medium. The Milky Way galaxy. Galaxies. Big Bang and the early universe.
+  instruction: Lectures and exercises.
+  assessment: Written examination at the end of the course, corresponding to 4 credits. Passed hand in
+    exercises, corresponding to 1 credit.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10700
+  sha256: 9850103517b5d04b1714f62df78db94c976f10dab78499606f01877c6666f137
+  id: '10700'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

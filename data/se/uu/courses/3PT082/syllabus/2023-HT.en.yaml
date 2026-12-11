@@ -1,0 +1,86 @@
+course: 3PT082
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Degree Project in Physiotherapy
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physiotherapy
+    progression: A1E
+grading: U-G
+decision:
+  by: The Board of the Physiotherapy Programme
+  'on': '2022-10-20'
+prerequisites:
+  text: An undergraduate degree in physiotherapy corresponding to 180 credits, or an undergraduate degree
+    in physiotherapy corresponding to 150 credits and 30 C-level credits in physiotherapy, including an
+    independent project of 15 credits. Physiotherapy, Theory, 15 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+        - kind: credits
+          min: 150.0
+          field: and 30 C-level credits in physiotherapy
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Physiotherapy, Theory
+          code: 3PT081
+          credits: 15.0
+sections:
+  entry_requirements: An undergraduate degree in physiotherapy corresponding to 180 credits, or an undergraduate
+    degree in physiotherapy corresponding to 150 credits and 30 C-level credits in physiotherapy, including
+    an independent project of 15 credits. Physiotherapy, Theory, 15 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48200
+  sha256: c0514a0b3d6ec0b78ab8a68b4af2fcef1b53ce41aeb097445b1b1b77288ad526
+  id: '48200'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

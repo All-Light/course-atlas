@@ -1,0 +1,70 @@
+course: 5LA105
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Latin A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Latin
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2012-10-22'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26928
+  sha256: 0d0573cd2c42201db919a0470f9fd0a232aae51ef7262bd818a29b41b0684858
+  id: '26928'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

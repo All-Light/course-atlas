@@ -1,0 +1,103 @@
+course: 5FT013
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Theoretical Philosophy C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Theoretical Philosophy
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: a first training in doing their own research, presented in the form of an independently written
+    essay
+- id: LO2
+  text: in-depth knowledge of two different areas of philosophy
+prerequisites:
+  text: 52.5 credits from Theoretical Philosophy A and Theoretical Philosophy B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Theoretical Philosophy A
+          code: 5FT017
+      - any_of:
+        - kind: course
+          title: Theoretical Philosophy B
+          code: 5FT012
+sections:
+  entry_requirements: 52.5 credits from Theoretical Philosophy A and Theoretical Philosophy B
+  learning_outcomes: |-
+    Upon completion of the course, the student is expected to have received:
+
+    - a first training in doing their own research, presented in the form of an independently written essay
+    - in-depth knowledge of two different areas of philosophy.
+  content: |-
+    The course consists of three parts:
+
+    - Elective sub-course 1 (7.5 credits)
+    - Elective sub-course 2 (7.5 credits)
+    - Sub-course 3: C-essay (15 credits)
+
+    The elective sub-courses vary from semester to semester.
+  instruction: The instruction consists of lectures and seminars for the elective sub-courses and of supervision
+    and seminars for the essay course.
+  assessment: For the assessment of the elective sub-courses, see under Other Directives. The assessment
+    of the essay course (15 credits) is based upon the writing and defence of a scientific essay, and
+    upon a critical oral discussion of another student's essay.
+  other_directives: |-
+    The elective sub-courses also exist as separate courses with their own syllabi. Se see those syllabi for regulations as to the elective sub-courses.
+
+    The C-essay may be exchanged for two additional elective sub-courses, but this alternative does not fulfill the requirements for a degree of Bachelor's with practical philosophy as main field of study. The alternative is mainly for exchange students whose universities do not allow essays at this level of studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47930
+  sha256: 4d42dcbc9ecfb99d6c3745ed12c9e0e21efba13d9b6a39a181552bdf2dc82973
+  id: '47930'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

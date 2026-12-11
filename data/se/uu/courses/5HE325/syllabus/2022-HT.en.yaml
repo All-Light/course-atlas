@@ -1,0 +1,74 @@
+course: 5HE325
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Hebrew C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitic Languages
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-10-15'
+prerequisites:
+  text: Hebrew A and at least 22.5 credits from Hebrew B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Hebrew A
+          code: 5HE111
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: Hebrew B
+sections:
+  entry_requirements: Hebrew A and at least 22.5 credits from Hebrew B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46408
+  sha256: 562847939f3de047ef392672e308f841bf1231504d918ef15c35916c3ed2236d
+  id: '46408'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

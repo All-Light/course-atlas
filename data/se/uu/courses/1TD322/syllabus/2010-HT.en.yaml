@@ -1,0 +1,97 @@
+course: 1TD322
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Advanced Course on Topics in Scientific Computing I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-03-10'
+learning_outcomes:
+- id: LO1
+  text: summarise and assess the content of the chosen area in scientific computing
+prerequisites:
+  text: At least 120 credits of which at least 30 credits in mathematics. In addition 20 credits Computer
+    Science, where Scientific Computing III or Scientific Computing, bridging course or the equivalent
+    must be included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 30 credits in mathematics
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: Computer Science
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 120 credits of which at least 30 credits in mathematics. In addition 20
+    credits Computer Science, where Scientific Computing III or Scientific Computing, bridging course
+    or the equivalent must be included.
+  learning_outcomes: |-
+    The overall aim of this course is to offer an opportunity to deepen the knowledge in scientific computing, in an area not covered by ordinary courses. It can be done through studies of research papers, text books, projects or by participating in a PhD-level course.
+
+    To pass, the student should be able to
+
+    - summarise and assess the content of the chosen area in scientific computing.
+  content: The exact content is decided upon each individual course instance. The content must be on advanced
+    level in one area within scientific computing. Here, we consider scientific computing in a broad sense;
+    applications in Physics, Chemistry, Biology etc. are well suited under the condition that they have
+    a computational focus.
+  instruction: Decided upon on each course instance.
+  assessment: A suitable exam is decided by examiner on each course instance. Types of examinations in
+    the course are written tests, oral examination of a research paper or a book and/or implementations
+    and investigations of numerical methods.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20407
+  sha256: ce676cf91b2a3c89258e1a1a5ced09b67b811fd86c462b59d7584fc8d16880c2
+  id: '20407'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

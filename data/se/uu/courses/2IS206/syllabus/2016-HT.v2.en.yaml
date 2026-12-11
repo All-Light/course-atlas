@@ -1,0 +1,122 @@
+course: 2IS206
+institution: uu
+lang: en
+valid_from: 2016-HT
+variant: 2
+title: Algorithms and Data Structures
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Software Engineering
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2016-03-03'
+learning_outcomes:
+- id: LO1
+  text: Describe the concepts complexity and recursion
+- id: LO2
+  text: Account for basic algorithms and data structures
+- id: LO3
+  text: 'Implement and adapt data structures and algorithms Regarding judgement and approach the student
+    is expected to be able to on completion of the course:'
+- id: LO4
+  text: Evaluate algorithmic solutions in relation to complexity
+- id: LO5
+  text: Assess the suitability of data structures and algorithms for a certain problem
+prerequisites:
+  text: Software Engineering 30 credits of which 15 credits in object-oriented programming with Java and
+    Discrete Mathematics 7.5 credits or the equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: or the equivalent
+    equivalent_ok: true
+sections:
+  entry_requirements: Software Engineering 30 credits of which 15 credits in object-oriented programming
+    with Java and Discrete Mathematics 7.5 credits or the equivalent
+  learning_outcomes: |-
+    Regarding knowledge and understanding the student is expected to be able to on completion of the course:
+
+    • Describe the concepts complexity and recursion
+
+    • Account for basic algorithms and data structures
+
+    Regarding competence and skills the student is expected to be able to on completion of the course:
+
+    • Implement and adapt data structures and algorithms Regarding judgement and approach the student is expected to be able to on completion of the course:
+
+    • Evaluate algorithmic solutions in relation to complexity
+
+    • Assess the suitability of data structures and algorithms for a certain problem
+  content: 'Constructing data structures such as linked list, stack, queue, tree and graph as well as
+    basic algorithms for searching, sorting, compression and recursion implemented in Java. Component
+    1: Lists, stacks and queues, 1.5 credits The component brings up the basic data structures list, stack
+    and queue as well as operations on these. Component 2: Trees and recursion, 2 credits In this component,
+    trees and operations on these are treated as well as recursion. Component 3: Graphs, 2 credits In
+    this part, graphs and operations on graphs are brought up. Component 4: Sorting, hashing and compression,
+    2 credits The component deals with sorting algorithms, technologies for hashing as well as compression
+    of text.'
+  instruction: The course is given in the form of lectures, practical assignments and laboratory sessions.
+  assessment: The components are examined through written assignments. As grade on component and the course
+    in full are used one of the expressions Passed with distinction, passed or failed. For the grade Pass
+    in the whole course, it is required that all components are passed. To pass with distinction is required
+    furthermore passed with distinction on at least three of the components.
+  other_directives: The course is given on Campus Gotland and as a distance course
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32842
+  sha256: 2f4698ae01eb9a0d60a44307e158f910d94a292137397f2e2db3ab44b16b67f1
+  id: '32842'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.817
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding competence and skills the student is expected to be able to on complet'
+      - score 0.817 < 0.85 (unexplained_ratio 0.166)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Component 1: Lists, stacks and queues'''
+    prerequisites:
+      method: rule
+      score: 0.318
+      decision: review
+      reasons:
+      - score 0.318 < 0.85 (residual_ratio 0.421)

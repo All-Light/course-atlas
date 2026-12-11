@@ -1,0 +1,74 @@
+course: 1TE444
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: 'Project 2: Detailed Design of Detached Houses'
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-05'
+prerequisites:
+  text: 'Introduction to Construction Engineering. Building Design and Drawing. Participation in Construction
+    Materials and Project 1: Designing of Detached House.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Construction Materials
+          code: 1TE442
+sections:
+  entry_requirements: 'Introduction to Construction Engineering. Building Design and Drawing. Participation
+    in Construction Materials and Project 1: Designing of Detached House.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50235
+  sha256: 5f8a9ae3595d5165804d8bfbb29de7d6c9718cdffd6484bfb9cd37d0cc22a2ad
+  id: '50235'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.033
+      decision: review
+      reasons:
+      - score 0.033 < 0.85 (residual_ratio 0.611)

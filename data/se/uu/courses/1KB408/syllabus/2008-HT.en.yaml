@@ -1,0 +1,75 @@
+course: 1KB408
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Biochemistry I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+  - field: Chemistry
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-18'
+prerequisites:
+  text: Structure and Function of Chemical Substances, 10 credits or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: or equivalent
+    equivalent_ok: true
+sections:
+  entry_requirements: Structure and Function of Chemical Substances, 10 credits or equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=16552
+  sha256: ac5edb27f426a95ea44ef76633fbfc622e8f17dd2537bcf397ae0cb50e7f4394
+  id: '16552'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

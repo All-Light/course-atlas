@@ -1,0 +1,138 @@
+course: 1RT700
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Statistical Machine Learning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Image Analysis and Machine Learning
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-08'
+learning_outcomes:
+- id: LO1
+  text: discuss and determine if a technical problem described without specialized terminology can be
+    formulated as a supervised machine learning problem and, if so, make this formulation
+- id: LO2
+  text: structure and divide supervised machine learning problems into tractable sub-problems, formulate
+    a mathematical solution to the problems and implement this solution using statistical software
+- id: LO3
+  text: use and develop supervised machine learning models for classification and regression problems
+- id: LO4
+  text: describe the assumptions underlying supervised machine learning and the limitations that follow
+    from these, including potential consequences for ethics and sustainability
+- id: LO5
+  text: analyse the quality of a model and use cross-validation for model selection and model tuning
+- id: LO6
+  text: explain important principles for generalization, including the trade-off between bias and variance,
+    overfitting and underfitting
+- id: LO7
+  text: critically examine and provide constructive criticism on other students' reports about machine
+    learning
+prerequisites:
+  text: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable Calculus
+    and a course in introductory programming. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable
+    Calculus and a course in introductory programming. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - discuss and determine if a technical problem described without specialized terminology can be formulated as a supervised machine learning problem and, if so, make this formulation.
+    - structure and divide supervised machine learning problems into tractable sub-problems, formulate a mathematical solution to the problems and implement this solution using statistical software.
+    - use and develop supervised machine learning models for classification and regression problems.
+    - describe the assumptions underlying supervised machine learning and the limitations that follow from these, including potential consequences for ethics and sustainability.
+    - analyse the quality of a model and use cross-validation for model selection and model tuning.
+    - explain important principles for generalization, including the trade-off between bias and variance, overfitting and underfitting.
+    - critically examine and provide constructive criticism on other students' reports about machine learning.
+  content: 'This is an introductory course in statistical machine learning, focusing on classification
+    and regression: linear regression, regularization, logistic regression, discriminant analysis, classification
+    and regression trees, ensemble methods, neural networks, deep learning; practical considerations such
+    as cross validation, model selection, the bias-variance trade off, applying the methods to real data;
+    ethical and sustainability considerations when using statistical machine learning.'
+  instruction: Lectures, problem solving sessions (both with and without computer), laboratory work, feedback
+    on written assignments including a minor project.
+  assessment: |-
+    Written exam combined with oral and written presentation of assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48552
+  sha256: a84094a6e0fd3dfa70b5bb99ac2558617ae70fc96e5ec027f34cf9927d6f0c7e
+  id: '48552'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

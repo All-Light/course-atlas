@@ -1,0 +1,76 @@
+course: 3FF204
+institution: uu
+lang: en
+valid_from: 2023-HT
+variant: 2
+title: Pharmacology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pharmaceutical Sciences
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Chair Anja Sandström
+  'on': '2023-03-07'
+prerequisites:
+  text: At least 30 credits in pharmaceutical bioscience and/or pharmaceutical science or equivalent scientific
+    education.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: pharmaceutical bioscience
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 30 credits in pharmaceutical bioscience and/or pharmaceutical science or
+    equivalent scientific education.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48835
+  sha256: abce4d1157b59c0bb5a01dcb0507266633e12c8c42a0e0e1db29cdc850e3cdec
+  id: '48835'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

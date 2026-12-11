@@ -1,0 +1,125 @@
+course: 1TD062
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: High Performance Programming
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-04'
+learning_outcomes:
+- id: LO1
+  text: implement computational algorithms to efficient C-code for modern computer architectures
+- id: LO2
+  text: use tools for performance optimisation and debugging
+- id: LO3
+  text: propose and implement efficient performance optimisations
+- id: LO4
+  text: identify factors that restrict parallelism in an algorithm or a program
+- id: LO5
+  text: present written performance analysis in a clear and explicit way
+modules:
+- name: Lab exercises
+  credits: 3.0
+- name: Assignments
+  credits: 3.0
+- name: Oral and written presentation of projects
+  credits: 2.0
+- name: Written exam
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering including 30 credits Mathematics and 10 credits in computer
+    programming. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Mathematics
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including 30 credits Mathematics and 10 credits
+    in computer programming. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - implement computational algorithms to efficient C-code for modern computer architectures,
+    - use tools for performance optimisation and debugging,
+    - propose and implement efficient performance optimisations,
+    - identify factors that restrict parallelism in an algorithm or a program,
+    - present written performance analysis in a clear and explicit way.
+  content: Programming in C under Linux/Unix. Parallel programming with OpenMP and Pthreads. Task-based
+    programming. Tools and methods for problem solving, software development, debugging and performance
+    analysis. Different types of computer architectures and memory organisations. Efficient implementations
+    of numerical methods on modern computer architectures. Applications from different areas in science
+    and engineering.
+  instruction: Lectures, computer labs, assignments and projects.
+  assessment: Lab exercises (3 credits). Assignments (3 credits). Oral and written presentation of projects
+    (2 credits). Written exam (2 credits).
+  other_directives: The course cannot be included in the same degree as 1DL530, 1DL550, 1DL560, 1TD351,
+    1TD480 or 1TD064.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51576
+  sha256: 9ee4c2ceac2bd6ea5142950c8fa14e9e3b240155844836aeeeb539fd544e32bd
+  id: '51576'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.493
+      decision: review
+      reasons:
+      - score 0.493 < 0.85 (residual_ratio 0.304)

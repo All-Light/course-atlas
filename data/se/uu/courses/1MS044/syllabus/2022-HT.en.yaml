@@ -1,0 +1,113 @@
+course: 1MS044
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Statistical Risk Analysis
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-26'
+learning_outcomes:
+- id: LO1
+  text: use Bayesian methodology for estimating failure intensities and risks and evaluate the results
+- id: LO2
+  text: formulate models where the Poisson process, in time or space, is used for modelling of rare events
+    and related risks
+- id: LO3
+  text: use basic methodology for statistical analysis of extreme values
+- id: LO4
+  text: choose suitable statistical methodology for probabilistic risk analysis within sociotechnical
+    applications
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Combined with assignments during the course
+  credits: 1.0
+prerequisites:
+  text: 120 credits. Participation in Applied Statistics or Inference Theory I. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Applied Statistics
+          code: 1MS926
+        - kind: course
+          title: Inference Theory I
+          code: 1MS035
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits. Participation in Applied Statistics or Inference Theory I. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - use Bayesian methodology for estimating failure intensities and risks and evaluate the results;
+    - formulate models where the Poisson process, in time or space, is used for modelling of rare events and related risks;
+    - use basic methodology for statistical analysis of extreme values;
+    - choose suitable statistical methodology for probabilistic risk analysis within sociotechnical applications.
+  content: Conditional distributions. Bayesian methods for estimation of failure intensities and risks.
+    The Poisson process and Poisson regression. Extreme-value analysis. Applications within e.g. power-
+    or manufacturing industry, enviromental technology, medicine and community planning.
+  instruction: Lectures, computersessions. Guest lecture. Case studies.
+  assessment: |-
+    Written examination at the end of the course (4 credits) combined with assignments during the course (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in the same higher education qualifications as 1MS040
+    or 1MS027.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45561
+  sha256: df32ca233124316c32ae2ec17369fba87237ddf4bd027351dde937c67ac0f600
+  id: '45561'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

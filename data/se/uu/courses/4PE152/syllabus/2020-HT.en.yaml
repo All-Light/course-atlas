@@ -1,0 +1,77 @@
+course: 4PE152
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Young People's Identity Formation in the Multi-Ethnic Society
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Child and Youth Studies
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-12-05'
+prerequisites:
+  text: A first-cycle (Bachelor's level) qualification of at least 180 credits. Proficiency in Swedish
+    and English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A first-cycle (Bachelor's level) qualification of at least 180 credits. Proficiency
+    in Swedish and English equivalent to the general entry requirements for first-cycle (Bachelor's level)
+    studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42188
+  sha256: 9e1e9b3217638ed3b011e60e1060cbcb63d67e3c40e2274f8ce77a2abddc760d
+  id: '42188'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.226
+      decision: review
+      reasons:
+      - score 0.226 < 0.85 (residual_ratio 0.483)

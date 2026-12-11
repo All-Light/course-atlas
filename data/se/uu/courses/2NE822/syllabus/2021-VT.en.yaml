@@ -1,0 +1,100 @@
+course: 2NE822
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Applied Econometrics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1F
+decision:
+  by: The Department Board
+  'on': '2019-05-14'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 60 credits in economics and 15 credits in statistics (or a closely related
+    subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 60 credits in economics and 15 credits in statistics (or a
+    closely related subject).
+  learning_outcomes: The aim of this course is to give students advanced practice of how to conduct empirical
+    economic research. After having taken the course, students should have an advanced understanding of
+    causal inference, and be able to compare, implement and interpret different methods used to estimate
+    causal effects.
+  content: The course will cover multivariate regression, nonlinear regression, panel data, instrumental
+    variables, regression discontinuity designs, and differences between experimental and quasi-experimental
+    methods. The course will also cover ways to deal with econometric problems which often arise in applied
+    work, such as missing values, multiple outcomes, non-random samples and outliers. The course will
+    also discuss different philosophies and approaches to causal inference, including the potential outcomes
+    framework, reduced form estimation and structural estimation. The course will cover basic to advanced
+    statistical programming.
+  assessment: Written exam
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42839
+  sha256: 6006918acbb9c7c0178bdae7b98e18134806dcbd4d3982fa95d5757a82112f3b
+  id: '42839'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.588
+      decision: review
+      reasons:
+      - score 0.588 < 0.85 (residual_ratio 0.241)

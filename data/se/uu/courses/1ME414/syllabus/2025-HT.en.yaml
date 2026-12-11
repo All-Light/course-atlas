@@ -1,0 +1,90 @@
+course: 1ME414
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Meteorology in Practice
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-01-30'
+prerequisites:
+  text: 120 credits including 75 credits in meteorology including Atmospheric and Climate Physics, 15
+    credits, and participation in Turbulence and Micro Meteorology, 15 credits. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: meteorology
+      - any_of:
+        - kind: course
+          title: Atmospheric and Climate Physics
+          code: 1ME400
+          credits: 15.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 75 credits in meteorology including Atmospheric and Climate
+    Physics, 15 credits, and participation in Turbulence and Micro Meteorology, 15 credits. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51510
+  sha256: 916e3152b288458d30cd736f6014fd48dc1f1b6ebd67ebb6f605fd4e552e2bfb
+  id: '51510'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

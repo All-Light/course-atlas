@@ -1,0 +1,102 @@
+course: 1KB302
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Physics for Chemists
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G1F
+  - field: Physics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-06-01'
+learning_outcomes:
+- id: LO1
+  text: explain the relationships between energy, force and motion, as well as solve model problems based
+    on these relationships
+- id: LO2
+  text: define basic quantities in electrostatics and solve problems in electrostatics that are of relevance
+    to chemistry
+- id: LO3
+  text: draw conclusions about trends in molecular vibrations on the basis of theories of periodic motion
+- id: LO4
+  text: discuss the basic concepts of and relationships in wave mechanics and apply these to model problems
+modules:
+- name: Written tests are organised at the end of the course and correspond
+  credits: 4.0
+- name: The laboratory sessions correspond to
+  credits: 1.0
+prerequisites:
+  text: Linear Algebra and geometry I, 5 credits or the equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: or the equivalent
+    equivalent_ok: true
+sections:
+  entry_requirements: Linear Algebra and geometry I, 5 credits or the equivalent
+  learning_outcomes: |-
+    After completing the course, the student should be able to
+
+    - explain the relationships between energy, force and motion, as well as solve model problems based on these relationships
+    - define basic quantities in electrostatics and solve problems in electrostatics that are of relevance to chemistry.
+    - draw conclusions about trends in molecular vibrations on the basis of theories of periodic motion
+    - discuss the basic concepts of and relationships in wave mechanics and apply these to model problems.
+  content: 'Mechanics: Newton''s equations, linear momentum, angular momentum, work, energy, rotational
+    motion. Electrostatics: Coulomb''s law, electric field strength and potential, electric dipole. Capacitors,
+    electrostatic energy. Periodic motion , vibrations. Basic wave mechanics , diffraction, interference.'
+  instruction: Lectures, problem solving sessions and laboratory work.
+  assessment: Written tests are organised at the end of the course and correspond 4 credits. The laboratory
+    sessions correspond to 1 credit. All subparts must be passed in order to receive a pass grade on the
+    course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31538
+  sha256: 2bb9c31d9fafad198fd7e794a1d403353b0a0f34b47e376cef657a40f08922ce
+  id: '31538'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

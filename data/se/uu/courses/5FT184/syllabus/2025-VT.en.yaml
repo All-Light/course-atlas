@@ -1,0 +1,74 @@
+course: 5FT184
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: Independent Project in Philosophy
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Practical Philosophy
+    progression: G2E
+  - field: Theoretical Philosophy
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-08-29'
+prerequisites:
+  text: 52.5 credits in Philosophy (teaching subject or main field of study)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: Philosophy
+sections:
+  entry_requirements: 52.5 credits in Philosophy (teaching subject or main field of study)
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50687
+  sha256: d9094def696bd7b3ca94f78e6bc2f312410a9d54cece9a5d591cf202fa0cf711
+  id: '50687'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,96 @@
+course: 1DT061
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Computing Education Research
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits including 45 credits in computer science or 45 credits in academic teaching and learning/educational
+    sciences. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: computer science
+        - kind: credits
+          min: 45.0
+          field: academic teaching
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 45 credits in computer science or 45 credits in academic teaching
+    and learning/educational sciences. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: On completion of the course, the student should be able to describe fundamental concepts
+    concerning how students learn computer science and about how the subject is taught. They should be
+    able to account for different theories of learning and current research in computer science education
+    and apply their knowledge in a study of an aspect of the subject.
+  content: |-
+    Introduction to computer science education research: learning theories, learning within computer science, research in learning computer science.
+
+    Research areas: First year programming, gender issues within computer science, critical theory, quantitative and qualitative research.
+
+    An individual project.
+  instruction: Lectures, seminars, and project work. Guest lectures.
+  assessment: |-
+    The course is examined through project, discussions and assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38400
+  sha256: 4f3f9c767d2d93c1042c2b2aebd473ef01083d56362a4e57edfbb07d4008639d
+  id: '38400'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.431
+      decision: review
+      reasons:
+      - score 0.431 < 0.85 (residual_ratio 0.346)

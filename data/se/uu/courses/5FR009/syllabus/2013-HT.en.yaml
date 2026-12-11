@@ -1,0 +1,76 @@
+course: 5FR009
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: French A1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: French
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2006-11-16'
+prerequisites:
+  text: General entry requirements and French 3, English 6 or French, stage 3, English B, or Introductory
+    Course in French A11+A12
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: Introductory Course in French A11
+          code: 5FR000
+sections:
+  entry_requirements: General entry requirements and French 3, English 6 or French, stage 3, English B,
+    or Introductory Course in French A11+A12
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26139
+  sha256: 3576950ccaa0761bd8fcb7a8cd54fd3ade7038ccb537cbdc1c469841ee1fcf31
+  id: '26139'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

@@ -1,0 +1,161 @@
+course: 3FB030
+institution: uu
+lang: en
+valid_from: 2019-VT
+variant: 2
+title: Clinical Trial Methodology
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Drug Discovery and Development
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Programme coordinator Jörgen Bengtsson
+  'on': '2019-02-04'
+prerequisites:
+  text: |-
+    Master of Science Programme in Pharmacy: at least 150 credits within the programme, semester 1-7, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Bachelor of Science Programme in Pharmacy: at least 120 credits within the programme, semester 1-5, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Master Programme in Drug Discovery and Development: passed course in pharmacokinetics
+
+    Master Programme in Pharmaceutical Modelling: passed course in pharmacokinetics
+
+    Acceptance to a single subject course requires basic qualification according to the higher education ordinance (120 credits), and knowledge corresponding to at least 60 credits within the subject Pharmacy, Pharmaceutical science or Pharmaceutical bioscience, including Pharmacokinetics 7.5 credits, and knowledge corresponding to Physiology 6 credits and Pharmacology 7.5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: the programme
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: course
+          title: pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the programme
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: course
+          title: pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Drug Discovery and Development
+          code: 3FK229
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: the subject Pharmacy
+        - kind: course
+          title: Pharmacokinetics
+          code: 3FF216
+          credits: 7.5
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: |-
+    Master of Science Programme in Pharmacy: at least 150 credits within the programme, semester 1-7, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Bachelor of Science Programme in Pharmacy: at least 120 credits within the programme, semester 1-5, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Master Programme in Drug Discovery and Development: passed course in pharmacokinetics
+
+    Master Programme in Pharmaceutical Modelling: passed course in pharmacokinetics
+
+    Acceptance to a single subject course requires basic qualification according to the higher education ordinance (120 credits), and knowledge corresponding to at least 60 credits within the subject Pharmacy, Pharmaceutical science or Pharmaceutical bioscience, including Pharmacokinetics 7.5 credits, and knowledge corresponding to Physiology 6 credits and Pharmacology 7.5 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39126
+  sha256: 6ba1c8a4a7097aaf2eae3ada8e68d82354c4eeea6d45a5348aae00d4c6ed991a
+  id: '39126'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.375
+      decision: review
+      reasons:
+      - score 0.375 < 0.85 (residual_ratio 0.283)

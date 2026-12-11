@@ -1,0 +1,74 @@
+course: 1BG049
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Science and Technology for Primary School, Years 4-6
+credits: 30.0
+level:
+  cycle: first
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2022-01-27'
+prerequisites:
+  text: 7.5 credits Leadership in Primary School, and 7.5 credits School Placement in Primary School.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: Leadership in Primary School
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: School Placement in Primary School
+sections:
+  entry_requirements: 7.5 credits Leadership in Primary School, and 7.5 credits School Placement in Primary
+    School.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46846
+  sha256: 2a304c818f840278820b569e1186e1ac68202ef47e71ee92ffffa3fdc23ce317
+  id: '46846'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

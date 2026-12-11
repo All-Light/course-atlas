@@ -1,0 +1,71 @@
+course: 5LA801
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: 'Latin: Degree Project'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Latin
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-03-11'
+prerequisites:
+  text: A Bachelor's degree with Latin as the main field of study.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: A Bachelor's degree with Latin as the main field of study.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38027
+  sha256: 6e4fd25d02dfa24842ec93835c3d287ddfd6d5840a4f6dfcaeca572141d52053
+  id: '38027'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

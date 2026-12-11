@@ -1,0 +1,67 @@
+course: 2JF068
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Web-Based Introductory Course in Law
+credits: 15.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Educational Board of Law
+  'on': '2024-02-28'
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50466
+  sha256: 1fd9242d5f2373a7aed9570a00121657ab6a91f24474189c155eff285303b6a7
+  id: '50466'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

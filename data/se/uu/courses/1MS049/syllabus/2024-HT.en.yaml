@@ -1,0 +1,137 @@
+course: 1MS049
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Computer-Intensive Statistics and Applications
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-10'
+learning_outcomes:
+- id: LO1
+  text: give an account for the principles behind random number generators
+- id: LO2
+  text: explain the principles of simulation based on Monte Carlo
+- id: LO3
+  text: apply methods of computer intensive estimation, such as bootstrap
+- id: LO4
+  text: use Expectation Maximization (EM) algorithms
+- id: LO5
+  text: apply methods of Monte Carlo to solve real world problems
+modules:
+- name: Home assignments
+  credits: 5.0
+- name: Project work which is presented orally
+  credits: 5.0
+prerequisites:
+  text: 120 credits including 60 credits mathematics and/or data science with at least 45 credits mathematics.
+    Participation in one of the courses Regression analysis, Introduction to data science or Financial
+    Derivatives. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Regression analysis
+          code: 1MS555
+        - kind: course
+          title: Introduction to data science
+          code: 1MS041
+        - kind: course
+          title: Financial Derivatives
+          code: 1MA209
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 60 credits mathematics and/or data science with at least 45
+    credits mathematics. Participation in one of the courses Regression analysis, Introduction to data
+    science or Financial Derivatives. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    The purpose of the course is to give the student an overview on statistical techniques based on increased computer capacity.
+
+    On completion of the course the student shall be able to:
+
+    - give an account for the principles behind random number generators;
+    - explain the principles of simulation based on Monte Carlo;
+    - apply methods of computer intensive estimation, such as bootstrap;
+    - use Expectation Maximization (EM) algorithms;
+    - apply methods of Monte Carlo to solve real world problems.
+  content: 'Random number generators and simulation of random objects, Monte Carlo methods, including
+    Markov Chain Monte Carlo and quasi-Monte Carlo methods.. Estimation techniques like Kernel estimation.
+    Expectation Maximization algorithms. Applications within data science/finance/statistics. The course
+    contains an applied project with a specialization within one of the following areas: Financial mathematics,
+    data science or statistics.'
+  instruction: Lectures and labs.
+  assessment: |-
+    Home assignments (5 credits) and project work which is presented orally (5 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included into the same degree as any of the courses Computer
+    intensive statistics and data mining DS (1MS043), Computer intensive statistics and data mining (1MS009)
+    or Monte Carlo Methods with Financial Applications (1MA214).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49881
+  sha256: 75889574655ae7ceee9afadace9869344ce4d4c9a6bea11abdc5aa1d10234232
+  id: '49881'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

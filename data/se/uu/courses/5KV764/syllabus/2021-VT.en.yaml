@@ -1,0 +1,77 @@
+course: 5KV764
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Interiors and Furniture
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Conservation
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-03-05'
+prerequisites:
+  text: General entry requirements and Mathematics 2a/2b/2c, Science Studies 1b/1a1 and 1a2, Social Studies
+    1b/1a1 and 1a2 or Mathematics B, Science Studies A, Civics A or 15 credits in conservation
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: conservation
+sections:
+  entry_requirements: General entry requirements and Mathematics 2a/2b/2c, Science Studies 1b/1a1 and
+    1a2, Social Studies 1b/1a1 and 1a2 or Mathematics B, Science Studies A, Civics A or 15 credits in
+    conservation
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42885
+  sha256: dc0e059a76b9f0c64814c90c871a7bb1308e6ac8c05c1cf0f9c93fa8dcb1ea29
+  id: '42885'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.528
+      decision: review
+      reasons:
+      - score 0.528 < 0.85 (residual_ratio 0.281)

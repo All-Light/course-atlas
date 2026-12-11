@@ -1,0 +1,106 @@
+course: 1GV013
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Degree Project D in Earth Science
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-08-30'
+learning_outcomes:
+- id: LO1
+  text: show a deep knowledge within the chosen field of Earth Science
+- id: LO2
+  text: search, interpret and compile relevant scientific literature
+- id: LO3
+  text: delimit a scientific problem, plan a scientific study of the problem, choose appropriate methods,
+    carry out the study, interpret and evaluate the results, and, if applicable, present testable hypotheses
+    to explain the observetations
+- id: LO4
+  text: present the results in correct language for different target groups ranging from science to popular
+    science
+prerequisites:
+  text: Bachelor's degree, and in addition courses in Earth Science of at least 30 credits at Master's
+    level, including courses at Master's level that are necessary for the project.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level
+sections:
+  entry_requirements: Bachelor's degree, and in addition courses in Earth Science of at least 30 credits
+    at Master's level, including courses at Master's level that are necessary for the project.
+  learning_outcomes: |-
+    After the course the student should be able to
+
+    - show a deep knowledge within the chosen field of Earth Science
+    - search, interpret and compile relevant scientific literature
+    - delimit a scientific problem, plan a scientific study of the problem, choose appropriate methods, carry out the study, interpret and evaluate the results, and, if applicable, present testable hypotheses to explain the observetations
+    - present the results in correct language for different target groups ranging from science to popular science.
+  content: |-
+    An independent project is carried out, where the knowledge achieved from earlier competed courses are applied. The assignment is guided by a supervisor and carried out in close connection to ongoing research or development projects.
+
+    To achieve the objectives the student supported by the supervisor should
+
+    - define and investigate a scientific problem, interpret, evaluate and present (written and oral) the resuls
+    - searach, evaluate and compile information relevant for the project
+    - participate actively in in seminars and other relevant activities at the research programme(s) or working site where the project i carried out.
+  instruction: The teaching is devised individually dependant on the direction of the project. Supervision
+    is provided individually or in group.
+  assessment: To pass, a passed oral and written presentation of the degree project at a seminar is required.
+    The written presentation should consist of a scientific report, a popular summary and a summary (abstract)
+    in English.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15743
+  sha256: c54d535f50f7a223d40ea7ee802a530a23628681bcbc7c8a504fa26495f6224d
+  id: '15743'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

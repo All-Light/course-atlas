@@ -1,0 +1,106 @@
+course: 1DL590
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Concurrent Algorithms and Data Structures
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: explain and design algorithms for the manipulation of simple data structures such as sets, stacks,
+    and queues for concurrent computing
+- id: LO2
+  text: formulate and reason about the correctness of algorithms and data structures in the presence of
+    parallel threads
+- id: LO3
+  text: use and implement basic concurrent algorithms
+prerequisites:
+  text: 120 credits with 60 credits in computer science, including participation in Introduction to Parallel
+    Programming. Functional programming is recommended. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 60 credits in computer science
+      - any_of:
+        - kind: course
+          title: Introduction to Parallel Programming
+          code: 1DL530
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with 60 credits in computer science, including participation in Introduction
+    to Parallel Programming. Functional programming is recommended. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    To pass the course, the student must be able to
+
+    - explain and design algorithms for the manipulation of simple data structures such as sets, stacks, and queues for concurrent computing;
+    - formulate and reason about the correctness of algorithms and data structures in the presence of parallel threads;
+    - use and implement basic concurrent algorithms.
+  content: |-
+    Most computer applications operate nowadays on concurrent platforms, e.g., multicore architectures, distributed data bases, and geographically distributed servers. This means that all the algorithms and data structures that have along the years been designed for sequential programs must be extended to the concurrent setting. This course study how this is done in the case of basic data structures such as sets, stacks, and queues. Study of algorithms that manipulate such data structures such as insertion, deletion, and membership checking. Reasoning about the correctness and efficiency of these algorithms.
+
+    Sequential consistency, linearizability, coarse-grained synchronization, fine-grained synchronization, optimistic algorithms, lazy algorithms, lock-free algorithms, the ABA problem, atomic operations.
+  instruction: Lectures, labs, tutoring.
+  assessment: |-
+    Oral and written assessment of assignments. Written exam.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47978
+  sha256: e623db971bb4ec49525f93d9917b84f9342d72622c5b962448f299e92db96397
+  id: '47978'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.468
+      decision: review
+      reasons:
+      - score 0.468 < 0.85 (residual_ratio 0.321)

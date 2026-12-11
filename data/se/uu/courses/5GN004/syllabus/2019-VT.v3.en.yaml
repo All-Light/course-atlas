@@ -1,0 +1,94 @@
+course: 5GN004
+institution: uu
+lang: en
+valid_from: 2019-VT
+variant: 3
+title: Gender Research A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Gender Research
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Arts
+  'on': '2018-06-14'
+modules:
+- name: Introducion to Gender Studies
+  credits: 7.5
+- name: Work and Family
+  credits: 7.5
+- name: Sexualities and Bodies
+  credits: 7.5
+- name: Cultural Representations
+  credits: 7.5
+prerequisites:
+  text: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or History A, Civics
+    A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or
+    History A, Civics A
+  content: |-
+    **A1. Introducion to Gender Studies 7.5 credits
+
+    A2. Work and Family 7.5 credits
+
+    A3. Sexualities and Bodies 7.5 credits
+
+    A4. Cultural Representations 7.5 credits**
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44373
+  sha256: db567abcdb3f5ad01b21422f0e8834a73a80f144a37161be6ddb49070d72a648
+  id: '44373'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

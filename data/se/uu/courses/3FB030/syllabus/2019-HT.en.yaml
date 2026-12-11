@@ -1,0 +1,163 @@
+course: 3FB030
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Clinical Trial Methodology
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Drug Discovery and Development
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2019-04-25'
+prerequisites:
+  text: |-
+    Master of Science Programme in Pharmacy: at least 150 credits within the programme, semester 1-7, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Bachelor of Science Programme in Pharmacy: at least 120 credits within the programme, semester 1-5, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Master's Programme in Drug Discovery and Development: passed course in pharmacokinetics
+
+    Master's Programme in Pharmaceutical Modelling: passed course in pharmacokinetics
+
+    Acceptance to a single subject course requires basic qualification according to the higher education ordinance (120 credits), and knowledge corresponding to at least 60 credits within the subject Pharmacy, Pharmaceutical science or Pharmaceutical bioscience, including Pharmacokinetics 7.5 credits, and knowledge corresponding to Physiology 6 credits and Pharmacology 7.5 credits. Proficiency in English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: the programme
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: course
+          title: pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the programme
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: course
+          title: pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Drug Discovery and Development
+          code: 3FK229
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: course
+          title: pharmacokinetics
+          code: 3FF216
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: the subject Pharmacy
+        - kind: course
+          title: Pharmacokinetics
+          code: 3FF216
+          credits: 7.5
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Master of Science Programme in Pharmacy: at least 150 credits within the programme, semester 1-7, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Bachelor of Science Programme in Pharmacy: at least 120 credits within the programme, semester 1-5, including passed courses in pharmacokinetics, pharmacology and physiology
+
+    Master's Programme in Drug Discovery and Development: passed course in pharmacokinetics
+
+    Master's Programme in Pharmaceutical Modelling: passed course in pharmacokinetics
+
+    Acceptance to a single subject course requires basic qualification according to the higher education ordinance (120 credits), and knowledge corresponding to at least 60 credits within the subject Pharmacy, Pharmaceutical science or Pharmaceutical bioscience, including Pharmacokinetics 7.5 credits, and knowledge corresponding to Physiology 6 credits and Pharmacology 7.5 credits. Proficiency in English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41266
+  sha256: 2025dd7f50fc1dc3871a057d8ca9f3e0a9f01c818fcecbc1e322bc58214d8977
+  id: '41266'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.34
+      decision: review
+      reasons:
+      - score 0.34 < 0.85 (residual_ratio 0.306)

@@ -1,0 +1,98 @@
+course: 2NE831
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Financial Theory
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1F
+  - field: Financial Mathematics
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2019-05-14'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 60 credits in economics and 15 credits in statistics (or a closely related
+    subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 60 credits in economics and 15 credits in statistics (or a
+    closely related subject).
+  learning_outcomes: After completing the course, the student is expected to be able to independently
+    analyse problems in the area of financial economics.
+  content: 'The course offers an in depth study of the quantitative aspects of financial markets. The
+    course consists of the following parts: modern portfolio theory (MPT), alternative forms of the capital
+    asset pricing theory (CAPM), models for the pricing of stocks and bonds, and the efficient market
+    theory.'
+  instruction: The instruction consists of lectures.
+  assessment: The assessment consists of a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42888
+  sha256: 3dfe463f9ccd550c516b1a9ab9e87878768fc47d7486136b4919f0bb21b2f252
+  id: '42888'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.588
+      decision: review
+      reasons:
+      - score 0.588 < 0.85 (residual_ratio 0.241)

@@ -1,0 +1,104 @@
+course: 1MA213
+institution: uu
+lang: en
+valid_from: 2012-HT
+variant: 2
+title: Mathematical Logic
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+  - field: Mathematics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: explain essential concepts from the course such as consistency, completeness, categoricity, cardinality,
+    (primitive) recursivity, recursive enumerability, elementary equivalence/substructure
+- id: LO2
+  text: formulate essential results from the course such as the soundness theorem, the model existence
+    theorem, the completeness theorem, the compactness theorem, conditions which are equivalent to the
+    axiom of choice, the Löwenheim-Skolem theorems, Vaught's criterion for completeness, characterisations
+    of recursively enumerable sets, Rice's theorem, Gödel's incompleteness theorem
+- id: LO3
+  text: use concepts, methods and results from the course to solve problems concerning the concepts of
+    consistency, completeness, categoricity, cardinality, recursivity, recursive enumerability, elementary
+    equivalence/substructure
+- id: LO4
+  text: describe the fundamental features in the proofs of more important theorems
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Compulsory written assignments during the course
+  credits: 6.0
+prerequisites:
+  text: 60 credit points of Mathematics including Algebra II or Discrete Mathematics.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: 60 credit points of Mathematics including Algebra II or Discrete Mathematics.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to
+
+    - explain essential concepts from the course such as consistency, completeness, categoricity, cardinality, (primitive) recursivity, recursive enumerability, elementary equivalence/substructure;
+    - formulate essential results from the course such as the soundness theorem, the model existence theorem, the completeness theorem, the compactness theorem, conditions which are equivalent to the axiom of choice, the Löwenheim-Skolem theorems, Vaught's criterion for completeness, characterisations of recursively enumerable sets, Rice's theorem, Gödel's incompleteness theorem;
+    - use concepts, methods and results from the course to solve problems concerning the concepts of consistency, completeness, categoricity, cardinality, recursivity, recursive enumerability, elementary equivalence/substructure;
+    - describe the fundamental features in the proofs of more important theorems.
+  content: |-
+    The formal language of first order logic (FOL) is introduced as well as its semantics, i.e. how statements in FOL are interpreted as true/false in mathematical structures (e.g. graphs or groups). A formal proof system for FOL is described, and the concept of consistency is introduced. A strong relationship between formal provability and logical consequence for structures is proved, the so-called soundness theorem and the completeness theorem. The model existence theorem is an important ingredient in the proof. The most used axioms within set theory, denoted ZF(C), can be expressed with FOL. The concepts ordinal, cardinal and cardinality are introduced as well as fundamental arithmetical rules for cardinals. Statements that are equivalent to the axiom of choice are dealt with.
+
+    The course deals with basic model theory, i.e. the study of the structures (models) that satisfy a set of axioms that can be expressed with FOL and relations between such structures such as elementary equivalence and (elementary) substructure. The compactness theorem and the Löwenheim-Skolem theorems are proved, from which follows that if an enumerable set of axioms in FOL has an infinite model, then it has as well a model of each infinite cardinality. The concepts 'complete' and 'categorical' set of axioms are treated, as is Vaught's criterion for completeness. A criterion, the Ehrenfeucht-Fraïssé game, to decide if two structures satisfy the same statements within first order logic, is considered.
+
+    An introduction is given to recursion theory, i.e. the study of computably (partial) functions and computably enumerable sets, and examples and criteria for algorithmically unsolvable problems are given. Further, FOL is used to prove Gödel's incompleteness theorem which says that the basic axioms for addition and multiplication on the natural numbers, together with all instances of the induction axioms that can be formulated in FOL, do not constitute a complete set of axioms; i.e. there are arithmetic statements which can not formally be proved or disproved from these axioms.
+  instruction: Lectures and possibly exercise classes.
+  assessment: Written examination at the end of the course (4 credits). Compulsory written assignments
+    during the course (6 credits).
+  other_directives: The course can not be included in a degree together with Logic II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25839
+  sha256: 21ef63da28b71b2fd4d6b7409fafc97c328a08739ca6962e9c3824d9904856a6
+  id: '25839'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.6)

@@ -1,0 +1,97 @@
+course: 1BG104
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Quantitative Biology
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-04-27'
+prerequisites:
+  text: 30 credits in chemistry. The Evolution and Diversity of Organism, 10 credits, Professional Qualifications
+    in Biology and Scientific Methods, 5 credits, Molecular Biology and Genetics, 5 credits, and Microbiology
+    with Infection Biology, 5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Molecular Biology and Genetics
+          code: 1BG113
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: 30 credits in chemistry. The Evolution and Diversity of Organism, 10 credits, Professional
+    Qualifications in Biology and Scientific Methods, 5 credits, Molecular Biology and Genetics, 5 credits,
+    and Microbiology with Infection Biology, 5 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34729
+  sha256: ee5df9755eceac4a78e17ded0380e1b8b772bb7c94cad97f335e17f56f68d05e
+  id: '34729'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.383
+      decision: review
+      reasons:
+      - score 0.383 < 0.85 (residual_ratio 0.345)

@@ -1,0 +1,74 @@
+course: 5LA801
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: 'Latin: Degree Project'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Latin
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-10-11'
+prerequisites:
+  text: Bachelor of Arts with Latin as the main field of study and at least 30 credits in Latin at advanced
+    level
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Latin at advanced level
+sections:
+  entry_requirements: Bachelor of Arts with Latin as the main field of study and at least 30 credits in
+    Latin at advanced level
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51299
+  sha256: 0dc148b0b3cd2b603605e89b1a48fe85c60bda5acb1a9d2f3361789c75ddad0c
+  id: '51299'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

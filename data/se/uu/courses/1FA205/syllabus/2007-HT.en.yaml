@@ -1,0 +1,95 @@
+course: 1FA205
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Astrophysics II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: account for a specific field of contemporary astronomical research
+- id: LO2
+  text: independently collect relevant information, compile and present scientific articles as a preparation
+    for seminars
+prerequisites:
+  text: 30 credits in mathematics and 60 credits in physics, Astrophysics I or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: physics
+      - any_of:
+        - kind: course
+          title: Astrophysics I
+          code: 1FA204
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 credits in mathematics and 60 credits in physics, Astrophysics I or equivalent.
+  learning_outcomes: |-
+    After the finished course the student is expected to
+
+    * account for a specific field of contemporary astronomical research
+
+    * independently collect relevant information, compile and present scientific articles as a preparation for seminars
+  content: The course will be given as seminars. The content is concentrated towards current research
+    fields and questions at issue.
+  instruction: Seminars.
+  assessment: Passed seminars and presentations. The final grade on the course depends on the student's
+    commitment and understanding of the subject.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=11404
+  sha256: 5164120abe052325f7ae2caa60cc3b44680e0c293d3c4d4f0e50c4361a83d19b
+  id: '11404'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

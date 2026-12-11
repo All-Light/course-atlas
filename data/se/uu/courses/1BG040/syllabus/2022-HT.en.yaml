@@ -1,0 +1,95 @@
+course: 1BG040
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Ecology L
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: 120 credits including alt 1) 60 credits biology and 30 credits chemistry or 30 credits earth sciences.
+    alt 2) 90 credits biology. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including alt 1) 60 credits biology and 30 credits chemistry or 30 credits
+    earth sciences. alt 2) 90 credits biology. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45170
+  sha256: a7993c374e219f74240fa469704e71313407cc83796c0559649313119c1ae692
+  id: '45170'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

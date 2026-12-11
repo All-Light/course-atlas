@@ -1,0 +1,70 @@
+course: 4PE178
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: Class and Educational Choices
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Sociology of Education
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-04-24'
+prerequisites:
+  text: General entry requirements and History 1b or 1a1+1a2, Social Studies 1b or 1a1+1a2
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and History 1b or 1a1+1a2, Social Studies 1b or 1a1+1a2
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51954
+  sha256: f29f3a9c123d0ea81677fdc051735a20b0c4501fd24d0f82cfc3fa07a02c7b44
+  id: '51954'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

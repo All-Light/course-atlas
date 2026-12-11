@@ -1,0 +1,125 @@
+course: 1KB010
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: Degree Project C in Chemistry
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-05-22'
+prerequisites:
+  text: '120 credits from completed courses of which 60 credits in Chemistry, including at least 50 credits
+    at G1F-level, and in participation of 15 credits from courses in Chemistry at G2F-level. One of the
+    following courses of the master''s programme must be included: Analytical Chemistry II 15 credits,
+    Biochemistry II 15 credits, Organic Chemistry II 15 credits, Solid State Chemistry 5 credits, Material
+    Chemistry 10 credits, Theoretical Chemistry 10 credits, Chemical Physics 10 credits or Colloid and
+    Interface Chemistry 10 credits. Admission requires a project plan accepted by the department.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Analytical Chemistry II
+          code: 1KB101
+          credits: 15.0
+        - kind: course
+          title: Biochemistry II
+          code: 1KB421
+          credits: 15.0
+        - kind: course
+          title: Organic Chemistry II
+          code: 1KB420
+          credits: 15.0
+        - kind: course
+          title: Solid State Chemistry
+          code: 1KB211
+          credits: 5.0
+        - kind: course
+          title: Theoretical Chemistry
+          code: 1KB559
+          credits: 10.0
+        - kind: course
+          title: Chemical Physics
+          code: 1KB700
+        - kind: course
+          title: Colloid and Interface Chemistry
+          code: 1KB303
+          credits: 10.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: completed courses
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Chemistry
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: at G1F-level
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: courses in Chemistry at G2F-level
+      - any_of:
+        - kind: credits
+          min: 10.0
+sections:
+  entry_requirements: '120 credits from completed courses of which 60 credits in Chemistry, including
+    at least 50 credits at G1F-level, and in participation of 15 credits from courses in Chemistry at
+    G2F-level. One of the following courses of the master''s programme must be included: Analytical Chemistry
+    II 15 credits, Biochemistry II 15 credits, Organic Chemistry II 15 credits, Solid State Chemistry
+    5 credits, Material Chemistry 10 credits, Theoretical Chemistry 10 credits, Chemical Physics 10 credits
+    or Colloid and Interface Chemistry 10 credits. Admission requires a project plan accepted by the department.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50666
+  sha256: 32cfec93974ad8e617f631bcdfd9a7a75545325d237dc7c3c0d13c4e5b3427d9
+  id: '50666'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.73
+      decision: provisional
+      reasons:
+      - score 0.73 < 0.85 (residual_ratio 0.146)

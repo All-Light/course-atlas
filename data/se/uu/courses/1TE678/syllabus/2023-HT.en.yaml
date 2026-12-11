@@ -1,0 +1,140 @@
+course: 1TE678
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Solar Energy Technologies for Electricity Production
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energy Technology
+    progression: A1N
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-01-27'
+learning_outcomes:
+- id: LO1
+  text: explain the technical and physical principles of solar cells and calculate their performance under
+    different conditions
+- id: LO2
+  text: describe different solar cell technologies and explain their structure and design using the underlying
+    theory
+- id: LO3
+  text: perform measurements on solar cells and systems and relate the results to the underlying theory
+- id: LO4
+  text: plan and dimension solar cell systems from a given power demand by using appropriate calculations
+    and simulation software
+- id: LO5
+  text: explain which factors affect the economic performance of solar cell systems in Sweden and other
+    countries
+- id: LO6
+  text: communicate technical and socioeconomic issues of solar energy in a concise and comprehensible
+    way, in English
+prerequisites:
+  text: 120 credits in science/engineering including Electromagnetism, Power Engineering, Energy System
+    Physics/Modern Physics. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Electromagnetism
+          code: 1FA603
+      - any_of:
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Energy System Physics
+          code: 1FA401
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Electromagnetism, Power Engineering,
+    Energy System Physics/Modern Physics. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain the technical and physical principles of solar cells and calculate their performance under different conditions,
+    - describe different solar cell technologies and explain their structure and design using the underlying theory,
+    - perform measurements on solar cells and systems and relate the results to the underlying theory,
+    - plan and dimension solar cell systems from a given power demand by using appropriate calculations and simulation software,
+    - explain which factors affect the economic performance of solar cell systems in Sweden and other countries,
+    - communicate technical and socioeconomic issues of solar energy in a concise and comprehensible way, in English.
+  content: |-
+    *Solar radiation*: Properties of sunlight. Absorption by the atmosphere. Calculation of solar irradiance at surfaces.
+
+    *Solar cells and modules*: The function of solar cells from semiconductor physics. Different solar cell technologies and fabrication methods. Concepts for increasing efficiency based on loss analysis. Wavelength sensitivity. Series connection of solar cells to modules. Module construction and characteristics. Developments in design and industry. Shading of cells and modules.
+
+    *Solar cell systems*: System components and their functions. Calculating output and dimensioning of solar cell systems. Analysis and computer simulation of a solar cell system.
+
+    *Concentrated sunlight and solar power (CSP)*: Properties of optical concentration systems. Solar cells in concentrated sunlight. Overview of the different components in a CSP system and their functions.
+
+    *Ekonomiska aspekter*: Buying and selling solar electricity; factors that affect profitability in different cases (off-grid, prosumer, utility). Calculating profitability. Large scale application of solar energy in Sweden and worldwide.
+  instruction: Lectures and seminars. The seminars can be in the form of lessons or discussion sessions.
+    Study visit. Laboratory exercises and computer simulations.
+  assessment: |-
+    Written examination (3 credits). Oral presentation of group task, lab exercises and computer simulation sessions (2 credt).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in the same degree as 1TE028 Solar Energy - Technology
+    and Systems, or 1TE206 Solar Energy - Technology and Systems.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48005
+  sha256: 4e26520588107bc151c4b9985f5d74b99032daabf48ef4693428efc9a29ed649
+  id: '48005'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 3.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

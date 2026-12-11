@@ -1,0 +1,77 @@
+course: 5AA901
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: 'Semitic Languages: Degree Project'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitic Languages
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-06-27'
+prerequisites:
+  text: Fulfilment of the requirements for a Bachelor's degree with Semitic Languages as the main field
+    of study, as well as 22.5 credits at Master's level in Semitic Languages.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: at Master's level in Semitic Languages
+sections:
+  entry_requirements: Fulfilment of the requirements for a Bachelor's degree with Semitic Languages as
+    the main field of study, as well as 22.5 credits at Master's level in Semitic Languages.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41080
+  sha256: ba8b898ad0a9b866946277c0d83d298f29cc09623c25836980775411e9466e2b
+  id: '41080'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.536
+      decision: review
+      reasons:
+      - score 0.536 < 0.85 (residual_ratio 0.276)

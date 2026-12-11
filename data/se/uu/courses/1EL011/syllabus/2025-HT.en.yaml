@@ -1,0 +1,109 @@
+course: 1EL011
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Internet of Things
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: explain in a concise manner how the general internet as well as Internet of Things (IoT) work
+- id: LO2
+  text: understand constraints and opportunities of wireless and mobile networks for Internet of Things
+- id: LO3
+  text: use basic measurement tools to determine the real-time performance of packet based networks
+- id: LO4
+  text: analyse trade-offs in interconnected wireless embedded sensor networks
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Laboratory work
+  credits: 2.0
+prerequisites:
+  text: Computer Programming I and participation in Probability and Statistics or Statistics for Engineers.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+        - kind: course
+          title: Statistics for Engineers
+          code: 1MS008
+sections:
+  entry_requirements: Computer Programming I and participation in Probability and Statistics or Statistics
+    for Engineers.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain in a concise manner how the general internet as well as Internet of Things (IoT) work,
+    - understand constraints and opportunities of wireless and mobile networks for Internet of Things,
+    - use basic measurement tools to determine the real-time performance of packet based networks,
+    - analyse trade-offs in interconnected wireless embedded sensor networks.
+  content: |-
+    The course covers the following areas:
+
+    Internet in general and Internet of Things: layers, protocols, packets, services, performance parameters of a packet network as well as applications such as web, Peer-to-peer, sensor networks, and multimedia. Transport services: TCP, UDP, socket programming. Network layer: forwarding & routing algorithms (Link, DV), IP-addresses, DNS, NAT, and routers. Local Area Networks, MAC level, link protocols such as: point-to-point protocols, Ethernet, WiFi 802.11, cellular Internet access, and Machine-to-machine. Mobile Networking: roaming and handoffs, mobile IP, and ad hoc and infrastructure less networks. IoT applications. IoT definitions: overview, applications, potential & challenges, and architecture. IoT examples: Case studies, e.g. sensor body-area-network and control of a smart home. Laboratory work: performance measurements on local wireless and mobile networks.
+  instruction: Lectures, supervised group work, computer labs.
+  assessment: |-
+    Written exam (3 credits), laboratory work (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: This course has large overlap with 1DT052 Computer Networks I and therefore these
+    courses cannot be included in the same degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50969
+  sha256: 0943cb8c5dcd1a56e687440f7cdda49577351ca7ff331f6bf4963ea0993be1ff
+  id: '50969'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.835
+      decision: provisional
+      reasons:
+      - score 0.835 < 0.85 (residual_ratio 0.077)

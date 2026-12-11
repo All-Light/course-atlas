@@ -1,0 +1,121 @@
+course: 1TD062
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: High Performance Programming
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: implement computational algorithms to efficient C-code for modern computer architectures
+- id: LO2
+  text: use tools for performance optimisation and debugging
+- id: LO3
+  text: propose and implement efficient performance optimisations
+- id: LO4
+  text: identify factors that restrict parallelism in an algorithm or a program
+- id: LO5
+  text: present written performance analysis in a clear and explicit way
+prerequisites:
+  text: 120 credits in science/engineering including Scientific Computing II, 5 credits, a second course
+    in computer programming and 30 credits in mathematics. Scientific Computing II may be replaced by
+    Scientific Computing, bridging course or Numerical Methods and Simulation or Scientific Computing
+    and Calculus.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+        - kind: course
+          title: Numerical Methods and Simulation
+          code: 1TD403
+sections:
+  entry_requirements: 120 credits in science/engineering including Scientific Computing II, 5 credits,
+    a second course in computer programming and 30 credits in mathematics. Scientific Computing II may
+    be replaced by Scientific Computing, bridging course or Numerical Methods and Simulation or Scientific
+    Computing and Calculus.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - implement computational algorithms to efficient C-code for modern computer architectures;
+    - use tools for performance optimisation and debugging;
+    - propose and implement efficient performance optimisations;
+    - identify factors that restrict parallelism in an algorithm or a program;
+    - present written performance analysis in a clear and explicit way.
+  content: Programming in C/C++ under Linux/Unix. Parallel programming with OpenMP and Pthreads. Task-based
+    programming. Tools and methods for problem solving, software development, debugging and performance
+    analysis. Different types of computer architectures and memory organisations. Efficient implementations
+    of numerical methods on modern computer architectures. Applications from different areas in science
+    and engineering.
+  instruction: Lectures, computer labs, assignments and projects.
+  assessment: Assignments and projects reported both as written reports and orally.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31897
+  sha256: ae33be26ac90784b3e057945b802e22072fddabc94296dfe8f285a4da8ba7513
+  id: '31897'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

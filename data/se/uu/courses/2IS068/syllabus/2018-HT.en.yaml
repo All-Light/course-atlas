@@ -1,0 +1,71 @@
+course: 2IS068
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: 'Information Systems C: Bachelor''s Degree Project'
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-02-08'
+prerequisites:
+  text: 60 credits in information systems or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: information systems
+    equivalent_ok: true
+sections:
+  entry_requirements: 60 credits in information systems or equivalent
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35682
+  sha256: 8c03b65286d9fb31448e7e4b121e0052e7d475b5a6118e0971649cb9b7bb5120
+  id: '35682'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

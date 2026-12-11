@@ -1,0 +1,164 @@
+course: 1BG301
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Protein Engineering
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Applied Biotechnology
+    progression: A1F
+  - field: Biology
+    progression: A1F
+  - field: Chemistry
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-21'
+learning_outcomes:
+- id: LO1
+  text: analyse and describe the structure and classification of biological macromolecules (proteins and
+    nucleic acids), and relate this information to their function
+- id: LO2
+  text: describe factors significant for macromolecular folding and stability
+- id: LO3
+  text: explain how biological macromolecules can be used for different industrial and academic purposes
+    such as structure determination, organic synthesis and drug design
+- id: LO4
+  text: describe and evaluate methods for the production, purification, and storage of biological macromolecules
+- id: LO5
+  text: plan and perform mutagenesis experiments to engineer biological macromolecules
+- id: LO6
+  text: test the function of purified biological macromolecules
+- id: LO7
+  text: keep a complete and informative lab journal, with an understanding of the requirements for good
+    laboratory practices (GLP)
+- id: LO8
+  text: design a research plan for a biotechnological invention
+prerequisites:
+  text: Completed courses worth 150 credits including (1) 60 credits in biology and 30 credits in chemistry,
+    including one of the advanced courses Molecular Cell Biology 15 credits, Functional Genomics 15 credits,
+    Molecular Infection Biology 15 credits, or Genome Biology 5 credits, or (2) 30 credits in the Master's
+    Programme in Applied Biotechnology or the Master's Programme in Chemistry, specialising in Biochemistry.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+      - any_of:
+        - kind: course
+          title: Molecular Cell Biology
+          code: 1BG320
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Functional Genomics
+          code: 1BG322
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Molecular Infection Biology
+          code: 1BG326
+          credits: 15.0
+        - kind: credits
+          min: 5.0
+        - kind: credits
+          min: 30.0
+          field: the Master's Programme in Applied Biotechnology
+        - kind: course
+          title: Biochemistry
+          code: 1KB409
+    equivalent_ok: true
+sections:
+  entry_requirements: Completed courses worth 150 credits including (1) 60 credits in biology and 30 credits
+    in chemistry, including one of the advanced courses Molecular Cell Biology 15 credits, Functional
+    Genomics 15 credits, Molecular Infection Biology 15 credits, or Genome Biology 5 credits, or (2) 30
+    credits in the Master's Programme in Applied Biotechnology or the Master's Programme in Chemistry,
+    specialising in Biochemistry. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  learning_outcomes: |-
+    During the course, the students work on a current molecular biological and gene technological problem. The aim is to provide advanced knowledge and skills that enable the students to find solutions on their own, and put these solutions into practice.
+
+    On completion of the course, the student should be able to:
+
+    - analyse and describe the structure and classification of biological macromolecules (proteins and nucleic acids), and relate this information to their function,
+    - describe factors significant for macromolecular folding and stability,
+    - explain how biological macromolecules can be used for different industrial and academic purposes such as structure determination, organic synthesis and drug design,
+    - describe and evaluate methods for the production, purification, and storage of biological macromolecules,
+    - plan and perform mutagenesis experiments to engineer biological macromolecules,
+    - test the function of purified biological macromolecules,
+    - keep a complete and informative lab journal, with an understanding of the requirements for good laboratory practices (GLP),
+    - design a research plan for a biotechnological invention.
+  content: Structure and function of biological macromolecules (proteins and nucleic acids)and biotechnological
+    methods used to produce and characterize them. Lectures will also describe industrial and medical
+    applications of engineered biological macromolecules. The students will also undertake a project-based
+    biotechnological experiments, including production and analysis of biological macromolecules. The
+    students will document their laboratory activities, which is aimed to prepare them for the demands
+    of future employment. The student will also propose novel solutions to a chosen biotechnological experimental
+    problem.
+  instruction: The course consists of lectures, guest lectures, seminars, group work, computer and laboratory
+    sessions. Participation in seminars, laboratory sessions and connected lectures, group work, tests
+    and computer exercises is compulsory.
+  assessment: |-
+    Theory (7 credits); Practicals (8 credits). The theory module is examined through written exams (7 credits). The practical module requires a correctly kept laboratory journal, and oral presentations of wet lab experiments (5 credits), as well as an oral presentation of an original research project (3 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50186
+  sha256: 0c21f2f749bea8932a43e0935963ca26231feaab964c1cf94b0dd22747e8f431
+  id: '50186'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 30.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.622
+      decision: provisional
+      reasons:
+      - score 0.622 < 0.85 (residual_ratio 0.219)

@@ -1,0 +1,95 @@
+course: 5FP004
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Practical Philosophy C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Practical Philosophy
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-04-16'
+learning_outcomes:
+- id: LO1
+  text: a first contact with his or her own research, presented in the form of an essay
+- id: LO2
+  text: in-depth knowledge of two different areas of philosophy
+prerequisites:
+  text: Practical Philosophy B, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Practical Philosophy B
+          code: 5FP003
+          credits: 30.0
+sections:
+  entry_requirements: Practical Philosophy B, 30 credits
+  learning_outcomes: |-
+    Upon completion of the course, the student is expected to have received
+
+    - a first contact with his or her own research, presented in the form of an essay
+    - in-depth knowledge of two different areas of philosophy
+  content: |-
+    The course consists of three parts:
+
+    - Optional course 1 (7.5 credits)
+    - Optional course 2 (7.5 credits)
+    - C-essay (15 credits)
+
+    The list of optional courses varies from term to term. Please contact the department for the current list.
+
+    The C-essay may be exchanged for two additional optional courses, but this alternative does not fulfil the requirements for the degree of Bachelor of Arts with practical philosophy as the main field of study. This alternative is mainly for exchange students whose universities do not allow essays at that level.
+  instruction: The education consists of lectures and seminars.
+  assessment: The examination of the C-essay is done by public defence of the student's essay. The examination
+    of the other parts is done through assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36961
+  sha256: a40d8b21fd663cf6906f085208bd8b7ba7871944b6dfb303b6b53084713d8c33
+  id: '36961'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Optional course 1'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,82 @@
+course: 2ST076
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Essay/Research Paper
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-09'
+prerequisites:
+  text: Statistics A, 30 credits, and at least 15 credits from Statistics B, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Statistics B
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Statistics A, 30 credits, and at least 15 credits from Statistics B, 30 credits
+  assessment: '"If there are special reasons for doing so, an examiner may make an exception from the
+    method of assessment indicated and allow a student to be assessed by another method. An example of
+    special reasons might be a certificate regarding special pedagogical support from the University''s
+    disability coordinator."'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45729
+  sha256: 773bbe0683250f0edfdd3dca2c17a6f36845e178caa693e68d4579131107f881
+  id: '45729'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

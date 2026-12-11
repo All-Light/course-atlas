@@ -1,0 +1,82 @@
+course: 1TV032
+institution: uu
+lang: en
+valid_from: 2023-HT
+variant: 2
+title: Environmental Management in Practice
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-08'
+prerequisites:
+  text: 120 credits within the Master's Programme in Environmental and Water Engineering. Participation
+    in Environmental Management in Theory. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the Master's Programme in Environmental
+      - any_of:
+        - kind: course
+          title: Environmental Management in Theory
+          code: 1TV029
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits within the Master's Programme in Environmental and Water Engineering.
+    Participation in Environmental Management in Theory. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48628
+  sha256: 9292d7e1d6f648ee5aab13390bf0ac504e9b6a236b0f62ffb9b3443b3621688d
+  id: '48628'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.468
+      decision: review
+      reasons:
+      - score 0.468 < 0.85 (residual_ratio 0.321)

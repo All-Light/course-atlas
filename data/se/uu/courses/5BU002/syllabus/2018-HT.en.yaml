@@ -1,0 +1,58 @@
+course: 5BU002
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Bulgarian II
+credits: 15.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-10-31'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38646
+  sha256: 8c3f34b81aa7ea35b2fa839ac16063c8a0dde3d3e6eb224317290df86524563e
+  id: '38646'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

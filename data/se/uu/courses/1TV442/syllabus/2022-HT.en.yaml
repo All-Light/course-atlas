@@ -1,0 +1,88 @@
+course: 1TV442
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Groundwater
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: 120 credits of which 90 credits in science/engineering including Meteorology, Hydrology, Environmental
+    Measurement Techniques 15 credits and Soil Science 15 credits. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which 90 credits in science/engineering
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: and Soil Science 15 credits
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which 90 credits in science/engineering including Meteorology, Hydrology,
+    Environmental Measurement Techniques 15 credits and Soil Science 15 credits. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  instruction: Lectures, lessons and computer exercises.
+  assessment: |-
+    Written examination with problems and theory questions at the end of the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45101
+  sha256: d3e8e3e28f7ebfd6eb7f7710c0a2810559a7f3eaa0485292c1c17e543e867575
+  id: '45101'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.381
+      decision: review
+      reasons:
+      - score 0.381 < 0.85 (residual_ratio 0.379)

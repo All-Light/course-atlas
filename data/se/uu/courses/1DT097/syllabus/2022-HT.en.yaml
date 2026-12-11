@@ -1,0 +1,94 @@
+course: 1DT097
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Independent Project in Technology with Specialisation in Computer Science
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: 150 credits including 75 credits in computer science, including 15 credits at G2F-level or higher
+    and also including a thesis work at the C level, and 20 credits in mathematics. Admission requires
+    a project plan accepted by the department. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at G2F-level
+      - any_of:
+        - kind: course
+          title: thesis
+          code: 2SK084
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits including 75 credits in computer science, including 15 credits at G2F-level
+    or higher and also including a thesis work at the C level, and 20 credits in mathematics. Admission
+    requires a project plan accepted by the department. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45168
+  sha256: 208c35e04336e285b5f6cd0f4b71e8662c6f17cd6b8f8056f4ad9a30ba4717f7
+  id: '45168'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.512
+      decision: review
+      reasons:
+      - score 0.512 < 0.85 (residual_ratio 0.292)

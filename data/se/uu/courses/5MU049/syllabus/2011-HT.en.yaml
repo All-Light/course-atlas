@@ -1,0 +1,72 @@
+course: 5MU049
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Ear Training 1
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Musicology
+    progression: G1N
+grading: U-G
+decision:
+  by: The Board of the Department of Musicology
+  'on': '2010-09-22'
+prerequisites:
+  text: History A, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21859
+  sha256: 78c8910f552317cd4db0786296b6bb6c13698d958b58734f719078b0a9980190
+  id: '21859'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,59 @@
+course: 5SB008
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: 'Mother Tongue Tuition: Serbian/Croatian/Bosnian'
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Serbian/Croatian/Bosnian
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-06-03'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=52012
+  sha256: 6ded3ab686f931b6d373a2da99ebef4be6b0f7c53935ec842b2621651e4502fd
+  id: '52012'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

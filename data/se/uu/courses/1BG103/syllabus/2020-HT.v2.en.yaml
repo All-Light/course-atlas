@@ -1,0 +1,124 @@
+course: 1BG103
+institution: uu
+lang: en
+valid_from: 2020-HT
+variant: 2
+title: Physiology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-12-17'
+prerequisites:
+  text: 'One of the following alternatives: (1) Evolution and Diversity of Organisms, 10 credits, Professional
+    Qualifications in Biology and Scientific Methods, 5 credits, Molecular Biology and Genetics, 10 credits,
+    Cell Biology, 15 credits, Microbiology with Infection Biology, 5 credits, and 30 credits in chemistry,
+    or (2) 60 credits in chemistry including 20 credits in biochemistry and Cell Biology, 15 credits.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Professional Qualifications in Biology and Scientific Methods
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Molecular Biology and Genetics
+          code: 1BG113
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 60.0
+          field: chemistry
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+          credits: 15.0
+sections:
+  entry_requirements: 'One of the following alternatives: (1) Evolution and Diversity of Organisms, 10
+    credits, Professional Qualifications in Biology and Scientific Methods, 5 credits, Molecular Biology
+    and Genetics, 10 credits, Cell Biology, 15 credits, Microbiology with Infection Biology, 5 credits,
+    and 30 credits in chemistry, or (2) 60 credits in chemistry including 20 credits in biochemistry and
+    Cell Biology, 15 credits.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42504
+  sha256: 73942c57b466a55bed5c6693f346f7271fac12e458eed2f72f40d7b3afdffa8f
+  id: '42504'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.612
+      decision: provisional
+      reasons:
+      - score 0.612 < 0.85 (residual_ratio 0.125)

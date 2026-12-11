@@ -1,0 +1,132 @@
+course: 2IS229
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: IT Security
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: Describe standards and policy for information security
+- id: LO2
+  text: Describe models and guidelines for development of secure web applications
+- id: LO3
+  text: Carry out risk analysis and threat modeling
+- id: LO4
+  text: Apply models and guidelines for development of secure web applications
+- id: LO5
+  text: Use tools to identify and characterise security weaknesses of applications
+- id: LO6
+  text: Identify and use APIs for encryption and authentication for web applications
+- id: LO7
+  text: Analyse and evaluate security solutions based on conflicting requirements such as productivity
+    versus security
+prerequisites:
+  text: 30 credits in information systems or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: information systems
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 credits in information systems or equivalent
+  learning_outcomes: |-
+    Regarding knowledge and understanding the student is expected to be able to on completion of the course:
+
+    * Describe standards and policy for information security
+
+    * Describe models and guidelines for development of secure web applications
+
+    Regarding competence and skills the student is expected to be able to on completion of the course:
+
+    * Carry out risk analysis and threat modeling
+
+    * Apply models and guidelines for development of secure web applications
+
+    * Use tools to identify and characterise security weaknesses of applications
+
+    * Identify and use APIs for encryption and authentication for web applications
+
+    Regarding judgement and approach the student is expected to be able to on completion of the course:
+
+    * Analyse and evaluate security solutions based on conflicting requirements such as productivity versus security
+  content: |-
+    Information and IT security is a central part in modern software engineering. Many threats can injure companies and private persons today. The course covers how security issues can be handled in business development and software engineering. The course includes human factors in security work, threat modeling, encryption, and security aspects in software development.
+
+    Component 1: Information security, 3 credits
+
+    The component covers information security around material and immaterial assets, ethics and regulations and standards around information security.
+
+    Component 2: Secure programming, 3 credits
+
+    The component covers basic rules for development of secure software, threat modeling and encryption of web applications.
+
+    Component 3: Security testing, 1.5 credits
+
+    The component covers code review, analysis and various types of tests to find vulnerabilities in web applications.
+  instruction: Teaching is given as lectures and exercises.
+  assessment: |-
+    The components are examined through written assignments and oral presentations.
+
+    For the grade Pass in the whole course, it is required that all components are passed. For the grade Pass with distinction it is furthermore required that at least two components are passed with distinction.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator or a decision by the department's working group for study matters.
+  other_directives: The course is given on Campus Gotland and as a distance course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38597
+  sha256: e83d6089e4d9b59af6217ae0914c3fc9fa3fd76037cf0bc5c9c05396cda51780
+  id: '38597'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.757
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding competence and skills the student is expected to be able to on complet'
+      - 'unparsed line: Regarding judgement and approach the student is expected to be able to on comple'
+      - score 0.757 < 0.85 (unexplained_ratio 0.242)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Component 1: Information security'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

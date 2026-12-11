@@ -1,0 +1,114 @@
+course: 1DT063
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Real Time Systems I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: Explain fundamental principles for programming of real time systems with time and resource limitations
+- id: LO2
+  text: Describe the foundation for programming languages developed for real time programming
+- id: LO3
+  text: Account for how real time operating systems are designed and functions
+- id: LO4
+  text: Analyse real time systems with regard to keeping time and resource restrictions
+modules:
+- name: The theory part consists of
+  credits: 3.0
+- name: The practical part of
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Computer Architecture. Participation in Operating Systems. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Architecture. Participation in Operating Systems.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Explain fundamental principles for programming of real time systems with time and resource limitations.
+    - Describe the foundation for programming languages developed for real time programming.
+    - Account for how real time operating systems are designed and functions.
+    - Analyse real time systems with regard to keeping time and resource restrictions.
+  content: |-
+    - Programming languages intended for real time systems, support in ordinary programming languages, e.g. "Ada tasking"
+    - Real time operating system (RTOS)
+    - System support: scheduling, resource handling
+    - Design and analysis of real time system software
+    - Modelling and verification of real time systems
+    - Interrupts
+    - Distributed real time systems
+    - Real time communication
+  instruction: Lectures, lessons, assignments, labs and project.
+  assessment: |-
+    Written exam and assignments. The theory part consists of 3 credits and the practical part of 2 credits.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47990
+  sha256: 8249b77fec1d5cb4038ad52ce163f3ab5c58b7a0e90ee790621ae48482211294
+  id: '47990'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.239
+      decision: review
+      reasons:
+      - score 0.239 < 0.85 (residual_ratio 0.474)

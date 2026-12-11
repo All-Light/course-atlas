@@ -1,0 +1,123 @@
+course: 1TD388
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Computer Graphics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: describe the data flow in a graphics rendering system
+- id: LO2
+  text: use matrix algebra in computer graphics applications
+- id: LO3
+  text: implement fundamental algorithms and transformations involved in viewing models, projection models,
+    illumination models and the handling of hidden surfaces in polygon-based computer graphics
+- id: LO4
+  text: describe effects such as texture mapping, bump mapping and antialiasing
+- id: LO5
+  text: describe curves and surfaces that can be represented by splines
+- id: LO6
+  text: use the OpenGL API with C++ in 3D graphics programming
+- id: LO7
+  text: program GPU hardware, so called shader programming
+prerequisites:
+  text: 120 credits including 30 credits in mathematics and Computer Programming II or the equivalent.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 30 credits in mathematics and Computer Programming II or the
+    equivalent. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - describe the data flow in a graphics rendering system;
+
+    - use matrix algebra in computer graphics applications;
+
+    - implement fundamental algorithms and transformations involved in viewing models, projection models, illumination models and the handling of hidden surfaces in polygon-based computer graphics;
+
+    - describe effects such as texture mapping, bump mapping and antialiasing;
+
+    - describe curves and surfaces that can be represented by splines;
+
+    - use the OpenGL API with C++ in 3D graphics programming;
+
+    - program GPU hardware, so called shader programming;
+  content: The graphics pipeline. Colour systems. Geometrical objects. Matrix algebra for transformations,
+    projections and coordinate systems in 2D and 3D. Clipping and hidden surface removal. Lighting models
+    for polygon based graphics. Rasterisation. Line drawing. Polygon filling. Texture mapping and bump
+    mapping. Global rendering. Low level graphics libraries for 3D programming (OpenGL). Shader programming
+    on GPU.
+  instruction: Lectures, laboratory work and compulsory assignments.
+  assessment: |-
+    Written examination at the end of the course and approved assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38401
+  sha256: 055795bfc687a3f2a3cf248d6c0d9ef7bbd3403351c8a2f0b7ebd4143745ac6d
+  id: '38401'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

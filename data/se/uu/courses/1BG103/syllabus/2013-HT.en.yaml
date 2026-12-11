@@ -1,0 +1,98 @@
+course: 1BG103
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Physiology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-11-28'
+prerequisites:
+  text: Evolution and diversity of organisms, 10 credits, Genetics and gene technology 10 credits, Cell
+    biology 15 credits Microbiology with Infection Biology 5 credits and chemistry 30 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Evolution and diversity of organisms, 10 credits, Genetics and gene technology 10
+    credits, Cell biology 15 credits Microbiology with Infection Biology 5 credits and chemistry 30 credits.
+  instruction: The teaching is given as lectures, laboratory sessions, seminars, literature presentations
+    and group assignments. Participation in the group exercises and the laboratory sessions is compulsory.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26530
+  sha256: 18eb63b26c337b2c2cd8763ed83e46bdad3b38084d17debf2db929c482a9a3fd
+  id: '26530'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.305
+      decision: review
+      reasons:
+      - score 0.305 < 0.85 (residual_ratio 0.364)

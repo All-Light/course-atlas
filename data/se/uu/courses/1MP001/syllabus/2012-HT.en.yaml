@@ -1,0 +1,110 @@
+course: 1MP001
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Geological Field Project
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-03-21'
+learning_outcomes:
+- id: LO1
+  text: Describe and record geological observations in the field
+- id: LO2
+  text: Interpret geological evolution and processes from field relations
+- id: LO3
+  text: Present geological data on a map and summarise geological interpretations in a written report
+prerequisites:
+  text: 120 credits including minimum 90 credits in Earth sciences, alternatively 90 credits in Physics
+    combined with 30 credits in Earth sciences. In addition knowledge and skills corresponding to Mineralogy
+    and Petrology 15 credits is needed.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: Earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: Physics combined with 30 credits in Earth sciences
+      - any_of:
+        - kind: course
+          title: Mineralogy and Petrology
+          code: 1MP044
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: is needed
+sections:
+  entry_requirements: 120 credits including minimum 90 credits in Earth sciences, alternatively 90 credits
+    in Physics combined with 30 credits in Earth sciences. In addition knowledge and skills corresponding
+    to Mineralogy and Petrology 15 credits is needed.
+  learning_outcomes: |-
+    After taking this course, the student should be able to
+
+    - Describe and record geological observations in the field
+    - Interpret geological evolution and processes from field relations
+    - Present geological data on a map and summarise geological interpretations in a written report.
+  content: This course gives an opportunity to study the occurrence of rocks in their natural environment.
+    It involves geological mapping including recording lithological and structural data in the field as
+    a team. Present geological maps using for example GIS and make interpretations of field relations
+    in form of a written report.
+  instruction: Introductory classes and seminars followed by group fieldwork.
+  assessment: Assessment will be based upon geological map and written report.
+  other_directives: This course will involve contribution to 25% of the course costs such as travel and
+    accommodation.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26355
+  sha256: 7c415e4ae52323bc03acfe6ea0a458f068f15fcdaa56374f03ead1b6f8080b3a
+  id: '26355'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

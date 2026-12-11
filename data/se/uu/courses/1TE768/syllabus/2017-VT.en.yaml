@@ -1,0 +1,104 @@
+course: 1TE768
+institution: uu
+lang: en
+valid_from: 2017-VT
+title: Project in Measurement and Control Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: design and implement a measurement and control application in LabVIEW, given a partially incomplete
+    specification
+- id: LO2
+  text: report in writing (in English) of a completed construction task with particular emphasis on compliance
+    with the specification
+modules:
+- name: Demonstration and oral presentation of a functioning construction task
+  credits: 4.0
+- name: As well as written report on the latter in English
+  credits: 1.0
+prerequisites:
+  text: 60 credits in Science and Technology. Analog electronics, Scientific Computing I, a basic course
+    in statistics, a basic course in Automatic Control Systems, Graphical programming in LabVIEW.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Science
+      - any_of:
+        - kind: course
+          title: electronics
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: Graphical programming in LabVIEW
+          code: 1TE689
+sections:
+  entry_requirements: 60 credits in Science and Technology. Analog electronics, Scientific Computing I,
+    a basic course in statistics, a basic course in Automatic Control Systems, Graphical programming in
+    LabVIEW.
+  learning_outcomes: |-
+    After a successful completion the student should be able to:
+
+    - design and implement a measurement and control application in LabVIEW, given a partially incomplete specification,
+    - report in writing (in English) of a completed construction task with particular emphasis on compliance with the specification.
+  content: Design and realization of a control system in LabVIEW based partly incomplete specifications.
+    Signal conditioning and interface circuits for sensors and actuators. Report writing in English.
+  instruction: Lectures and project supervision.
+  assessment: Demonstration and oral presentation of a functioning construction task (4 credits) as well
+    as written report on the latter in English (1 credit).
+  other_directives: The course replaces the project part of the previous course 1TE672 Measurement and
+    Control Systems and cannot be included in a degree together with the latter.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34281
+  sha256: a72938fea3ef92ad385b6e5880e8aad425d389393262d4569ec7080b20bd4b03
+  id: '34281'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.373
+      decision: review
+      reasons:
+      - score 0.373 < 0.85 (residual_ratio 0.385)

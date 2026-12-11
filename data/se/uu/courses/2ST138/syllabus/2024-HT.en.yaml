@@ -1,0 +1,113 @@
+course: 2ST138
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Mathematics for Statisticians
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-02-02'
+learning_outcomes:
+- id: LO1
+  text: know and be able to use the linear algebraic arithmetical rules that often are used in statistics
+- id: LO2
+  text: know the theory of linear equation systems
+- id: LO3
+  text: master matrix calculus
+- id: LO4
+  text: be able to use basic methods in calculus in one or more variables
+prerequisites:
+  text: 120 credits including 90 credits in statistics, or 120 credits including 60 credits in statistics
+    and 30 credits in mathematics and/or computer science.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistics
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+sections:
+  entry_requirements: 120 credits including 90 credits in statistics, or 120 credits including 60 credits
+    in statistics and 30 credits in mathematics and/or computer science.
+  learning_outcomes: |-
+    **After completing the course the student is expected to**
+
+    * know and be able to use the linear algebraic arithmetical rules that often are used in statistics
+
+    * know the theory of linear equation systems
+
+    * master matrix calculus
+
+    * be able to use basic methods in calculus in one or more variables.
+  content: Vectors, matrices, rank, inverse, trace, determinant, equation systems, eigenvalues eigenvectors,
+    different factorisations (singular value etc.), different (types of) special matrices (ex Cholesky,
+    idempotent), Jacobian, derivatives and partial derivatives, the chain rule, Taylor series, single
+    and multiple integrals.
+  instruction: Teaching is given in the form of lectures and calculation exercises.
+  assessment: The examination takes place partly through a written examination at the end of the course
+    and/or through of compulsory written assignments.
+  other_directives: The course is included in the Master's Programme in Statistics and Data Science.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49996
+  sha256: 5dc5c1931a1654271305ffe8d2425bed64086725b2beb4415cbe2357e31a47ea
+  id: '49996'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.792
+      decision: provisional
+      reasons:
+      - score 0.792 < 0.85 (residual_ratio 0.105)

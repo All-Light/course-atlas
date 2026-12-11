@@ -1,0 +1,125 @@
+course: 1TE692
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Electric Propulsion Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Electrical Engineering
+    progression: A1F
+  - field: Renewable Electricity Production
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-11-13'
+learning_outcomes:
+- id: LO1
+  text: generate a PWM signal using a microcontroller
+- id: LO2
+  text: use a microcontroller for analog and digital measurements
+- id: LO3
+  text: explain how a number of industrial sensors function
+- id: LO4
+  text: use the digital communication protocols I2C and SPI
+- id: LO5
+  text: model the thermal losses in an inverter
+- id: LO6
+  text: explain how a BLDC motor works
+- id: LO7
+  text: use power electronics for controlling a BLDC motor
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Written report
+  credits: 1.0
+- name: A project demonstration
+  credits: 1.0
+prerequisites:
+  text: 130 credits in science/engineering including Power Engineering and Power Electronics. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Power Electronics
+          code: 1TE300
+    equivalent_ok: true
+sections:
+  entry_requirements: 130 credits in science/engineering including Power Engineering and Power Electronics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After a successfully completed course the students should be able to:
+
+    - generate a PWM signal using a microcontroller,
+    - use a microcontroller for analog and digital measurements,
+    - explain how a number of industrial sensors function,
+    - use the digital communication protocols I2C and SPI,
+    - model the thermal losses in an inverter,
+    - explain how a BLDC motor works,
+    - use power electronics for controlling a BLDC motor.
+  content: |-
+    Microcontroller structure, timers and interrupts. Digital communication (I2C and SPI). Analog to digital conversion.
+
+    Industrial sensors (Hall-effect, ultrasound, temperature). Thermal losses in semiconductors (diodes / IGBT / MOSFET). Use of the power electronics for the motor control. Function and control of electric motors (DC / BLDC).
+  instruction: Lectures, laboratory exercises and project supervision.
+  assessment: |-
+    Written exam (3 credits), written report (1 credits) and a project demonstration (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38813
+  sha256: 7432203ea763cd84956fe3a347eb1a833a5d4a18967c0f42817f939ed21280e6
+  id: '38813'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

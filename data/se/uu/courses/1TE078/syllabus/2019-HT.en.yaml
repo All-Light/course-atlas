@@ -1,0 +1,134 @@
+course: 1TE078
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Modern Physics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: classify and identify simpler cubic crystal structures
+- id: LO2
+  text: explain thermal, magnetic and electrical properties of solid materials based on models of electronic
+    structure and phonons
+- id: LO3
+  text: explain the inner structure of matter based on conservation laws in terms of matter's smallest
+    constituents and their interactions
+- id: LO4
+  text: perform calculations of nuclear reactions and particle decomposition and explain how they occur
+    spontaneously in nature or artificially by man as well as explain how they can be detected
+- id: LO5
+  text: search for and report, on a basic level, on relevant for the course scientific publications
+- id: LO6
+  text: Perform simpler experiments in semiconductor and nuclear physics
+modules:
+- name: Written exam
+  credits: 4.0
+- name: Oral and written presentation of laboratory work
+  credits: 1.0
+prerequisites:
+  text: 40 credits in science/engineering including Linear Algebra and Geometry, Thermodynamics, a basic
+    course in Mechanics as well as Mechanics II/Electrical Power Transmission Systems. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Thermodynamics
+          code: 1FA517
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: Electrical Power Transmission Systems
+          code: 1TE744
+    equivalent_ok: true
+sections:
+  entry_requirements: 40 credits in science/engineering including Linear Algebra and Geometry, Thermodynamics,
+    a basic course in Mechanics as well as Mechanics II/Electrical Power Transmission Systems. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - classify and identify simpler cubic crystal structures,
+    - explain thermal, magnetic and electrical properties of solid materials based on models of electronic structure and phonons,
+    - explain the inner structure of matter based on conservation laws in terms of matter's smallest constituents and their interactions,
+    - perform calculations of nuclear reactions and particle decomposition and explain how they occur spontaneously in nature or artificially by man as well as explain how they can be detected,
+    - search for and report, on a basic level, on relevant for the course scientific publications,
+    - Perform simpler experiments in semiconductor and nuclear physics.
+  content: |-
+    *Solid State Physics:*
+
+    Crystal structure: cubic structures and their lattice. Quantum Statistics. Phonons: lattice dynamics and thermal properties. Electrons: free electron models, energy bands, thermal, magnetic and electrical properties.
+
+    *Nuclear and Particle Physics: *
+
+    Structure: early universe, nuclei, baryons, mesons, antimatter. Interactions: the electro-weak interaction and bosons, the strong interaction and gluons. Reactions: relativistic kinematics, nuclear reactions, cross-section, radioactivity.
+  instruction: Lectures, lessons and laboratory supervision.
+  assessment: |-
+    Written exam (4 credits). Oral and written presentation of laboratory work (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in a degree together with 1TE045 - Quantum Physics Continuing
+    Course, or 1TE701 - Quantum Physics II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=40466
+  sha256: 18c329c9ce3c2bee6fb53f4bb28d07ddf35859eb9c7357eb3e0d58fe25db9db3
+  id: '40466'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.479
+      decision: review
+      reasons:
+      - score 0.479 < 0.85 (residual_ratio 0.314)

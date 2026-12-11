@@ -1,0 +1,99 @@
+course: 1KB031
+institution: uu
+lang: en
+valid_from: 2024-VT
+title: Project in Laboratory Organic Chemistry
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-01-18'
+prerequisites:
+  text: 120 credits of which at least 60 credits within science. 25 credits in organic chemistry including
+    Organic Chemistry II or Preparative Organic Chemistry and including NMR Spectroscopy I or Spectroscopic
+    Methods for Organic Chemistry. Admission requires a project plan accepted by the department. Also
+    required is basic knowledge and skills in laboratory safety, which will be tested via interview. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 60 credits within science
+      - any_of:
+        - kind: credits
+          min: 25.0
+          field: organic chemistry
+      - any_of:
+        - kind: course
+          title: Organic Chemistry II
+          code: 1KB420
+        - kind: course
+          title: Preparative Organic Chemistry
+          code: 1KB444
+      - any_of:
+        - kind: course
+          title: NMR Spectroscopy I
+          code: 1KB469
+        - kind: course
+          title: Spectroscopic Methods for Organic Chemistry
+          code: 1KB465
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which at least 60 credits within science. 25 credits in organic chemistry
+    including Organic Chemistry II or Preparative Organic Chemistry and including NMR Spectroscopy I or
+    Spectroscopic Methods for Organic Chemistry. Admission requires a project plan accepted by the department.
+    Also required is basic knowledge and skills in laboratory safety, which will be tested via interview.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49201
+  sha256: fb9c769fd06efc1116d76de1a5aa7458b29efb0ccf3641ab2be5b699fd526e9e
+  id: '49201'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.502
+      decision: review
+      reasons:
+      - score 0.502 < 0.85 (residual_ratio 0.299)

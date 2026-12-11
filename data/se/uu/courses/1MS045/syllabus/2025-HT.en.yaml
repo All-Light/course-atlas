@@ -1,0 +1,121 @@
+course: 1MS045
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Probability and Martingales
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-01-30'
+learning_outcomes:
+- id: LO1
+  text: give an account of basic properties of integration on probability spaces
+- id: LO2
+  text: give an account of basic convergence concepts and results
+- id: LO3
+  text: formulate and apply central theorems in probability and martingale theory, and be able to give
+    an account of their proofs
+- id: LO4
+  text: account for financial models in discrete time, and be able to calculate replicating strategies
+    and fair prices of financial claims
+- id: LO5
+  text: use the theory, methods and techniques of the course to solve problems
+modules:
+- name: Written examination at the end of the course
+  credits: 6.0
+- name: Assignments with oral follow-up exams during the course
+  credits: 4.0
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Probability theory II. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Probability theory II
+          code: 1MS036
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. Probability theory II. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of basic properties of integration on probability spaces,
+    - give an account of basic convergence concepts and results,
+    - formulate and apply central theorems in probability and martingale theory, and be able to give an account of their proofs,
+    - account for financial models in discrete time, and be able to calculate replicating strategies and fair prices of financial claims,
+    - use the theory, methods and techniques of the course to solve problems.
+  content: Probability spaces, probability measures and random variables. Integration with respect to
+    a probability measure. Different notions of convergence and convergence theorems (monotone, Fatou,
+    dominated). Radon-Nikodym derivatives and conditional expectations. Fair games and martingales, submartingales
+    and supermartingales. Doob decomposition theorem. Stopping times and the optional sampling theorem.
+    The upcrossing inequality and the martingale convergence theorem. The Doob maximal inequality and
+    martingale transforms. Discrete time models in finance. Self-financing portfolios and value processes.
+    Arbitrage opportunities and equivalent martingale measures. Completeness of a market. Options and
+    option pricing.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course (6 credits) and assignments with oral follow-up exams during the course (4 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be credited along with the course Probability theory 1MS038.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51600
+  sha256: 8dfd50f3676305cbec77b17d3a3093958c3449b8ad174d2cbeb8009c0ca8b9b8
+  id: '51600'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

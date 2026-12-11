@@ -1,0 +1,71 @@
+course: 2PS082
+institution: uu
+lang: en
+valid_from: 2024-VT
+title: Psychology B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Psychology
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-03-31'
+prerequisites:
+  text: Psychology A or the equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Psychology A
+          code: 2PS081
+    equivalent_ok: true
+sections:
+  entry_requirements: Psychology A or the equivalent
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49006
+  sha256: 14c052db3352ab8fdbf306d945784cfacea57f644e71245239e48f0c115dc539
+  id: '49006'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

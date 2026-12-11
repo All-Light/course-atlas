@@ -1,0 +1,72 @@
+course: 1BG048
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: 'Biology A: Patterns and Processes'
+credits: 22.5
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2022-01-27'
+prerequisites:
+  text: General entry requirements and Biology 2, Physics 1a or 1b1+1b2, Chemistry 2, Mathematics 4/Mathematics
+    D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Biology 2, Physics 1a or 1b1+1b2, Chemistry 2, Mathematics
+    4/Mathematics D
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46607
+  sha256: cb6eefa4e226cdf0558fc85866c10213cfb582c057fb94d9cd965a2e7cea0c73
+  id: '46607'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

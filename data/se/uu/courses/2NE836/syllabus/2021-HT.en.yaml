@@ -1,0 +1,106 @@
+course: 2NE836
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Health Economics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1F
+decision:
+  by: The Department Board
+  'on': '2021-03-05'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 60 credits in economics and 15 credits in statistics (or a closely related
+    subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 60 credits in economics and 15 credits in statistics (or a
+    closely related subject).
+  learning_outcomes: After completing the course, students are expected to have a solid understanding
+    of health economic theory and its empirical applications. They should be able to use this knowledge
+    to analyse health economic questions.
+  content: |-
+    Health is an important aspect of our well-being. On the one hand, health has a value as such; on the other hand, health is a prerequisite for participating, for example, in the labour market. Individuals themselves play an important role in the production of their health.
+
+    Health economics deals with analysing health and health care using economic theory and empirical methods. The topics discussed during the course are among others:
+
+    - Health economic evaluation
+    - Health investment and individuals' production of health
+    - Socioeconomic determinants of health
+    - Market failure in health insurance markets
+    - The importance of the design of reimbursement schemes
+    - Supply induced demand
+    - Economics of epidemiology
+  instruction: The course material will mainly be presented in lectures. There will, however, also be
+    seminars and exercises during the class.
+  assessment: The assessment consists of a written exam, a term paper and student presentations.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44754
+  sha256: 336244d0d4ca2a294e688927290cc5bada960ac88fa1d45f5a1a0829319f8a71
+  id: '44754'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.588
+      decision: review
+      reasons:
+      - score 0.588 < 0.85 (residual_ratio 0.241)

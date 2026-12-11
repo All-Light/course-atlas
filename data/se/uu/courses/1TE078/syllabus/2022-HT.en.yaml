@@ -1,0 +1,155 @@
+course: 1TE078
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Modern Physics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-17'
+learning_outcomes:
+- id: LO1
+  text: Classify the smallest constituents of matter and their interactions
+- id: LO2
+  text: explain the subatomic structure of matter based on conservation laws
+- id: LO3
+  text: perform calculations of nuclear reactions and particle decays and explain how they occur spontaneously
+    or artificially and explain how they can be detected
+- id: LO4
+  text: perform simple experiments in semiconductor and nuclear physics
+- id: LO5
+  text: classify and identify cubic crystal structures
+- id: LO6
+  text: explain the basic concepts that are used to describe the structure and physical properties of
+    crystalline substances
+- id: LO7
+  text: explain thermaland electrical properties of solid materials based on models of electronic structure
+    and phonons
+- id: LO8
+  text: use physical models perform calculations of the properties of solids
+modules:
+- name: Written exam
+  credits: 4.0
+- name: Oral and written presentation of laboratory work
+  credits: 1.0
+prerequisites:
+  text: 40 credits in science/engineering including Linear Algebra and Geometry, Thermodynamics, a basic
+    course in Mechanics as well as Mechanics II/Electrical Power Transmission Systems. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Thermodynamics
+          code: 1FA517
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: Electrical Power Transmission Systems
+          code: 1TE744
+    equivalent_ok: true
+sections:
+  entry_requirements: 40 credits in science/engineering including Linear Algebra and Geometry, Thermodynamics,
+    a basic course in Mechanics as well as Mechanics II/Electrical Power Transmission Systems. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Classify the smallest constituents of matter and their interactions,
+    - explain the subatomic structure of matter based on conservation laws,
+    - perform calculations of nuclear reactions and particle decays and explain how they occur spontaneously or artificially and explain how they can be detected,
+    - perform simple experiments in semiconductor and nuclear physics,
+    - classify and identify cubic crystal structures,
+    - explain the basic concepts that are used to describe the structure and physical properties of
+
+    crystalline substances,
+    - explain thermaland electrical properties of solid materials based on models of electronic structure and phonons,
+    - use physical models perform calculations of the properties of solids
+    - ,
+  content: |-
+    Nuclear and Particle Physics:
+
+    Structure: early universe and Big Bang theory, atomic nucleous, nuclei, hadrons, baryons, mesons, fundamental particles, antiparticles, and antimatter.
+
+    Reactions: relativistic kinematics, nuclear reactions, cross-section, radioactivity.
+
+    Interactions: the electroweak interaction and bosons, the strong interaction and gluons.
+
+    Solid State Physics:
+
+    Building blocks of crystals : Bravais lattices, crystal structure (cubic structures and their lattice), reciprocal
+
+    lattice, Brillouin zones.
+
+    Diffraction: Theory and experimental methods.
+
+    Lattice dynamics: phonons, lattice dynamics, density of states, and thermal properties (specific heat, thermal conductivity).
+
+    Electrons: free electron model, energy bands, thermaland electrical properties.
+  instruction: Lectures, lessons and laboratory supervision.
+  assessment: |-
+    Written exam (4 credits). Oral and written presentation of laboratory work (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in a degree together with 1TE045 - Quantum Physics Continuing
+    Course, or 1TE701 - Quantum Physics II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46604
+  sha256: 34d26f9b8face97195e233e41c873a7dbbeffaf61a34e9e06ecdf547c682c30e
+  id: '46604'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.479
+      decision: review
+      reasons:
+      - score 0.479 < 0.85 (residual_ratio 0.314)

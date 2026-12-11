@@ -1,0 +1,90 @@
+course: 1TV445
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Engineering Geology and Geotechnical Engineering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-04-25'
+modules:
+- name: Approved laboratory report and participation in exkursion
+  credits: 1.0
+- name: Approved exercises
+  credits: 1.0
+- name: Written exam
+  credits: 3.0
+prerequisites:
+  text: 120 credits of which 90 credits should be in the main area of studies natural sciences or technology
+    including the course Fluid mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which 90 credits should be in the main area of studies natural sciences
+        - kind: course
+          title: Fluid mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+sections:
+  entry_requirements: 120 credits of which 90 credits should be in the main area of studies natural sciences
+    or technology including the course Fluid mechanics.
+  instruction: Lectures, exercises, laboratories and an excursion
+  assessment: Approved laboratory report and participation in exkursion (1 credit), approved exercises
+    (1 credit), written exam (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25216
+  sha256: da3541b860eb5bc58c0347aab52567feba6d3bf7c216a12aaeed4b4a9fd2cfae
+  id: '25216'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.829
+      decision: provisional
+      reasons:
+      - score 0.829 < 0.85 (residual_ratio 0.048)

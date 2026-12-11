@@ -1,0 +1,100 @@
+course: 1BG301
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Protein Engineering
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Applied Biotechnology
+    progression: A1F
+  - field: Biology
+    progression: A1F
+  - field: Chemistry
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-05-25'
+prerequisites:
+  text: 150 credits complete courses including Molecular cell biology, Functional Genomics, Molecular
+    Infection Biology or Genome Biology. Alternative 30 credits within the Master programme in Applied
+    biotechnology, Molecular biotechnology or Chemistry, biochemistry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: complete courses
+      - any_of:
+        - kind: course
+          title: Molecular cell biology
+          code: 1BG320
+      - any_of:
+        - kind: course
+          title: Functional Genomics
+          code: 1BG322
+      - any_of:
+        - kind: course
+          title: Molecular Infection Biology
+          code: 1BG326
+        - kind: credits
+          min: 30.0
+          field: the Master programme in Applied biotechnology
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+sections:
+  entry_requirements: 150 credits complete courses including Molecular cell biology, Functional Genomics,
+    Molecular Infection Biology or Genome Biology. Alternative 30 credits within the Master programme
+    in Applied biotechnology, Molecular biotechnology or Chemistry, biochemistry.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25221
+  sha256: 97ec34e325694ee50722bf34b3b0c9af51112fd8b642856ced7970a5a90691d7
+  id: '25221'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.691
+      decision: provisional
+      reasons:
+      - score 0.691 < 0.85 (residual_ratio 0.172)

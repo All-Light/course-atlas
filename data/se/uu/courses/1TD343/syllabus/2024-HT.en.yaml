@@ -1,0 +1,123 @@
+course: 1TD343
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Introduction to Scientific Computing F
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Mathematics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: account for and perform tasks that require knowledge of the key concepts included in the course
+- id: LO2
+  text: describe and use the algorithms included in the course
+- id: LO3
+  text: investigate properties of computational algorithms and mathematical models using the analysis
+    procedures included in the course
+- id: LO4
+  text: solve technical and scientific problems given a mathematical model, by structuring the problem,
+    choosing the appropriate numerical method, and generating a solution using mathematical software and
+    own code (Python)
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Problem solving and mini projects with a written report
+  credits: 2.0
+prerequisites:
+  text: Participation in the courses Computer Programming I, Single Variable Calculus, Multi Variable
+    Calculus and Linear Algebra.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: Participation in the courses Computer Programming I, Single Variable Calculus, Multi
+    Variable Calculus and Linear Algebra.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - account for and perform tasks that require knowledge of the key concepts included in the course;
+    - describe and use the algorithms included in the course;
+    - investigate properties of computational algorithms and mathematical models using the analysis procedures included in the course;
+    - solve technical and scientific problems given a mathematical model, by structuring the problem, choosing the appropriate numerical method, and generating a solution using mathematical software and own code (Python).
+  content: 'Numerical algorithms for functions and equations and the use of software to solve such problems.
+    The content is divided into three main areas with algorithms for: polynomial approximation and numerical
+    integration, numerical solution of ordinary differential equations including systems, solution of
+    non-linear equations and systems of equations. Numerical integration: Trapezoidal rule, Simpson''s
+    method and Gauss quadrature. Ordinary differential equations: Runge-Kutta methods, explicit and implicit
+    methods. Solution of non-linear equations and systems of equations: Bisection, Newton-Raphson''s method
+    and Newtons method for systems. Analysis of the algorithms'' accuracy, stability, convergence and
+    efficiency. IEEE standard for floating point representation. Problem solving and programming in Python.
+    Problem-solving methodology. Dividing a problem into sub-problems and implementation in Python. Use
+    of advanced software for numerical problems (NumPy and Matlab). Important key concepts included in
+    the course include algorithm, numerical method, discretization and discretization error, stability
+    and instability, rounding error, machine epsilon, overflow and underflow, cancellation, floating point
+    numbers, accuracy and order of accuracy, iteration and iterative method, adaptivity and adaptive method,
+    stiff problems, iterative method convergence, convergence speed.'
+  instruction: Lectures, problem solving sessions, laboratory exercises and mini projects.
+  assessment: |-
+    Written exam (3 hp). Problem solving and mini projects with a written report (2 hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in the same degree as 1TD393, 1TD348 and 1TD342.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49516
+  sha256: 5820d8fe4082b05b3db94df29c6865ddaec3bcdb2439f9881785680f924271d7
+  id: '49516'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

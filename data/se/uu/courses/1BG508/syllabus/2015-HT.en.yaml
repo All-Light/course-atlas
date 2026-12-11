@@ -1,0 +1,151 @@
+course: 1BG508
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Population Genomics
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-03-12'
+learning_outcomes:
+- id: LO1
+  text: discuss major evolutionary questions (e.g. speciation, local adaptation, evolution of mating systems)
+    and be able to put them into context
+- id: LO2
+  text: present and discuss key concepts and results in population genomics
+- id: LO3
+  text: plan and carry out an experiment to test hypotheses related to the topics covered during the course
+- id: LO4
+  text: use data analysis methods related to the topics discussed during the course (e.g. Approximate
+    Bayesian Computation, diffusion-based methods)
+modules:
+- name: 'Modules: Theory'
+  credits: 7.0
+- name: Tutorials
+  credits: 3.0
+- name: Project work
+  credits: 5.0
+prerequisites:
+  text: 120 credits including alt 1) 60 credits biology and 30 credits chemistry or 30 credits earth sciences.
+    alt 2) 90 credits biology. In both cases 15 credits at intermediate level in evolutionary biology,
+    genetics or ecology is required.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at intermediate level in evolutionary biology
+      - any_of:
+        - kind: course
+          title: genetics
+          code: 1BG604
+        - kind: course
+          title: ecology
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at intermediate level in evolutionary biology
+      - any_of:
+        - kind: course
+          title: genetics
+          code: 1BG604
+        - kind: course
+          title: ecology
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 120 credits including alt 1) 60 credits biology and 30 credits chemistry or 30 credits
+    earth sciences. alt 2) 90 credits biology. In both cases 15 credits at intermediate level in evolutionary
+    biology, genetics or ecology is required.
+  learning_outcomes: |-
+    The main idea behind the course is to cover in more depth a few major topics that the students have seen in previous courses.
+
+    Students that pass the course should be able to:
+
+    - discuss major evolutionary questions (e.g. speciation, local adaptation, evolution of mating systems) and be able to put them into context.
+    - present and discuss key concepts and results in population genomics
+    - plan and carry out an experiment to test hypotheses related to the topics covered during the course
+    - use data analysis methods related to the topics discussed during the course (e.g. Approximate Bayesian Computation, diffusion-based methods).
+  content: Lectures and tutorials covering research in population genomics carried out at EBC. During
+    a project the students will analyse data, write the outline of computer programs and do literature
+    review/meta-analyses.
+  instruction: The course comprises lectures and tutorials. The tutorials include sets of exercises, computer
+    assignments, discussion and presentation of articles.
+  assessment: |-
+    Modules: Theory 7 credits; Tutorials 3 credits; Project work 5 credits.
+
+    The theory part is examined through a written examination and seminars. The seminars require active participation. The laboratory sessions require active participation and approved laboratory reports. The project work is examined both orally and with the written report.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30728
+  sha256: 693eb96ab4ff129fea09d1eb50ff3446d5d3437d516bd069205e8d468c865f9a
+  id: '30728'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.067)

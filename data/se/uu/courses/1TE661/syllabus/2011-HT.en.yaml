@@ -1,0 +1,93 @@
+course: 1TE661
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Signals and Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-06-08'
+prerequisites:
+  text: 60 credits in science/engineering including Transform Methods, Electronics I/Electric Circuits
+    and Electronics and Scientific Computing I/Scientific Computing DV.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Electronics
+          code: 1TM024
+sections:
+  entry_requirements: 60 credits in science/engineering including Transform Methods, Electronics I/Electric
+    Circuits and Electronics and Scientific Computing I/Scientific Computing DV.
+  learning_outcomes: The course presents the basic tools and mathematical techniques used in the analysis
+    of continuous and discrete signals and systems and the interactions between the signals and systems.
+  content: Fourier, Laplace and z-transforms. Description of continuous and discrete signals and systems.
+    The sampling theorem. The concept of poles, zeros and magnitude surfaces. Stability and causality.
+    Analysis and synthesis of analogue and digital filters. Auto and cross correlation, matched filters.
+    Applications.
+  instruction: Lectures, lessons and exercises.
+  assessment: Written and/or oral examination at the end of the course. Passed exercises is also required.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23270
+  sha256: 214db5d3d97a53923dbbe9ad395ddfcd125672dfbbe77c7426101e9553851d80
+  id: '23270'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

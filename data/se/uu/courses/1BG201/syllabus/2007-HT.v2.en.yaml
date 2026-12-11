@@ -1,0 +1,183 @@
+course: 1BG201
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Microbial Genetics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: explain the processes behind mutations and other genetic changes (insertions, deletions, inversions,
+    horizontal gene transfer)
+- id: LO2
+  text: identify and distinguish genetic regulatory mechanisms at different levels (regulation of transcription,
+    posttranscriptional regulation, regulation of translation)
+- id: LO3
+  text: solve theoretical and practical problems in genetic analysis, especially gene mapping and strain
+    construction
+- id: LO4
+  text: identify genes and mutations in non-annotated sequence data from data bases with the help of relevant
+    bioinformatics programs
+- id: LO5
+  text: plan basic experiments in microbial genetics, aimed at mapping mutations to connect phenotypes
+    with the genotype
+- id: LO6
+  text: combine theoretical knowledge and practical experience to perform basic experiments in microbial
+    genetics
+- id: LO7
+  text: describe and summarise experimental work in a correct manner in a laboratory notebook
+modules:
+- name: A final passing grade in the course requires participation in the obligatory exercises (laboratory
+    exercises and seminars)
+  credits: 3.0
+- name: Approval of the laboratory notebook
+  credits: 2.0
+- name: One covers theoretical understanding
+  credits: 5.0
+- name: The other covers analysis of data and problems
+  credits: 5.0
+prerequisites:
+  text: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75 credits in
+    Biology and 20 points/30 credits in Chemistry. Biology courses should include Cell Biology, Genetics
+    and Gene Technology, Structure and Physiology of Organisms, and Ecology. Alternatively, one year of
+    Chemistry together with 20 points/30 credits in Biology including Structure and Physiology of Organisms
+    and Genetics and Gene Technology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: Biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Chemistry
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+        - kind: credits
+          min: 30.0
+          field: Biology
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+    equivalent_ok: true
+sections:
+  entry_requirements: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75
+    credits in Biology and 20 points/30 credits in Chemistry. Biology courses should include Cell Biology,
+    Genetics and Gene Technology, Structure and Physiology of Organisms, and Ecology. Alternatively, one
+    year of Chemistry together with 20 points/30 credits in Biology including Structure and Physiology
+    of Organisms and Genetics and Gene Technology.
+  learning_outcomes: |-
+    After the course, the student should be able to:
+
+    - explain the processes behind mutations and other genetic changes (insertions, deletions, inversions, horizontal gene transfer)
+    - identify and distinguish genetic regulatory mechanisms at different levels (regulation of transcription, posttranscriptional regulation, regulation of translation)
+    - solve theoretical and practical problems in genetic analysis, especially gene mapping and strain construction
+    - identify genes and mutations in non-annotated sequence data from data bases with the help of relevant bioinformatics programs
+    - plan basic experiments in microbial genetics, aimed at mapping mutations to connect phenotypes with the genotype
+    - combine theoretical knowledge and practical experience to perform basic experiments in microbial genetics
+    - describe and summarise experimental work in a correct manner in a laboratory notebook
+  content: |-
+    The course consists of a theoretical part and a practical part with laboratory exercises and data analysis.
+
+    The student achieves the course objectives by learning about:
+
+    - mechanisms underlying stability and changes in microbial genomes
+    - mechanisms underlying information transfer from DNA to proteins and the diverse levels at which this gene expression can be regulated
+    - genetic aspects of extra chromosomal elements such as bacteriophages and plasmids
+    - genetic methods for constructing, mapping, and moving mutations, and to measure gene expression
+
+    and through exercises in:
+
+    - problem solving at seminars where research data are analysed
+    - laboratory exercises in which the student becomes acquainted with the usual major methods in microbial genetics for strain construction, selection, and screening
+    - careful record keeping of the laboratory work
+  instruction: The course includes lectures, seminars and laboratory work. Participation in seminars,
+    laboratory work and lessons in connection with these is mandatory.
+  assessment: A final passing grade in the course requires participation in the obligatory exercises (laboratory
+    exercises and seminars) (3 credits), approval of the laboratory notebook (2 credits), and passing
+    grades on the exams. Two written exams are given. One covers theoretical understanding (5 credits);
+    the other covers analysis of data and problems (5 credits), some of which are part of the laboratory
+    exercises. A homework assignment in practical genetic analysis is also part of the second exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14778
+  sha256: e5ee7ac1a76e32be72796f60bbd4ea24d2f3509b049d4b81cb246a3e879dcd36
+  id: '14778'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.25
+      decision: review
+      reasons:
+      - score 0.25 < 0.85 (residual_ratio 0.367)

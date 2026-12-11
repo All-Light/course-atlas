@@ -1,0 +1,86 @@
+course: 5SV229
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Swedish Language B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-03-01'
+prerequisites:
+  text: At least 22.5 credits from Swedish Language A, or Professional Writing in Swedish, 15 credits,
+    together with Language Structure, 7.5 credits, and Swedish in Time and Space, 7.5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish Language A
+          code: 5SV228
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Language Structure
+          code: 5NS211
+          credits: 7.5
+      - any_of:
+        - kind: course
+          title: Swedish in Time and Space
+          code: 5NS179
+          credits: 7.5
+sections:
+  entry_requirements: At least 22.5 credits from Swedish Language A, or Professional Writing in Swedish,
+    15 credits, together with Language Structure, 7.5 credits, and Swedish in Time and Space, 7.5 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48059
+  sha256: 7f9e6bf7923265f464cd27da85699b54010c6a7b01742c56d1996fc51b203887
+  id: '48059'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - score 0.71 < 0.85 (residual_ratio 0.16)

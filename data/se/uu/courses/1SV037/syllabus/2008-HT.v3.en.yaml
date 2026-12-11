@@ -1,0 +1,100 @@
+course: 1SV037
+institution: uu
+lang: en
+valid_from: 2008-HT
+variant: 3
+title: Quantum Field Theory
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-11-06'
+prerequisites:
+  text: 120 credits with 60 credits physics, or equivalent, including Quantum mechanics MN2 or Quantum
+    mechanics advanced course, Relativistic quantum mechanics MN1 or equivalent course.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 60 credits physics
+        - kind: course
+          title: mechanics
+          code: 1FA104
+        - kind: course
+          title: mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with 60 credits physics, or equivalent, including Quantum mechanics
+    MN2 or Quantum mechanics advanced course, Relativistic quantum mechanics MN1 or equivalent course.
+  learning_outcomes: After completing the course the student should master the mathematical tools that
+    are used for describing systems of identical particles and processes where such particles are created
+    or annihilated;Should understand the connection between symmetries and constants of the motion, should
+    be able to write down the expression for the scattering amplitude in perturbation theory and should
+    be able to calculate this expression in lowest order, should also be able to calculate widths for
+    simple decays, and have an idea about the renormalisation concept.
+  content: 'Second quantisation. Creation and annihilation operators for Bose and Fermi particles. Field
+    operators. Observables. S-matrix. Perturbation theory and Feynman diagrams. Renormalisation.Applications:
+    coherent states, interaction between photons and non-relativistic credits electrodynamics. Weak and
+    electromagnetic decays.'
+  instruction: Lectures and classes.
+  assessment: Hand-in problems during the course. The mark obtained depends on the quality of presented
+    solutions. For the mark 5 the student should be able to solve the problems without help and in that
+    process show good knowledge of the theory. If the solutions show holes in the understanding the mark
+    given is 4. If the student needs substantial help to solve the problems the mark 3 might be obtained.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=16444
+  sha256: 6e1dd8c578668e4846a4aeb952197071816adb2f162071669612b024d1feff7e
+  id: '16444'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.609
+      decision: provisional
+      reasons:
+      - score 0.609 < 0.85 (residual_ratio 0.227)

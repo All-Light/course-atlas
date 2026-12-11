@@ -1,0 +1,120 @@
+course: 1MA255
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Partial Differential Equations with Applications to Finance
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-01-31'
+learning_outcomes:
+- id: LO1
+  text: give an account of the Ito-integral, stochastic differential calculus, and diffusion processes
+    and use stochastic differential calculus in related problems
+- id: LO2
+  text: give an account of the heat equation, connection between stochastic differential equations and
+    partial differential equations, and use Feynman - Kac's representation formula, Dynkin's formula,
+    and the Kolmogorov equations in related problems
+- id: LO3
+  text: give an account of the theory for stochastic control, optimal stopping problems and free boundary
+    problems, and use these to solve simple optimization problems
+- id: LO4
+  text: apply the theory to financial problems
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Financial Derivatives. Participation in Probability
+    Theory II or Integration Theory. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Financial Derivatives
+          code: 1MA209
+      - any_of:
+        - kind: course
+          title: Probability Theory II
+          code: 1MS036
+        - kind: course
+          title: Integration Theory
+          code: 1MA215
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. Financial Derivatives. Participation
+    in Probability Theory II or Integration Theory. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    The course aims to provide basic knowledge of parabolic partial differential equations and their relationship with stochastic differential equations and related applications.
+
+    On completion of the course, the student should be able to:
+
+    - give an account of the Ito-integral, stochastic differential calculus, and diffusion processes and use stochastic differential calculus in related problems;
+    - give an account of the heat equation, connection between stochastic differential equations and partial differential equations, and use Feynman - Kac's representation formula, Dynkin's formula, and the Kolmogorov equations in related problems;
+    - give an account of the theory for stochastic control, optimal stopping problems and free boundary problems, and use these to solve simple optimization problems;
+    - apply the theory to financial problems;
+  content: Stochastic calculus and diffusion processes. The heat equation, Feynman - Kac's representation
+    formula and Dynkin's formula. The Kolmogorov equations. Stochastic control theory, optimal stopping
+    problems and free boundary problems. Applications of the theory in finance and other related problems.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course combined with assignments given during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50195
+  sha256: 29c7b4253b0a343a63815181a44d0a667696393d773bf0a8b32edec36ee937f1
+  id: '50195'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.546
+      decision: review
+      reasons:
+      - score 0.546 < 0.85 (residual_ratio 0.269)

@@ -1,0 +1,96 @@
+course: 1TD388
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Computer Graphics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-18'
+prerequisites:
+  text: 120 ECTS credits, where mathematics 30 ECTS credits and computer science 22.5 ECTS credits (Computer
+    programming NV2 or the equivalent must be covered) is included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: credits
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: credits
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: credits
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 ECTS credits, where mathematics 30 ECTS credits and computer science 22.5 ECTS
+    credits (Computer programming NV2 or the equivalent must be covered) is included.
+  content: The rendering pipeline. Description of geometrical objects and transformations. Visualisation,
+    clipping and projections. Hidden surface removal. Lighting models for polygon based graphics. Texture
+    mapping and bump mapping. Low level graphics libraries for 3D programming (OpenGL). A practical part
+    is included in the course where the students implement some of the effects and methods introduced
+    during the course.
+  instruction: Lectures, laboratory work and compulsory assignments.
+  assessment: Written examination at the end of the course and compulsory assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15287
+  sha256: 8d2fce24d6b5bc0f877a379fe170143e3dc39685a91b3409fea8a80b1e5fef19
+  id: '15287'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.473
+      decision: review
+      reasons:
+      - score 0.473 < 0.85 (residual_ratio 0.318)

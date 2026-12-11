@@ -1,0 +1,80 @@
+course: 1DT004
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Real Time Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-16'
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems or the equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20292
+  sha256: 4f47b03d6eb1faa9fb0813e3db6ec829a1274f5e4d6a9b69aa83edf8d601f303
+  id: '20292'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

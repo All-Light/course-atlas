@@ -1,0 +1,129 @@
+course: 1KB720
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Cell and Systems Modelling
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Battery Technology
+    progression: A1F
+  - field: Chemistry
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: construct electrochemical models for simulation of the response in batteries and fuel cells, and
+    identify the most critical parameters for prediction
+- id: LO2
+  text: use relevant software to simulate Li-ion battery charge/discharge curves, cell resistance and
+    impedance
+- id: LO3
+  text: report on strengths and shortcomings of the finite element methodology and equivalent circuit
+    modelling for battery simulations
+- id: LO4
+  text: analyze the performance in batteries by simulation-experiment comparison
+- id: LO5
+  text: implement equivalent circuit models to simulate the electrochemical behaviours of battery modules
+    and packs
+- id: LO6
+  text: explain how artificial intelligence and machine learning methods can be used in battery simulations
+modules:
+- name: Written examination at the end of the course
+  credits: 3.0
+- name: Laboratory course
+  credits: 2.0
+prerequisites:
+  text: 180 credits, including 100 credits in science/engineering. Participation in Applied Electrochemistry,
+    10 credits. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 100.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Electrochemistry
+          code: 1KB204
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits, including 100 credits in science/engineering. Participation in Applied
+    Electrochemistry, 10 credits. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - construct electrochemical models for simulation of the response in batteries and fuel cells, and identify the most critical parameters for prediction,
+    - use relevant software to simulate Li-ion battery charge/discharge curves, cell resistance and impedance,
+    - report on strengths and shortcomings of the finite element methodology and equivalent circuit modelling for battery simulations,
+    - analyze the performance in batteries by simulation-experiment comparison,
+    - implement equivalent circuit models to simulate the electrochemical behaviours of battery modules and packs,
+    - explain how artificial intelligence and machine learning methods can be used in battery simulations.
+  content: 'General construction of physical electrochemical models of cells: simulation of reaction kinetics,
+    mass transport, electric conductivity. Boundary conditions. Integration of materials properties into
+    electrochemical models. Modelling of mass transport. Time dependent 1D, 2D and 3D cell modelling using
+    finite element methodology. Simulation of battery data and correlation with experiment, as applied
+    to Li-ion batteries. Simulation of other battery types than Li-ion and fuel cells. Equivalent electric
+    circuit modelling of battery cells, module and systems. Comparisons of different modelling techniques.
+    Introduction to relevant software (Comsol, Simulink), application of machine learning tools and multi-scale
+    modelling.'
+  instruction: Lectures, classes and computer laboratory work.
+  assessment: |-
+    Written examination at the end of the course (3 credits). Laboratory course (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45949
+  sha256: 9ee1b701788fa2141d8143032c24fcbb075a61ad9d175b32e64093a0b15c4765
+  id: '45949'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

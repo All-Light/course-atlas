@@ -1,0 +1,58 @@
+course: 5PU010
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Qualifying Course in Swedish as a Foreign Language (Level 1)
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2019-10-22'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42331
+  sha256: e9eea4ccdfb45e35447515cfdf26f9d2b70ed583a2138a8cb5dab8bbf996260d
+  id: '42331'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

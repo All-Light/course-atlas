@@ -1,0 +1,105 @@
+course: 1GE049
+institution: uu
+lang: en
+valid_from: 2015-VT
+title: Time Series Analysis of Geophysical Data
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-03-12'
+learning_outcomes:
+- id: LO1
+  text: represent time series with linear functions, polynomials or splines
+- id: LO2
+  text: analyse time series for deterministic or statistical behaviour
+- id: LO3
+  text: transform time series to spectra with Fourier transformation
+- id: LO4
+  text: understand the processes leading to aliasing and spectral leakage and design filters to prevent
+    aliasing and leakage
+- id: LO5
+  text: compare the performance of different filters in time and frequency domain
+modules:
+- name: Take-home examination
+  credits: 3.0
+- name: Homework assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits including 75 credits in physics and mathematics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: physics
+sections:
+  entry_requirements: 120 credits including 75 credits in physics and mathematics.
+  learning_outcomes: |-
+    After successful completion of the course, the student is expected to be able to:
+
+    - represent time series with linear functions, polynomials or splines,
+    - analyse time series for deterministic or statistical behaviour,
+    - transform time series to spectra with Fourier transformation,
+    - understand the processes leading to aliasing and spectral leakage and design filters to prevent aliasing and leakage,
+    - compare the performance of different filters in time and frequency domain.
+  content: |-
+    Least-squares approximations: linear functions, polynomial functions, splines. Deterministic and statistical time series.
+
+    Fourier expansion: sampling theorem; finite record length, leakage and windowing. Practical estimation of spectra: discrete and Fast Fourier transform; convolution, covariance and correlation; covariance of power spectral estimates. Time and frequency filtering: convolution and deconvolution; shaping filters; spiking filters; matched filters; prediction filters. Z- transform, wavelets and applications as filters.
+  instruction: Lectures, homework, problem solving and computer exercises.
+  assessment: Take-home examination (3 credits) and homework assignments (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30424
+  sha256: c27395a4dc02c7f23311de7cd554307be32ba36172cd69bb2f9c8c61886d680e
+  id: '30424'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

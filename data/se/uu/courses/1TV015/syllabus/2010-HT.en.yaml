@@ -1,0 +1,100 @@
+course: 1TV015
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Meteorology, Hydrology and Environmental Measurement Techniques
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Earth Science
+    progression: G2F
+  - field: Physics
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-12-14'
+prerequisites:
+  text: 60 credits in science/engineering including Fluid Mechanics (1TV014) 5 credits, and Electromagnetism
+    I (1FA514) 5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Fluid Mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+      - any_of:
+        - kind: course
+          code: 1TV014
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Electromagnetism I
+          code: 1FA514
+      - any_of:
+        - kind: course
+          code: 1FA514
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: 60 credits in science/engineering including Fluid Mechanics (1TV014) 5 credits,
+    and Electromagnetism I (1FA514) 5 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20560
+  sha256: f38c6d04b96656870d533e8889f968c909823afd4aa73888950825c220f73dc3
+  id: '20560'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

@@ -1,0 +1,93 @@
+course: 1KB770
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Protein Biotechnology and Immunotechnology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Applied Biotechnology
+    progression: A1N
+  - field: Chemistry
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+prerequisites:
+  text: 120 credits including either Methods in Biotechnology and Cell biology, or Trends in Molecular
+    biology and biotechnology. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Methods in Biotechnology
+          code: 1KB426
+      - any_of:
+        - kind: course
+          title: Cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+        - kind: course
+          title: Trends in Molecular biology and biotechnology
+          code: 1BG396
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including either Methods in Biotechnology and Cell biology, or Trends
+    in Molecular biology and biotechnology. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49565
+  sha256: 396656d2e8c0818d9c67b47af91c93c2a958b069910f1da046300c612aa5d931
+  id: '49565'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.567
+      decision: review
+      reasons:
+      - score 0.567 < 0.85 (residual_ratio 0.222)

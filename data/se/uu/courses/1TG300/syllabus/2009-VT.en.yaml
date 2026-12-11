@@ -1,0 +1,107 @@
+course: 1TG300
+institution: uu
+lang: en
+valid_from: 2009-VT
+title: Solid State Physics I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-03-16'
+learning_outcomes:
+- id: LO1
+  text: explain the basic concepts that are used to describe the structure and physical properties of
+    crystalline substances
+- id: LO2
+  text: use physical models to perform elementary calculations of the properties of solids
+- id: LO3
+  text: summarise an experimental work and its theoretical interpretation in a written report
+prerequisites:
+  text: Calculus. Differential equations. Transform methods. Thermodynamics. Quantum Physics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Transform methods
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Thermodynamics
+          code: 1FA517
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+sections:
+  entry_requirements: Calculus. Differential equations. Transform methods. Thermodynamics. Quantum Physics.
+  learning_outcomes: |-
+    After completion of the course the student should:
+
+    - explain the basic concepts that are used to describe the structure and physical properties of crystalline substances,
+    - use physical models to perform elementary calculations of the properties of solids,
+    - summarise an experimental work and its theoretical interpretation in a written report.
+  content: |-
+    Building blocks of crystals: Bravais lattices, crystal structure, reciprocal lattice, Brillouin zones.
+
+    Diffraction: Theory and experimental methods.
+
+    Lattice dynamics: Phonons, density of states, specific heat, thermal conductivity.
+
+    Electron theory: Free electron model, elementary band theory, metals, semiconductors, electrical conductivity.
+
+    Laboratory work: Semiconductor physics. Models of electronic band structure.
+  instruction: Lectures, lessons and laboratory work.
+  assessment: Written examination at the end of the course. Passed laboratory course is also required.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=18062
+  sha256: 0498adbd15945463ed479c6b2d773ae7e3c10c71941b7eb675996bcdd61c60bc
+  id: '18062'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

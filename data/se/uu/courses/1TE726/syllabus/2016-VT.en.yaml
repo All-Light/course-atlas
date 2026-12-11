@@ -1,0 +1,96 @@
+course: 1TE726
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Analysis of Power Distribution Grids
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: Describe and analyse the distribution grid structure, measurement instruments and system protection
+- id: LO2
+  text: perform system analysis of a distribution network with various specific software such as Matpower,
+    openDDS and PSS / E
+- id: LO3
+  text: describe and discuss statistical methods to construct load profiles, load forecasting and reliability
+modules:
+- name: Active participation in seminars
+  credits: 1.0
+- name: Written exam
+  credits: 2.0
+- name: Computer lab assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Power Systems.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 credits including Power Systems.
+  learning_outcomes: |-
+    Upon successful completion of the course the student will be able to:
+
+    - Describe and analyse the distribution grid structure, measurement instruments and system protection,
+    - perform system analysis of a distribution network with various specific software such as Matpower, openDDS and PSS / E,
+    - describe and discuss statistical methods to construct load profiles, load forecasting and reliability.
+  content: Distribution systems and important aspects such as load forecast, relay coordination, voltage
+    stabilisation as well as integration of local renewable energy sources.
+  instruction: Computer labs, seminars and lectures.
+  assessment: Active participation in seminars (1 credit), written exam (2 credits), and computer lab
+    assignments (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32045
+  sha256: 92f83e0ebe476953bf28e5cda9ca645e53e63475b5d49998949c47f9b50baa5e
+  id: '32045'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

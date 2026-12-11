@@ -1,0 +1,168 @@
+course: 1TE038
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Wind Power - Technology and Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-01-21'
+learning_outcomes:
+- id: LO1
+  text: judge qualitatively how the terrain influences the wind resource
+- id: LO2
+  text: calculate and analyse wind resource and energy production for a wind turbine from wind speed distribution,
+    wind shear and power curve
+- id: LO3
+  text: by and large describe and motivate the design of typical wind turbines
+- id: LO4
+  text: explain the main differences between horizontal and vertical axis wind turbines regarding design
+    and properties make some dimensioning calculations for wind turbines
+- id: LO5
+  text: describe typical control methods for wind turbines, as well as control problems
+- id: LO6
+  text: make a simple economical analysis of a wind turbine facility
+- id: LO7
+  text: give examples of rules (grid code) for connecting wind turbines to an electric grid
+- id: LO8
+  text: give an account of how wind turbines influence the environment and are influenced by the environment,
+    as well as make some calculations related to environmental impact
+prerequisites:
+  text: 120 credits, including Several Variable Calculus, Mechanics, Electromagnetism, Automatic Control
+    and Fluid Mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Electromagnetism
+          code: 1FA603
+      - any_of:
+        - kind: course
+          title: Fluid Mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+sections:
+  entry_requirements: 120 credits, including Several Variable Calculus, Mechanics, Electromagnetism, Automatic
+    Control and Fluid Mechanics.
+  learning_outcomes: |-
+    After passed course the student should be able to:
+
+    - judge qualitatively how the terrain influences the wind resource
+    - calculate and analyse wind resource and energy production for a wind turbine from wind speed distribution, wind shear and power curve
+    - by and large describe and motivate the design of typical wind turbines
+    - explain the main differences between horizontal and vertical axis wind turbines regarding design and properties
+
+    make some dimensioning calculations for wind turbines
+    - describe typical control methods for wind turbines, as well as control problems
+    - make a simple economical analysis of a wind turbine facility
+    - give examples of rules (grid code) for connecting wind turbines to an electric grid
+    - give an account of how wind turbines influence the environment and are influenced by the environment, as well as make some calculations related to environmental impact.
+  content: |-
+    *History*: early wind power, technical development, influence of society and science
+
+    *Winds*: physical background, energy content, variation in time and in space, geographical resource distribution, influence of terrain, measurement methods, statistical analysis
+
+    *Turbines*: free flow, principles of drag and lift, aerodynamics, design of turbine blades, horizontal and vertical axis wind turbines, Betz' and Glauert's turbine theories, the BEM method
+
+    *Mechanics*: static and dynamic loads (oscillations), rotor dynamics, solid mechanics, mechanical
+
+    modelling, aeroelasticity
+
+    *Electric generation*: synchronous/ asynchronous generators, winding/ permanent magnetised generators, constant/ variable speed, transformers, power electronics, power converters
+
+    *Design*: horizontal and vertical axis wind turbines, blades, control mechanisms, drive train, tower,
+
+    nacelle, foundation, choice of materials, manufacture, adaptation to different climates
+
+    *Control*: control targets, system modelling, control strategies (pitch and stall regulation), hardware
+
+    *Systems*: wind power parks, transports, erection, grid connection, operation, maintenance
+
+    *Economy*: financing, investment, costs during the life time of a wind turbine, value of wind energy, business and market overview
+
+    *Society*: environmental issues, law, forms of government support, technical aspects of environment
+
+    Small scale wind power: technology, economy, paths of development
+  instruction: |-
+    Lectures, lessons, laboratory work (1 credit), project work (1.5 credits) and study visit(s).
+
+    The teaching is done in English.
+  assessment: |-
+    Written exam with theoretical questions and calculation tasks (7.5 credits out of 10 credits).
+
+    Laboratory course (1 credit out of 10 credits).
+
+    Grade levels on the laboratory course: U, G (passed)
+
+    Project work (1.5 credits out of 10 credits)
+
+    Grade levels on the project work: U, G, VG (passed with distinction)
+
+    To pass the course, it is also required that the laboratory course and the project work (oral presentation and written report, both in English) have been passed.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27079
+  sha256: 62e345b209f7e3568c4465f408c98008b38a8c985eb8782bf9bc7663b1ce1960
+  id: '27079'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 40.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.167)

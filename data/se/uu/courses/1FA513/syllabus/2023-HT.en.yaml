@@ -1,0 +1,83 @@
+course: 1FA513
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Measuring Techniques
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-09-29'
+prerequisites:
+  text: Linear Algebra and Geometry I or Algebra and Geometry. Single Variable Calculus. Introduction
+    to Scientific Computing or Computer Programming I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Introduction to Scientific Computing
+          code: 1TD342
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+sections:
+  entry_requirements: Linear Algebra and Geometry I or Algebra and Geometry. Single Variable Calculus.
+    Introduction to Scientific Computing or Computer Programming I.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47799
+  sha256: d007b85868e7d8626d2c28448a1b456176bb09e820a57a360b0d0f800e72409f
+  id: '47799'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

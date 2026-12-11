@@ -1,0 +1,82 @@
+course: 4PE176
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Adult and Working Life Education A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Education
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-06-08'
+modules:
+- name: Working life education
+  credits: 7.5
+- name: Learning, knowledge and competence
+  credits: 7.5
+- name: Training needs analysis and design
+  credits: 7.5
+- name: Evaluation in theory and practice
+  credits: 7.5
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+  content: |-
+    - Working life education 7,5 ECTS
+    - Learning, knowledge and competence 7,5 ECTS
+    - Training needs analysis and design, 7,5 ECTS
+    - Evaluation in theory and practice, 7,5 ECTS
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49153
+  sha256: ede531a1eb94d7ef7ca8838950ac3527eb9690d5004b2ee8a8c0e918c468c76c
+  id: '49153'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

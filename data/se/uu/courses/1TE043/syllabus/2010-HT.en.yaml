@@ -1,0 +1,91 @@
+course: 1TE043
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: 'Wave Power: Technology and Systems'
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-16'
+prerequisites:
+  text: 120 credits including Mechanics and Power Engineering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+sections:
+  entry_requirements: 120 credits including Mechanics and Power Engineering.
+  learning_outcomes: To acquire knowledge about generation of electric energy from ocean waves with emphasis
+    on technical aspects but also with respect to environmental effects and system properties.
+  content: |-
+    Ocean waves: formation, characterisations, wave climate, energy content, resources and measurement.
+
+    Basic technology: energy absorption, mechanical energy conversion, rotating and linear generators.
+
+    Wave power technologies: OWC, OWEC, Archimedes wave swing, Kaplan turbines, Point absorber, IPS Buoy, DWP float, Swedish hose pump, McCabe Wawepump, Edinburgh duck, Tapchan, Wells-Darrieus wave rotor, OTS and Pelamis.
+
+    Miscellaneous: History, legal aspects, environmental assets, biological effect, availability, economic models.
+  instruction: Lectures, exercises and laboratory work.
+  assessment: Written examination, including problem-solving and theory questions, at the end of the course.
+    Passed laboratory work.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20554
+  sha256: bfc4ffea6e653b220d0ca69f28c978f5380357e575919b3b9384d3092588043f
+  id: '20554'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

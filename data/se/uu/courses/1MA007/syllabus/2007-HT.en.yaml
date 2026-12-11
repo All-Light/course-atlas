@@ -1,0 +1,115 @@
+course: 1MA007
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Algebraic Structures
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: give an account of important concepts and definitions in the area of the course
+- id: LO2
+  text: exemplify and interpret important concepts in specific cases
+- id: LO3
+  text: formulate important results and theorems covered by the course
+- id: LO4
+  text: describe the main features of the proofs of important theorems
+- id: LO5
+  text: express problems from relevant areas of applications in a mathematical form suitable for further
+    analysis
+- id: LO6
+  text: use the theory, methods and techniques of the course to solve mathematical problems
+- id: LO7
+  text: present mathematical arguments to others
+prerequisites:
+  text: Algebra I, Linear Algebra II. Algebra II recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Algebra I, Linear Algebra II. Algebra II recommended.
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of important concepts and definitions in the area of the course;
+
+    - exemplify and interpret important concepts in specific cases;
+
+    - formulate important results and theorems covered by the course;
+
+    - describe the main features of the proofs of important theorems;
+
+    - express problems from relevant areas of applications in a mathematical form suitable for further analysis;
+
+    - use the theory, methods and techniques of the course to solve mathematical problems;
+
+    - present mathematical arguments to others.
+
+    Higher grades, 4 or 5, require a higher level of proficiency. The student should be able to solve problems of greater complexity, i.e. problems requiring a combination of ideas and methods for their solution, and be able to give a more detailed account of the proofs of important theorems and by examples and counter-examples be able to motivate the scope of various results. Requirements concerning the student's ability to present mathematical arguments and reasoning are greater.
+  content: |-
+    The group concept. Isomorphisms and homomorphisms. Subgroups and residue classes. The order of a group element, cyclic groups. Normal subgroups, quotient groups. Group action on a set, orbit, stabiliser, conjugation. Solvable groups and Sylow theorems. Abelian groups. Classification of finitely generated Abelian groups.
+
+    The ring concept. Isomorphisms and homomorphisms. Subring, ideal and quotient ring. Invertible elements, maximal ideals. Irreducible elements, prime elements, prime ideals and principal ideals in commutative rings. Euclidean rings. Unique factorisation for Euclidean rings. Irreducibility criteria for integral polynomials.
+
+    The field concept. The group of automorphisms. Finite fields. Field extensions. Algebraic and transcendental extensions. Separable and normal extensions. The Galois group. The fundamental theory of Galois theory. Solvability of algebraic equations. Formulas for third and fourth degree equations. Geometric construction problems.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written and, possibly, oral examination at the end of the course. Moreover, compulsory assignments
+    may be given during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10027
+  sha256: cf9d37a32aa19f806a0f046e2acd9f600e305f48b3c5d5ba8af9fcf61b006118
+  id: '10027'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.587
+      decision: review
+      reasons:
+      - 'unparsed line: Higher grades, 4 or 5, require a higher level of proficiency. The student should'
+      - score 0.587 < 0.85 (unexplained_ratio 0.454)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

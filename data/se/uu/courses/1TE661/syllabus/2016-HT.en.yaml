@@ -1,0 +1,108 @@
+course: 1TE661
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Signals and Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-19'
+learning_outcomes:
+- id: LO1
+  text: explain the basic theory for discrete- and continuous time signals and systems, and how they interact
+    in the time- and the frequency domain
+- id: LO2
+  text: analyse and synthesise simple analogue systems
+- id: LO3
+  text: explain the basic principles for sampling of continuous time signals, the sampling theorem, and
+    signal reconstruction
+- id: LO4
+  text: analyse and synthesise simple digital filters
+modules:
+- name: Written examination
+  credits: 4.0
+- name: Oral and written examination of home work assignment
+  credits: 1.0
+prerequisites:
+  text: '60 credits in science/engineering including Transform Methods, Electronics I/Electrical Engineering
+    II: Electric Circuit Theory as well as Scientific Computing I.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+sections:
+  entry_requirements: '60 credits in science/engineering including Transform Methods, Electronics I/Electrical
+    Engineering II: Electric Circuit Theory as well as Scientific Computing I.'
+  learning_outcomes: |-
+    After a successfully completed course, the student should be able to:
+
+    - explain the basic theory for discrete- and continuous time signals and systems, and how they interact in the time- and the frequency domain,
+    - analyse and synthesise simple analogue systems,
+    - explain the basic principles for sampling of continuous time signals, the sampling theorem, and signal reconstruction,
+    - analyse and synthesise simple digital filters.
+  content: Fourier-, Laplace- and z-transformation of discrete- and continuous time signals and systems.
+    The sampling theorem. The concepts of poles and zeros. Stability and causality. Bode plots. Analysis
+    and synthesis of analogue and digital filters. Application examples.
+  instruction: Lectures, problem solving sessions.
+  assessment: Written examination (4 credits) oral and written examination of home work assignment (1
+    credit).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32884
+  sha256: cf4feac484a6d1b3d1045aed491d8b85cf389ee33197132d4aa35756d9ab946e
+  id: '32884'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.379
+      decision: review
+      reasons:
+      - score 0.379 < 0.85 (residual_ratio 0.381)

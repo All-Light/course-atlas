@@ -1,0 +1,105 @@
+course: 3FF204
+institution: uu
+lang: en
+valid_from: 2017-HT
+variant: 2
+title: Pharmacology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pharmaceutical Sciences
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2016-09-09'
+learning_outcomes:
+- id: LO1
+  text: define pharmacological concepts
+- id: LO2
+  text: describe the modes of action of drugs by naming their target proteins
+- id: LO3
+  text: account for the effects of drugs and side effects on the human organism
+- id: LO4
+  text: describe the principles behind the absorption, distribution, metabolism and elimination of drugs
+prerequisites:
+  text: At least 30 credits in pharmaceutical bioscience and/or pharmaceutical science or equivalent scientific
+    education.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: pharmaceutical bioscience
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 30 credits in pharmaceutical bioscience and/or pharmaceutical science or
+    equivalent scientific education.
+  learning_outcomes: |-
+    The student shall after completed the course have sufficient knowledge in pharmacology and shall be able to contribute to a safe and rational use of drugs in the society. This is obtained when the student is able to
+
+    - define pharmacological concepts
+    - describe the modes of action of drugs by naming their target proteins
+    - account for the effects of drugs and side effects on the human organism
+    - describe the principles behind the absorption, distribution, metabolism and elimination of drugs.
+
+    The student should have obtained some basic understanding in pharmacological methodology.
+  content: The course aims to give the student knowledge of the modes of action of drugs, effects and
+    side effects in the human organism and their applications. Further more a general information on how
+    drugs are absorbed, distributed, metabolised and eliminated is given.
+  instruction: The course is web based and takes place as half-time studies. The education is given as
+    supervised individual studies via web based teaching platform that also is utilised for group work,
+    discussions and assignments. Communication between participants and teachers take place via the website
+    and via e-mail. Compulsory parts are assignments, which take place via the website.
+  assessment: Individual written examination is arranged at the end of the course. In order to achieve
+    the overall grade for the entire course, all the compulsory parts of the course must be passed. Possibility
+    to supplement failed compulsory part can be given when the course is offered again. Students who have
+    failed the first examination are allowed five re-examinations.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35146
+  sha256: ed2da1de7663541701d5d3a529255f091669c8c05702c686cbfc3c6979240101
+  id: '35146'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.827
+      decision: provisional
+      reasons:
+      - 'unparsed line: The student should have obtained some basic understanding in pharmacological met'
+      - score 0.827 < 0.85 (unexplained_ratio 0.153)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

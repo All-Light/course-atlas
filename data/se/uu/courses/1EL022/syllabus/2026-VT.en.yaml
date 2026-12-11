@@ -1,0 +1,121 @@
+course: 1EL022
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: Fundamentals of Semiconductor Electronic Devices
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Electrical Engineering
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-05-13'
+learning_outcomes:
+- id: LO1
+  text: analyze physical phenomena and calculate relevant quantities in semiconductors
+- id: LO2
+  text: evaluate transport mechanisms in semiconductors
+- id: LO3
+  text: model diodes and transistors in new, realistic scenarios
+- id: LO4
+  text: analyze I-V and C-V characteristics of semiconductor components such as diodes and transistors
+- id: LO5
+  text: apply diodes and transistors in simple circuits
+- id: LO6
+  text: simulate and analyze electronic circuits using appropriate software
+modules:
+- name: Laboratory
+  credits: 2.0
+- name: Written assignments
+  credits: 2.0
+- name: Oral examination
+  credits: 1.0
+prerequisites:
+  text: 120 credits in science/engineering including 10 credits in electronics and 15 credits in mathematics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: electronics
+          code: 1TM024
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including 10 credits in electronics and 15 credits
+    in mathematics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After passing the course, the student shall be able to:
+
+    - analyze physical phenomena and calculate relevant quantities in semiconductors,
+    - evaluate transport mechanisms in semiconductors,
+    - model diodes and transistors in new, realistic scenarios,
+    - analyze I-V and C-V characteristics of semiconductor components such as diodes and transistors,
+    - apply diodes and transistors in simple circuits,
+    - simulate and analyze electronic circuits using appropriate software.
+  content: A paradigm shift from electron transport in vacuum to conduction through energy bands in solid
+    materials; exploration of charge carriers and their properties in semiconductors, including control
+    of concentration, carrier mobility, and transport mechanisms; introduction to unidirectional current
+    flow-from vacuum tubes to p-n junctions; fundamental building blocks of modern electronics, such as
+    MOS and bipolar junction transistors; use of computer simulations to analyze the characteristics of
+    diodes and transistors as well as their performance in circuits.
+  instruction: Lectures, group work, tutorials and laboratories. Lectures and group work will be done
+    using the online platform
+  assessment: |-
+    Laboratory (2 hp), written assignments (2 hp) and oral examination (1 hp).
+
+    If there are special reasons, the examiner may make exceptions to the specified examination method and allow a student to be examined in a different way. Special reasons can e.g. be notified of special educational support from the university's coordinator for students with disabilities.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51711
+  sha256: ce237ab78d120b180b5c092c377d00591d88ea503ddbf624ac73d40a633ed134
+  id: '51711'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

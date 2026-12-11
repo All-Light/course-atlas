@@ -1,0 +1,115 @@
+course: 1DT108
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Programming Embedded Systems, Project
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Embedded Systems
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: develop embedded software of high quality using high level programming in e.g. C
+- id: LO2
+  text: develop embedded systems based on real time operating systems
+- id: LO3
+  text: develop software on embedded hardware platforms taking limitations such as memory size, processor
+    capacity, and bandwidth into account
+- id: LO4
+  text: develop correct and efficient software using fault detection and other test systems
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems. Participation in Real Time
+    Systems and Programming of Embedded Systems. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Real Time Systems
+          code: 1DT004
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems. Participation
+    in Real Time Systems and Programming of Embedded Systems. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - develop embedded software of high quality using high level programming in e.g. C,
+    - develop embedded systems based on real time operating systems,
+    - develop software on embedded hardware platforms taking limitations such as memory size, processor capacity, and bandwidth into account,
+    - develop correct and efficient software using fault detection and other test systems.
+  content: 'Project work in groups covering the following areas: development environments for embedded
+    software, resource aware programming, hardware programming, developing multi-threaded software, inter-process
+    communication with shared memory and message passing, programming using real time operating systems,
+    fault detection and testing, and fault tolerance and fault recovery.'
+  instruction: Project.
+  assessment: |-
+    Written and oral reporting on the project.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47989
+  sha256: ab3919922978c2e11ad32c70bcadd3af822c0f42dd52baccf025512c2ae2e761
+  id: '47989'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.361
+      decision: review
+      reasons:
+      - score 0.361 < 0.85 (residual_ratio 0.393)

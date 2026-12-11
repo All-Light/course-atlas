@@ -1,0 +1,81 @@
+course: 5SV263
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Language History (Master's Level)
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Swedish
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-10-18'
+prerequisites:
+  text: Fulfilment of the requirements for a Bachelor's degree. Also required are the course The Emergence
+    of the Swedish Language, 7.5 credits, and language proficiency equivalent to the Swedish upper secondary
+    courses Swedish 3/Swedish as Second Language 3 and English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: course
+          title: The Emergence of the Swedish Language
+          code: 5NS219
+          credits: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Fulfilment of the requirements for a Bachelor's degree. Also required are the course
+    The Emergence of the Swedish Language, 7.5 credits, and language proficiency equivalent to the Swedish
+    upper secondary courses Swedish 3/Swedish as Second Language 3 and English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35303
+  sha256: 5157d82f105400ba23d3fe0a464a6b6cc5e896ea2daf109da94a4a4e41b65973
+  id: '35303'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.437
+      decision: review
+      reasons:
+      - score 0.437 < 0.85 (residual_ratio 0.342)

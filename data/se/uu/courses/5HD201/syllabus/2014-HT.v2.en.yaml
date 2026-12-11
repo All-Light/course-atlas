@@ -1,0 +1,71 @@
+course: 5HD201
+institution: uu
+lang: en
+valid_from: 2014-HT
+variant: 2
+title: Hindi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indology
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-11-25'
+prerequisites:
+  text: At least 22.5 credits from Hindi A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Hindi A
+          code: 5HD101
+sections:
+  entry_requirements: At least 22.5 credits from Hindi A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30797
+  sha256: d4046b7c8c68043a0b547fddac6bd4a39dcf988c16ccad89f564d9c8ee6a2391
+  id: '30797'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

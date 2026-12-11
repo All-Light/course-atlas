@@ -1,0 +1,67 @@
+course: 3NR202
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Exploring the Brain II
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2017-12-12'
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36968
+  sha256: 8a26da62e5ba03ca8529445eab55159858ee352f3a6be081cb37c8d4939dbc89
+  id: '36968'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

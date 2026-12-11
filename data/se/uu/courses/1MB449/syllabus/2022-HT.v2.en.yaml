@@ -1,0 +1,162 @@
+course: 1MB449
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Physical Molecular Biology
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biophysics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-26'
+learning_outcomes:
+- id: LO1
+  text: formulate quantitative dynamics models of biochemical reaction schemes
+- id: LO2
+  text: explain the physical principles underlying speed and accuracy in enzymatic processes
+- id: LO3
+  text: simulate stochastic and deterministic reaction models
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Laboratory sessions and written assignments
+  credits: 2.0
+prerequisites:
+  text: |-
+    Alternative 1: 120 credits within the Master's Programme in Molecular Biotechnology Engineering including Probability and Statistics, Chemical Thermodynamics and Cell Biology. Participation in Scientific Computing II and Transform Methods. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 2: 10 credits within the Master's (120 credits) programme in Biophysics including participation in Computer Programming I, Introduction to Statistics for Life Sciences, Introduction to Modern Physics and Computational Methods for Scientific Applications. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 3: 10 credits within the Master's (120 credits) programme in Biophysics including participation in Introduction to Biochemistry and Introduction to Molecular Biology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the Master's Programme in Molecular Biotechnology Engineering
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Chemical Thermodynamics
+          code: 1KB300
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: the Master's
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: the Master's
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Biochemistry
+          code: 1KB409
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Alternative 1: 120 credits within the Master's Programme in Molecular Biotechnology Engineering including Probability and Statistics, Chemical Thermodynamics and Cell Biology. Participation in Scientific Computing II and Transform Methods. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 2: 10 credits within the Master's (120 credits) programme in Biophysics including participation in Computer Programming I, Introduction to Statistics for Life Sciences, Introduction to Modern Physics and Computational Methods for Scientific Applications. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 3: 10 credits within the Master's (120 credits) programme in Biophysics including participation in Introduction to Biochemistry and Introduction to Molecular Biology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - formulate quantitative dynamics models of biochemical reaction schemes
+    - explain the physical principles underlying speed and accuracy in enzymatic processes
+    - simulate stochastic and deterministic reaction models.
+  content: 'Reaction kinetics and enzyme kinetics: Reaction and diffusion control, enzyme catalysis, relaxation
+    kinetics, separation of time scales. Irreversible thermodynamics: Energy dissipation, accuracy and
+    proofreading in chemical reactions. Non-linear deterministic systems analysis: Phase space analysis,
+    bifurcation theory. Stability and oscillations in biological regulatory systems. Mesoscopic kinetics:
+    Stochastic chemical processes, description of stochastic biological systems with Master equations.
+    Reaction-diffusion models: Description of spatial dependent kinetics with both partial differential
+    equations and reaction-diffusion Master equations. The course contain programming assignments in MATLAB,
+    describing some selected control system illustrating the difference between stochastic and deterministic
+    analysis. Furthermore, a wet lab session is included, where some example from the course is studied
+    using fluorescence microscopy.'
+  instruction: Lectures, classroom exercises, laboratory sessions and written assignments.
+  assessment: |-
+    Written examination (3 credits), laboratory sessions and written assignments (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45927
+  sha256: f8f23a3f6c990e7a0efbbe8c0b74e746b595c919e473a35dd40b2174ba552949
+  id: '45927'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.347
+      decision: review
+      reasons:
+      - score 0.347 < 0.85 (residual_ratio 0.368)

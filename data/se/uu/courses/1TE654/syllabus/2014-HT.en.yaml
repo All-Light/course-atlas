@@ -1,0 +1,72 @@
+course: 1TE654
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: Solid Mechanics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2014-04-29'
+modules:
+- name: Written examination at the end of the course
+  credits: 4.5
+- name: Laboratory work
+  credits: 0.5
+sections:
+  learning_outcomes: After the course the student is able to use the basic principles of solid mechanics
+    and methods to solve important types of solid mechanics problems.
+  content: 'Material properties: elastic and elastic-plastic materials. Rods in tension and compression:
+    simple trusses. Isostatic and hyperstatic structures. Torsion of circular shafts. Bending of beams:
+    stresses and deformations. Stress and strain analysis. Yield criteria. Fracture mechanics. Fatigue.
+    Fundamental theory of stability.'
+  instruction: Lectures, lessons and laboratory work.
+  assessment: Written examination at the end of the course (4.5 credits). Laboratory work (0.5 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29557
+  sha256: e86b039d400c5224c4d580a6ed1a33293ce82e85feada4389f2a0b654b65e1b1
+  id: '29557'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

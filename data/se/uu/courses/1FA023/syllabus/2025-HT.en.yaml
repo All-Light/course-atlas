@@ -1,0 +1,120 @@
+course: 1FA023
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Introduction to Quantum Computers and Quantum Programming
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: describe the physics fundamental to quantum computers
+- id: LO2
+  text: discuss physical and technological principles that constitute differences between classical and
+    quantum computers
+- id: LO3
+  text: describe problems suitabile for quantum computing versus those that perform equally well on classical
+    computer architectures
+- id: LO4
+  text: describe the basic building blocks of quantum processing units (QPU)
+- id: LO5
+  text: implement quantum algorithms using a quantum programming language
+- id: LO6
+  text: simulate quantum systems on actual quantum hardware
+prerequisites:
+  text: Algebra and Geometry or Linear Algebra I. 5 credits computer programming. Linear Algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear Algebra I
+          code: 1MA350
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Algebra and Geometry or Linear Algebra I. 5 credits computer programming. Linear
+    Algebra II.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - describe the physics fundamental to quantum computers.
+    - discuss physical and technological principles that constitute differences between classical and quantum computers.
+    - describe problems suitabile for quantum computing versus those that perform equally well on classical computer architectures.
+    - describe the basic building blocks of quantum processing units (QPU).
+    - implement quantum algorithms using a quantum programming language.
+    - simulate quantum systems on actual quantum hardware.
+  content: |-
+    - Introduction to quantum computing: quantum mechanics principles;
+
+    - the probability interpretation, expectationvalues, operators and superposition.
+    - Tensorprocuct and entanglement.
+
+    - Classical vs quantum computing. Qubits, quantum gates, and quantum circuits.
+    - Introduction to quantum programming languages, basic concepts for programming a QPU such as describing qubits, quantum states, and quantum operations.
+    - Writing quantum algorithms: basic quantum algorithms.
+    - QPU primitives and applications: essential quantum algorithms, real-world applications, including quantum search techniques.
+    - Simulating quantum systems: hands-on experience with quantum simulators and error correction.
+    - Running programs on quantum hardware: introduction to quantum hardware providers; understanding how quantum programs run on actual quantum hardware.
+  instruction: Lectures, lessons, seminar, laboratory exercises.
+  assessment: Programming assignments, final written exam and project presentations.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51179
+  sha256: a2f90da38e83c2bb35a27a262454b8269928496522655204ee5561382ea041c8
+  id: '51179'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

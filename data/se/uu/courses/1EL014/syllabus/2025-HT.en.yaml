@@ -1,0 +1,142 @@
+course: 1EL014
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Machine Learning for the Internet of Things
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Embedded Systems
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: explain performance metrics and algorithms for Machine Learning for resource-constrained devices
+- id: LO2
+  text: identify and analyze the opportunities and trade-offs of Machine Learning for resource-constrained
+    Internet of Things (IoT) devices
+- id: LO3
+  text: suggest and critically analyze solution designs for typical Machine Learning for the IoT
+- id: LO4
+  text: design and implement Machine Learning solutions for resource-constrained IoT devices and networks
+    in laboratory work
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Laboratory work
+  credits: 2.0
+prerequisites:
+  text: 120 credits whereof 90 credits in science/engineering including 5 credits in programming with
+    python or C. Participation in Computer Networks or Internet of Things or in Distributed Information
+    Systems or Digital Communication. Participation in Probability and Statistics or Statistics for Engineers.
+    Participation in Natural Computation Methods for Machine Learning or Statistical Machine Learning
+    or Artificial Intelligence for Industrial Analytics. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: whereof 90 credits in science/engineering
+      - any_of:
+        - kind: course
+          title: programming with python
+          code: 1TG322
+        - kind: course
+          title: Internet of Things
+          code: 1EL011
+        - kind: course
+          title: Distributed Information Systems
+          code: 1DT066
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+        - kind: course
+          title: Statistics for Engineers
+          code: 1MS008
+      - any_of:
+        - kind: course
+          title: Natural Computation Methods for Machine Learning
+          code: 1DL073
+        - kind: course
+          title: Statistical Machine Learning
+          code: 1RT700
+        - kind: course
+          title: Artificial Intelligence for Industrial Analytics
+          code: 1TS321
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits whereof 90 credits in science/engineering including 5 credits in programming
+    with python or C. Participation in Computer Networks or Internet of Things or in Distributed Information
+    Systems or Digital Communication. Participation in Probability and Statistics or Statistics for Engineers.
+    Participation in Natural Computation Methods for Machine Learning or Statistical Machine Learning
+    or Artificial Intelligence for Industrial Analytics. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain performance metrics and algorithms for Machine Learning for resource-constrained devices,
+    - identify and analyze the opportunities and trade-offs of Machine Learning for resource-constrained Internet of Things (IoT) devices,
+    - suggest and critically analyze solution designs for typical Machine Learning for the IoT,
+    - design and implement Machine Learning solutions for resource-constrained IoT devices and networks in laboratory work.
+  content: Introduction including resource-efficient machine learning algorithms, hardware and architectures.
+    Approaches for machine learning on resource-constrained IoT devices including quantization and pruning.
+    Distributed learning for IoT devices and networks through learning at the edge, distributed and federated
+    learning. Machine learning and data engineering for handling application data from IoT networks. Optimization
+    of IoT networks at different protocol layers. Machine learning for IoT security and privacy. Implementation
+    and evaluation of machine learning algorithms for IoT (labs).
+  instruction: Lectures and laboratory work.
+  assessment: |-
+    Written exam (3 credits). Laboratory work (2 credits).
+
+    If there are special reasons for doing so, the examiner may make exceptions from the specified examination method of assessment and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50980
+  sha256: 22fdd2db4104ee25a3878c9a0987a5e64f3787ab4815fd0769cf2b1274f28097
+  id: '50980'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.663
+      decision: provisional
+      reasons:
+      - score 0.663 < 0.85 (residual_ratio 0.191)

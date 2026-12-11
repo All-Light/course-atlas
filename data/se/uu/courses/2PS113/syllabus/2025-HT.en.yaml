@@ -1,0 +1,110 @@
+course: 2PS113
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Autism and Related Neurodevelopmental Conditions
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psychology
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2025-01-31'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognized
+    university. Also required are 90 credits in psychology with at least 7.5 credits in methods and statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psychology with at least 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: methods
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognized university. Also required are 90 credits in psychology with at least 7.5 credits in methods
+    and statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    Be able to present and contrast current theoretical perspectives on autism and other neurodevelopmental conditions, with a focus on theories related to psychological function/development.
+
+    Be able to describe and problematize current psychological research in the field.
+
+    Be able to present what literature says about the relation between different NPF diagnoses.
+
+    Be able to outline current perspectives on sex and gender in relation to neurodevelopmental conditions.
+
+    Show, describe and problematize different perspectives related to the concept of 'neurodiversity'.
+
+    Be able to provide an overview of interventions for individuals with neurodevelopmental conditions.
+
+    Demonstrate the ability to identify the need for further knowledge in the area.
+  content: This course builds on previous coursework in developmental psychology, and gives students an
+    opportunity to delve into current issues, both in basic research and applied/societal questions in
+    relation to autism and other neurodevelopmental conditions.
+  instruction: The course is mainly based on student-led activities but also includes teacher-led lectures.
+    The basic model for seminars is that students, divided into groups, read literature in a specific
+    sub-area and seek supplementary material to then present and discuss with other groups. The literature
+    consists of theoretical, empirical and popular science articles, as well as material from the lectures.
+  assessment: Active participation in group presentations and discussions, as well as a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51738
+  sha256: 38d6cc77d919fdbc0bfe5ab8bf46f197cb5b417264f9cea41102f31d1efb6246
+  id: '51738'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

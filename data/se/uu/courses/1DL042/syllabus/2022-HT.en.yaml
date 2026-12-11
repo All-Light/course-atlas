@@ -1,0 +1,72 @@
+course: 1DL042
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Programming
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1N
+  - field: Technology
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-04'
+prerequisites:
+  text: General entry requirements and Mathematics 4/Mathematics D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 4/Mathematics D
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45242
+  sha256: 9a212a2264f82e7fcb158311a0f890109e88b543a17c69f59855a5b7338e8cf7
+  id: '45242'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

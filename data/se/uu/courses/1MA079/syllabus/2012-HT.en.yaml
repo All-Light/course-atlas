@@ -1,0 +1,73 @@
+course: 1MA079
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Degree Project C in Mathematics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-12-12'
+prerequisites:
+  text: 60 credit points in Mathematics.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: 60 credit points in Mathematics.
+  learning_outcomes: To pass the course the student should be able to plan, carry out and present an independent
+    work in Mathematics within a given time frame.
+  content: The student should apply his or her knowledge from previous courses in Mathematics on some
+    practical or theoretical problems. Alternatively, the student should deepen and expand her or his
+    previous knowledge by an independent study of some new area and by then giving a summary of the area.
+  instruction: Individual supervision or supervision in groups by a supervisor.
+  assessment: A report should be written and then presented and discussed at a seminar.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24322
+  sha256: 3aa2b595560d70793da3cdbc18409c82e9a96ce2b5d3099244f71f09a0d93715
+  id: '24322'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.75)

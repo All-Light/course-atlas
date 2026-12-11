@@ -1,0 +1,111 @@
+course: 1GE042
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: Geomorphology and Earth Surface Processes
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2014-03-13'
+learning_outcomes:
+- id: LO1
+  text: describe the exogenous and endogenous processes in the landscape and their imprtance for landform
+    development, and distinguish the mechanisms that control these processes
+- id: LO2
+  text: analyse how variations in climate and environment affect the development of landforms
+- id: LO3
+  text: assess how different scales of time and space affect geomorphological processes
+- id: LO4
+  text: describe the historical background and historical concepts within geomorphological research
+- id: LO5
+  text: explain and apply geomorphological methods used in research today
+prerequisites:
+  text: Dynamic geosystems 1GV014 (10 credits) or Climate variations 1ME404 (5 credits).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 1GV014
+      - any_of:
+        - kind: credits
+          min: 10.0
+        - kind: course
+          title: Climate variations
+          code: 1ME404
+      - any_of:
+        - kind: course
+          code: 1ME404
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: Dynamic geosystems 1GV014 (10 credits) or Climate variations 1ME404 (5 credits).
+  learning_outcomes: |-
+    After the completion of the course the student should be able to
+
+    - describe the exogenous and endogenous processes in the landscape and their imprtance for landform development, and distinguish the mechanisms that control these processes
+    - analyse how variations in climate and environment affect the development of landforms
+    - assess how different scales of time and space affect geomorphological processes
+    - describe the historical background and historical concepts within geomorphological research
+    - explain and apply geomorphological methods used in research today
+  content: The course reviews topics within geomorphology such as historical and main concepts of geomorphology,
+    landform development at different spatial and time scales, physical and chemical endogenic and exogenic
+    processes, their controlling mechanisms, and their interaction to form the landscape. Interaction
+    between geomorphological processes and climate; the role of humans in landscape development.
+  instruction: Teaching is in the form of lectures, seminars, written reports and papers, exercises and
+    field trips. Participation in seminars and field trips, as well as the submission of a report, is
+    obligatory.
+  assessment: The course is graded using a written examination (5 credits), participation in excursions,
+    exercises and seminars (2 credits), and a written report (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=28613
+  sha256: 67347136a4fd0a01da745247d915e27e0464d2c0b6708a12743edaf2c2d83460
+  id: '28613'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

@@ -1,0 +1,111 @@
+course: 1TE655
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Power Engineering
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Sociotechnical Systems
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-10'
+learning_outcomes:
+- id: LO1
+  text: explain basic AC theory in three-phase systems
+- id: LO2
+  text: calculate active and reactive effects generated in electrical networks
+- id: LO3
+  text: describe the structure of the three-phase system, including components thereof and their function
+- id: LO4
+  text: perform losses and power flow calculations in transmission lines
+- id: LO5
+  text: calculate losses and power flows in single-phase and three-phase transformers
+- id: LO6
+  text: perform losses and power flow calculations for synchronous generators
+- id: LO7
+  text: describe ethical aspects of electricity generation and consumption
+modules:
+- name: Written examination
+  credits: 4.0
+- name: As well as written and oral presentation of assignments
+  credits: 1.0
+prerequisites:
+  text: 60 credits in science/engineering including a basic course in electric circuit theory.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+sections:
+  entry_requirements: 60 credits in science/engineering including a basic course in electric circuit theory.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - explain basic AC theory in three-phase systems,
+    - calculate active and reactive effects generated in electrical networks,
+    - describe the structure of the three-phase system, including components thereof and their function,
+    - perform losses and power flow calculations in transmission lines,
+    - calculate losses and power flows in single-phase and three-phase transformers,
+    - perform losses and power flow calculations for synchronous generators,
+    - describe ethical aspects of electricity generation and consumption.
+  content: 'The electric power system, three phase currents, AC transmission. Single phase equivalent
+    circuits for transformers, rotating machines (motors and generators) cables and transmission lines.
+    Power devices: Transformers, rotating machines, switchgear, transmission lines and ancillary equipment.
+    Ethical aspects of generation and use of electricity. Visit at a substation and at a transformer production
+    site.'
+  instruction: Lectures, exercises and study visits with exercises.
+  assessment: |-
+    Written examination (4 credits) as well as written and oral presentation of assignments (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42607
+  sha256: 1a2e048aea296f50464396f91a696655a3fced219b450d0e216348351a0715f6
+  id: '42607'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

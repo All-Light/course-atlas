@@ -1,0 +1,96 @@
+course: 5EG580
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Egyptology D
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Egyptology
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-09-09'
+prerequisites:
+  text: Egyptology A, 30 credits, Egyptology B, 30 credits, and Egyptology C, 30 credits; or Ancient Egyptian
+    Culture and Language A, 30 credits, Ancient Egyptian Culture and Language B, 30 credits, and Ancient
+    Egyptian Culture and Language C, 30 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Egyptology A
+          code: 5EG550
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Egyptology B
+          code: 5EG560
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Egyptology C
+          code: 5EG570
+          credits: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Egyptology A, 30 credits, Egyptology B, 30 credits, and Egyptology C, 30 credits;
+    or Ancient Egyptian Culture and Language A, 30 credits, Ancient Egyptian Culture and Language B, 30
+    credits, and Ancient Egyptian Culture and Language C, 30 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41584
+  sha256: b1da4ff1d8f671a11019cebdf96627e0823f93462b1028f95680348c95ec9551
+  id: '41584'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

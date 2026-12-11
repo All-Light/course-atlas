@@ -1,0 +1,71 @@
+course: 5NS179
+institution: uu
+lang: en
+valid_from: 2019-VT
+variant: 2
+title: Swedish in Time and Space
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-02-26'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=40812
+  sha256: 9959cc598be0c4b266b47bdc40ae93c7b8e54dabbf4f720234809eac235f4c89
+  id: '40812'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

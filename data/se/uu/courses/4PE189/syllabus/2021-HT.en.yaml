@@ -1,0 +1,61 @@
+course: 4PE189
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Learning and Development, Upper Secondary School
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Curriculum Studies
+    progression: G1F
+  - field: Education
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2021-02-24'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44674
+  sha256: 2fac5c8e2f12c7efdd97e5d3874e29cc41eb1e3cb7c44f3857fd659d6aa0fac1
+  id: '44674'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

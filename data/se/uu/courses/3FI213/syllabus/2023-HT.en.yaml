@@ -1,0 +1,120 @@
+course: 3FI213
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Molecular Mechanisms for Enzymatic Activation
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Drug Discovery and Development
+    progression: A1N
+  - field: Drug Management
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2022-08-25'
+modules:
+- name: To pass the course, passed written examination
+  credits: 4.5
+- name: Passed results of compulsory parts are required
+  credits: 3.0
+prerequisites:
+  text: 150 credits of which 120 credits in biomedicine, pharmaceutical science, chemistry, natural science
+    and/or engineering. Previous studies should include biochemistry or cell biology. Proficiency in Swedish
+    and English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: of which 120 credits in biomedicine
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+        - kind: course
+          title: cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits of which 120 credits in biomedicine, pharmaceutical science, chemistry,
+    natural science and/or engineering. Previous studies should include biochemistry or cell biology.
+    Proficiency in Swedish and English equivalent to the general entry requirements for first-cycle (Bachelor's
+    level) studies.
+  learning_outcomes: 'The student should on completion of the course: - be able to account for different
+    mechanisms for enzymatic activation and metabolism of endogenous and foreign compounds particularly
+    mechanisms that concern cholesterol, vitamin D, steroid hormones and drugs - be able to account for
+    various types of methodology that is used in the area of biochemistry/molecular biology - be able
+    to formulate strategies to apply biochemical/molecular biological methodology on research problems
+    - be able to interpret, evaluate and discuss critically about scientific literature in the area of
+    metabolism/bioactivation - be able to analyse the importance of enzymatic transformations in connection
+    with normal and pathological conditions'
+  content: The course deals with enzymatic activation and metabolism of endogenous and foreign compounds.
+    Special focus is placed on cholesterol, vitamin D, steroid hormones and drugs. The course also gives
+    an insight in research activities and methodology in the area of biochemistry/molecular biology. The
+    course also includes diseases that are due to disturbances in enzymatic functions.
+  instruction: The teaching is given as lectures and literature assignments. Emphasis is placed on students'
+    ability to independently acquire and process materials as well as their ability to present material.
+    There is a possibility to, within the frame of the course, specialise in literature assignments according
+    to individual interest. Compulsory parts are, in addition to course introduction, literature seminars
+    with presentations.
+  assessment: Examination takes place at the end of the course. To pass the course, passed written examination
+    (4,5 hp) and passed results of compulsory parts are required (3 hp). Possibility to supplement failed
+    compulsory part can be given at the earliest at next course and only in case of a vacancy. Each student
+    has the right to in all six examinations i.e. one examination and five re-examinations.
+  other_directives: Substituting and corresponding to 3FI203 or 3FI003, Molecular Mechanisms for Enzymatic
+    Activation of endogenous and exogenous compounds.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47345
+  sha256: 9940f3966ce2b72297e34b8cf2c288a85e10628cddd6a472dd4498a0595734d8
+  id: '47345'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.188
+      decision: review
+      reasons:
+      - score 0.188 < 0.85 (residual_ratio 0.475)

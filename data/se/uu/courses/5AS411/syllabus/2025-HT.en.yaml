@@ -1,0 +1,74 @@
+course: 5AS411
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Assyriology C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Assyriology
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-03-12'
+prerequisites:
+  text: Assyriology A and Assyriology B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Assyriology A
+          code: 5AS111
+      - any_of:
+        - kind: course
+          title: Assyriology B
+          code: 5AS311
+sections:
+  entry_requirements: Assyriology A and Assyriology B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50937
+  sha256: b50547c03e3b973e3a65c7e0373ef0345c25697f18499af7ba48e399d1ef2bec
+  id: '50937'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

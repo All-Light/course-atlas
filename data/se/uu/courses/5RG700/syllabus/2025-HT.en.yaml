@@ -1,0 +1,58 @@
+course: 5RG700
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: 'School Placement 3: Religious Studies, Upper Secondary School'
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2025-02-27'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51852
+  sha256: b000f3dc384cf2ea05051f6d8ca056da9c2eddb9893b4d1340f93e287c1016ba
+  id: '51852'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

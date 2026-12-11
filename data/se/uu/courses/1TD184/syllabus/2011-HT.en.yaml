@@ -1,0 +1,114 @@
+course: 1TD184
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Optimisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-05-20'
+learning_outcomes:
+- id: LO1
+  text: formulate problems in science and engineering as optimisation problems
+- id: LO2
+  text: formulate fundamental optimisation problems as linear programs
+- id: LO3
+  text: solve linear programs with e.g. the simplex method
+- id: LO4
+  text: 'explain and apply basic concepts in optimisation: convexity, basic solutions, extreme values,
+    duality, convergence rate, Lagrangian, KKT conditions'
+- id: LO5
+  text: choose appropriate numerical method for different classes of optimisation problems using the methods
+    advantages and limitations as a starting-point
+- id: LO6
+  text: choose and use software for solving optimisation problems
+prerequisites:
+  text: 120 credits of which at least 30 credits in mathematics, Computer programming I and Scientific
+    computing II or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 30 credits in mathematics
+      - any_of:
+        - kind: course
+          title: Computer programming I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which at least 30 credits in mathematics, Computer programming I
+    and Scientific computing II or the equivalent.
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    - formulate problems in science and engineering as optimisation problems;
+    - formulate fundamental optimisation problems as linear programs;
+    - solve linear programs with e.g. the simplex method;
+    - explain and apply basic concepts in optimisation: convexity, basic solutions, extreme values, duality, convergence rate, Lagrangian, KKT conditions;
+    - choose appropriate numerical method for different classes of optimisation problems using the methods advantages and limitations as a starting-point;
+    - choose and use software for solving optimisation problems.
+  content: |-
+    Examples of optimisation problems in operations research and for technical, scientific and financial applications. Formulating optimisation problems arising form these application areas. Linear programs, reformulations, graphical solutions. The simplex method for LP, duality and complementarity for LP.
+
+    Convexity and optimality. Optimality condition for unlimited optimisation. Numerical methods for unlimited optimisation: Newton's method, Steepest descent method, and quasi-Newton methods. Methods to guarantee descent directions, line search. Non-linear least squares methods (Gauss-Newton).
+
+    Optimality condition for optimisation with constraint (KKT condition). Quadratic programs. Introduction to methods for optimisation with constraint (penalty and barrier methods).
+  instruction: Lectures, laboratory work and assignments.
+  assessment: Written exam and approved assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23156
+  sha256: 46388767697012855784157699b12fcd6ba4b3858f4a098a294cfe619a660393
+  id: '23156'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

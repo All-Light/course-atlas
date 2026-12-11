@@ -1,0 +1,84 @@
+course: 1FA607
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Medical Physics and Engineering
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-12'
+prerequisites:
+  text: Participation in Electrical Measurement Methods and Mechanics HI with at least 1 credit passed
+    from each course. Participation in Medical Measurement Methods and Electronics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Electrical Measurement Methods
+          code: 1TE759
+      - any_of:
+        - kind: course
+          title: Mechanics HI
+          code: 1FA518
+      - any_of:
+        - kind: course
+          title: Electronics
+          code: 1TM024
+sections:
+  entry_requirements: Participation in Electrical Measurement Methods and Mechanics HI with at least 1
+    credit passed from each course. Participation in Medical Measurement Methods and Electronics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50054
+  sha256: b6b860f2eb5870e3c372262329ee0e6ec4041ac8d21eacf42f1c887f4e8acf22
+  id: '50054'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.493
+      decision: review
+      reasons:
+      - score 0.493 < 0.85 (residual_ratio 0.304)

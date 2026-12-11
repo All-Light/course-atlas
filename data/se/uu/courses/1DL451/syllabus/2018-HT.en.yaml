@@ -1,0 +1,129 @@
+course: 1DL451
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Modelling for Combinatorial Optimisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-03-09'
+learning_outcomes:
+- id: LO1
+  text: define the concept of combinatorial (optimisation or satisfaction) problem
+- id: LO2
+  text: explain the concept of constraint, as used in a constraint-based modelling language
+- id: LO3
+  text: model a combinatorial problem in a constraint-based solving-technology-independent modelling language
+- id: LO4
+  text: compare (empirically) several models, say by introducing redundancy or by detecting and breaking
+    symmetries
+- id: LO5
+  text: describe and compare solving technologies that can be used by the backends to a constraint-based
+    modelling language, including constraint programming, local search, Boolean satisfiability (modulo
+    theories), and mixed integer programming
+- id: LO6
+  text: choose suitable solving technologies for a combinatorial problem, and motivate this choice
+- id: LO7
+  text: present and discuss topics related to the course content, orally and in writing, with a skill
+    appropriate for the level of education
+modules:
+- name: Oral and written presentations of assignments
+  credits: 3.0
+- name: Oral and written presentations of a project
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Basic Course in Mathematics, Algebra I, and a second course in computer
+    programming or another combination of courses containing basic concepts in algebra, combinatorics,
+    logic, graph theory, set theory and implementation of basic search algorithms.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+        - kind: course
+          title: combinatorics
+          code: 1MA020
+      - any_of:
+        - kind: course
+          title: graph theory
+          code: 1MA170
+sections:
+  entry_requirements: 120 credits including Basic Course in Mathematics, Algebra I, and a second course
+    in computer programming or another combination of courses containing basic concepts in algebra, combinatorics,
+    logic, graph theory, set theory and implementation of basic search algorithms.
+  learning_outcomes: |-
+    In order to pass, the student must be able to
+
+    - define the concept of combinatorial (optimisation or satisfaction) problem
+    - explain the concept of constraint, as used in a constraint-based modelling language
+    - model a combinatorial problem in a constraint-based solving-technology-independent modelling language
+    - compare (empirically) several models, say by introducing redundancy or by detecting and breaking symmetries
+    - describe and compare solving technologies that can be used by the backends to a constraint-based modelling language, including constraint programming, local search, Boolean satisfiability (modulo theories), and mixed integer programming
+    - choose suitable solving technologies for a combinatorial problem, and motivate this choice
+    - present and discuss topics related to the course content, orally and in writing, with a skill appropriate for the level of education
+  content: The use of tools for solving a combinatorial problem, by first modelling it in a solving-technology-independent
+    constraint-based modelling language and then running the model on an off-the-shelf solver.
+  instruction: Lectures, help sessions, solution sessions and project
+  assessment: |-
+    Oral and written presentations of assignments (3 credits).
+
+    Oral and written presentations of a project (2 credits).
+  other_directives: This course cannot be included in the same degree as 1DL448 Modelling for Combinatorial
+    Optimisation or 1DL449 Constraint Modelling for Combinatorial Optimisation or 1DL441 Combinatorial
+    Optimisation using Constraint Programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35192
+  sha256: 20e52cf1644df4f621b73c59697556e403f03c616444d16cf35bde22e8a95a15
+  id: '35192'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.22
+      decision: review
+      reasons:
+      - score 0.22 < 0.85 (residual_ratio 0.486)

@@ -1,0 +1,72 @@
+course: 2SC145
+institution: uu
+lang: en
+valid_from: 2017-VT
+title: Personal and Professional Development (Fifth Semester)
+credits: 2.0
+level:
+  cycle: first
+  main_fields:
+  - field: Social Work
+    progression: G2F
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2017-02-02'
+prerequisites:
+  text: General entry requirements and Mathematics 2a/2b/2c, Social Studies 1b/1a1+1a2 or Mathematics
+    B, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 2a/2b/2c, Social Studies 1b/1a1+1a2 or
+    Mathematics B, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34344
+  sha256: 188a7fe1d2a8906962914044fd4827cfd63b192ea03b6c77bd6b8cf2cd9c31de
+  id: '34344'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

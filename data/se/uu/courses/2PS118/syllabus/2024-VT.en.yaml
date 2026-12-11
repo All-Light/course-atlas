@@ -1,0 +1,114 @@
+course: 2PS118
+institution: uu
+lang: en
+valid_from: 2024-VT
+title: Individual Reading Course
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psychology
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2023-11-24'
+learning_outcomes:
+- id: LO1
+  text: Be able to account for how the reviewed literature's content and its relevance for psychology
+- id: LO2
+  text: Compare different theories and perspectives within the chosen subject area
+- id: LO3
+  text: Analyze and problematize various theories and perspectives within the subject area
+- id: LO4
+  text: Describe various research designs and methods within the subject area
+- id: LO5
+  text: Assess relevant scientific, societal, and ethical aspects linked to the the subject area
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognized
+    university. Also required are 90 credits in psychology with at least 7.5 credits in methods and statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psychology with at least 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: methods
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognized university. Also required are 90 credits in psychology with at least 7.5 credits in methods
+    and statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After completing the course, the student is expected to be able to:
+
+    - Be able to account for how the reviewed literature's content and its relevance for psychology;
+    - Compare different theories and perspectives within the chosen subject area;
+    - Analyze and problematize various theories and perspectives within the subject area;
+    - Describe various research designs and methods within the subject area;
+    - Assess relevant scientific, societal, and ethical aspects linked to the the subject area.
+  content: |-
+    The course covers a specific subject/theme/field within psychology. The chosen subject must be of such a nature that the course goals can be met through the work.
+
+    The students, in consultation with an appointed supervisor, will produce a literature list with a scope of approximately 1000 pages (fewer if it concerns research articles), and a concise plan for the coursework. The list and study plan must be approved by the examiner before the work begins.
+  instruction: |-
+    The course consists of self-studies, either individually or in a small student group. The teacher-led instruction consists of an introductory seminar, at least one supervision session, and a concluding seminar. Based on the course objectives and the selected literature, the student writes a memo (PM).
+
+    Additional teaching sessions can be added by the examiner and should then be included in the study plan.
+  assessment: The course is examined through seminars and an individual writing assignment.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50117
+  sha256: ec6c0aa6f3aab5b571d355ee919411d5eb5830812e14c93999afdfd07b9f847b
+  id: '50117'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

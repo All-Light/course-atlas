@@ -1,0 +1,71 @@
+course: 1BL810
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Bioinformatics in the School for Teachers in Lower and Upper Secondary School
+credits: 3.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-25'
+prerequisites:
+  text: Teacher's degree with a focus on work in compulsory school years 7-9 and/or upper secondary school.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives: []
+    equivalent_ok: true
+sections:
+  entry_requirements: Teacher's degree with a focus on work in compulsory school years 7-9 and/or upper
+    secondary school. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44819
+  sha256: 65dfa1c02c9a86c1b8089aaefb058ff28ebbbdfd744b26e5aa952afa26f4df28
+  id: '44819'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.571)

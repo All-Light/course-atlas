@@ -1,0 +1,111 @@
+course: 1DL400
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Database Design II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: Database design I. Computer Programming, second course, or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Database design I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: Database design I. Computer Programming, second course, or equivalent.
+  learning_outcomes: To pass the student must be able to use design, techniques and representation methods
+    that are used in modern database management systems for advanced applications.
+  content: |-
+    The course contains a deeper treatment of the database area that comprises
+
+    - introduction to safety and access control,
+    - mechanisms for data integrity,
+    - an overview of advanced design of database systems with procedural SQL and application interfaces,
+    - functions of active databases with database rules or triggers,
+    - an overview of the functions of object-oriented and object relational databases,
+    - query processing of database queries including relational algebra, relational calculus and query optimisation
+    - the structure and the functions of a data warehouse
+    - handling of non-conventional data within multimedia and spatial databases,
+    - the structure and the functions of distributed database systems,
+    - handling of XML-based data,
+    - the tuning of database parameters, and
+    - an overview of requirements from, and design of, advanced database applications.
+  instruction: Lectures, problem solving sessions, laboratory work and assignments. Also seminars and
+    guest lectures can occur.
+  assessment: |-
+    Written examination (3 credits) and assignments (2 credits).
+
+    When the course is given in a course block with Database Design I both courses are examined together.
+  other_directives: Courses can occur where Database Design I and Database Design II are given integrated
+    in a course block.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15071
+  sha256: 3b852c07fd51316211743e93bfc26779ac09d1208ebde7c5d8a73a8a77f5f4b1
+  id: '15071'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

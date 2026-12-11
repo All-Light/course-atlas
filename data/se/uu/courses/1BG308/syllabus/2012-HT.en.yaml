@@ -1,0 +1,156 @@
+course: 1BG308
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Ecotoxicology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-11-23'
+learning_outcomes:
+- id: LO1
+  text: describe sources, pathways, biotransformation and distribution of foreign chemicals in the environment
+- id: LO2
+  text: present and explain negative effects of foreign chemicals on different biological organisational
+    levels
+- id: LO3
+  text: estimate the risk for negative effects of a chemical to propagate between different biological
+    organisational levels based on toxicity, degradability, and bioavailability of the chemical
+- id: LO4
+  text: retrieve and critically evaluate toxicological information from different sources (Internet-based
+    databases, hand books, scientific articles)
+- id: LO5
+  text: independently carry out, and orally and in written form present, classification and labelling
+    of chemicals dangerous for the environment
+- id: LO6
+  text: independently carry out, and orally and in written form present, an environmental risk assessment
+    of a plant protection product
+modules:
+- name: 'Modules: Theory'
+  credits: 10.0
+- name: Project work
+  credits: 5.0
+prerequisites:
+  text: 120 credits including alternative 1) 60 credits biology and 30 credits chemistry or 30 credits
+    earth sciences; alternative 2) 90 credits biology. In both cases, the biology should contain Toxicology
+    least 12 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Toxicology
+          candidates: &id001
+          - 1BG209
+          - 3FX208
+      - any_of:
+        - kind: credits
+          min: 12.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Toxicology
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 12.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 120 credits including alternative 1) 60 credits biology and 30 credits chemistry
+    or 30 credits earth sciences; alternative 2) 90 credits biology. In both cases, the biology should
+    contain Toxicology least 12 credits.
+  learning_outcomes: |-
+    The main objective of the course is to give the students knowledge and skills that allow an overall assessment of dispersion, distribution, occurrence and effects within different biological organisational levels of foreign chemicals in the environment. To that end, the toxicological tools that were introduced during the course in toxicology will be further developed and used.
+
+    On completion of the course, the student should be able to
+
+    - describe sources, pathways, biotransformation and distribution of foreign chemicals in the environment
+    - present and explain negative effects of foreign chemicals on different biological organisational levels
+    - estimate the risk for negative effects of a chemical to propagate between different biological organisational levels based on toxicity, degradability, and bioavailability of the chemical
+    - retrieve and critically evaluate toxicological information from different sources (Internet-based databases, hand books, scientific articles)
+    - independently carry out, and orally and in written form present, classification and labelling of chemicals dangerous for the environment
+    - independently carry out, and orally and in written form present, an environmental risk assessment of a plant protection product
+  content: |-
+    Environmental chemistry: This part comprises an overview of different chemical groups of anthropogenic origin (pesticides, industrial chemicals, drugs) present in the environment. Focus will be towards their sources, routes, biotransformation and distribution between different parts of the environment.
+
+    Effects of anthropogenic chemicals: This part comprises negative effects of chemicals on different biological organisation levels (cell, organs, organism, population, ecosystem) with focus directed towards mechanistic issues. Two or three students per group perform two separate projects. The first deals with consequences of an accidental discharge into a river of a chemical dangerous for the environment. The second is an experimental study on fish where students examine potential effects of exposure to environmentally relevant chemicals either in field or laboratory. Both projects are completed with oral and written presentations.
+
+    Hazard assessment: This part comprises retrieval and critical evaluation of toxicological information form different sources (internet-based databases, hand books, scientific articles etc.) for classification and labelling of chemicals. The students perform as an individual project a classification and labelling of chemicals dangerous for the environment according to EU guidelines and present their findings orally and in written form. According to current legislation the chemical industry is responsible for classification and labelling of chemicals.
+
+    Environmental risk assessment: This part comprises environmental risk assessment of (1) plant protection products according to EU guidelines and (2) medical products according to the regulations used in Swedish drug industry. The environmental risk assessments are performed as small group projects and completed with oral and written presentations.
+  instruction: The teaching is given as lectures, seminars, laboratory sessions, calculation exercises
+    and project work. Active participation in the all parts of the project work is compulsory. In the
+    course, integrated communication training occurs.
+  assessment: |-
+    Modules: Theory 10 credits; Project work 5 credits
+
+    The theory is examined through written examination. The module project work is examined through written and oral presentation and critical evaluation of other course participant's project reports.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24416
+  sha256: ac34e6a2c7b278cf78b1698ef48978e1bd277029807d961bbe0aa8ca28743656
+  id: '24416'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.2)

@@ -1,0 +1,115 @@
+course: 2PS113
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Autism and Related Neurodevelopmental Conditions
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psychology
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2023-03-31'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognized
+    university. Also required are 90 credits in psychology with at least 7.5 credits in methods and statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psychology with at least 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: methods
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognized university. Also required are 90 credits in psychology with at least 7.5 credits in methods
+    and statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    Be able to present and contrast current theoretical perspectives on autism and other neurodevelopmental conditions, with a focus on theories related to psychological function/development.
+
+    Be able to describe and problematize current psychological research in the field.
+
+    Be able to present what literature says about the relation between different NPF diagnoses.
+
+    Be able to outline current perspectives on sex and gender in relation to neurodevelopmental conditions.
+
+    Show, describe and problematize different perspectives related to the concept of 'neurodiversity'.
+
+    Be able to analyse and suggest different ways that individuals with functional variations can become more involved in society and work life, as well as regarding support and interventions in school.
+
+    Show the ability to exemplify how the culture we live in affects our views of autism and related conditions.
+
+    Show the ability to identify one's own need for further knowledge in the area.
+  content: This course builds on previous coursework in developmental psychology, and gives students an
+    opportunity to delve into current issues, both in basic research and applied/societal questions in
+    relation to autism and other neurodevelopmental conditions.
+  instruction: The course is based on student-led activities and contains no lectures. The basic model
+    is that students read literature in a certain sub-area and seek additional material individually with
+    the help of study questions to then discuss in small groups. These seminars, which are led by the
+    students themselves with a teacher present as a 'sounding board', are presented through reports or
+    oral presentations where students are asked to, among other things, describe and discuss important
+    concepts and their relationships. The literature consists of theoretical, empirical and popular science
+    articles.
+  assessment: Active participation in group discussions, report writing and a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48989
+  sha256: 38756f4480a6f4d5b358da39e4aa0fe07f0297129b9d5c5682ea591e618d0271
+  id: '48989'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

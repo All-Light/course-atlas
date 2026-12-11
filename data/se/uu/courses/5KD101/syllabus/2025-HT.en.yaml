@@ -1,0 +1,70 @@
+course: 5KD101
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Kurdish A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Iranian Languages
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-02-28'
+prerequisites:
+  text: General entry requirements and English 6
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51822
+  sha256: 0067ae379db0a3838903373ba51f1ac208a9d247446d8366e8f3333d7d372895
+  id: '51822'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

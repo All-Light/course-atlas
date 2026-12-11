@@ -1,0 +1,76 @@
+course: 1DT044
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Operating Systems I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-13'
+prerequisites:
+  text: Computer Programming, first and second course, Computer Architecture first course.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+sections:
+  entry_requirements: Computer Programming, first and second course, Computer Architecture first course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15773
+  sha256: 935e3dd6bdc0a8585c8c12e27f162891e5a0ec047f3b714b55274fbf4b794785
+  id: '15773'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

@@ -1,0 +1,188 @@
+course: 1BG103
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Physiology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: plant structure, movement of water and solutes implant as well as water balance and uptake of
+    nutrients
+- id: LO2
+  text: the control of cell differentiation and tissue development by hormones and other regulating substances
+- id: LO3
+  text: control of flowering and seed development
+- id: LO4
+  text: photosynthesis and nitrogen metabolism
+- id: LO5
+  text: symbiosis and defence mechanisms
+- id: LO6
+  text: how plants are influenced by environmental factors such as light and temperature
+- id: LO7
+  text: the structure and function of animal tissues
+- id: LO8
+  text: the organisation, properties and functions of the nervous system
+- id: LO9
+  text: the design and specialisation of the sensory organs in different animals
+- id: LO10
+  text: digestion and the metabolism
+- id: LO11
+  text: blood circulation and respiration in land -, aquatic - and flying animals
+- id: LO12
+  text: water and ion balance, temperature regulation in invertebrates and vertebrates
+- id: LO13
+  text: hormonal regulation of physiological processes
+- id: LO14
+  text: reproductive physiology and defence systems in the body
+- id: LO15
+  text: how different animals have adapted to the normal environment and how they adapt to changes in
+    the environment
+prerequisites:
+  text: Evolution and diversity of organisms, 10 credit points/15 credits, Genetics and gene technology
+    10 credit points/15 credits, Cell biology 10 credit points/15 credits and chemistry 20 credit points/30
+    credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+        - kind: credits
+          min: 15.0
+          field: and chemistry 20 credit points/30 credits
+sections:
+  entry_requirements: Evolution and diversity of organisms, 10 credit points/15 credits, Genetics and
+    gene technology 10 credit points/15 credits, Cell biology 10 credit points/15 credits and chemistry
+    20 credit points/30 credits.
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    Understand and describe
+
+    - plant structure, movement of water and solutes implant as well as water balance and uptake of nutrients
+
+    - the control of cell differentiation and tissue development by hormones and other regulating substances
+
+    - control of flowering and seed development
+
+    - photosynthesis and nitrogen metabolism
+
+    - symbiosis and defence mechanisms
+
+    - how plants are influenced by environmental factors such as light and temperature
+
+    - the structure and function of animal tissues
+
+    - the organisation, properties and functions of the nervous system
+
+    - the design and specialisation of the sensory organs in different animals
+
+    - digestion and the metabolism
+
+    - blood circulation and respiration in land -, aquatic - and flying animals
+
+    - water and ion balance, temperature regulation in invertebrates and vertebrates
+
+    - hormonal regulation of physiological processes
+
+    - reproductive physiology and defence systems in the body
+
+    - how different animals have adapted to the normal environment and how they adapt to changes in the environment
+
+    Carry out basic physiological experiments on plants and non-invasive recordings on human subjects (temperature, heart- and pulse rate, respiration).
+
+    Actively participate in discussions during seminars on physiological and general issues in biology.
+
+    Compile, interpret, evaluate and present orally and in written reports results of project and laboratory practicals.
+
+    Apply and increase ability to search for information in the library and in databases and to critically review recent literature relevant for the course.
+
+    Write an essay in popular form, and review and comment essay written by another student.
+  content: |-
+    The course consists of two sub-courses � animal and plant physiology. Both sub-courses have a laboratory part (3 credits/sub-course) and a theory part (4 credits/sub-course). The essay assignment within plant - or animal physiology gives 1 credit.
+
+    The teaching is given as lectures, laboratory sessions, seminars and group assignments.
+
+    Anatomic studies (microscopy) of different plant preparations.
+
+    In the animal course, the students perform most of the experiment on themselves or through computer simulations. One experiment is made on organ from fish.
+
+    At seminars interesting biological and ethical issues are discussed (e.g. gene modified plants, animal experiments, the use of stem cells).
+  instruction: The teaching is given as lectures, laboratory sessions, seminars, literature presentations
+    and group assignments. Participation in the group exercises and the laboratory sessions is compulsory.
+  assessment: |-
+    One written test for each sub-course.
+
+    The results from laboratory sessions are presented orally at seminars.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12802
+  sha256: 4b3e59355f1d3945f640f238a29d02c9133aaa83498e0b50eaff136026c681b1
+  id: '12802'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.661
+      decision: provisional
+      reasons:
+      - 'unparsed line: Carry out basic physiological experiments on plants and non-invasive recordings '
+      - 'unparsed line: Actively participate in discussions during seminars on physiological and general'
+      - score 0.661 < 0.85 (unexplained_ratio 0.362)
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Both sub-courses have a laboratory part'''
+      - 'modules_sum_to_credits: 8.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.24
+      decision: review
+      reasons:
+      - score 0.24 < 0.85 (residual_ratio 0.44)

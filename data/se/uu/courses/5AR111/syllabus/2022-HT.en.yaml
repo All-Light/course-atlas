@@ -1,0 +1,71 @@
+course: 5AR111
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Archaeology, Basic Course A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Archaeology
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-03-08'
+prerequisites:
+  text: General entry requirements and History 1b or 1a1+1a2, Social Studies 1b or 1a1+1a2, English 6
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and History 1b or 1a1+1a2, Social Studies 1b or 1a1+1a2,
+    English 6
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45650
+  sha256: 14e637f11760b5e091859be108a31d8b87caa5fa8d5be1da74b15cc2b8e52f65
+  id: '45650'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,126 @@
+course: 1GE057
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Electromagnetic Geophysics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: Derive the differential equations governing electromagnetic induction in the Earth starting from
+    Maxwell's equations
+- id: LO2
+  text: Derive electromagnetic fields and their potentials owing to controlled (galvanic and inductive)
+    and natural sources over a stratified Earth
+- id: LO3
+  text: Develop least squares estimates of transfer functions from experimental time-series data
+- id: LO4
+  text: Describe and apply the fundamental properties of the impedance tensor and other transfer functions
+    for plane waves over an Earth of arbitrary dimension accounting for galvanic distortion
+- id: LO5
+  text: Explain the principles of numerical models like finite-difference and integral equation methods
+    to solve forward problems in 2D and 3D
+- id: LO6
+  text: Explain how model sensitivities can be calculated using the reciprocity theorem
+- id: LO7
+  text: Make recommendations as what technique is best suited for solving a given electromagnetic problem
+    with respect to depth penetration and resolution
+modules:
+- name: Written examination
+  credits: 8.0
+- name: Homework assignments
+  credits: 1.0
+- name: Oral presentation
+  credits: 1.0
+prerequisites:
+  text: 180 credits including 80 credits in physics and mathematics, including The Earth's Potential Fields,
+    5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: physics
+      - any_of:
+        - kind: course
+          title: The Earth's Potential Fields
+          code: 1GE035
+          credits: 5.0
+sections:
+  entry_requirements: 180 credits including 80 credits in physics and mathematics, including The Earth's
+    Potential Fields, 5 credits.
+  learning_outcomes: |-
+    After completing the course the student is expected to be able to :
+
+    - Derive the differential equations governing electromagnetic induction in the Earth starting from Maxwell's equations.
+    - Derive electromagnetic fields and their potentials owing to controlled (galvanic and inductive) and natural sources over a stratified Earth.
+    - Develop least squares estimates of transfer functions from experimental time-series data.
+    - Describe and apply the fundamental properties of the impedance tensor and other transfer functions for plane waves over an Earth of arbitrary dimension accounting for galvanic distortion.
+    - Explain the principles of numerical models like finite-difference and integral equation methods to solve forward problems in 2D and 3D.
+    - Explain how model sensitivities can be calculated using the reciprocity theorem.
+    - Make recommendations as what technique is best suited for solving a given electromagnetic problem with respect to depth penetration and resolution.
+  content: 'Introduction Maxwell’s equations. Reflection and refraction of plane waves. Potentials of
+    electric and magnetic fields. Sources in unbounded media. Finite sources: magnetic and electric dipoles.
+    Time series analysis. Least squares and robust least squares estimates. Electromagnetic transfer functions.
+    Distortion of electromagnetic fields. Numerical modelling: integral equations and finite differences.
+    Computation of sensitivities. Geoelectric methods.'
+  instruction: Lectures, home work assignments, problem solution and computer exercises.
+  assessment: Written examination (8 credits), homework assignments (1 credit), and oral presentation
+    (1 credit).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31964
+  sha256: 357cee04578d2b55eb2ecf872f53d555e0dca21f71bd42cd49f200c7cd5e1edb
+  id: '31964'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)

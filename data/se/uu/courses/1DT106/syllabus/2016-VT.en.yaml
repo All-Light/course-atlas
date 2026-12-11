@@ -1,0 +1,113 @@
+course: 1DT106
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Programming Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Embedded Systems
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: Develop low-level embedded software using high level programming in e.g. C
+- id: LO2
+  text: Explain the most important features of real-time operating systems, and their use in embedded
+    software
+- id: LO3
+  text: Use programming patterns that take into account limitations of embedded hardware platforms, e.g.
+    memory size, processor capacity, and bandwidth
+- id: LO4
+  text: Discuss basic mechanisms for establishing fault tolerance and recovery
+- id: LO5
+  text: Explain basic approaches in validating the functionality of embedded software
+modules:
+- name: The course is examined with exam and assignments, the theory part consists of
+  credits: 3.0
+- name: The practical
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems. Real Time Systems.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Real Time Systems
+          code: 1DT004
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems. Real Time Systems.
+  learning_outcomes: |-
+    To pass, a student must be able to:
+
+    - Develop low-level embedded software using high level programming in e.g. C.
+    - Explain the most important features of real-time operating systems, and their use in embedded software.
+    - Use programming patterns that take into account limitations of embedded hardware platforms, e.g. memory size, processor capacity, and bandwidth.
+    - Discuss basic mechanisms for establishing fault tolerance and recovery .
+    - Explain basic approaches in validating the functionality of embedded software.
+  content: 'The course covers the following areas: development environments for embedded software, resource
+    aware programming, hardware programming, developing multi-threaded software, inter-process communication
+    with shared memory and message passing, programming using real time operating systems, fault detection
+    and testing, and fault tolerance and fault recovery.'
+  instruction: Lectures, lessons, assignments, and labs .
+  assessment: The course is examined with exam and assignments, the theory part consists of 3 credits
+    and the practical 2 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32274
+  sha256: 168cfddd308577b0dd06fc8aa9d0b16ce91de2d549b9eb39adb075f9c85e463f
+  id: '32274'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

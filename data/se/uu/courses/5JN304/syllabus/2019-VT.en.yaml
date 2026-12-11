@@ -1,0 +1,74 @@
+course: 5JN304
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Indology C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indology
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-03-07'
+prerequisites:
+  text: Sanskrit A and at least 22.5 credits from Sanskrit B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sanskrit A
+          code: 5JN101
+      - any_of:
+        - kind: course
+          title: Sanskrit B
+          code: 5JN201
+sections:
+  entry_requirements: Sanskrit A and at least 22.5 credits from Sanskrit B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37973
+  sha256: cd7d9da20692ec85968c0ae7baa864e23f083f33645258384e8bb5d8225a0abc
+  id: '37973'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

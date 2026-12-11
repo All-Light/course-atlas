@@ -1,0 +1,101 @@
+course: 1MS369
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Generalised Linear Models
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: give an account of the idea of generalising of linear modelling
+- id: LO2
+  text: find the right link function
+- id: LO3
+  text: apply the maximum likelihood inference to general linear models
+- id: LO4
+  text: give an account of the quasi likelihood approach
+- id: LO5
+  text: carry out tests in general linear models
+- id: LO6
+  text: use R for analysing real data sets
+- id: LO7
+  text: be able to interpret the results in practical examples
+prerequisites:
+  text: 120 credits including 90 credits mathematics with Regression analysis
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Regression analysis
+          code: 1MS555
+sections:
+  entry_requirements: 120 credits including 90 credits mathematics with Regression analysis
+  learning_outcomes: |-
+    In order to pass the course the student should be able to
+
+    - give an account of the idea of generalising of linear modelling;
+    - find the right link function
+    - apply the maximum likelihood inference to general linear models;
+    - give an account of the quasi likelihood approach;
+    - carry out tests in general linear models;
+    - use R for analysing real data sets;
+    - be able to interpret the results in practical examples.
+  content: Models with different link functions. Binary (logistic) regression, Estimation and model fitting.
+    Residual analysis. Mixed effext models. Hierarchical models. Practical examples. R commands.
+  instruction: Lectures and computer sessions.
+  assessment: Written examination at the end of the course. Complulsory assignments during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31969
+  sha256: d0049007dfa20c496522018974b492923c7a8ddfdbffca16384e893e11da60e3
+  id: '31969'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

@@ -1,0 +1,168 @@
+course: 1TE056
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Hydroelectric Power and Control Power
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energy Technology
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: calculate spillway capacity
+- id: LO2
+  text: describe how a river is regulated for regulating power and base load
+- id: LO3
+  text: explain frequency stability and voltage regulation and perform analyses with the use of the swing
+    equation
+- id: LO4
+  text: reason on the environmental aspects of hydropower
+- id: LO5
+  text: perform calculations using Eulers turbine equaions
+- id: LO6
+  text: describe the difference between different turbines
+- id: LO7
+  text: perform calculations on pressure transients in the water ways
+- id: LO8
+  text: calculate active and reactive power from basic generator parameters
+- id: LO9
+  text: explain how power is transmitted in the power system
+prerequisites:
+  text: 120 credits including Mechanics and Flow Dynamics/Fluid mechanics/Power Engineering. The course
+    is offered in two parallel versions, Flow Dynamics/Fluid mechanics is essential to be able to read
+    Fluid mechanics orientation and Power Engineering in order to read Power engineering orientation.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Fluid mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+        - kind: course
+          title: Fluid mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+      - any_of:
+        - kind: course
+          title: Fluid mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+      - any_of:
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Power engineering
+          code: 1TE655
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Mechanics and Flow Dynamics/Fluid mechanics/Power Engineering.
+    The course is offered in two parallel versions, Flow Dynamics/Fluid mechanics is essential to be able
+    to read Fluid mechanics orientation and Power Engineering in order to read Power engineering orientation.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - calculate spillway capacity,
+    - describe how a river is regulated for regulating power and base load,
+    - explain frequency stability and voltage regulation and perform analyses with the use of the swing equation,
+    - reason on the environmental aspects of hydropower.
+
+    Besides the basic requirements, students following the hydraulic specification will be able to:
+
+    - perform calculations using Eulers turbine equaions,
+    - describe the difference between different turbines,
+    - perform calculations on pressure transients in the water ways.
+
+    Besides the basic requirements, students following the electrical specification will be able to:
+
+    - calculate active and reactive power from basic generator parameters
+    - explain how power is transmitted in the power system
+  content: |-
+    History and hydropower layout, Dams, spillways and waterways, Meteorology, hydrology and water access, regulation and dynamics, environment and laws, marine current power, pumped hydropower, production planning.
+
+    Hydraulic specification: Hydraulics, applied fluid mechanics, Turbine and draft tube, Hydraulic transients
+
+    Elelctrical specification: Generator, generator behaviour on the grid, transmission of power.
+  instruction: Lectures and tutorials as well as seminars.
+  assessment: |-
+    Written exam at the end of the course. Active participation in seminars.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in a degree together with 1TE029, 1TE208 eller 1ET202
+    - Hydroelectric power - Technology and Systems.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45080
+  sha256: 69914418e5ce4e5f30163b25e32c5345a2c436c9e4cf57567a5a0d6aa5a01bef
+  id: '45080'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.76
+      decision: provisional
+      reasons:
+      - 'unparsed line: Besides the basic requirements, students following the hydraulic specification
+        w'
+      - 'unparsed line: Besides the basic requirements, students following the electrical specification '
+      - score 0.76 < 0.85 (unexplained_ratio 0.237)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.234
+      decision: review
+      reasons:
+      - score 0.234 < 0.85 (residual_ratio 0.377)

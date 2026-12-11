@@ -1,0 +1,120 @@
+course: 1BG201
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Microbial Genetics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+prerequisites:
+  text: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75 credits in
+    Biology and 20 points/30 credits in Chemistry. Biology courses should include Cell Biology, Genetics
+    and Gene Technology, Structure and Physiology of Organisms, and Ecology. Alternatively, one year of
+    Chemistry together with 20 points/30 credits in Biology including Structure and Physiology of Organisms
+    and Genetics and Gene Technology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: Biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Chemistry
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+        - kind: credits
+          min: 30.0
+          field: Biology
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+    equivalent_ok: true
+sections:
+  entry_requirements: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75
+    credits in Biology and 20 points/30 credits in Chemistry. Biology courses should include Cell Biology,
+    Genetics and Gene Technology, Structure and Physiology of Organisms, and Ecology. Alternatively, one
+    year of Chemistry together with 20 points/30 credits in Biology including Structure and Physiology
+    of Organisms and Genetics and Gene Technology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12798
+  sha256: caa5bdecdc6cb053e3715731878718120e098bef32cc1d62041f50498abe2e96
+  id: '12798'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.25
+      decision: review
+      reasons:
+      - score 0.25 < 0.85 (residual_ratio 0.367)

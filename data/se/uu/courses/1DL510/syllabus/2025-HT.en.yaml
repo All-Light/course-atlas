@@ -1,0 +1,121 @@
+course: 1DL510
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Degree Project E in Data Science
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-10-14'
+learning_outcomes:
+- id: LO1
+  text: plan and carry out individual project work in the field of data science within given time frames
+- id: LO2
+  text: critically analyze an open problem, formulate sub-problems, and find and choose solutions to these
+- id: LO3
+  text: independently seek, evaluate and use scientific and technical information to achieve project objectives
+- id: LO4
+  text: demonstrate a workable solution to a complex data science task, and show that it meets the given
+    specification
+- id: LO5
+  text: make assessments taking into account relevant scientific, societal and ethical aspects in the
+    application of data science
+- id: LO6
+  text: present, in writing and orally, prerequisites, argue for the chosen solution method and present
+    results
+- id: LO7
+  text: give constructive criticism of others' texts in the main area
+prerequisites:
+  text: A Bachelor's degree and, in addition at least 30 credits in data science at Master's level. Data,
+    ethics and law. Participation in course Project in Data Science. Admission requires a project plan
+    accepted by the department. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: data science at Master's level
+      - any_of:
+        - kind: course
+          title: Data, ethics and law
+          code: 1DL002
+      - any_of:
+        - kind: course
+          title: Project in Data Science
+          code: 1DL507
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree and, in addition at least 30 credits in data science at Master's
+    level. Data, ethics and law. Participation in course Project in Data Science. Admission requires a
+    project plan accepted by the department. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to
+
+    - plan and carry out individual project work in the field of data science within given time frames,
+    - critically analyze an open problem, formulate sub-problems, and find and choose solutions to these,
+    - independently seek, evaluate and use scientific and technical information to achieve project objectives,
+    - demonstrate a workable solution to a complex data science task, and show that it meets the given specification,
+    - make assessments taking into account relevant scientific, societal and ethical aspects in the application of data science,
+    - present, in writing and orally, prerequisites, argue for the chosen solution method and present results,
+    - give constructive criticism of others' texts in the main area.
+  content: Independent degree project at a data science company or research lab.
+  instruction: Lectures, project work, supervision.
+  assessment: |-
+    For a passing grade, an approved oral and written presentation of the degree project is required. The written presentation must consist of a scientific report, a popular science summary and a summary in English. In order to be approved, the student must also have opposed another degree project in data science
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51067
+  sha256: cb85f79f329211fdbd291433f9388335ccd9ff6cb8e0c215ba11c184a0b469d5
+  id: '51067'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.544
+      decision: review
+      reasons:
+      - score 0.544 < 0.85 (residual_ratio 0.271)

@@ -1,0 +1,85 @@
+course: 1FA467
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Specialised Course on Topics in Quantum Technology
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+  - field: Quantum Technology
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-28'
+prerequisites:
+  text: 180 credits in science/engineering. Participation in Quantum Mechanics, Advanced Course. Admission
+    requires a project plan accepted by the department. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Quantum Mechanics, Advanced Course
+          code: 1FA352
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits in science/engineering. Participation in Quantum Mechanics, Advanced
+    Course. Admission requires a project plan accepted by the department. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48049
+  sha256: de3870f772255d50ef0d67496cf5b4d0e0f96fe9e61ed2ea95f926a34d446b8a
+  id: '48049'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

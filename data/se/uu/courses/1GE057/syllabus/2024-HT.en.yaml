@@ -1,0 +1,152 @@
+course: 1GE057
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Electromagnetic Geophysics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-10'
+learning_outcomes:
+- id: LO1
+  text: Derive the differential equations governing electromagnetic induction in the Earth starting from
+    Maxwell's equations
+- id: LO2
+  text: Derive electromagnetic fields and their potentials owing to controlled sources (both galvanically
+    and inductively coupled) and natural sources over a stratified Earth
+- id: LO3
+  text: Develop least-squares estimates of transfer functions between electric and magnetic fields from
+    experimental time-series data
+- id: LO4
+  text: Describe and apply the fundamental properties of the impedance tensor and other transfer functions
+    over an Earth of arbitrary dimension accounting for galvanic distortion
+- id: LO5
+  text: Explain the principles of numerical methods like integral-equation, finite-difference and finite-element
+    methods to solve forward problems in 2D and 3D
+- id: LO6
+  text: Develop and apply methods to compute model sensitivities
+- id: LO7
+  text: Describe and analyse instrumental effects on frequency- and time-domain electromagnetic data
+- id: LO8
+  text: Make recommendations as to what electromagnetic technique is best suited for studying a given
+    geological or hydrological target with respect to depth penetration and resolution
+- id: LO9
+  text: Design electromagnetic field campaigns
+- id: LO10
+  text: Analyse models computed from electromagnetic data for ambiguity in form of equivalence and suppression
+    of model structures
+modules:
+- name: Written examination
+  credits: 6.0
+- name: Homework assignments
+  credits: 2.0
+- name: Oral presentation
+  credits: 2.0
+prerequisites:
+  text: 180 credits including (1) 80 credits in physics and mathematics or (2) 70 credits in earth science
+    and 45 credits in physics and mathematics. In both cases The Earth's Potential Fields, 5 credits.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: physics
+      - any_of:
+        - kind: credits
+          min: 70.0
+          field: earth science
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: physics
+      - any_of:
+        - kind: course
+          title: The Earth's Potential Fields
+          code: 1GE035
+          credits: 5.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits including (1) 80 credits in physics and mathematics or (2) 70 credits
+    in earth science and 45 credits in physics and mathematics. In both cases The Earth's Potential Fields,
+    5 credits. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After successful completion of the course, the student should be able to
+
+    - Derive the differential equations governing electromagnetic induction in the Earth starting from Maxwell's equations.
+    - Derive electromagnetic fields and their potentials owing to controlled sources (both galvanically and inductively coupled) and natural sources over a stratified Earth.
+    - Develop least-squares estimates of transfer functions between electric and magnetic fields from experimental time-series data.
+    - Describe and apply the fundamental properties of the impedance tensor and other transfer functions over an Earth of arbitrary dimension accounting for galvanic distortion.
+    - Explain the principles of numerical methods like integral-equation, finite-difference and finite-element methods to solve forward problems in 2D and 3D.
+    - Develop and apply methods to compute model sensitivities.
+    - Describe and analyse instrumental effects on frequency- and time-domain electromagnetic data.
+    - Make recommendations as to what electromagnetic technique is best suited for studying a given geological or hydrological target with respect to depth penetration and resolution.
+    - Design electromagnetic field campaigns.
+    - Analyse models computed from electromagnetic data for ambiguity in form of equivalence and suppression of model structures.
+  content: 'Introduction to Maxwell''s equations. Reflection and refraction of plane waves. Potentials
+    of electric and magnetic fields. Sources in unbounded media. Finite sources: magnetic and electric
+    dipoles. Time-series analysis including least-squares estimates of transfer functions. Electromagnetic
+    transfer functions and their properties. Distortion of electromagnetic fields and transfer functions.
+    Numerical modeling: integral-equation, finite-difference or finite-element methods. Computation of
+    sensitivities. Frequency-domain and time-domain electromagnetic methods and instrumentation. Geoelectric
+    methods. Equivalence and suppression problems.'
+  instruction: Lectures, home work assignments, problem solution and computer exercises.
+  assessment: |-
+    Written examination (6 credits), homework assignments (2 credits), and oral presentation (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49358
+  sha256: 0eedb87a2dce4137639a37f4cd8b91d44f34ab2ac44946e01b16ed5104ae3b68
+  id: '49358'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

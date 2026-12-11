@@ -1,0 +1,79 @@
+course: 3FF209
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Applied Pharmaceutical Structural Bioinformatics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2016-05-26'
+prerequisites:
+  text: 150 credits in chemistry, biology, biochemistry, pharmacy, medicine or dentistry; or other equivalent
+    education under special review.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: chemistry
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits in chemistry, biology, biochemistry, pharmacy, medicine or dentistry;
+    or other equivalent education under special review.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33310
+  sha256: bb7d9aa1112b49a1cb7e1b265b3312b332c19661af30db0f0d1ee5a5e99dabf5
+  id: '33310'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.106
+      decision: review
+      reasons:
+      - score 0.106 < 0.85 (residual_ratio 0.562)

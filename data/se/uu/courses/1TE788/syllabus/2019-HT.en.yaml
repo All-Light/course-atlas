@@ -1,0 +1,79 @@
+course: 1TE788
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Regulatory Systems, Patient Safety and Ethics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-03-05'
+prerequisites:
+  text: Introduction to Biomedical Engineering, Medical instrumentation and Quality Management.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Medical instrumentation
+          code: 1TE786
+      - any_of:
+        - kind: course
+          title: Quality Management
+          candidates:
+          - 1TG243
+          - 1TG285
+          - 1TS336
+sections:
+  entry_requirements: Introduction to Biomedical Engineering, Medical instrumentation and Quality Management.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37935
+  sha256: 0311716977ba2a7aca17ec9737b1d325372e8ea3ae1b6c5ac9e7e3cbcd339ba6
+  id: '37935'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.4
+      decision: review
+      reasons:
+      - score 0.4 < 0.85 (residual_ratio 0.333)

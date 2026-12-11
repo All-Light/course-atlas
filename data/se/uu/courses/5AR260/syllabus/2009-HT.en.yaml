@@ -1,0 +1,76 @@
+course: 5AR260
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Archaeology A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Archaeology
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2008-10-28'
+prerequisites:
+  text: Swedish B/Swedish as a Second Language B, History A, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish as a Second Language B
+          code: 5NS187
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: Swedish B/Swedish as a Second Language B, History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19365
+  sha256: 6cc69a994a621b988ecd99271b1c8cefe6bfba9e3a39647c61bdd768255b142f
+  id: '19365'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

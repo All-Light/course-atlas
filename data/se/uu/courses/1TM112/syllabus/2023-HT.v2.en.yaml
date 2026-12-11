@@ -1,0 +1,145 @@
+course: 1TM112
+institution: uu
+lang: en
+valid_from: 2023-HT
+variant: 2
+title: Computational Mechanics of Materials I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materials Engineering
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: apply the concept of elastic stored energy to analyse deformations and forces in linearly elastic
+    bodies
+- id: LO2
+  text: identify degrees of freedom and boundary conditions in a discrete elastic system and solve them
+    by matrix methods
+- id: LO3
+  text: formulate the FE equations with weak form / virtual work principle for various problems that can
+    be described with partial differential equations and give a physical interpretation of the different
+    input terms
+- id: LO4
+  text: apply FE to solve 1D or 2D problems in linearly elastic material mechanics, stationary heat conduction
+    and other simpler physical phenomena
+- id: LO5
+  text: implement simple FE solvers in Matlab
+modules:
+- name: Assignments
+  credits: 5.0
+prerequisites:
+  text: 120 credits in science/engineering. Either 1) Participation in the courses Solid Mechanics and
+    Introduction to Additive Manufacturing, or 2) Participation in the courses Solid Mechanics and Introduction
+    to Materials Engineering, or 3) Solid Mechanics, Numerical Analysis and Linear Algebra II. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Solid Mechanics
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+      - any_of:
+        - kind: course
+          title: Additive Manufacturing
+          candidates:
+          - 1TM009
+          - 1TM120
+        - kind: course
+          title: Solid Mechanics
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+      - any_of:
+        - kind: course
+          title: Solid Mechanics
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Either 1) Participation in the courses Solid
+    Mechanics and Introduction to Additive Manufacturing, or 2) Participation in the courses Solid Mechanics
+    and Introduction to Materials Engineering, or 3) Solid Mechanics, Numerical Analysis and Linear Algebra
+    II. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - apply the concept of elastic stored energy to analyse deformations and forces in linearly elastic bodies,
+    - identify degrees of freedom and boundary conditions in a discrete elastic system and solve them by matrix methods,
+    - formulate the FE equations with weak form / virtual work principle for various problems that can be described with partial differential equations and give a physical interpretation of the different input terms,
+    - apply FE to solve 1D or 2D problems in linearly elastic material mechanics, stationary heat conduction and other simpler physical phenomena,
+    - implement simple FE solvers in Matlab.
+  content: |-
+    The course aims to provide a systematic approach to numerically solve simpler problems in e.g. material mechanics, stationary heat conduction and other physical phenomena.
+
+    Energy methods, strong and weak formulation for analysis of physical field problems. Approximate approaches for the finite element method (FE) and the residual method. One- and two-dimensional isoparametric elements. Formulation of FE equations and their implementation in Matlab. Solution of simpler problems in material mechanics using the implemented FE algorithms in Matlab.
+  instruction: Lectures, lessons/exercises.
+  assessment: |-
+    Assignments (5 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48480
+  sha256: 800cf99d3705041f7478949bb8da39ced582a92f7a6693d135d52baa7a591473
+  id: '48480'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.362
+      decision: review
+      reasons:
+      - score 0.362 < 0.85 (residual_ratio 0.292)

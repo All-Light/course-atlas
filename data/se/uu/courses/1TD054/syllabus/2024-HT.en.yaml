@@ -1,0 +1,116 @@
+course: 1TD054
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Accelerator-Based Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+  - field: Data Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: write efficient code directly adapted to a specific accelerator type to solve specific problems
+- id: LO2
+  text: use frameworks that offer abstractions of accelerator technology
+- id: LO3
+  text: identify and motivate strengths and weaknesses of different accelerator architectures for given
+    problems
+- id: LO4
+  text: reason about data locality in heterogeneous systems
+- id: LO5
+  text: measure and improve the performance of self-written and framework-based accelerator code
+modules:
+- name: Laboratory work and assignments
+  credits: 3.0
+- name: Projects
+  credits: 2.0
+prerequisites:
+  text: 120 credits. High Performance and Parallel Computing or High Performance Programming. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: High Performance Programming
+          code: 1TD062
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits. High Performance and Parallel Computing or High Performance Programming.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - write efficient code directly adapted to a specific accelerator type to solve specific problems;
+    - use frameworks that offer abstractions of accelerator technology;
+    - identify and motivate strengths and weaknesses of different accelerator architectures for given problems;
+    - reason about data locality in heterogeneous systems;
+    - measure and improve the performance of self-written and framework-based accelerator code;
+  content: Orientation about characteristics for, among other things, the architecture types CPU, GPU,
+    and wide vector instructions. Memory architectures and the relationship between the host CPU and other
+    devices. Parallel computing patterns (reductions, parallel for loops) and Memory access patterns of
+    CPU, GPU and wide vector instructions. CUDA programming and explicit vector operations. Solutions
+    in traditionally compiled and interpreted languages to use accelerators. Profiling of the relevant
+    solutions.
+  instruction: Lectures, computer labs, assignments and projects.
+  assessment: |-
+    Oral presentation of laboratory work and projects. Written assignments and project report. Laboratory work and assignments (3 credits) and projects (2 credits).
+
+    If there are special reasons, the examiner may make an exception from the specified examination method and allow an individual student to be examined in another way. Special reasons may, for example, be information about special pedagogical support from the university's coordinator for students with disabilities.
+  other_directives: The course cannot be included in the same degree as 1TD055.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49520
+  sha256: ee0deac64254534dfb92d6ca98d90875fc0d1c7e43e1d622ad4740abf7fd4f2b
+  id: '49520'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

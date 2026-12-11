@@ -1,0 +1,106 @@
+course: 1ME420
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Degree Project C in Meteorology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-04-11'
+prerequisites:
+  text: 60 credits in Physics including at least 10 credits in meteorology (e.g. Introductory course in
+    Meteorology 5 credits and Meteorology and climate variations 5 credits)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Physics
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: meteorology
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: and Meteorology
+      - any_of:
+        - kind: course
+          title: climate variations
+          code: 1ME404
+          credits: 5.0
+sections:
+  entry_requirements: 60 credits in Physics including at least 10 credits in meteorology (e.g. Introductory
+    course in Meteorology 5 credits and Meteorology and climate variations 5 credits)
+  learning_outcomes: |-
+    After the course the student shall:
+
+    -Know how to seek, gather, value and critically examine relevant information for a certain problem and be able to critically discuss the topics of the subject.
+
+    -Show that they individually van identify, formulate and solve problems and to do that within a given time frame.
+
+    -Show ability to in orally and in text describe the given subject, and know how to discuss information and solutions with different groups.
+
+    -Show that they got what it takes to perform an individual degree project within the given program
+  content: Within the course the student will perform an individual degree project in physics, meteorology.
+    During the project the student will train and use abilities that are required for a B.Sc. degree in
+    Physics. Within the project the student shall apply its knowledge in physics and meteorology to solve
+    the problem. The project is normally designed as a research or of a develop type project.
+  instruction: The teaching is individual and depends on the form of the project. Individual supervision
+    but also other types of teaching may occur. The course ends with a seminary, where the student orally
+    present the project work.
+  assessment: The course is graded based on the written report and the oral presentation.
+  other_directives: Before the course result is registered the report must be printed and registered in
+    the database Diva.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23433
+  sha256: cef37682961df26cb6ce6b7842a0ecc720ce46d9f3bd6ec754ce476500679a54
+  id: '23433'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

@@ -1,0 +1,81 @@
+course: 1TM034
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Bio-MEMS and Organs-on-Chip
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materials Engineering
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-25'
+prerequisites:
+  text: 120 credits in science/engineering. Micro- and Nanotechnology I must have been taken. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Micro- and Nanotechnology I
+          code: 1TE015
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Micro- and Nanotechnology I must have been taken.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50891
+  sha256: cc6197bc77bd0e649571e4a1fbcb7cba02beaf48fcaced65ebb141ec57700e24
+  id: '50891'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

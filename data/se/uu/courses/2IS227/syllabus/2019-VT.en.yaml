@@ -1,0 +1,133 @@
+course: 2IS227
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Databases 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: explain how NoSQL databases function and discuss their differences and similarities with relational
+    databases
+- id: LO2
+  text: explain concepts relating to data warehouses, data mining and distributed databases, and relate
+    them to relational databases and NoSQL databases
+- id: LO3
+  text: implement database transactions programmatically
+- id: LO4
+  text: apply advanced technologies in relational databases, for example index, views, triggers and stored
+    procedures
+- id: LO5
+  text: design and manage NoSQL databases
+- id: LO6
+  text: implement database access using object-relational mapping (ORM) concepts
+- id: LO7
+  text: evaluate the suitability to apply relational databases and/or NoSQL databases to support information
+    management needs in organisations
+prerequisites:
+  text: 30 credits in information systems or equivalent including 7.5 credits in databases
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: information systems
+        - kind: credits
+          min: 7.5
+          field: databases
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 credits in information systems or equivalent including 7.5 credits in databases
+  learning_outcomes: |-
+    Regarding knowledge and understanding the student is expected to be able to on completion of the course:
+
+    - explain how NoSQL databases function and discuss their differences and similarities with relational databases,
+    - explain concepts relating to data warehouses, data mining and distributed databases, and relate them to relational databases and NoSQL databases.
+
+    Regarding competence and skills the student is expected to be able to on completion of the course:
+
+    - implement database transactions programmatically,
+    - apply advanced technologies in relational databases, for example index, views, triggers and stored procedures,
+    - design and manage NoSQL databases,
+    - implement database access using object-relational mapping (ORM) concepts.
+
+    Regarding judgement and approach the student should, on completion of the course, be able to:
+
+    - evaluate the suitability to apply relational databases and/or NoSQL databases to support information management needs in organisations.
+  content: |-
+    The course consists of two parts. The first part is a specialisation in relational databases where transaction management and multi-user systems are treated, as well as a specialisation in SQL. The second part of the course introduces various types of NoSQL databases with a focus on their use in applications and their functionality. Furthermore, the second part of the course addresses application domains as well as design considerations for database technologies.
+
+    Component 1: Relational databases 3 credits
+
+    The component contains a specialisation in relational databases and exercises to work with views index, triggers and stored procedures.
+
+    Component 2: NoSQL databases 2.5 credits
+
+    The component treats various types of NoSQL databases with a focus on their functionality and use.
+
+    Component 3: Databases 2 credits
+
+    Studies of and reflection on fields of use for relational databases and NoSQL databases, as well as how designs of various types of databases are influenced by technical preconditions and business needs.
+  instruction: The course is given in the form of lectures and laboratory work.
+  assessment: |-
+    The course is examined through written assignments and written exam.
+
+    For the grade Pass in the whole course, it is required that all components are passed. To pass with distinction is required passed with distinction on at least two of the components.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator or a decision by the department's working group for study matters.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38599
+  sha256: 8cd8d0df6cd2861722c9eb74fdb2ef6f10fa4bf05cceff13063f9783c10c901a
+  id: '38599'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.792
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding competence and skills the student is expected to be able to on complet'
+      - 'unparsed line: Regarding judgement and approach the student should, on completion of the course'
+      - score 0.792 < 0.85 (unexplained_ratio 0.198)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Component 1: Relational databases'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

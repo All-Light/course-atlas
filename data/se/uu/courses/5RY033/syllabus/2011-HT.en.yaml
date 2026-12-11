@@ -1,0 +1,60 @@
+course: 5RY033
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Academic Russian
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Slavic Languages
+    progression: A1N
+grading: U-G-VG
+decision:
+  'on': '2011-04-13'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=22325
+  sha256: 68188e9aed71fbc203ec09e71d7733a145c139fc20533e0909869eae80f154eb
+  id: '22325'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

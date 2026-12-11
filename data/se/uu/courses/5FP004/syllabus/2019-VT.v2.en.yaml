@@ -1,0 +1,95 @@
+course: 5FP004
+institution: uu
+lang: en
+valid_from: 2019-VT
+variant: 2
+title: Practical Philosophy C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Practical Philosophy
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-11-04'
+learning_outcomes:
+- id: LO1
+  text: a first contact with his or her own research, presented in the form of an essay
+- id: LO2
+  text: in-depth knowledge of two different areas of philosophy
+prerequisites:
+  text: Practical Philosophy A and B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Practical Philosophy A
+          code: 5FP006
+sections:
+  entry_requirements: Practical Philosophy A and B
+  learning_outcomes: |-
+    Upon completion of the course, the student is expected to have received
+
+    - a first contact with his or her own research, presented in the form of an essay
+    - in-depth knowledge of two different areas of philosophy
+  content: |-
+    The course consists of three parts:
+
+    - Elective course 1 (7.5 credits)
+    - Elective course 2 (7.5 credits)
+    - C-essay (15 credits)
+
+    The list of elective courses varies from term to term. Please contact the department for the current list.
+
+    The C-essay may be exchanged for two additional elective courses, but this alternative does not fulfil the requirements for the degree of Bachelor of Arts with practical philosophy as the main field of study. This alternative is mainly for exchange students whose universities do not allow essays at that level.
+  instruction: The education consists of lectures and seminars.
+  assessment: The examination of the C-essay is done by public defence of the student's essay. The examination
+    of the other parts is done through assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42944
+  sha256: f353c453466596ae8be9f81d4a56345d9ab0c31e9f7f157818340965dbc58931
+  id: '42944'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Elective course 1'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

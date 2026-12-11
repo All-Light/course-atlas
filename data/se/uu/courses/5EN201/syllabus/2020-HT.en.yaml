@@ -1,0 +1,73 @@
+course: 5EN201
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: English for Teachers 7-9 and Specialist Teachers T1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: English
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2020-01-09'
+prerequisites:
+  text: General entry requirements and English 6, Social Studies 1b/1a1+1a2 or English B, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6, Social Studies 1b/1a1+1a2 or English B,
+    Civics A
+  transitional: For transitional regulations in the case of changes in the syllabus, please contact the
+    student adviser.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42454
+  sha256: 402addaecec5c4615241d092d8e8a3a51bfc834c569fb1925b9031730a8d3ff0
+  id: '42454'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

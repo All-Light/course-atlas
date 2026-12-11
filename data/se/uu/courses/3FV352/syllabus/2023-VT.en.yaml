@@ -1,0 +1,71 @@
+course: 3FV352
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: Psychosocial Cancer Care
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Caring Sciences
+    progression: A1N
+  - field: Medical Science
+    progression: A1N
+grading: U-G
+decision:
+  by: The Board of the Nursing Programmes
+  'on': '2022-03-16'
+prerequisites:
+  text: A Bachelor of Science in Nursing, a Bachelor of Science in Occupational Therapy, a Bachelor of
+    Science in Physiotherapy or a Master of Science in Medicine.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: A Bachelor of Science in Nursing, a Bachelor of Science in Occupational Therapy,
+    a Bachelor of Science in Physiotherapy or a Master of Science in Medicine.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45599
+  sha256: a57da2115a083e4ef1e3ebfcfe30947b3871ede900d5b733f306e5149d80c295
+  id: '45599'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.5)

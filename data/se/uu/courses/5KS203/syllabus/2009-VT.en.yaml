@@ -1,0 +1,69 @@
+course: 5KS203
+institution: uu
+lang: en
+valid_from: 2009-VT
+title: Celtic History and Culture
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2008-10-23'
+prerequisites:
+  text: Competence in English equivalent to the level English B in Swedish upper secondary school (corresponding
+    to TOEFL score 550/213).
+  requirements:
+    alternatives: []
+    equivalent_ok: true
+sections:
+  entry_requirements: Competence in English equivalent to the level English B in Swedish upper secondary
+    school (corresponding to TOEFL score 550/213).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=17589
+  sha256: 3d225cd23ffcc3adb6c317cba908549533bdc30722dde4013e69b9698dfa2e67
+  id: '17589'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.556)

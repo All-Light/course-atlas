@@ -1,0 +1,94 @@
+course: 5NS216
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Multilingual Research
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Swedish
+    progression: A1N
+  - field: Swedish as a Second Language
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-10-01'
+prerequisites:
+  text: 120 credits, of which 90 credits including a Bachelor's thesis in a linguistic subject, alternatively
+    a Bachelor's degree in a linguistic subject, or a Bachelor's degree including 60 credits in Swedish/Nordic
+    languages or Swedish as a second language
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+      - any_of:
+        - kind: course
+          title: thesis
+          code: 2SK084
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Swedish/Nordic languages
+sections:
+  entry_requirements: 120 credits, of which 90 credits including a Bachelor's thesis in a linguistic subject,
+    alternatively a Bachelor's degree in a linguistic subject, or a Bachelor's degree including 60 credits
+    in Swedish/Nordic languages or Swedish as a second language
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51247
+  sha256: a491f55024b167df172afb0d8269b298d4a7a40a88a05f461ebeccec5812c367
+  id: '51247'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

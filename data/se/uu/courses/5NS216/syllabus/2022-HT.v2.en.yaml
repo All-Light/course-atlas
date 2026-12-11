@@ -1,0 +1,83 @@
+course: 5NS216
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Multilingual Research
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Swedish
+    progression: A1N
+  - field: Swedish as a Second Language
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-02-10'
+prerequisites:
+  text: 120 credits including 90 credits in a language subject. Proficiency in Swedish and English equivalent
+    to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: a language subject
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in a language subject. Proficiency in Swedish and
+    English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47004
+  sha256: 9fd5b5186030e75d02c7dc66f88cdd6a17fa38cd644bdc32a55cfaa51e399130
+  id: '47004'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.41
+      decision: review
+      reasons:
+      - score 0.41 < 0.85 (residual_ratio 0.36)

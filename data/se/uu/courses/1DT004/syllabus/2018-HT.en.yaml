@@ -1,0 +1,118 @@
+course: 1DT004
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Real Time Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-02-20'
+learning_outcomes:
+- id: LO1
+  text: Explain fundamental principles for programming of real time systems with time and resource limitations
+- id: LO2
+  text: Describe the foundation for programming languages developed for real time programming
+- id: LO3
+  text: Account for how real time operating systems are designed and functions
+- id: LO4
+  text: Describe what a real time network is
+- id: LO5
+  text: Use real time system programming languages and real time operating systems for real time applications
+- id: LO6
+  text: Analyse real time systems with regard to keeping time and resource restrictions
+modules:
+- name: The theory part consists of
+  credits: 7.0
+- name: The practical part of
+  credits: 3.0
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems.
+  learning_outcomes: |-
+    To pass, the student should be able to:
+
+    - Explain fundamental principles for programming of real time systems with time and resource limitations.
+    - Describe the foundation for programming languages developed for real time programming.
+    - Account for how real time operating systems are designed and functions.
+    - Describe what a real time network is.
+    - Use real time system programming languages and real time operating systems for real time applications.
+    - Analyse real time systems with regard to keeping time and resource restrictions.
+  content: |-
+    - Programming languages intended for real time systems, support in ordinary programming languages, e.g. "Ada tasking"
+    - Real time operating system (RTOS)
+    - System support: scheduling, resource handling
+    - Design and analysis of real time system software
+    - Modelling and verification of real time systems
+    - Reliability and fault tolerance
+    - Interrupts
+    - Fault recovery
+    - Distributed real time systems
+    - Real time communication
+    - Real time systems for multiprocessor systems
+  instruction: Lectures, lessons, assignments, labs and project.
+  assessment: Written test and assignments. The theory part consists of 7 credits and the practical part
+    of 3 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35745
+  sha256: 47d9a9503c4c7524ae5f74cbef9df9494978ed7189ee81ed79028436275e9ef0
+  id: '35745'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

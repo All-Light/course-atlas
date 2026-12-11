@@ -1,0 +1,70 @@
+course: 5HD001
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Introduction to Hindi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indology
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-03-11'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37977
+  sha256: 49c7fd72d1c3110b75fdf5a20d34b97a6f6c5a43862d2828864ff36fc1a6283e
+  id: '37977'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

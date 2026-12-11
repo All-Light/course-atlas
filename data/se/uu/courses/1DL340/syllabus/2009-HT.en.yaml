@@ -1,0 +1,110 @@
+course: 1DL340
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Artificial Intelligence
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: recognise that a problem is an AI-problem
+- id: LO2
+  text: model AI-problems and point out an appropriate solution (for example expert systems, search algorithms,
+    learning)
+- id: LO3
+  text: describe and use search methods, expert systems, statistical methods and simple methods for learning
+- id: LO4
+  text: discuss different definitions of AI, and relate those to the history of AI
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits with mathematics 20 credits and Computing Science 30 credits including a second course
+    in Computer Programming.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with mathematics 20 credits
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+sections:
+  entry_requirements: 120 credits with mathematics 20 credits and Computing Science 30 credits including
+    a second course in Computer Programming.
+  learning_outcomes: |-
+    In order to pass, the student must be able to
+
+    - recognise that a problem is an AI-problem,
+    - model AI-problems and point out an appropriate solution (for example expert systems, search algorithms, learning),
+    - describe and use search methods, expert systems, statistical methods and simple methods for learning,
+    - discuss different definitions of AI, and relate those to the history of AI.
+  content: |-
+    Heuristic search, knowledge representation, expert systems, learning systems.
+
+    Applications of AI, for instance in computer games.
+  instruction: Lectures and labs.
+  assessment: Written exam (3 credits) and assignments (2 credits) that are presented orally or in writing.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=17880
+  sha256: 33db83ec417cdba7d0aa8c78699dfb433e229f2cb01ef90349737357793e3df8
+  id: '17880'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

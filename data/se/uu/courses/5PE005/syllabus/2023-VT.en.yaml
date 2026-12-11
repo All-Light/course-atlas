@@ -1,0 +1,90 @@
+course: 5PE005
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: 'Longer Persian Translation Project: Literary Fiction'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Iranian Languages
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-09-02'
+prerequisites:
+  text: 120 credits including Persian A, Persian B, Persian C and Iranian Languages D. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Persian A
+          code: 5JR101
+      - any_of:
+        - kind: course
+          title: Persian B
+          code: 5JR201
+      - any_of:
+        - kind: course
+          title: Persian C
+          code: 5JR315
+      - any_of:
+        - kind: course
+          title: Iranian Languages D
+          code: 5JR415
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Persian A, Persian B, Persian C and Iranian Languages D. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47074
+  sha256: 36c2eaeb93101cec55b59ff77d6fb3a3a9c9b1483f559323268f187389740dcb
+  id: '47074'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

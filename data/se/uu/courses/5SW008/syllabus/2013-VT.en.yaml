@@ -1,0 +1,69 @@
+course: 5SW008
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Swahili Literature
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2012-10-22'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26942
+  sha256: 1ec395d3a71f924d2c0e6fb07d0ac5cec374eac1972637229cd93c555551a028
+  id: '26942'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,140 @@
+course: 1TE663
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: Microcontroller Programming
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2014-05-09'
+learning_outcomes:
+- id: LO1
+  text: design and implement an embedded system based on an eight bit microcontroller, taking into account
+    energy conservation and possible software errors
+- id: LO2
+  text: program a microcontroller using C, including hardware configuration and interrupt service routines
+- id: LO3
+  text: manage parallel processes with different priority and real time constraints without the aid of
+    an operating system
+- id: LO4
+  text: select data types and algorithms suitable for the architecture and instruction set of a given
+    microcontroller
+- id: LO5
+  text: give a detailed description of limitations of the chosen system design
+- id: LO6
+  text: debug a microcontroller application using different tools
+prerequisites:
+  text: '120 credits in science/engineering, of which 60 credits in computer science, including courses
+    in Computer Architecture and Imperative Programming. Alternative: 120 credits in science/engineering,
+    of which 60 credits within electrical engineering, including courses in analogue and digital electronics,
+    and imperative programming'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: electrical engineering
+      - any_of:
+        - kind: course
+          title: digital electronics
+          code: 1TE771
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: '120 credits in science/engineering, of which 60 credits in computer science, including
+    courses in Computer Architecture and Imperative Programming. Alternative: 120 credits in science/engineering,
+    of which 60 credits within electrical engineering, including courses in analogue and digital electronics,
+    and imperative programming'
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    - design and implement an embedded system based on an eight bit microcontroller, taking into account energy conservation and possible software errors,
+    - program a microcontroller using C, including hardware configuration and interrupt service routines,
+    - manage parallel processes with different priority and real time constraints without the aid of an operating system,
+    - select data types and algorithms suitable for the architecture and instruction set of a given microcontroller,
+    - give a detailed description of limitations of the chosen system design,
+    - debug a microcontroller application using different tools.
+  content: Typical architecture and internal units of a microcontroller, different types of memory. Interfacing
+    of analogue and digital signals, including basics of electronics. Serial communications. Low level
+    programming in C, drivers, interrupts service routines. Management of parallel processes without the
+    aid of an operating system, process priority, timing analysis, finite state machines. Instruction
+    and register sets and addressing modes for a given microcontroller family. Efficiency aspects on different
+    data types and code snippets in C. Development tools.
+  instruction: Lectures, laboratory work and project supervision.
+  assessment: Written and oral presentation together with demonstration of project work.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29482
+  sha256: 554952813db4e3d789c39477d7abdd27633d5700f1d321ae171fcae0e2664a8f
+  id: '29482'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.758
+      decision: provisional
+      reasons:
+      - score 0.758 < 0.85 (residual_ratio 0.128)

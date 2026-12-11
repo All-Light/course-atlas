@@ -1,0 +1,128 @@
+course: 1TD056
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Applied Finite Element Methods
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: explain fundamental concepts in mathematical modelling with partial differential equation, and
+    fundamental properties for elliptic, parabolic and hyperbolic equations
+- id: LO2
+  text: formulate and with a computer solve second order elliptic boundary value problems in one and two
+    spatial dimension using the finite element method
+- id: LO3
+  text: derive error bounds for elliptic equations in one and two spatial dimensions, and be able to use
+    these error bounds to construct adaptive algorithms for local mesh refinement
+- id: LO4
+  text: solve parabolic and hyperbolic partial differential equations using the finite element method
+    in space and finite differences in time, and to compare different time stepping algorithms and choose
+    appropriate algorithms for the problem at hand
+- id: LO5
+  text: use finite element software to solve more complicated problems, such as coupled systems of equations
+- id: LO6
+  text: evaluate different techniques for solving problems and be able to motivate when to use existing
+    software and when to write new code
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering including 30 credits in mathematics, where linear algebra and
+    vector calculus must be covered. Scientific Computing III. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including 30 credits in mathematics, where linear
+    algebra and vector calculus must be covered. Scientific Computing III. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain fundamental concepts in mathematical modelling with partial differential equation, and fundamental properties for elliptic, parabolic and hyperbolic equations;
+    - formulate and with a computer solve second order elliptic boundary value problems in one and two spatial dimension using the finite element method.
+    - derive error bounds for elliptic equations in one and two spatial dimensions, and be able to use these error bounds to construct adaptive algorithms for local mesh refinement.
+    - solve parabolic and hyperbolic partial differential equations using the finite element method in space and finite differences in time, and to compare different time stepping algorithms and choose appropriate algorithms for the problem at hand.
+    - use finite element software to solve more complicated problems, such as coupled systems of equations.
+    - evaluate different techniques for solving problems and be able to motivate when to use existing software and when to write new code.
+  content: |-
+    The content in the course is built up around a design problem, to solve a coupled physics model. This includes modifing the geometry and ensuring that the accuracy is at least as good as prescribed accuracy.
+
+    Classes of problems covered in the course are elliptic boundary value problems, hyperbolic and parabolic time dependent problems.
+
+    The Finite element tools used are surface representation in CAD systems, discrete finite element spaces in 1D and 2D, piecewise polynomial approximation (interpolation and projection, quadratures), mesh generation (triangulation in 1D and 2D, local mesh refinement, Delaunay and Voronoi).
+
+    Variational formulation, Galerkin FEM (Finite Element Method) in 1D and 2D including time-dependent problems, standard stability estimates, a priori and a posteriori error estimates in 1D for elliptic problems, a priori for 2D for elliptic problems).
+  instruction: Lectures, computer labs and assignments.
+  assessment: |-
+    Written exam (3hp) and assignments (2hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38791
+  sha256: 7abc6dac2b9e47a8658243db0c3502b9af72c9eee065862c78c277c8c6ed82a8
+  id: '38791'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.224
+      decision: review
+      reasons:
+      - score 0.224 < 0.85 (residual_ratio 0.484)

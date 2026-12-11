@@ -1,0 +1,132 @@
+course: 1GE052
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Applications of Geodynamics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-11-07'
+learning_outcomes:
+- id: LO1
+  text: Apply the equations of continuum mechanics to geodynamical problems
+- id: LO2
+  text: Code one- and two-dimensional finite difference and spectral models of linear systems using MATLAB
+- id: LO3
+  text: Describe the differences and limitations of different numerical techniques and choose the most
+    appropriate method accordingly
+- id: LO4
+  text: Explain the difference between Dirichlet and Neumann boundary conditions
+- id: LO5
+  text: Use the commercial code Comsol Multiphysics to solve a variety of dynamical problems
+- id: LO6
+  text: Produce visualisation of the output (graphs, contour plots, movies, etc.)
+modules:
+- name: Oral examination
+  credits: 2.0
+- name: Homework assignments
+  credits: 2.0
+- name: Oral presentation
+  credits: 1.0
+prerequisites:
+  text: 180 credits including 75 credits in physics and mathematics. Continuum Mechanics in Geophysics,
+    5 credits. Global Geophysics, 10 credits, or The Physics and Dynamics of the Earth, 5 credits. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: physics
+      - any_of:
+        - kind: course
+          title: Continuum Mechanics in Geophysics
+          code: 1GE048
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Global Geophysics
+          code: 1GE009
+          credits: 10.0
+        - kind: course
+          title: The Physics and Dynamics of the Earth
+          code: 1GE063
+          credits: 5.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits including 75 credits in physics and mathematics. Continuum Mechanics
+    in Geophysics, 5 credits. Global Geophysics, 10 credits, or The Physics and Dynamics of the Earth,
+    5 credits. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Apply the equations of continuum mechanics to geodynamical problems.
+    - Code one- and two-dimensional finite difference and spectral models of linear systems using MATLAB.
+    - Describe the differences and limitations of different numerical techniques and choose the most appropriate method accordingly.
+    - Explain the difference between Dirichlet and Neumann boundary conditions.
+    - Use the commercial code Comsol Multiphysics to solve a variety of dynamical problems.
+    - Produce visualisation of the output (graphs, contour plots, movies, etc.).
+  content: |-
+    Finite difference and spectral methods. Introduction to Comsol Multiphysics (commercial finite element code).
+
+    Comparison of analytical and numerical solutions: heat equation, flexure of thin and thick plates, fluid flow. Asthenospheric counter-flow model. Post-glacial rebound. Diapirism as Rayleigh-Taylor instability. Thermal convection. One-dimensional flow with constant and variable viscosity. Shear heating in Couette flow and thermal run-away instability. Faulting, friction, and simple earthquake models. Stress diffusion.
+  instruction: Lectures, homework, problem solving, computer exercises.
+  assessment: |-
+    Oral examination (2 credits), homework assignments (2 credits), and oral presentation (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48066
+  sha256: 2752eb493bd2e95688eeecfba5631af85d88545cf1667566f01379eb8655fad6
+  id: '48066'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

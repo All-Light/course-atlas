@@ -1,0 +1,72 @@
+course: 4UK045
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Sociology of Education A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Sociology of Education
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2012-06-07'
+prerequisites:
+  text: History A, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: History A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25698
+  sha256: d9e3bc1b8048c3c2ac0aac67e84e7016caa8360ef40fd688e5d09b672a14ac8f
+  id: '25698'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

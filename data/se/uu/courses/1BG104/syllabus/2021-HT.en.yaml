@@ -1,0 +1,87 @@
+course: 1BG104
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Quantitative Biology
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-01-13'
+prerequisites:
+  text: 30 credits in chemistry. The Evolution and Diversity of Organism, 15 credits, Molecular Biology
+    and Genetics, 10 credits, and Life and Interactions of Microorganisms, 5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Molecular Biology and Genetics
+          code: 1BG113
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Life and Interactions of Microorganisms
+          code: 1BG114
+          credits: 5.0
+sections:
+  entry_requirements: 30 credits in chemistry. The Evolution and Diversity of Organism, 15 credits, Molecular
+    Biology and Genetics, 10 credits, and Life and Interactions of Microorganisms, 5 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44449
+  sha256: 1a616872fc1d9dde0d956d2a6c7d638c59f6a8ded77fd6a01dd4c08ab947b142
+  id: '44449'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.745
+      decision: provisional
+      reasons:
+      - score 0.745 < 0.85 (residual_ratio 0.136)

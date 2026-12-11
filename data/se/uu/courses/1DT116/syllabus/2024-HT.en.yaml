@@ -1,0 +1,117 @@
+course: 1DT116
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Low-Level Parallel Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: explain key issues of parallel programming, including data distribution, load balancing, locking
+    and synchronisation
+- id: LO2
+  text: construct parallel algorithms, i.e., identify parallelism in a given algorithm, implement this
+    parallelism, and identify factors that limit the parallelism in a program or algorithm
+- id: LO3
+  text: compare several parallel programming frameworks in terms of performance and efficiency of development
+- id: LO4
+  text: use several high-performance parallel programming frameworks and choose an appropriate framework
+    under given circumstances such as computer architecture, application and efficiency
+prerequisites:
+  text: 120 credits including 60 credits in computer science, including programming in C and a second
+    course in computer programming. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 60 credits in computer science, including programming in C
+    and a second course in computer programming. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain key issues of parallel programming, including data distribution, load balancing, locking and synchronisation
+    - construct parallel algorithms, i.e., identify parallelism in a given algorithm, implement this parallelism, and identify factors that limit the parallelism in a program or algorithm
+    - compare several parallel programming frameworks in terms of performance and efficiency of development
+    - use several high-performance parallel programming frameworks and choose an appropriate framework under given circumstances such as computer architecture, application and efficiency
+  content: Introduction to parallel programming and hardware. Key issues such as data distribution, load
+    balancing, locking and synchronisation. Parallel and concurrent algorithms, factors that limit parallelism.
+    Different parallel programming frameworks, and their pros and cons, are introduced and compared.
+  instruction: Lectures and seminars.
+  assessment: |-
+    Active participation in seminars. Oral and written assessment of assignments and project.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The unit cannot be included in a degree with Low-Level Parallel Programming (1DL550)
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49591
+  sha256: d7207f0eb02cf9f4814964e36168c45fbe6eeabfb5bd33078a73290311b7f3ed
+  id: '49591'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

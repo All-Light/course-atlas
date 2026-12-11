@@ -1,0 +1,58 @@
+course: 2JS904
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: 'Law and Social Work: Social Law'
+credits: 7.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Educational Board of Law
+  'on': '2025-07-03'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=52195
+  sha256: fc40d8aaba5b93d8bf6f64b6d01e1d7b24b69275f4ea1615a6cef77eee28fe0d
+  id: '52195'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

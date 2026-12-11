@@ -1,0 +1,58 @@
+course: 3PS038
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Psychotraumatology
+credits: 15.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2017-01-31'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34366
+  sha256: ad85de3591d6eefcace2def70ca0d44f3710e09567fe76ea2fcb5f735673c866
+  id: '34366'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

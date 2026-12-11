@@ -1,0 +1,78 @@
+course: 2ST126
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Statistical Inference and Machine Learning
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-10-14'
+prerequisites:
+  text: Statistics A, 30 credits, and at least 15 credits from Statistics B, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Statistics B
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Statistics A, 30 credits, and at least 15 credits from Statistics B, 30 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47696
+  sha256: 24fd15c14c755000988179f7016aebe995c330751c485ba56bbb62d3e03bc54a
+  id: '47696'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

@@ -1,0 +1,87 @@
+course: 1DT038
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Computer Architecture I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-18'
+modules:
+- name: The theoretical part covers
+  credits: 3.0
+- name: The practical part covers
+  credits: 2.0
+prerequisites:
+  text: Algebra I, Algorithms and Data Structures I or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Algorithms and Data Structures I
+          code: 1DL210
+    equivalent_ok: true
+sections:
+  entry_requirements: Algebra I, Algorithms and Data Structures I or the equivalent.
+  learning_outcomes: The students should be able to give a thorough description of the structure and function
+    of a computer in terms of parts like its control unit, I/O system, and memory system. The students
+    should also be able to write elementary programs in assembly language.
+  content: The von Neumann architecture, RISC and CISC architectures. Assembly programming. Machine operations
+    and instructions. Memory organisation, buses, I/O. Components of the CPU, the control unit.
+  instruction: Lectures and assignments.
+  assessment: The theoretical part covers 3 credits and is examined with exam. The practical part covers
+    2 credits and is examined with assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15037
+  sha256: 9a77ffe96939bec0684a867c76ef6e58fbb505872d4fa0002a6aa500c22bd735
+  id: '15037'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

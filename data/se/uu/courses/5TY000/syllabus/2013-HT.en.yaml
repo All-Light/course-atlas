@@ -1,0 +1,72 @@
+course: 5TY000
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: German A1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: German
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2006-11-16'
+prerequisites:
+  text: General entry requirements and German 3, English 6 or German, stage 3, English B, or Introductory
+    Course in German I+II
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and German 3, English 6 or German, stage 3, English B,
+    or Introductory Course in German I+II
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26146
+  sha256: eec6ef4c465e939bbc186f4adce5ba55d486d9f28d4ea19ceae62a2684d853e6
+  id: '26146'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.367
+      decision: review
+      reasons:
+      - score 0.367 < 0.85 (residual_ratio 0.389)

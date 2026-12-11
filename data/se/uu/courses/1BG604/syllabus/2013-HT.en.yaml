@@ -1,0 +1,72 @@
+course: 1BG604
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Genetics
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-03-21'
+prerequisites:
+  text: Cell and Microbiology, 7.5 credits, or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Cell and Microbiology
+          code: 1BG602
+          credits: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Cell and Microbiology, 7.5 credits, or equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26730
+  sha256: 809a5668568d82ac400c0e2f790d180f3ef0624ca982781da7b36cff2170b743
+  id: '26730'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

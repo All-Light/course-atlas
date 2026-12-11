@@ -1,0 +1,82 @@
+course: 1TE670
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Rotating Electrical Machines
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-08-07'
+prerequisites:
+  text: 60 credits in Engineering and Science, including basic courses in electrical circuits, electromagnetism
+    and mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Engineering
+      - any_of:
+        - kind: course
+          title: electromagnetism
+          code: 1FA603
+      - any_of:
+        - kind: course
+          title: mechanics
+          code: 1FA104
+sections:
+  entry_requirements: 60 credits in Engineering and Science, including basic courses in electrical circuits,
+    electromagnetism and mechanics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25316
+  sha256: 3f238eadcaf20f141141d45ae8c62825ce79c59dcb9e083b1100753af624d145
+  id: '25316'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

@@ -1,0 +1,96 @@
+course: 1KB288
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Materials Analysis at Large-Scale Research Infrastructures
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1F
+  - field: Materials Engineering
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+prerequisites:
+  text: 120 credits in science/engineering, including Materials chemistry 10 credits or Introduction to
+    materials engineering, and participation in Surface and materials analysis 5 credits. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Materials chemistry
+          candidates:
+          - 1KB210
+          - 1KB230
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: or Introduction to materials engineering
+      - any_of:
+        - kind: course
+          title: Surface and materials analysis
+          code: 1TM146
+          credits: 5.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering, including Materials chemistry 10 credits or
+    Introduction to materials engineering, and participation in Surface and materials analysis 5 credits.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49566
+  sha256: 321a8d70a692238258be8d96ad9fc1555ecaf5a8ae85583a6de58714f199b363
+  id: '49566'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.572
+      decision: review
+      reasons:
+      - score 0.572 < 0.85 (residual_ratio 0.219)

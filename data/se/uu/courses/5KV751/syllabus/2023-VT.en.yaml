@@ -1,0 +1,76 @@
+course: 5KV751
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: Artefacts and Design
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Conservation
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-11-22'
+prerequisites:
+  text: General entry requirements and Mathematics 2a or 2b or 2c, Science Studies 1b or 1a1+1a2, Social
+    Studies 1b or 1a1+1a2, or 15 credits in conservation
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: conservation
+sections:
+  entry_requirements: General entry requirements and Mathematics 2a or 2b or 2c, Science Studies 1b or
+    1a1+1a2, Social Studies 1b or 1a1+1a2, or 15 credits in conservation
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46370
+  sha256: a0b4eb5877966b450fe8bbb98b94bb42b0e3126beddcb86ce2db8aedae0c7b95
+  id: '46370'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.662
+      decision: provisional
+      reasons:
+      - score 0.662 < 0.85 (residual_ratio 0.192)

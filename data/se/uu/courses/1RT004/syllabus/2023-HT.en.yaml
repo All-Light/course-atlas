@@ -1,0 +1,137 @@
+course: 1RT004
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Safety and Security in Control Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-07'
+learning_outcomes:
+- id: LO1
+  text: explain the basic principles of safety and security in safety- and mission-critical control systems
+- id: LO2
+  text: explain the notion of risk, and describe the main parts of risk management through system design
+- id: LO3
+  text: model and analyze the stability and performance of digital control
+- id: LO4
+  text: design and evaluate observer-based fault detection filters for additive faults
+- id: LO5
+  text: analyse the detectability limitations of fault detection filters for specific classes of fault
+    and cyber-attacks
+- id: LO6
+  text: motivate what security mechanisms are appropriate for different classes of cyber-attacks
+- id: LO7
+  text: evaluate the risk of different threat scenarios, and the effectiveness of safety and security
+    mechanisms, in a benchmark process
+prerequisites:
+  text: 120 credits including 60 credits in science/engineering, whereof 20 credits in mathematics, and
+    one of the courses Automatic Control I or Introduction to Computer Control Systems. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Automatic Control I
+          code: 1RT490
+        - kind: course
+          title: Introduction to Computer Control Systems
+          code: 1RT485
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 60 credits in science/engineering, whereof 20 credits in mathematics,
+    and one of the courses Automatic Control I or Introduction to Computer Control Systems. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    The main goal of the course is to introduce the students to safety and security aspects of modern control systems arising due to their digital and networked implementation. The main course body consists of basic concepts, approaches to and methods of modeling, analysis, and detection of faults and attacks in control systems.
+
+    On completion of the course, the student should be able to:
+
+    - explain the basic principles of safety and security in safety- and mission-critical control systems;
+    - explain the notion of risk, and describe the main parts of risk management through system design;
+    - model and analyze the stability and performance of digital control;
+    - design and evaluate observer-based fault detection filters for additive faults;
+    - analyse the detectability limitations of fault detection filters for specific classes of fault and cyber-attacks;
+    - motivate what security mechanisms are appropriate for different classes of cyber-attacks.
+    - evaluate the risk of different threat scenarios, and the effectiveness of safety and security mechanisms, in a benchmark process.
+  content: |-
+    The main topics covered in the course are:
+
+    - Safety and security in networked control systems.
+    - Control performance monitoring and control under fault.
+    - Fault detection and isolation.
+    - Cyber-attacks and security mechanisms in control systems.
+
+    Course content:
+
+    Mathematical description of linear systems in continuous and discrete time in the presence of communication networks, faults, and attacks. Networked control systems. Sampled-data systems. Control performance monitoring. Fault detection and isolation though model-based and data-driven methods. Cyber-security in control systems and typical attack examples and scenarios. Safety and security risk management. Security mechanisms.
+  instruction: Lectures, exercise sessions, homework and lab assignments, and a small project assignment.
+  assessment: |-
+    Assignments, laboratory work and mini project.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48609
+  sha256: c82805c26f5ab61e3caa016d74d54281b37cc48d3601f9292776ab7659aa1e53
+  id: '48609'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

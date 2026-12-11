@@ -1,0 +1,80 @@
+course: 5GR700
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Greek Grammar
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Greek and Byzantine Studies
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-04-12'
+prerequisites:
+  text: 120 credits including 90 credits Greek. Proficiency in English equivalent to the general entry
+    requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: Greek
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits Greek. Proficiency in English equivalent to the
+    general entry requirements for first-cycle (Bachelor's level) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41002
+  sha256: 7e86a2b3b4a1f7380a002dc29ac2d3c12eb45d53b147a1973f1f30ce0d4ecddf
+  id: '41002'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

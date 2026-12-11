@@ -1,0 +1,138 @@
+course: 1TE065
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Generator Design
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-19'
+learning_outcomes:
+- id: LO1
+  text: dimension a synchronous machine with computer aided tools
+- id: LO2
+  text: suggest changes in the magnetic, electrical, mechanical or thermal design of a generator and explain
+    the consequences thereof
+- id: LO3
+  text: describe the coupling between the magnetic, electrical, mechanical and thermal design of a generator
+- id: LO4
+  text: derive the generator formula from Maxwell's equations
+- id: LO5
+  text: optimise the design of the magnetic circuit in a generator
+- id: LO6
+  text: calculate the power factor and load angle from phasor diagram
+- id: LO7
+  text: describe limitations with different materials from electrical and magnetic material parameters
+- id: LO8
+  text: suggest design changes to minimise losses
+modules:
+- name: Written exam
+  credits: 5.0
+- name: Laborative work with oral examination
+  credits: 2.0
+- name: Final report of an individual project work
+  credits: 3.0
+prerequisites:
+  text: 180 credits in science/engineering, of which 20 credits at Master's level, incl. Electromagnetism
+    II, Basic mechanics and Electrical power systems. Attendance of a course within power engineering
+    at Master's level, for example Wind power – technology and systems or Hydroelectric power – technology
+    and systems.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: at Master's level
+      - any_of:
+        - kind: course
+          title: Electromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: course
+          title: mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: power engineering
+          code: 1TE655
+sections:
+  entry_requirements: 180 credits in science/engineering, of which 20 credits at Master's level, incl.
+    Electromagnetism II, Basic mechanics and Electrical power systems. Attendance of a course within power
+    engineering at Master's level, for example Wind power – technology and systems or Hydroelectric power
+    – technology and systems.
+  learning_outcomes: |-
+    Upon completion of the course the student should be able to:
+
+    - dimension a synchronous machine with computer aided tools,
+    - suggest changes in the magnetic, electrical, mechanical or thermal design of a generator and explain the consequences thereof,
+    - describe the coupling between the magnetic, electrical, mechanical and thermal design of a generator,
+    - derive the generator formula from Maxwell's equations,
+    - optimise the design of the magnetic circuit in a generator,
+    - calculate the power factor and load angle from phasor diagram,
+    - describe limitations with different materials from electrical and magnetic material parameters,
+    - suggest design changes to minimise losses.
+  content: Magnetic and magnetically coupled circuits. Basics of electromechanical energy conversion.
+    Design of synchronous machines. Different types of synchronous machines. Electrical and magnetic material
+    parameters. Conventional generator windings and high voltage windings. Phasor diagram for synchronous
+    machines, power factor, load angle and reactive power regulation. Losses, normal operation and transients
+    in synchronous machines. Exciter, cooling system. Generator design with FEM tools. Production technology
+    with robot control.
+  instruction: Lectures, tutorials, laboratory work and project work.
+  assessment: Written exam (5 credits) at the end of the course. Laborative work with oral examination
+    (2 credits). Final report of an individual project work (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32699
+  sha256: 01f864dc1a6d91f7268dcb97ba99f1874c6d49f04ce4fde6cc633d3019361157
+  id: '32699'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.268
+      decision: review
+      reasons:
+      - score 0.268 < 0.85 (residual_ratio 0.455)

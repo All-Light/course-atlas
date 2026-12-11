@@ -1,0 +1,114 @@
+course: 2ST092
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Econometrics
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-08-13'
+learning_outcomes:
+- id: LO1
+  text: have deeper knowledge of statistical theory and methodology particularly in economical and social
+    science applications
+- id: LO2
+  text: be able to estimate models for cross-sectional data and time series data be able to interpret
+    the results of an implemented model adaptation
+- id: LO3
+  text: be aware of limitations and common sources of errors in the analysis
+- id: LO4
+  text: have ability to present results in oral and written form
+prerequisites:
+  text: Entry requirements are Statistics A 30 c (or equivalent), or alternatively A4 Basic Statistics
+    / A8 Statistics for Economics / Statistics for Planning (or equivalent, total 15 c) and course registration
+    on A5 Applied Statistics (or equivalent, total 15 c).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Basic Statistics
+          code: 2ST109
+      - any_of:
+        - kind: course
+          title: Applied Statistics
+          code: 1MS926
+    equivalent_ok: true
+sections:
+  entry_requirements: Entry requirements are Statistics A 30 c (or equivalent), or alternatively A4 Basic
+    Statistics / A8 Statistics for Economics / Statistics for Planning (or equivalent, total 15 c) and
+    course registration on A5 Applied Statistics (or equivalent, total 15 c).
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    * have deeper knowledge of statistical theory and methodology particularly in economical and social science applications
+
+    * be able to estimate models for cross-sectional data and time series data
+
+    be able to interpret the results of an implemented model adaptation
+
+    * be aware of limitations and common sources of errors in the analysis
+
+    * have ability to present results in oral and written form.
+  content: 'General about econometric models and their application within economic planning. Linear-regression
+    models with one or several explanatory variables. Nonlinear models. Estimation and hypothesis testing.
+    Gauss-Markovs Nonlinear theorem. Heteroscedasticity and autocorrelation. Multicollinearity. Measurement
+    errors. Instrumental variables. Dummy variables. Models with a dichotomous variable as dependent variable:
+    LPM - and the Logit-model. Simultaneous equation models: the simultanity bias, identification. The
+    two-stage least square method.'
+  instruction: Lectures
+  assessment: |-
+    The examination comprises a written test at the end of the course and compulsory assignments, (laboratory sessions). Three grades are awarded for the course: not passed, passed, and passed with distinction.
+
+    "If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator."
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45465
+  sha256: bde73f09e4b94b07eb3aacd2f3a353738fe6e15450045e322cb6574f63c22ed1
+  id: '45465'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.479
+      decision: review
+      reasons:
+      - score 0.479 < 0.85 (residual_ratio 0.314)

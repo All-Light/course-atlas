@@ -1,0 +1,86 @@
+course: 1TE749
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Applications of Wireless Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-05-03'
+prerequisites:
+  text: 130 credits within Science and Technology including Electronics I, Electromagnetism II, Analog
+    electronics as well as Design of Wireless Interfaces for Embedded.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: Science
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Electromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: course
+          title: electronics
+          code: 1TM024
+sections:
+  entry_requirements: 130 credits within Science and Technology including Electronics I, Electromagnetism
+    II, Analog electronics as well as Design of Wireless Interfaces for Embedded.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34577
+  sha256: afce4c451444cb477b6b2a36f7c547fb47c21722cec7c17ab03c78c0e468159f
+  id: '34577'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.379
+      decision: review
+      reasons:
+      - score 0.379 < 0.85 (residual_ratio 0.381)

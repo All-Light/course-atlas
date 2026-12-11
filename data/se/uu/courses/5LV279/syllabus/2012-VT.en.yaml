@@ -1,0 +1,73 @@
+course: 5LV279
+institution: uu
+lang: en
+valid_from: 2012-VT
+title: Publishing Studies
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Literature
+    progression: A1N
+  - field: Scandinavian Studies
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2011-10-26'
+prerequisites:
+  text: Fulfilment of the requirements for a Bachelor's degree.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: Fulfilment of the requirements for a Bachelor's degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23971
+  sha256: 40338d25ad1182eb587d866829ab62c2f2512986419e8261516ddb8dba3d1284
+  id: '23971'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

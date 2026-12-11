@@ -1,0 +1,88 @@
+course: 1FA103
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Mechanics III
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-11-08'
+prerequisites:
+  text: Linear algebra II, Several Variable Calculus, limited version. Mechanics II/Applied Mechanics
+    I or Mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus, limited version
+          code: 1MA017
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+sections:
+  entry_requirements: Linear algebra II, Several Variable Calculus, limited version. Mechanics II/Applied
+    Mechanics I or Mechanics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42222
+  sha256: aa0552dda3d726600e5f0c3dac786fe027e2ad168261e6593fe1bc036291aab1
+  id: '42222'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.85
+      decision: accept

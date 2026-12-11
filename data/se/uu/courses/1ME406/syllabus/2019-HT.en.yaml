@@ -1,0 +1,130 @@
+course: 1ME406
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Numerical Modelling of the Atmosphere
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Earth Science
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: understand how motions systems in the atmosphere cam be simulate with a computer model
+- id: LO2
+  text: have knowledge about different of models used to simulate weather/ the atmosphere on different
+    scales
+- id: LO3
+  text: have knowledge about and understand how approximations of the physics of the atmosphere can be
+    done in different model types
+- id: LO4
+  text: be able to approximate the equations of motions using numerical methods
+- id: LO5
+  text: have knowledge about different methods used in numerical models
+- id: LO6
+  text: have knowledge about methods to evaluate results from a numerical weather model
+modules:
+- name: Written examination
+  credits: 6.0
+- name: Home assignment
+  credits: 1.0
+- name: Project work
+  credits: 3.0
+prerequisites:
+  text: 120 credits including 35 credits in mathematics and 35 credits in physics. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: physics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 35 credits in mathematics and 35 credits in physics. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should:
+
+    * understand how motions systems in the atmosphere cam be simulate with a computer model.
+
+    * have knowledge about different of models used to simulate weather/ the atmosphere on different scales
+
+    * have knowledge about and understand how approximations of the physics of the atmosphere can be done in different model types
+
+    * be able to approximate the equations of motions using numerical methods
+
+    * have knowledge about different methods used in numerical models
+
+    * have knowledge about methods to evaluate results from a numerical weather model
+  content: Numerical approximations of different terms in the equation of motion. Finite differences,
+    spectral methods. Different numerical models (RANS models, large eddy simulation, direct numerical
+    simulation), characteristic features of the models. Different grid structures, Parameterisations of
+    different processes.
+  instruction: Lectures, computer exercises, home assignments and project work
+  assessment: |-
+    Written examination (6 credits), home assignment (1 credit) and project work (3 credits). To pass also requires approved computer exercises.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39982
+  sha256: a9bc26c74370ce6cf16925f96e9a5a4a02660ae00bc98b1812e64ebc16d42573
+  id: '39982'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

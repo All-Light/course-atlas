@@ -1,0 +1,74 @@
+course: 3FF218
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Physiology and Molecular Cell Biology
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pharmaceutical Sciences
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2016-05-26'
+prerequisites:
+  text: Students in the Master of Science in engineering programs must have received a passing grade from
+    courses in organic chemistry and biochemistry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+sections:
+  entry_requirements: Students in the Master of Science in engineering programs must have received a passing
+    grade from courses in organic chemistry and biochemistry.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33367
+  sha256: 656a23c6a1d475f98af6740988019ed02978b298cd4c58887959883f5eaa1feb
+  id: '33367'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

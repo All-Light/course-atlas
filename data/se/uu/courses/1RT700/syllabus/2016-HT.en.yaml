@@ -1,0 +1,133 @@
+course: 1RT700
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Statistical Machine Learning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Image Analysis and Machine Learning
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: Structure and divide statistical learning problems into tractable sub-problems, formulate a mathematical
+    solution to the problems and implement this solution using statistical software
+- id: LO2
+  text: Use and develop linear and nonlinear models for classification and regression
+- id: LO3
+  text: Describe the limitations of linear models and understand how these limitations can be handled
+    using nonlinear models
+- id: LO4
+  text: Explain the basic ideas of Bayesian modelling and be able to use them for classification and regression
+- id: LO5
+  text: Explain how the quality of a model can be evaluated by use of cross validation, and specifically
+    the trade-off between bias and variance
+- id: LO6
+  text: Explain the challenges with high dimensional data and have a basic understanding of dimensionality
+    reduction
+- id: LO7
+  text: Use principal component analysis and clustering to visualize data and find groupings in data
+modules:
+- name: Written exam
+  credits: 4.0
+- name: Homework assignments
+  credits: 1.0
+prerequisites:
+  text: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable Calculus
+    and a course in introductory programming.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable
+    Calculus and a course in introductory programming.
+  learning_outcomes: |-
+    Students who pass the course should be able to:
+
+    - Structure and divide statistical learning problems into tractable sub-problems, formulate a mathematical solution to the problems and implement this solution using statistical software.
+    - Use and develop linear and nonlinear models for classification and regression.
+    - Describe the limitations of linear models and understand how these limitations can be handled using nonlinear models.
+    - Explain the basic ideas of Bayesian modelling and be able to use them for classification and regression.
+    - Explain how the quality of a model can be evaluated by use of cross validation, and specifically the trade-off between bias and variance.
+    - Explain the challenges with high dimensional data and have a basic understanding of dimensionality reduction.
+    - Use principal component analysis and clustering to visualize data and find groupings in data.
+  content: This is an introductory course in statistical machine learning, focusing on classification
+    and regression. Linear regression (traditional and Bayesian), classification via logistic regression,
+    linear discriminant analysis, Gaussian processes, kernel methods, cross validation, model selection,
+    regularization (ridge regression and LASSO), regression and classification trees, principal component
+    analysis and clustering. Applying the methods to real data.
+  instruction: Lectures, problem solving sessions (both with and without computer) and homework assignments.
+  assessment: Written exam (4 credits) and homework assignments (1 credit).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32691
+  sha256: 78d22e752acf5d48ff5d6ceacdda55428716e95a38f747e00de551edf276fbb8
+  id: '32691'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.862
+      decision: accept

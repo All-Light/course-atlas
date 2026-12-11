@@ -1,0 +1,72 @@
+course: 1BG053
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Science Education in Natural Science
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1N
+grading: U-G
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2022-01-27'
+prerequisites:
+  text: General entry requirements and Biology 2, Physics 1a or 1b1+1b2, Chemistry 2, Mathematics 4/Mathematics
+    D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Biology 2, Physics 1a or 1b1+1b2, Chemistry 2, Mathematics
+    4/Mathematics D
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46666
+  sha256: 7e59076923c46a3391842c9f92af20e13a85b4c6a6159fa8533cc48a7adda064
+  id: '46666'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

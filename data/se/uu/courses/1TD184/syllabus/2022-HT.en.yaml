@@ -1,0 +1,132 @@
+course: 1TD184
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Optimisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-11-08'
+learning_outcomes:
+- id: LO1
+  text: formulate problems in science and engineering as optimisation problems
+- id: LO2
+  text: describe and explain the principles behind algorithms covered in the course
+- id: LO3
+  text: explain and apply basic concepts in optimisation, such as convexity, basic solutions, extreme
+    values, duality, convergence rate, Lagrangian, KKT conditions
+- id: LO4
+  text: choose appropriate numerical method for different classes of optimisation problems using the methods
+    advantages and limitations as a starting-point
+- id: LO5
+  text: choose and use software for solving optimisation problems
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits including 30 credits in mathematics, Computer Programming I and one of Scientific
+    Computing basic course, Scientific Computing I, Scientific Computing Bridging course or Numerical
+    methods and Simulation. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Numerical methods and Simulation
+          code: 1TD403
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 30 credits in mathematics, Computer Programming I and one
+    of Scientific Computing basic course, Scientific Computing I, Scientific Computing Bridging course
+    or Numerical methods and Simulation. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - formulate problems in science and engineering as optimisation problems;
+    - describe and explain the principles behind algorithms covered in the course;
+    - explain and apply basic concepts in optimisation, such as convexity, basic solutions, extreme values, duality, convergence rate, Lagrangian, KKT conditions;
+    - choose appropriate numerical method for different classes of optimisation problems using the methods advantages and limitations as a starting-point;
+    - choose and use software for solving optimisation problems.
+  content: |-
+    Examples of optimisation problems in operations research and for technical, scientific and financial applications. Formulating optimisation problems arising form these application areas. .
+
+    Convexity and optimality. Optimality condition for unlimited optimisation. Numerical methods for unlimited optimisation: Newton's method, Steepest descent method, and quasi-Newton methods. Methods to guarantee descent directions, line search. Non-linear least squares methods (Gauss-Newton).
+
+    Optimality condition for optimisation with constraint (KKT condition). Introduction to methods for optimisation with constraints (penalty and barrier methods, Simplex method). Duality and complementarity.
+
+    The software used in the course is MATLAB and MATLAB optimisation toolbox.
+  instruction: Lectures, seminars and assignments.
+  assessment: |-
+    Written exam (3 credits) and assignments (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45933
+  sha256: fe64d9e900cab78687bf261c48a98da6f3cb47892b82985bc0607b434236ca43
+  id: '45933'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.397
+      decision: review
+      reasons:
+      - score 0.397 < 0.85 (residual_ratio 0.368)

@@ -1,0 +1,105 @@
+course: 1TS309
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: 'District Heating: Technology and Systems'
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-09-27'
+prerequisites:
+  text: |-
+    120 credits in Science/Technology. Fluid Mechanics for Energy-Related Applications, Technical Thermodynamics, Introduction to Scientific Computing, System Analysis with Energy Applications, Energy and Life Cycle Assessment. Participation in Industrial Management, Business Studies or Industrial Management and Sustainable Innovation. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Urban and Decentralised Energy Systems is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: Science/Technology
+      - any_of:
+        - kind: course
+          title: Fluid Mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+      - any_of:
+        - kind: course
+          title: Technical Thermodynamics
+          code: 1FA527
+      - any_of:
+        - kind: course
+          title: Introduction to Scientific Computing
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Industrial Management
+          code: 1TE743
+        - kind: course
+          title: Industrial Management
+          code: 1TE743
+      - any_of:
+        - kind: course
+          title: Urban and Decentralised Energy Systems
+          code: 1TS356
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    120 credits in Science/Technology. Fluid Mechanics for Energy-Related Applications, Technical Thermodynamics, Introduction to Scientific Computing, System Analysis with Energy Applications, Energy and Life Cycle Assessment. Participation in Industrial Management, Business Studies or Industrial Management and Sustainable Innovation. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Urban and Decentralised Energy Systems is recommended.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47739
+  sha256: 9face58112cdd356ebfb392c0ef799f20e6ae44a4f74c6e55dc7352fc7b9adb9
+  id: '47739'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.257
+      decision: review
+      reasons:
+      - score 0.257 < 0.85 (residual_ratio 0.429)

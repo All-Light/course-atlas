@@ -1,0 +1,101 @@
+course: 1TE649
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: CAD with FEM
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-04-20'
+learning_outcomes:
+- id: LO1
+  text: describe the fundamental principle behind finite element solvers
+- id: LO2
+  text: create 2D and 3D construction drawings in standard CAD-software packages
+- id: LO3
+  text: apply FEM-solvers on CAD-drawings with boundary and other essential conditions, solve mechanical
+    problems using combined CAD/FEM software packages
+- id: LO4
+  text: design electromagnetic circuits using combined CAD/FEM software packages
+- id: LO5
+  text: solve electromagnetic field problems using combined CAD/FEM software packages
+modules:
+- name: Written examination
+  credits: 2.0
+- name: As well as project work
+  credits: 3.0
+prerequisites:
+  text: 50 credits within an engineering programme. Scientific Computing I should have been attended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: an engineering programme
+sections:
+  entry_requirements: 50 credits within an engineering programme. Scientific Computing I should have been
+    attended.
+  learning_outcomes: |-
+    After a successfully completed course the student should be able to:
+
+    - describe the fundamental principle behind finite element solvers,
+    - create 2D and 3D construction drawings in standard CAD-software packages,
+    - apply FEM-solvers on CAD-drawings with boundary and other essential conditions, solve mechanical problems using combined CAD/FEM software packages,
+    - design electromagnetic circuits using combined CAD/FEM software packages,
+    - solve electromagnetic field problems using combined CAD/FEM software packages.
+  content: CAD/FEM in 2 and 3 dimensions. Fundamentals of finite element methods. Meshing. Definition
+    of boundary conditions. Mechanical problems and their solution using combined CAD/FEM software packages.
+    Design of electromagnetic circuits. Electromagnetic field problems and their solution using combined
+    CAD/FEM software packages.
+  instruction: Lectures and project work.
+  assessment: Written examination (2 credits) as well as project work (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34696
+  sha256: cc8d9fc027cbe1eba3ac78dc8cd952551873e535062c0a4c6e5772203940c475
+  id: '34696'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

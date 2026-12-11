@@ -1,0 +1,113 @@
+course: 1TE767
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Automatic Control for Electrical Engineers
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: explain how proportional-integral-derivative (PID) controllers and lead-lag compensators work
+    as well as carry out theoretical calculations on automatic control systems which incorporate them
+- id: LO2
+  text: evaluate an automatic control system for stability and speed, and choose appropriate control parameters
+    for a given system
+- id: LO3
+  text: explain how simple controllers can be discretized and how the choice of sampling rate affects
+    the control system stability
+modules:
+- name: Written examination
+  credits: 4.0
+- name: Laboratory exercises
+  credits: 1.0
+prerequisites:
+  text: |-
+    60 credits, including Electronics, Transform Methods, Scientific Computing I and Statistics for
+
+    Engineers.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Electronics
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+sections:
+  entry_requirements: |-
+    60 credits, including Electronics, Transform Methods, Scientific Computing I and Statistics for
+
+    Engineers.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain how proportional-integral-derivative (PID) controllers and lead-lag compensators work as well as carry out theoretical calculations on automatic control systems which incorporate them,
+    - evaluate an automatic control system for stability and speed, and choose appropriate control parameters for a given system,
+    - explain how simple controllers can be discretized and how the choice of sampling rate affects the control system stability.
+  content: Basic technical concepts such feedback in automatic control systems. Continuous-time and discrete-time
+    controllers of PID type and lead-lag compensation. Step and frequency responses, Bode and Nyquist
+    diagrams. Methods for stability analysis. Identification of simple process models.
+  instruction: Lectures, problem solving sessions and laboratory exercises.
+  assessment: |-
+    Written examination (4 credits), laboratory exercises (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  transitional: The course replaces the automatic control part of the previous course 1TE672 Measurement
+    and Control systems and can not be included in a degree together with the latter.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=40470
+  sha256: a5fa7d0c3c4c24de178c607bff6d05f875145bb95281d13c224fdd9f23cb22d2
+  id: '40470'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.325
+      decision: review
+      reasons:
+      - score 0.325 < 0.85 (residual_ratio 0.417)

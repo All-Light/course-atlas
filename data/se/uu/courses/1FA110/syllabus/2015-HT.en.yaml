@@ -1,0 +1,72 @@
+course: 1FA110
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Everyday Physics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-03-12'
+prerequisites:
+  text: General entry requirements and Physics 1b1/1a, Mathematics 2a/2b/2c or Physics A, Mathematics
+    B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Physics 1b1/1a, Mathematics 2a/2b/2c or Physics A,
+    Mathematics B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30499
+  sha256: f3c071e459142bbec054ef3845e9ba4ea3ee53ee7eb414d6fc562c7b2db4c33b
+  id: '30499'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

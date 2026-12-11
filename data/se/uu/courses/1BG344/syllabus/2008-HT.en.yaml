@@ -1,0 +1,90 @@
+course: 1BG344
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Genes, Brain and Behaviour
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-13'
+prerequisites:
+  text: 120 credits including alternative 1) 60 credits biology and 20 credits/30 credits chemistry or
+    20 credits/30 credits earth sciences; alternative 2) 60 credits/90 credits biology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 120 credits including alternative 1) 60 credits biology and 20 credits/30 credits
+    chemistry or 20 credits/30 credits earth sciences; alternative 2) 60 credits/90 credits biology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=16080
+  sha256: 56826aaf1119f99f7a260d78c513c3cd716b38057a1f71f4c74b50ef68a587e3
+  id: '16080'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

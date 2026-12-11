@@ -1,0 +1,72 @@
+course: 2IS024
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: 'Information Systems A: Information Systems Development'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-01-24'
+prerequisites:
+  text: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2 or English
+    B, Mathematics C, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2
+    or English B, Mathematics C, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38415
+  sha256: 4e9be7cede9b62be13e53dbe1a624d53f34a4bdaf792ebb0004cf739f6b043c8
+  id: '38415'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

@@ -1,0 +1,96 @@
+course: 1DT038
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Computer Architecture I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: Describe the operation of a computer processor, including its control logic, processor pipelining,
+    I/O system, and memory system
+- id: LO2
+  text: Implement basic pipelined and non-pipelined processors from logic gates
+- id: LO3
+  text: Analyse the performance trade-offs in the ISA, processor, memory system, and I/O interfaces
+- id: LO4
+  text: Write and debug elementary programs in assembly language
+prerequisites:
+  text: Computer Programming II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+sections:
+  entry_requirements: Computer Programming II.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Describe the operation of a computer processor, including its control logic, processor pipelining, I/O system, and memory system.
+    - Implement basic pipelined and non-pipelined processors from logic gates.
+    - Analyse the performance trade-offs in the ISA, processor, memory system, and I/O interfaces.
+    - Write and debug elementary programs in assembly language.
+  content: The von Neumann. RISC architectures; instruction encoding, decoding and execution; Instruction
+    set architecture (ISA) design; processor control and datapath implementation; pipelining; hazards;
+    branch prediction; caches; virtual memory; I/O; basic parallelism; and assembly programming.
+  instruction: Lectures, seminars, and assignments.
+  assessment: |-
+    Written exam (2 hp). Written and oral examination of assignments and labs.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39220
+  sha256: 796b4a40de6b0b5eb7f941d50772f800594c25d7f09885e193f548c8d5ca3b7c
+  id: '39220'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

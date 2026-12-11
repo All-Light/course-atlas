@@ -1,0 +1,74 @@
+course: 5LN230
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Semantics and Pragmatics
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: General Linguistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-09-06'
+prerequisites:
+  text: Linguistics I, 7.5 credits, or 30 credits in a language subject
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+        - kind: credits
+          min: 30.0
+          field: a language subject
+sections:
+  entry_requirements: Linguistics I, 7.5 credits, or 30 credits in a language subject
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39061
+  sha256: def9469f776b3141f209cc52ee66239656003f0cc3e48ed439d11c221f7cacd9
+  id: '39061'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

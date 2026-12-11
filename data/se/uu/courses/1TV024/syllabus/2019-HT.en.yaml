@@ -1,0 +1,123 @@
+course: 1TV024
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Fluid Mechanics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Earth Science
+    progression: G1F
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: compute fluid pressure on immersed surfaces
+- id: LO2
+  text: visualise the flow pattern in the Eulerian approach
+- id: LO3
+  text: use the control volume concept to derive simplified one-dimensional forms of the conservation
+    equations of mass, momentum, and energy
+- id: LO4
+  text: compute convective and local acceleration and apply the Bernoulli equation to solve for the pressure
+    and velocity distribution in a flow field
+- id: LO5
+  text: apply the concept of the momentum and moment of momentum equations to determine components of
+    forces acting on fluid jets, nozzles, vanes and pipes
+- id: LO6
+  text: apply of the energy equation to determine viscous losses, power required by a pump to lift a fluid
+    mass to a certain height, or power delivered by a turbine due to a drop in elevation
+- id: LO7
+  text: use the concepts of laminar and turbulent flow, calculate velocity distribution, and discharge
+    through circular pipes with joints and in natural and lined open channels in a steady flow field
+- id: LO8
+  text: solve problems concerning varied flow in open channels using the concept of specific energy
+modules:
+- name: Grading is based on a written exam
+  credits: 4.0
+- name: Written laboratory reports
+  credits: 1.0
+prerequisites:
+  text: Mechanics I and Scientific Computing
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+sections:
+  entry_requirements: Mechanics I and Scientific Computing
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - compute fluid pressure on immersed surfaces
+    - visualise the flow pattern in the Eulerian approach
+    - use the control volume concept to derive simplified one-dimensional forms of the conservation equations of mass, momentum, and energy.
+    - compute convective and local acceleration and apply the Bernoulli equation to solve for the pressure and velocity distribution in a flow field.
+    - apply the concept of the momentum and moment of momentum equations to determine components of forces acting on fluid jets, nozzles, vanes and pipes
+    - apply of the energy equation to determine viscous losses, power required by a pump to lift a fluid mass to a certain height, or power delivered by a turbine due to a drop in elevation.
+    - use the concepts of laminar and turbulent flow, calculate velocity distribution, and discharge through circular pipes with joints and in natural and lined open channels in a steady flow field
+    - solve problems concerning varied flow in open channels using the concept of specific energy.
+  content: 'Physical properties of fluids and gases, equilibrium of fluids (hydrostatics), conservation
+    principles in continuum mechanics, the control volume concept, Eulerian and Lagrangian methods, energy,
+    momentum, and continuity equations, Euler and Bernoulli equations, relation between stress and strain
+    rate, differential analysis of fluid motion, similarity analysis, laminar and turbulent flow, boundary
+    layers, uniform and non-uniform flows in open and closed systems (flow in pipes). Demonstration: 1.
+    Energy distribution and losses in a closed hydraulic system 2. Sub-critical and Super critical flows
+    in open channels'
+  instruction: Lectures, exercises, laboratories, and laboratory reports.
+  assessment: |-
+    Grading is based on a written exam (4 credits) and written laboratory reports (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39974
+  sha256: a787d06fd6139e04390210845f65ae652c24b0a2ae9d7175a70484c33d118041
+  id: '39974'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

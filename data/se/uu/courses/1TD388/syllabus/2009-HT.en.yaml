@@ -1,0 +1,114 @@
+course: 1TD388
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Computer Graphics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-05-12'
+learning_outcomes:
+- id: LO1
+  text: describe the data flow in a graphics rendering system
+- id: LO2
+  text: use matrix algebra in computer graphics applications
+- id: LO3
+  text: implement fundamental algorithms and transformations involved in viewing models, projection models,
+    illumination models and the handling of hidden surfaces in polygon-based computer graphics
+- id: LO4
+  text: describe effects such as texture mapping, bump mapping and antialiasing
+- id: LO5
+  text: describe curves and surfaces that can be represented by splines
+- id: LO6
+  text: use the OpenGL API with C++ in 3D graphics programming
+- id: LO7
+  text: program GPU hardware, so called shader programming
+prerequisites:
+  text: 120 credits, where mathematics 30 credits and computer science 22.5 credits (Computer programming
+    NV2 or the equivalent must be covered) is included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: and computer science 22
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits, where mathematics 30 credits and computer science 22.5 credits (Computer
+    programming NV2 or the equivalent must be covered) is included.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - describe the data flow in a graphics rendering system;
+    - use matrix algebra in computer graphics applications;
+    - implement fundamental algorithms and transformations involved in viewing models, projection models, illumination models and the handling of hidden surfaces in polygon-based computer graphics;
+    - describe effects such as texture mapping, bump mapping and antialiasing;
+    - describe curves and surfaces that can be represented by splines;
+    - use the OpenGL API with C++ in 3D graphics programming;
+    - program GPU hardware, so called shader programming;
+  content: The graphics pipeline. Colour systems. Geometrical objects. Matrix algebra for transformations,
+    projections and coordinate systems in 2D and 3D. Clipping and hidden surface removal. Lighting models
+    for polygon based graphics. Rasterisation. Line drawing. Polygon filling. Texture mapping and bump
+    mapping. Global rendering. Low level graphics libraries for 3D programming (OpenGL). Shader programming
+    on GPU.
+  instruction: Lectures, laboratory work and compulsory assignments.
+  assessment: Written examination at the end of the course and approved assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=18982
+  sha256: f8f081cf7ed9bf1e58547c2a5cf2d7a95f3039109a4faee8efc160e5fb891542
+  id: '18982'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

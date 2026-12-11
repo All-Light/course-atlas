@@ -1,0 +1,113 @@
+course: 1DL360
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Data Mining I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: explain different methods to extract processed information from large amounts of data, both in
+    theory and in practical application
+- id: LO2
+  text: use these methods with appropriate tools
+- id: LO3
+  text: evaluate and compare the suitability of different methods
+prerequisites:
+  text: 120 credits with mathematics 30 credits including mathematical statistics, computer science and/or
+    technology 45 credits including an advanced course in programming and database design I. Algorithms
+    and Data Structures I is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with mathematics 30 credits
+      - any_of:
+        - kind: credits
+          min: 45.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: database design I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: Algorithms and Data Structures I
+          code: 1DL210
+sections:
+  entry_requirements: 120 credits with mathematics 30 credits including mathematical statistics, computer
+    science and/or technology 45 credits including an advanced course in programming and database design
+    I. Algorithms and Data Structures I is recommended.
+  learning_outcomes: |-
+    To pass, the student should be able to:
+
+    - explain different methods to extract processed information from large amounts of data, both in theory and in practical application
+    - use these methods with appropriate tools and
+    - evaluate and compare the suitability of different methods.
+  content: |-
+    Introduction to data mining, its terminology and overview over various types of data and its properties, an overview of different methods to explore and visualise large amounts of data, introduction to classification methods, introduction to clustering methods, introduction to association analysis, handling of personal integrity in the area of data mining.
+
+    The subjects are treated both theoretically and practically through laboratory sessions where selected methods are implemented and tested on typical amounts of data.
+  instruction: Lectures, seminars, laboratory sessions and written assignments. Guest lecture.
+  assessment: Written examination (3 HE credits) and assignments that are presented orally and/or written
+    (2 HE credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20443
+  sha256: 8eb8f58dbcffbaf48a14c321da2cbcfd7dfcc9427f740690a50767aab242f8a2
+  id: '20443'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.233)

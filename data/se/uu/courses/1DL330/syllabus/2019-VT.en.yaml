@@ -1,0 +1,112 @@
+course: 1DL330
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Functional Programming I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: list and define the fundamental concepts of functional programming
+- id: LO2
+  text: manually execute a given (simple) functional program
+- id: LO3
+  text: manually infer the type of a given (simple) functional program
+- id: LO4
+  text: implement (simple) algorithms and data structures as functional programs
+- id: LO5
+  text: design (large) functional programs that are modular and have reusable components
+- id: LO6
+  text: explain on a simple problem how functional programming differs from imperative and object-oriented
+    programming
+prerequisites:
+  text: 120 credits with a second course in computer programming. 15 credits in mathematics, including
+    basic algebra. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: basic algebra
+          code: 1MA348
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with a second course in computer programming. 15 credits in mathematics,
+    including basic algebra. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - list and define the fundamental concepts of functional programming.
+    - manually execute a given (simple) functional program.
+    - manually infer the type of a given (simple) functional program.
+    - implement (simple) algorithms and data structures as functional programs.
+    - design (large) functional programs that are modular and have reusable components.
+    - explain on a simple problem how functional programming differs from imperative and object-oriented programming.
+  content: |-
+    Fundamental concepts: functions, relations, recursion, tail-recursion, type systems, polymorphism, datatypes, recursive datatypes, introduction to higher-order functions, data abstraction.
+
+    Programming in a functional programming language, such as SML.
+
+    Similarities and differences with imperative and object-oriented programming.
+  instruction: Laboratory work, if required complemented by lectures.
+  assessment: Assignments. Voluntary written exam for higher grades.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38715
+  sha256: d66c34bf6bbb42277fc27fe186042022aa7089e51c0ab97a9aa29d6945d0120c
+  id: '38715'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.47
+      decision: review
+      reasons:
+      - score 0.47 < 0.85 (residual_ratio 0.32)

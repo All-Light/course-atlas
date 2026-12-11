@@ -1,0 +1,70 @@
+course: 2SK161
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: 'Social and Political Studies C: Political Science'
+credits: 15.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2023-03-07'
+prerequisites:
+  text: Social and Political Studies AB, 60 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+sections:
+  entry_requirements: Social and Political Studies AB, 60 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48880
+  sha256: 630e77ac63062f2cd374f7f2e0f9e1c296e09d84aa201910ba6f6d60392db8b9
+  id: '48880'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

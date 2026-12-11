@@ -1,0 +1,125 @@
+course: 1KB550
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Chemical Bonding and Computational Chemistry
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-25'
+learning_outcomes:
+- id: LO1
+  text: predict structure, bonding and reactivity of molecules with the help of qualitative molecular
+    orbital and valence bond theory
+- id: LO2
+  text: apply important physical/mathematical models used in theoretical and computational chemistry to
+    describe experimentally measurable properties
+- id: LO3
+  text: account for and compare different theories and models relating to today's quantum-mechanical and
+    statistical-mechanical computational chemistry methods and explain fundamental concepts in statistical
+    thermodynamics and quantum chemistry
+- id: LO4
+  text: suggest and justify choices of suitable computational methods in the study of structure, bonding
+    and dynamics in different areas of chemistry
+- id: LO5
+  text: perform various types of computer calculations relevant to chemical problems and critically analyse
+    the calculated molecular and ensemble properties
+modules:
+- name: Written exam
+  credits: 6.0
+- name: Mandatory laboratory work
+  credits: 4.0
+prerequisites:
+  text: 120 credits with 60 credits in chemistry. Quantum Mechanics, Chemical Bonding and Spectroscopy,
+    10 credits, is recommended. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 60 credits in chemistry
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Spectroscopy
+          code: 1KB750
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with 60 credits in chemistry. Quantum Mechanics, Chemical Bonding and
+    Spectroscopy, 10 credits, is recommended. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - predict structure, bonding and reactivity of molecules with the help of qualitative molecular orbital and valence bond theory
+    - apply important physical/mathematical models used in theoretical and computational chemistry to describe experimentally measurable properties
+    - account for and compare different theories and models relating to today's quantum-mechanical and statistical-mechanical computational chemistry methods and explain fundamental concepts in statistical thermodynamics and quantum chemistry
+    - suggest and justify choices of suitable computational methods in the study of structure, bonding and dynamics in different areas of chemistry
+    - perform various types of computer calculations relevant to chemical problems and critically analyse the calculated molecular and ensemble properties
+  content: Electron density and chemical bonding. Intermolecular interactions and force fields. Solvent
+    effects and crystal effects. Qualitative MO- and VB theory. Hartree-Fock calculations. DFT calculations.
+    Basis-sets. Electron correlation methods. Basic statistical thermodynamics, Monte Carlo and Molecular
+    dynamics simulations. Geometry optimisations. Molecular and ensemble properties from calculated data.
+    Computational chemistry applied to the study of molecular, macromolecular, and material and bulk properties
+  instruction: Lectures, lessons, and laboratory work.
+  assessment: |-
+    Written exam (6 credits). Mandatory laboratory work (4 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46811
+  sha256: 9bd952b58bff39896c11bec1507fa16301b19ccc0e9169253daa0ac9cff978a9
+  id: '46811'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

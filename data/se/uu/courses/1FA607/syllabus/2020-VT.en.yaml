@@ -1,0 +1,84 @@
+course: 1FA607
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Medical Physics and Engineering
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-10-25'
+prerequisites:
+  text: Electrical Measurement Methods and Mechanics HI. Participation in Medical Measurement Methods
+    and Electronics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Electrical Measurement Methods
+          code: 1TE759
+      - any_of:
+        - kind: course
+          title: Mechanics HI
+          code: 1FA518
+      - any_of:
+        - kind: course
+          title: Electronics
+          code: 1TM024
+sections:
+  entry_requirements: Electrical Measurement Methods and Mechanics HI. Participation in Medical Measurement
+    Methods and Electronics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42419
+  sha256: 1c9771613808d16186706c0d9166e6d2e4e9e9ee653228300c22db24e5f64b33
+  id: '42419'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

@@ -1,0 +1,77 @@
+course: 1TE024
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Materials in Energy Systems I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+  - field: Materials Engineering
+    progression: A1N
+  - field: Physics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-11-08'
+prerequisites:
+  text: 120 credits including Materials in Engineering Systems
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 credits including Materials in Engineering Systems
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42426
+  sha256: 91be8bee9bdc01557dd79bae4440b0dc66286787290c41c25223f714e24bd512
+  id: '42426'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,124 @@
+course: 1FA326
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Digital Electronics Design with VHDL
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-01'
+learning_outcomes:
+- id: LO1
+  text: account for the syntax and behaviour of the VHDL language
+- id: LO2
+  text: use modern development tools to design complex digital circuits
+- id: LO3
+  text: simulate and make a synthesis of extensive designs in so called "Field Programmable Gate Array"
+    (FPGA:er)
+modules:
+- name: Laboratory exercises with written report
+  credits: 3.0
+- name: Project Work with written report and oral examination
+  credits: 7.0
+prerequisites:
+  text: 120 credits in science/engineering including a basic course in digital electronics (especially
+    state machines), e.g. Electronics I, and programming. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: digital electronics
+          code: 1TE771
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including a basic course in digital electronics
+    (especially state machines), e.g. Electronics I, and programming. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - account for the syntax and behaviour of the VHDL language
+    - use modern development tools to design complex digital circuits
+    - simulate and make a synthesis of extensive designs in so called "Field Programmable Gate Array" (FPGA:er).
+  content: |-
+    Introduction: Overview of different design styles and abstraction methods.
+
+    VHDL: The program language aspects for modelling and specification. The abstraction levels of the VHDL language. Components. Instantiation. Parallel expressions (if, case wait and loops). Functions and Procedures.
+
+    Design tools: From simple VHDL editors to graphical editors, simulators and tools for synthesis of VHDL descriptions for FPGA circuits.
+
+    Laboratory work: Related to basic components that are used for example in so called embedded systems.
+
+    Projects: A relatively extensive project in simulation and synthesis to achieve a non-trivial (industry relevant) design in a FPGA.
+
+    How completed design blocks (so called IPs) can be used to achieve extensive circuit solutions in FPGAs and how to put together a so-called System On a Programmable Chip where an advanced processor is put together and is tested using the C programming language.
+  instruction: Lectures, lab-exercises and a project.
+  assessment: |-
+    Laboratory exercises with written report (3 credits). Project Work with written report and oral examination (7 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48616
+  sha256: 7a38e01818c4f7ee5612bbbad156b742a5ed22a5c18e77a6b007e67ca142b1d8
+  id: '48616'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.466
+      decision: review
+      reasons:
+      - score 0.466 < 0.85 (residual_ratio 0.323)

@@ -1,0 +1,70 @@
+course: 2SK113
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: 'Social and Political Studies AB: Law'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Political Science
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Board of the Department of Government
+  'on': '2012-09-12'
+prerequisites:
+  text: General entry requirements and Social Studies 1b/1a1+1a2 or Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Social Studies 1b/1a1+1a2 or Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23883
+  sha256: 2833ec0bc3529c91e8193bc4cd88f6e3eec6583ac8f1db435ad96567811b5f61
+  id: '23883'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

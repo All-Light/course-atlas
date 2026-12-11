@@ -1,0 +1,87 @@
+course: 1DT024
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Advanced Computer Architecture
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+prerequisites:
+  text: 120 credits including 90 credits within Computing science and Mathematics including Computer Architecture
+    or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: Computing science
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits within Computing science and Mathematics including
+    Computer Architecture or the equivalent.
+  instruction: Lectures and labs.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20294
+  sha256: 7cdd2b728ec96b7b50fd91d3bd22343a62bef86ac86edb40cb9c774268100324
+  id: '20294'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)

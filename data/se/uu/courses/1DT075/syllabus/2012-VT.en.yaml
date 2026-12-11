@@ -1,0 +1,100 @@
+course: 1DT075
+institution: uu
+lang: en
+valid_from: 2012-VT
+title: Cryptology
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-04-28'
+learning_outcomes:
+- id: LO1
+  text: give examples of how theories, principles, and techniques based on cryptology can be used to achieve
+    data security
+- id: LO2
+  text: explain the theories underpinning some common cryptographic methods, such as different types of
+    hash-values, symmetric and asymmetric shiffers and random numbers
+- id: LO3
+  text: analyse and construct functions based on these methods and reflect on their limits and applicability
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Oral and written reports
+  credits: 2.0
+prerequisites:
+  text: At least 120 credits, including Discrete math and Algorithms and data structures or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Algorithms and data structures
+          code: 2IS206
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 120 credits, including Discrete math and Algorithms and data structures
+    or the equivalent.
+  learning_outcomes: |-
+    To pass, the student should be able to:
+
+    - give examples of how theories, principles, and techniques based on cryptology can be used to achieve data security.
+    - explain the theories underpinning some common cryptographic methods, such as different types of hash-values, symmetric and asymmetric shiffers and random numbers.
+    - analyse and construct functions based on these methods and reflect on their limits and applicability.
+  content: Theory and practice of different forms of ciphers, e.g. classical, block, flow, affine, and
+    public. Hash-functions with and without keys, handling of keys, random numbers.
+  instruction: Lecture, labs, seminars.
+  assessment: Written exam (3 credits) and oral and written reports (2 credits)
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23034
+  sha256: 9455c569d049d5245cf7ea59be6be078d31db2873723b1867b91c6ce69e0a827
+  id: '23034'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

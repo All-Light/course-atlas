@@ -1,0 +1,81 @@
+course: 4PE063
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: History of Child and Youth
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Child and Youth Studies
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-12-05'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Proficiency in Swedish and English equivalent to the general entry requirements for first-cycle
+    (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Proficiency in Swedish and English equivalent to the general entry requirements
+    for first-cycle (Bachelor's level) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42189
+  sha256: 97ab9ee8685f32d1f55de640397250221a9f9c14cd8255c57b55932953e1fce2
+  id: '42189'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.341
+      decision: review
+      reasons:
+      - score 0.341 < 0.85 (residual_ratio 0.406)

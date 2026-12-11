@@ -1,0 +1,72 @@
+course: 1TE061
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Industrial Project Management
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Industrial Engineering and Management
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-01-21'
+prerequisites:
+  text: 40 credits within Science/Technology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: Science/Technology
+sections:
+  entry_requirements: 40 credits within Science/Technology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27074
+  sha256: 27a982c112c08b257a352677cb0c58d776b269b7bf79b5f075174a2ddb5f246a
+  id: '27074'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,94 @@
+course: 1EL843
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: High Voltage AC and DC Cable Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+prerequisites:
+  text: 120 credits in science/engineering. Power Electronics or Power Electronics I. Participation in
+    High Voltage Engineering. Participation in Electric Power Measurement Technique. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Power Electronics
+          code: 1TE300
+        - kind: course
+          title: Power Electronics I
+          code: 1TE765
+      - any_of:
+        - kind: course
+          title: High Voltage Engineering
+          code: 1EL021
+      - any_of:
+        - kind: course
+          title: Electric Power Measurement Technique
+          code: 1TE690
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Power Electronics or Power Electronics I. Participation
+    in High Voltage Engineering. Participation in Electric Power Measurement Technique. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49595
+  sha256: 782b656421482d51ec798fa0a0ad378576aff70c713149846e0241da38c7ed0b
+  id: '49595'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

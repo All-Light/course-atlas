@@ -1,0 +1,128 @@
+course: 1RT745
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Reinforcement Learning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-01-25'
+learning_outcomes:
+- id: LO1
+  text: Explain possibilities and limitations of reinforcement learning
+- id: LO2
+  text: Analyze relevant applications, decide if they can be formulated as a reinforcement learning problem,
+    and in such case define it formally
+- id: LO3
+  text: Implement, use and evaluate central algorithms for reinforcement learning
+modules:
+- name: Oral and written examination of assignments
+  credits: 2.0
+- name: A written exam
+  credits: 3.0
+prerequisites:
+  text: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable Calculus,
+    Programming and Automatic Control I. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Automatic Control I
+          code: 1RT490
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable
+    Calculus, Programming and Automatic Control I. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student shall be able to:
+
+    - Explain possibilities and limitations of reinforcement learning.
+    - Analyze relevant applications, decide if they can be formulated as a reinforcement learning problem, and in such case define it formally.
+    - Implement, use and evaluate central algorithms for reinforcement learning.
+  content: This course gives a solid introduction to the modern tools used to devise, implement and analyse
+    reinforcement learning algorithms. The course covers Markov decision processes, planning by dynamic
+    programming, model-free prediction and control, the trade-off between exploration and exploitation,
+    function approximations and policy gradient methods. It also introduces deep reinforcement learning.
+    Applications discussed in the course include classical control problems such as the inverted pendulum,
+    as well as robotics and computer games.
+  instruction: Lectures, seminars, computer labs.
+  assessment: |-
+    Oral and written examination of assignments (2 credits), and a written exam (3 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in the same degree as 1RT747 Reinforcement Learning.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46758
+  sha256: 156bbfc777c0fa2fd9ac164c78b7f694c10c0cc927e8281838f92f0972a2edb0
+  id: '46758'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

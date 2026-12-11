@@ -1,0 +1,79 @@
+course: 1FA566
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Advanced Physics - Project Course
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-05-08'
+prerequisites:
+  text: 120 credits including 75 credits in Physics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: Physics
+sections:
+  entry_requirements: 120 credits including 75 credits in Physics
+  learning_outcomes: The student should be able to combine the knowledge from various areas of physics
+    in order to construct and evaluate experimental measurements and/or theoretical calculations/simulation
+    as well as to be able to report on the results in written and oral form.
+  content: The content is defined together with the program coordinator and program advisor to promote
+    further studies within a particular specialisation of the Master programme in Physics.
+  instruction: Self studies and a project work.
+  assessment: Written and oral examination of the project.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15347
+  sha256: 62fa17f7c024d7d0aee014b7d6c3e269ce3912430ecdc307baea9910c4854984
+  id: '15347'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,81 @@
+course: 2FE998
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Basic Marketing 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Business Studies
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-02-05'
+prerequisites:
+  text: Completed 15 credits from basic courses (A-level) in business studies, and registered for another
+    15 credits at the same level.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: basic courses
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at the same level
+sections:
+  entry_requirements: Completed 15 credits from basic courses (A-level) in business studies, and registered
+    for another 15 credits at the same level.
+  other_directives: 'The course substitutes/overlaps among others the following courses: Intermediate
+    Course in Marketing and Organisation 2FE259, Business and Organising in Change 2FE256, Marketing and
+    Organisation II 2FE251, Marketing and Organising - Group and Individual 2FE211.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51687
+  sha256: 54325d33e4176e2e7fe6f31f5472f05e91612672654968280f64c9022cdb4b01
+  id: '51687'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

@@ -1,0 +1,159 @@
+course: 1BG207
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Neurobiology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: describe the structure and function of neurons
+- id: LO2
+  text: describe the central nervous system (CNS), the autonomous nervous system and the peripheral nervous
+    system (PNS) including the structure and function of the sensory organs and describe how the interaction
+    between these and the most important transmitters influence the functions of the body
+- id: LO3
+  text: describe some of the higher functions of the brain, such as biological rhythms, emotions, memory
+    and cognition
+- id: LO4
+  text: know how the interaction between genes and environment influences personality and health
+- id: LO5
+  text: compile and present a literature study and develop an ability to critical analysis and discussion
+    by reviewing texts in the public and scientific papers
+modules:
+- name: 'Credit points of the modules are: Written exam'
+  credits: 9.0
+- name: Laboratory practicals
+  credits: 1.5
+- name: Seminars
+  credits: 1.5
+- name: The literature seminar
+  credits: 3.0
+prerequisites:
+  text: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75 ECTS credits
+    in Biology and 20 points/30 ECTS credits in Chemistry. Biology courses should include Cell Biology,
+    Genetics and Gene Technology, Structure and Physiology of Organisms, and Ecology. Alternatively, one
+    year of Chemistry together with 20 points/30 ECTS credits in Biology including Structure and Physiology
+    of Organisms and Genetics and Gene Technology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: credits in Biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: credits in Chemistry
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+        - kind: credits
+          min: 30.0
+          field: credits in Biology
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+    equivalent_ok: true
+sections:
+  entry_requirements: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75
+    ECTS credits in Biology and 20 points/30 ECTS credits in Chemistry. Biology courses should include
+    Cell Biology, Genetics and Gene Technology, Structure and Physiology of Organisms, and Ecology. Alternatively,
+    one year of Chemistry together with 20 points/30 ECTS credits in Biology including Structure and Physiology
+    of Organisms and Genetics and Gene Technology.
+  learning_outcomes: |-
+    After completed course, the student should be able to
+
+    - describe the structure and function of neurons
+    - describe the central nervous system (CNS), the autonomous nervous system and the peripheral nervous system (PNS) including the structure and function of the sensory organs and describe how the interaction between these and the most important transmitters influence the functions of the body
+    - describe some of the higher functions of the brain, such as biological rhythms, emotions, memory and cognition
+    - know how the interaction between genes and environment influences personality and health
+    - compile and present a literature study and develop an ability to critical analysis and discussion by reviewing texts in the public and scientific papers
+  content: |-
+    The course gives deeper knowledge of molecular and cellular neurobiology and basic knowledge of general neurobiology. The emphasis is on the neurobiology of mammals (notably humans), but comparative studies are included as an important part.
+
+    The course introduction focuses on neuro-anatomy and basic cellular mechanisms such as transmitter release and electrophysiology. Thereafter integrated functions in the nervous system is described, from molecular to cognitive level, for example the different senses (sight, smell etc.), the neurobiology of the motion system, how the internal organs are regulated by the nerve system, biological rhythms, emotions.
+  instruction: The teaching consists of lectures and laboratory sessions.
+  assessment: |-
+    To pass the course passed participation in compulsory part (laboratory sessions, seminars and literature seminars), passed laboratory report, passed oral half-time examinations and passed results of examination are required. Higher grade requires that student achieved more than passed results on examination and being well prepared at compulsory part, participated in these actively, creatively and critically and fulfiled the written and oral parts of the literature survey seminar in a merited way.
+
+    Credit points of the modules are: Written exam, 9 credits, laboratory practicals, 1.5 credits, seminars 1.5 credits and the literature seminar 3 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14967
+  sha256: f2e93febeab9a92716337c0f16b420717a39fa690cda5506f4645754bcae6961
+  id: '14967'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.276
+      decision: review
+      reasons:
+      - score 0.276 < 0.85 (residual_ratio 0.349)

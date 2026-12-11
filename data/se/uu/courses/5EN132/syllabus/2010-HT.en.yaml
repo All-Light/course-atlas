@@ -1,0 +1,67 @@
+course: 5EN132
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: English C1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: English
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2010-04-09'
+prerequisites:
+  text: Completed basic course English A and intermediate course English B.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Completed basic course English A and intermediate course English B.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21343
+  sha256: 74886a1e4f460f736a9739baf823cc26e595fb46fb3e454fc87a016f34f52a3e
+  id: '21343'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.4)

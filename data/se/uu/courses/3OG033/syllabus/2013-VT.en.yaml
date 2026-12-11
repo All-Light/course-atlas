@@ -1,0 +1,58 @@
+course: 3OG033
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Clinical Supervision of Midwifery Students
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Board of the Nursing Programme
+  'on': '2013-03-06'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27327
+  sha256: 53883268e86a1217731d2d8f6e6823eb9cd5a7d5b44588db2513f5e1fc90c7e3
+  id: '27327'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

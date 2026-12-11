@@ -1,0 +1,88 @@
+course: 5SV229
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Swedish Language B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-02-25'
+prerequisites:
+  text: At least 22.5 credits from Swedish Language A, or Professional Writing in Swedish, 15 credits,
+    together with Language Structure, 7.5 credits, and Swedish in Time and Space, 7.5 credits, or the
+    first semester of the Bachelor's Programme in Languages
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish Language A
+          code: 5SV228
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Language Structure
+          code: 5NS211
+          credits: 7.5
+      - any_of:
+        - kind: course
+          title: Swedish in Time and Space
+          code: 5NS179
+          credits: 7.5
+sections:
+  entry_requirements: At least 22.5 credits from Swedish Language A, or Professional Writing in Swedish,
+    15 credits, together with Language Structure, 7.5 credits, and Swedish in Time and Space, 7.5 credits,
+    or the first semester of the Bachelor's Programme in Languages
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42977
+  sha256: 9b51bfab8021e881d036e572bee2942684da418f2576139664d8bae1efa91a0d
+  id: '42977'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

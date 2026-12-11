@@ -1,0 +1,115 @@
+course: 1TE764
+institution: uu
+lang: en
+valid_from: 2017-VT
+title: Operations and Supply Chain Management
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Industrial Engineering and Management
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: explain and describe the strategic importance of optimized supply chains with high efficiency
+- id: LO2
+  text: explain and describe the strategic role of procurement for the efficiency of supply chains
+- id: LO3
+  text: manage logistical issues such as purchasing, warehousing, queuing and production
+- id: LO4
+  text: simulate and optimize the elements of the logistics flow
+- id: LO5
+  text: develop policy options and perform decision analysis with regard to risk and forecasts regarding
+    the supply and marketing strategies
+modules:
+- name: Written home exam
+  credits: 5.0
+prerequisites:
+  text: 120 credits, including 20 credits in mathematics. The courses Industrial Management, alternatively
+    a basic course in Industrial economy, and Project Management should have been attended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Industrial Management
+          code: 1TE743
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Project Management
+          code: 1TG318
+sections:
+  entry_requirements: 120 credits, including 20 credits in mathematics. The courses Industrial Management,
+    alternatively a basic course in Industrial economy, and Project Management should have been attended.
+  learning_outcomes: |-
+    After a successfully completed course the student should be able to:
+
+    - explain and describe the strategic importance of optimized supply chains with high efficiency,
+    - explain and describe the strategic role of procurement for the efficiency of supply chains,
+    - manage logistical issues such as purchasing, warehousing, queuing and production,
+    - simulate and optimize the elements of the logistics flow,
+    - develop policy options and perform decision analysis with regard to risk and forecasts regarding the supply and marketing strategies.
+  content: Strategic planning and optimized design of the location, transportation, and internal and external
+    flows (Supply Chain Management and Demand Chain Management). Models and methods of decision analysis
+    in product development, sourcing and supplier strategies, outsourcing, strategic alliances, inventory
+    management, and forecasting. Mathematical models for inventory optimization, demand planning, project
+    planning, optimization in queues, general optimization, simulation, risk, game theory, and optimization
+    of product selection.
+  instruction: Lectures, exercises, seminars and tutorials.
+  assessment: Written home exam (5 credits), where written assignments during the course could result
+    in a higher grade.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33888
+  sha256: 89077bba18a055178d536f88d69dbc08d56fe3b6080d58e6262a4c0190a43093
+  id: '33888'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.493
+      decision: review
+      reasons:
+      - score 0.493 < 0.85 (residual_ratio 0.304)

@@ -1,0 +1,94 @@
+course: 1TD389
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Scientific Visualisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-18'
+prerequisites:
+  text: 120 credits, where Computer programming I, Scientific computing 10 credits or the equivalent is
+    included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer programming I
+          code: 1TD433
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: or the equivalent is included
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits, where Computer programming I, Scientific computing 10 credits or the
+    equivalent is included.
+  content: 'Discrete models. Volume rendering: ray-tracing, splatting, texture based. Isosurface reconstruction.
+    Transformation of discrete volume data to polygonal representations. Mesh topologies and mesh simplification.
+    Visualisation techniques. Visual aspects based on perception. Particle rendering. Algorithms for programmable
+    graphics hardware. Applied visualisation. The course includes projects such as programming in VTK
+    (the Visualisation Toolkit).'
+  instruction: Lectures, laboratory work and compulsory assignments.
+  assessment: Written examination at the end of the course. Passed laboratory course and approved compulsory
+    assignments are also required.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15720
+  sha256: d31f6e72d17aa15778d83bbc02c2cca94dc5eb3df0087cc0e5474e0eb0c33476
+  id: '15720'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

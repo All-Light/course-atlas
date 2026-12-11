@@ -1,0 +1,87 @@
+course: 1FA565
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Advanced Physics - Project Course
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits including 75 credits in physics. Admission requires a project plan accepted by the
+    department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: physics
+sections:
+  entry_requirements: 120 credits including 75 credits in physics. Admission requires a project plan accepted
+    by the department.
+  learning_outcomes: The student should be able to combine the knowledge from various areas of physics
+    in order to construct and evaluate experimental measurements and/or theoretical calculations/simulation
+    as well as to be able to report on the results in written and oral form.
+  content: The content is defined together with the program coordinator and program advisor to promote
+    further studies within a particular specialisation of the Master programme in Physics.
+  instruction: Self studies and a project work. Reading a course in another subject may be part of the
+    project.
+  assessment: |-
+    Written and oral examination of the project performed by the program coordinator and a teacher with the necessary specialisation.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39797
+  sha256: c06d70b3a9585fc927461978edce5893acedc58097912c4171b1f054a11e2f2c
+  id: '39797'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

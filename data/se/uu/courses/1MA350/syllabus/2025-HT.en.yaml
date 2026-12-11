@@ -1,0 +1,126 @@
+course: 1MA350
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Linear Algebra I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: solve systems of linear equations using Gaussian elimination and be able to explain the relation
+    between solvability and rank
+- id: LO2
+  text: use matrix algebra, in particular know how to compute the inverse of a matrix, and know how to
+    compute determinants, and be able to interpret m×n matrices as linear transformations from R*n* to
+    R*m*
+- id: LO3
+  text: explain the basic properties of two- and three-dimensional vectors, master elementary vector algebra,
+    decide if vectors are linearly independent, and be familiar with the concepts of basis and coordinates
+- id: LO4
+  text: give an account of the concepts of scalar product and vector product, know how to compute such
+    products and how to interpret them geometrically
+- id: LO5
+  text: determine the equations for a line and a plane and how to use these for computing intersections
+    and distances
+- id: LO6
+  text: define rotations, reflexions and orthogonal projections in two and three dimensions and be able
+    to compute their matrices
+- id: LO7
+  text: formulate important results and theorems covered by the course
+- id: LO8
+  text: use the theory, methods and techniques of the course to solve mathematical problems
+- id: LO9
+  text: present mathematical arguments to others
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Assignments
+  credits: 1.0
+prerequisites:
+  text: Participation in Basic Course in Mathematics or Basic Algebra.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Basic Algebra
+          code: 1MA348
+sections:
+  entry_requirements: Participation in Basic Course in Mathematics or Basic Algebra.
+  learning_outcomes: |-
+    On completion of the course the student should be able to
+
+    - solve systems of linear equations using Gaussian elimination and be able to explain the relation between solvability and rank;
+    - use matrix algebra, in particular know how to compute the inverse of a matrix, and know how to compute determinants, and be able to interpret m×n matrices as linear transformations from R*n* to R*m*;
+    - explain the basic properties of two- and three-dimensional vectors, master elementary vector algebra, decide if vectors are linearly independent, and be familiar with the concepts of basis and coordinates;
+    - give an account of the concepts of scalar product and vector product, know how to compute such products and how to interpret them geometrically;
+    - determine the equations for a line and a plane and how to use these for computing intersections and distances;
+    - define rotations, reflexions and orthogonal projections in two and three dimensions and be able to compute their matrices;
+    - formulate important results and theorems covered by the course;
+    - use the theory, methods and techniques of the course to solve mathematical problems;
+    - present mathematical arguments to others.
+  content: 'Linear systems of equations: Gaussian elimination, rank, solvability. Matrices: matrix algebra
+    and matrix inverse. Determinants. Vector algebra, linear dependence and independence, bases, coordinates,
+    scalar product and vector product, equations for lines and planes, distance, area and volume. Description
+    of rotations, reflections and orthogonal projections in R2 and R3. The linear space R*n* and m×n matrices
+    as linear transformations from R*n* to R*m*. The standard scalar product on R*n* and the Cauchy-Schwarz
+    inequality.'
+  instruction: Lectures, problem solving sessions and team-working.
+  assessment: |-
+    Written examination at the end of the course (4 credits) and assignments (1 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in higher education qualification together with the
+    course Algebra and vector geometry, Linear Algebra and Geometry I, Algebra and Geometry, Geometry
+    and Calculus I and Geometry and Calculus II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51000
+  sha256: 896af9ef1a7fdd4128b44595eeca5397c37559119e13de8ce7c4b2c78141a009
+  id: '51000'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

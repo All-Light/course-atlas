@@ -1,0 +1,73 @@
+course: 5AA915
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: Specialisation in Semitic Texts
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Semitic Languages
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-06-10'
+prerequisites:
+  text: Fulfilment of the requirements for a Bachelor's degree with Semitic Languages or a specific Semitic
+    language as the main field of study.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: Fulfilment of the requirements for a Bachelor's degree with Semitic Languages or
+    a specific Semitic language as the main field of study.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=52122
+  sha256: fb4029516e2c8b35b0f4d0fcd32fbed1c4f9f04845440da4913ef0dc09d3f463
+  id: '52122'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.298
+      decision: review
+      reasons:
+      - score 0.298 < 0.85 (residual_ratio 0.435)

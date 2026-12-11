@@ -1,0 +1,85 @@
+course: 1TE748
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Design of Wireless Interfaces for Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-08'
+prerequisites:
+  text: 120 credits within Science/Technology, incl. Electronics I, Electromagnetism II and Analogue electronics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: Science/Technology
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Electromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: course
+          title: Analogue electronics
+          code: 1TE770
+sections:
+  entry_requirements: 120 credits within Science/Technology, incl. Electronics I, Electromagnetism II
+    and Analogue electronics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31996
+  sha256: 20e6dbc22d5567af40ae3fad66cf6f5a787704e9212e8f80f7e15be53e4b7b21
+  id: '31996'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

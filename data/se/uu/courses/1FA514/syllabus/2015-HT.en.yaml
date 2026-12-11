@@ -1,0 +1,140 @@
+course: 1FA514
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Electromagnetism I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-05-07'
+learning_outcomes:
+- id: LO1
+  text: account for basic theories in electrostatics, electrical circuits, stationary electromagnetism
+    and electromagnetic induction
+- id: LO2
+  text: performing calculations of electric and magnetic fields in space in some selected geometries with
+    boundary conditions
+- id: LO3
+  text: performing calculations of stationary and time-dependent electrical currents in selected circuits
+    containing resistors, capacitors, and inductors
+- id: LO4
+  text: accounting for the operational principles of common electrical devices
+- id: LO5
+  text: handling the most common instruments for electrical measurements
+modules:
+- name: Laboratory exercises
+  credits: 1.0
+- name: Written examination at the end of the course
+  credits: 4.0
+prerequisites:
+  text: Linear Algebra and Geometry I, Single Variable Calculus, Scientific Computing I (MATLAB), Mechanics
+    I (force, energy, particle motion). Knowledge of line and surface integrals from the course Several
+    Variable Calculus is needed. This course can be studied simultaneously with Electromagnetism I. The
+    course Measuring Techniques or Electrical Measuring Techniques is strongly recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Electromagnetism I
+          code: 1FA514
+      - any_of:
+        - kind: course
+          title: Measuring Techniques
+          code: 1FA513
+        - kind: course
+          title: Measuring Techniques
+          code: 1FA513
+sections:
+  entry_requirements: Linear Algebra and Geometry I, Single Variable Calculus, Scientific Computing I
+    (MATLAB), Mechanics I (force, energy, particle motion). Knowledge of line and surface integrals from
+    the course Several Variable Calculus is needed. This course can be studied simultaneously with Electromagnetism
+    I. The course Measuring Techniques or Electrical Measuring Techniques is strongly recommended.
+  learning_outcomes: |-
+    Electromagnetism is a fundamental part of classical physics with considerable technological applications. The course constitutes a basis for further studies in physics, electrical engineering and materials science.
+
+    After passing the course, the student will be able to
+
+    - account for basic theories in electrostatics, electrical circuits, stationary electromagnetism and electromagnetic induction,
+    - performing calculations of electric and magnetic fields in space in some selected geometries with boundary conditions.
+    - performing calculations of stationary and time-dependent electrical currents in selected circuits containing resistors, capacitors, and inductors.
+    - accounting for the operational principles of common electrical devices.
+    - handling the most common instruments for electrical measurements.
+  content: |-
+    Electrostatics: electric charge and electric field electric potential, electric dipole Gauss’s law for electric field on integral form. Capacitors, electrostatic energy.
+
+    Electric current: Ohm's law, resistivity and conductivity. Kirchhoff's laws, electromotive force. Charging and discharging of capacitors, RC circuits. Overview of AC circuits, AC power and the ideal transformer.
+
+    Stationary electromagnetism: magnetic fields and flux density and magnetic forces. Ampere's law for B-field on integral form and magnetic materials.
+
+    Electromagnetic induction: Faraday's and Lenz' laws. Inductance. LR circuits.
+
+    Principles of electric motors. Overview about safety considerations in electricity. Electric measurement techniques.
+  instruction: Lectures, problem solving sessions and laboratory work. Guest lecture.
+  assessment: |-
+    Laboratory exercises (1 credit)
+
+    Written examination at the end of the course (4 credits) and a non-compulsory half-time examination. Passing the half-time examination will give the student a bonus which is only valid at the final examination at the end of the course and at the first scheduled re-examination.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31342
+  sha256: 1434e61cd0e8718c18356b801062fc65b95a6d148291b29da81d80272a8dadd9
+  id: '31342'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.344
+      decision: review
+      reasons:
+      - score 0.344 < 0.85 (residual_ratio 0.404)

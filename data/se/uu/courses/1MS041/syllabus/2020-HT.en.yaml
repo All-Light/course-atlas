@@ -1,0 +1,144 @@
+course: 1MS041
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Introduction to Data Science
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-27'
+learning_outcomes:
+- id: LO1
+  text: find publicly available data sets and evaluate their usefulness for given purposes
+- id: LO2
+  text: process data and transform it for analysis
+- id: LO3
+  text: use common clustering and dimension reduction methods to explore data sets and argue on mathematical
+    grounds for the relevance of the methods to the data set and the purpose in question
+- id: LO4
+  text: choose among common probabilistic models for analysis of data set
+- id: LO5
+  text: when choosing model, take into account limitations in computational capacity
+- id: LO6
+  text: evaluate the reliability of a solution by applying appropriate theoretical principles
+- id: LO7
+  text: consistently take into account aspects of ethics, law and integrity
+- id: LO8
+  text: present the conclusions of an analysis / end product of an application
+prerequisites:
+  text: 120 credits including 80 credits computer science and mathematics, of which at least 15 credits
+    computer science including programming, and at least 30 credits mathematics including probability
+    and statistics, linear algebra and analysis. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: probability and statistics
+          code: 1MS005
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 80 credits computer science and mathematics, of which at least
+    15 credits computer science including programming, and at least 30 credits mathematics including probability
+    and statistics, linear algebra and analysis. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - find publicly available data sets and evaluate their usefulness for given purposes;
+    - process data and transform it for analysis;
+    - use common clustering and dimension reduction methods to explore data sets and argue on mathematical grounds for the relevance of the methods to the data set and the purpose in question;
+    - choose among common probabilistic models for analysis of data set;
+    - when choosing model, take into account limitations in computational capacity;
+    - evaluate the reliability of a solution by applying appropriate theoretical principles;
+    - consistently take into account aspects of ethics, law and integrity;
+    - present the conclusions of an analysis / end product of an application.
+  content: 'Common probability theory models and related inference principles, such as regression/classification,
+    hypothesis testing, matrix filling; typical applications in data science, such as prediction, recommendation,
+    A/B testing,as well as common algorithms for their implementation; modeling of dependence in underlying
+    probability distributions arising from temporal, spatial and network structure; elementary data processing
+    (ELT/Extract-Load-Transform): transformation/cleaning of data for later processing by combining data
+    from different sources and using dimension reduction and clustering methods; use of visualization
+    for exploratory data analysis and communicating results; legal and ethical aspects regarding collecting,
+    processing and storing of data, case studies using real data involving relevant data processing, modeling
+    and inference.'
+  instruction: Lectures and labs.
+  assessment: |-
+    Written examination (7.5 credtis) and written presentation of labs and assignments (2.5 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41751
+  sha256: 639ae09187e324ae636fa059141dc31866733d4af2e37c57b6359646a29a7932
+  id: '41751'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.537
+      decision: review
+      reasons:
+      - score 0.537 < 0.85 (residual_ratio 0.275)

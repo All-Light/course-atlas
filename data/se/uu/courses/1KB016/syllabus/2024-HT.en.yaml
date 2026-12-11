@@ -1,0 +1,75 @@
+course: 1KB016
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: General Chemistry
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+prerequisites:
+  text: General entry requirements and Physics 1a or 1b1+1b2, Chemistry 2, Mathematics 4/Mathematics D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Physics 1a or 1b1+1b2, Chemistry 2, Mathematics 4/Mathematics
+    D
+  learning_outcomes: 'On completion of the course, the student should be able to:'
+  assessment: If there are special reasons for doing so, an examiner may make an exception from the method
+    of assessment indicated and allow a student to be assessed by another method. An example of special
+    reasons might be a certificate regarding special pedagogical support from the disability coordinator
+    of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49563
+  sha256: 167071ae0ce85fa905f23f62da134d1b918b703f66ab7693d38cd1e99cbffe3b
+  id: '49563'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

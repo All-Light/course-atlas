@@ -1,0 +1,90 @@
+course: 2ST094
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Applied Statistical Methods
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-09'
+prerequisites:
+  text: At least 15 credits from Statistics A, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Statistics A
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: At least 15 credits from Statistics A, 30 credits
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    ? be practiced in the application of advanced statistical methods
+
+    ? be able to use statistical software to analyse data
+
+    ? be able to interpret the results of a statistical analysis
+
+    ? be aware of limitations and possible sources of errors in the analysis
+
+    ? have ability to present results in oral and written form.
+  content: Practical application of statistical methods from different application fields.
+  instruction: Teaching is given in the form of lectures and supervision.
+  assessment: |-
+    The examination comprises compulsory assignments (orally and in written form). Three grades are awarded for the course: not passed, passed and passed with distinction.
+
+    "If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator."
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45726
+  sha256: ba253b23ad63dd81c18fbd88057aef476f054a9b74d4196ad6d4012b3bb79810
+  id: '45726'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

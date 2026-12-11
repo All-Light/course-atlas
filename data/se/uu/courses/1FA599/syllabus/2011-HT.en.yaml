@@ -1,0 +1,88 @@
+course: 1FA599
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Degree Project C in Physics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-09-06'
+prerequisites:
+  text: 60 credits in Physics including at least 20 credits in Quantum Physics (such as Quantum Mechanics,
+    Atom and Molecular Physics, Nuclear Physics, Solid State Physics). Admission requires a project plan
+    accepted by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Physics
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Nuclear Physics
+          code: 1FA346
+sections:
+  entry_requirements: 60 credits in Physics including at least 20 credits in Quantum Physics (such as
+    Quantum Mechanics, Atom and Molecular Physics, Nuclear Physics, Solid State Physics). Admission requires
+    a project plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23752
+  sha256: 5d9eb3252d070d0dbe2e1686f9337e07716d97cbe0999883a7b0134d94ce4200
+  id: '23752'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.341
+      decision: review
+      reasons:
+      - score 0.341 < 0.85 (residual_ratio 0.406)

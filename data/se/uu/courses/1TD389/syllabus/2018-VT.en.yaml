@@ -1,0 +1,116 @@
+course: 1TD389
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Scientific Visualisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-02-13'
+learning_outcomes:
+- id: LO1
+  text: describe the data flow in a visualisation system
+- id: LO2
+  text: outline the methods that transform the data and information to visual representations
+- id: LO3
+  text: use and program advanced software for various visualisation techniques
+modules:
+- name: Written test
+  credits: 2.0
+- name: Passed laboratory course and approved compulsory assignments are also required
+  credits: 3.0
+prerequisites:
+  text: 120 credits including Computer Programming I and Scientific Computing II. Scientific Computing
+    II may be replaced by Numerical Methods and Simulation, 5 credits, Scientific Computing, Bridging
+    Course, 5 credits, or Scientific Computing and Calculus, 10 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Numerical Methods and Simulation
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 10.0
+sections:
+  entry_requirements: 120 credits including Computer Programming I and Scientific Computing II. Scientific
+    Computing II may be replaced by Numerical Methods and Simulation, 5 credits, Scientific Computing,
+    Bridging Course, 5 credits, or Scientific Computing and Calculus, 10 credits.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - describe the data flow in a visualisation system;
+    - outline the methods that transform the data and information to visual representations;
+    - use and program advanced software for various visualisation techniques.
+  content: |-
+    The visualisation pipeline. Data representations and scalar visualisation. Vector and tensor visualisation. Multidimensional visualisation. Stereo Rendering. Perceptual issues in visualisation. Information Visualisation. Rendering techniques for visualisation such as volume rendering, splatting and isosurface generation.
+
+    The course includes projects using software for advanced visualisations.
+  instruction: Lectures, laboratory work and compulsory assignments.
+  assessment: Written test (2 credits). Passed laboratory course and approved compulsory assignments are
+    also required (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35895
+  sha256: 019db4ba4212e4b17d8ce6a0c6a09340270c0214a5adf2b7a67be6725be186db
+  id: '35895'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

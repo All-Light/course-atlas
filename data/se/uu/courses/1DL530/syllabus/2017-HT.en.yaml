@@ -1,0 +1,117 @@
+course: 1DL530
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Introduction to Parallel Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-09'
+learning_outcomes:
+- id: LO1
+  text: explain and recognize basic concepts of concurrent and parallel computation
+- id: LO2
+  text: write and modify programs that use threads and locks to exploit shared-memory concurrency
+- id: LO3
+  text: explain common issues in shared-memory programming and use synchronization to avoid these issues
+- id: LO4
+  text: implement solutions for fundamental synchronization problems
+- id: LO5
+  text: explain consistency models and apply them to reason about the correctness of concurrent programs
+- id: LO6
+  text: identify potential for concurrency or parallelism in sequential algorithms, and reimplement them
+    accordingly
+prerequisites:
+  text: 120 credits including 20 in computer science including a second course in programming using an
+    imperative and object-oriented language and Algorithms and Data Structures I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Algorithms and Data Structures I
+          code: 1DL210
+sections:
+  entry_requirements: 120 credits including 20 in computer science including a second course in programming
+    using an imperative and object-oriented language and Algorithms and Data Structures I.
+  learning_outcomes: |-
+    To pass the course, the student should be able to
+
+    - explain and recognize basic concepts of concurrent and parallel computation,
+    - write and modify programs that use threads and locks to exploit shared-memory concurrency,
+    - explain common issues in shared-memory programming and use synchronization to avoid these issues,
+    - implement solutions for fundamental synchronization problems,
+    - explain consistency models and apply them to reason about the correctness of concurrent programs,
+    - identify potential for concurrency or parallelism in sequential algorithms, and reimplement them accordingly.
+  content: Basic concepts of concurrent and parallel computation, e.g., speedup and parallel slowdown,
+    Amdahl's law, Flynn's taxonomy, instruction-level parallelism, data independence. Shared-memory concurrency
+    based on threads and locks, and its use in a language such as C++. Associated concepts and issues,
+    e.g., synchronization, non-determinism, data races, deadlocks, fairness. Fundamental synchronization
+    problems, such as the producer-consumer problem, and techniques for their solution. Consistency models
+    such as linearizability and sequential consistency. The fork-join model. Task parallelism vs. data
+    parallelism.
+  instruction: Lectures, labs.
+  assessment: Oral and written examination of assignments. Written exam.
+  other_directives: The course cannot be included in the same degree as 1DL540 Language Abstractions For
+    Concurrent and Parallel Programming, 10 ECTS credits, or 1DT096 Operating Systems and Process Oriented
+    Programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33677
+  sha256: 6767dbb03ecd7f95c649219f8c9f48943a65e1c2e1c32e4dd32dfa5216999400
+  id: '33677'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

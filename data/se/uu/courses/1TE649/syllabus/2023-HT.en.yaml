@@ -1,0 +1,122 @@
+course: 1TE649
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: CAD with FEM
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-25'
+learning_outcomes:
+- id: LO1
+  text: describe the fundamental principle behind finite element solvers
+- id: LO2
+  text: create 2D and 3D construction drawings in standard CAD-software packages
+- id: LO3
+  text: apply FEM-solvers on CAD-drawings with boundary and other essential conditions, solve mechanical
+    problems using combined CAD/FEM software packages
+- id: LO4
+  text: design electromagnetic circuits using combined CAD/FEM software packages
+- id: LO5
+  text: solve electromagnetic field problems using combined CAD/FEM software packages
+modules:
+- name: Written examination
+  credits: 2.0
+- name: As well as project work
+  credits: 3.0
+prerequisites:
+  text: 50 credits within an engineering programme or 50 credits Electric Engineering. 10 credits Mathematic.
+    Participation in one of the courses Introduction to Scientific Computing and Scientific Computing
+    I (ability to use computer based calculation aids). Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduction to Scientific Computing
+          code: 1TD342
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: an engineering programme
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: Electric Engineering
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: Mathematic
+    equivalent_ok: true
+sections:
+  entry_requirements: 50 credits within an engineering programme or 50 credits Electric Engineering. 10
+    credits Mathematic. Participation in one of the courses Introduction to Scientific Computing and Scientific
+    Computing I (ability to use computer based calculation aids). Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - describe the fundamental principle behind finite element solvers,
+    - create 2D and 3D construction drawings in standard CAD-software packages,
+    - apply FEM-solvers on CAD-drawings with boundary and other essential conditions, solve mechanical problems using combined CAD/FEM software packages,
+    - design electromagnetic circuits using combined CAD/FEM software packages,
+    - solve electromagnetic field problems using combined CAD/FEM software packages.
+  content: CAD/FEM in 2 and 3 dimensions. Fundamentals of finite element methods. Meshing. Definition
+    of boundary conditions. Mechanical problems and their solution using combined CAD/FEM software packages.
+    Design of electromagnetic circuits. Electromagnetic field problems and their solution using combined
+    CAD/FEM software packages.
+  instruction: Lectures and project work.
+  assessment: |-
+    Written examination (2 credits) as well as project work (3 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47686
+  sha256: 0b078ae1c247a174b517ab0ab15fd79b133973a5cf62bf6d190f0d8493bf6627
+  id: '47686'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.427
+      decision: review
+      reasons:
+      - score 0.427 < 0.85 (residual_ratio 0.349)

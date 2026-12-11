@@ -1,0 +1,72 @@
+course: 5JN304
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Indology C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indology
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2007-02-15'
+prerequisites:
+  text: Indology A, 30, credits and at least 22.5 credits from Indology B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: Indology B
+sections:
+  entry_requirements: Indology A, 30, credits and at least 22.5 credits from Indology B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=11199
+  sha256: f56d07da0aff74da4ce9ce176c687f5668edec8e2fa1e9447dc2ea7dafa208f3
+  id: '11199'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

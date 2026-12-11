@@ -1,0 +1,78 @@
+course: 1KB010
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Degree Project C in Chemistry
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 75 credits in chemistry including 15 credits necessary for the project. Admission requires a project
+    plan accepted by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: chemistry
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: necessary for the project
+sections:
+  entry_requirements: 75 credits in chemistry including 15 credits necessary for the project. Admission
+    requires a project plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38436
+  sha256: 5f9a9f26f94a4f69f98b3ac57036c0e051f375a5ade9b0ef0778066a0c3985b5
+  id: '38436'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

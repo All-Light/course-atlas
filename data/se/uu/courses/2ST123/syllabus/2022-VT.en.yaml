@@ -1,0 +1,102 @@
+course: 2ST123
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Advanced Econometrics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-10'
+prerequisites:
+  text: 120 credits including 90 credits in statistics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistics
+sections:
+  entry_requirements: 120 credits including 90 credits in statistics.
+  learning_outcomes: |-
+    After completing the course the student is expected to:
+
+    know and be able to use software for the purpose of analysing econometric models and economic data,
+
+    have a solid knowledge about statistical theory and methodology, especially regarding economic applications,
+
+    be able to estimate and interpret econometric models.
+  content: |-
+    Regression analysis, estimation and inference, properties
+
+    assumption for estimation, consequences and detection.
+
+    Asymptotics for estimators and tests
+
+    Resampling
+
+    Multivariate regression
+
+    Instrumental variable
+
+    Binary dependent variables
+
+    GMM
+  instruction: Instruction is given in the form of in-class lectures, computer exercises, and seminars.
+  assessment: |-
+    The examination takes place through a written examination and/or through written and/or oral presentation of take-home assignments.
+
+    "If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator."
+  other_directives: The course is included in the Master´s programme in statistics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45849
+  sha256: 629eaf9ab66f138561128ab19c0e65536c0a4fe345345ecd21359e039d6fc6a4
+  id: '45849'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

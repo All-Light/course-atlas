@@ -1,0 +1,94 @@
+course: 1FA152
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Dynamical System and Chaos
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-05-16'
+learning_outcomes:
+- id: LO1
+  text: analyse complex dynamical systems showing a chaotic behavior
+- id: LO2
+  text: describe applications related to the course contents from different scientific disciplines
+prerequisites:
+  text: 120 credits with Mechanics III (analytical mechanics), or equivalent. Familiarity with Mathematica,
+    Maple or MATLAB is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mechanics III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: analytical mechanics
+          code: 1FA163
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with Mechanics III (analytical mechanics), or equivalent. Familiarity
+    with Mathematica, Maple or MATLAB is recommended.
+  learning_outcomes: |-
+    After completing the course the student should be able to
+
+    - analyse complex dynamical systems showing a chaotic behavior,
+    - describe applications related to the course contents from different scientific disciplines.
+  content: |-
+    Simple examples of dynamical systems from Physics, Chemistry and biology. Orbits, fixed and periodical points. Hamiltonian and dissipative systems. Aspects of nonlinearity. Bifurcation and transition to chaos. Chaos, Liapunov exponent, attractors and critical orbits. Newtons method. Fractals, Julia Set and Mandelbrot set. Several applications will be presented.
+
+    The course is intended not only to students in physics but also to students in technology, biology and economy.
+  instruction: Lectures and lessons
+  assessment: Written examination at the end of the course. Hand-in exercises.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34859
+  sha256: 3fba33261bc8731794fb8304aebc848a1f6f4d7b51969f6b64a9c6f43aaa219a
+  id: '34859'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

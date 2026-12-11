@@ -1,0 +1,114 @@
+course: 1TE722
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Open Advanced Course in Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-20'
+prerequisites:
+  text: 150 credits in science/engineering including 30 credits at Master's level within the specialisation
+    Embedded Systems in the Master Programme in Engineering Physics; or alternatively 30 credits at Master's
+    level within the specialisations Electrical System Control or Renewable Electrical Generation in the
+    Master Programme in Electrical Engineering, and Embedded Systems in the Master Programme in Information
+    Technology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level within the specialisation Embedded Systems in the Master Programme
+            in Engineering Physics
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level within the specialisations Electrical System Control
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits in science/engineering including 30 credits at Master's level within
+    the specialisation Embedded Systems in the Master Programme in Engineering Physics; or alternatively
+    30 credits at Master's level within the specialisations Electrical System Control or Renewable Electrical
+    Generation in the Master Programme in Electrical Engineering, and Embedded Systems in the Master Programme
+    in Information Technology. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  learning_outcomes: |-
+    The purpose of this course is to provide the opportunity for such knowledge in depth within embedded systems that is not covered by the regular course.
+
+    On completion of the course, the student should be able to:
+
+    propose appropriate solutions for applications, given a specification,
+
+    summarize and present independently acquired knowledge in a chosen special area within embedded systems,
+
+    discuss and evaluate the central theses, for example, in books or research reports in the chosen area,
+
+    where applicable, apply acquired knowledge through implementation or simulations of concrete examples,
+
+    present. in English both in writing and orally, the prerequisites, argue for the chosen solution methods and present the results.
+  content: Introductory lectures on possibilities with single capsule computers and embedded systems.
+    The student determines a special area within embedded systems in consultation with the teacher responsible
+    for the course and the supervisor appointed for the student. The student also has the opportunity
+    to choose a special area within embedded systems in collaboration with companies.
+  instruction: Lectures, self-studies, project supervision, and seminars.
+  assessment: |-
+    Written report in English as well as oral presentations and seminars in English. The report is assessed, not only from the technical/scientific point of view, but also linguistically and structurally.
+
+    If there are special reasons, the examiner may make exceptions to the specified examination methods and allow an individual student to be examined in a different way. Special reasons can, e.g., be notified of special educational support from the university's coordinator for students with disabilities.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47689
+  sha256: 45839281a67cd5441187f27a841febf18f4cc8955a0f7268f0a827d8eae4fd62
+  id: '47689'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.284)

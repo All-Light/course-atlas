@@ -1,0 +1,73 @@
+course: 2ST116
+institution: uu
+lang: en
+valid_from: 2015-VT
+title: Master's Thesis in Statistics
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-10-23'
+prerequisites:
+  text: Admitted to the Master Programme in Statistics. 60 credits in Statistics at Master's level.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Statistics at Master's level
+sections:
+  entry_requirements: Admitted to the Master Programme in Statistics. 60 credits in Statistics at Master's
+    level.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30580
+  sha256: adfc94a4d1f457736d450ab5de1c1c29d43c3f996e8c41947ea0a10215e8deab
+  id: '30580'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

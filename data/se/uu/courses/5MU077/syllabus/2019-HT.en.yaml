@@ -1,0 +1,93 @@
+course: 5MU077
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Musicological Text Studies
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Musicology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2019-11-04'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Proficiency in English equivalent to the general entry requirements for first-cycle (Bachelor's
+    level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Proficiency in English equivalent to the general entry requirements for first-cycle
+    (Bachelor's level) studies.
+  learning_outcomes: By the end of the course the student should have acquired the ability to analyse
+    and critique research questions, perspectives, arguments and conclusions of musicological texts.
+  content: The course is based on the study of musicological texts that have made an impact on the discipline.
+    The readings alternate between the different academic years when the course is given and may be drawn
+    from different subdisciplines, such as historical musicology, music theory, ethnomusicology or aesthetics.
+  instruction: Teaching takes the form of seminars over texts distributed and read before each seminar.
+    The students practice to analyse the texts, their wider relevance and central significance, both as
+    a group and as individuals, under the guidance of the lecturer. Active participation in discussions
+    of all students is central to the module, and group assigments are given between the seminars.
+  assessment: |-
+    Active seminar participation, oral presentations and written assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42246
+  sha256: c467e492472ce41cb036b302f1f99e540eab7db3d9176cd8640f5629ee57a16f
+  id: '42246'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

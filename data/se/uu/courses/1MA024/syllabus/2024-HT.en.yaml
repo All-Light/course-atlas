@@ -1,0 +1,128 @@
+course: 1MA024
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Linear Algebra II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-17'
+learning_outcomes:
+- id: LO1
+  text: be able to give an account of and use basic vector space concepts such as linear space, linear
+    dependence, basis, dimension, linear transformation
+- id: LO2
+  text: be able to give an account of and use basic concepts in the theory of finite dimensional Euclidean
+    spaces
+- id: LO3
+  text: be familiar with the concepts of eigenvalue, eigenspace and eigenvector and know how to compute
+    these objects
+- id: LO4
+  text: know the spectral theorem for symmetric operators and know how to diagonalise quadratic forms
+    in ON-bases
+- id: LO5
+  text: know how to solve a system of linear differential equations with constant coefficients
+- id: LO6
+  text: be able to formulate important results and theorems covered by the course
+- id: LO7
+  text: be able to use the theory, methods and techniques of the course to solve mathematical problems
+prerequisites:
+  text: |-
+    Alternative 1: 3 credits in mathematics. Participation in Single Variable Calculus or Single Variable Calculus M. Participation in Linear Algebra and Geometry I or Algebra and Geometry.
+
+    Alternative 2: 3 credits in mathematics. Participation in Geometry and Analysis I and Geometry and Analysis II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: mathematics
+sections:
+  entry_requirements: |-
+    Alternative 1: 3 credits in mathematics. Participation in Single Variable Calculus or Single Variable Calculus M. Participation in Linear Algebra and Geometry I or Algebra and Geometry.
+
+    Alternative 2: 3 credits in mathematics. Participation in Geometry and Analysis I and Geometry and Analysis II.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - be able to give an account of and use basic vector space concepts such as linear space, linear dependence, basis, dimension, linear transformation;
+    - be able to give an account of and use basic concepts in the theory of finite dimensional Euclidean spaces;
+    - be familiar with the concepts of eigenvalue, eigenspace and eigenvector and know how to compute these objects;
+    - know the spectral theorem for symmetric operators and know how to diagonalise quadratic forms in ON-bases;
+    - know how to solve a system of linear differential equations with constant coefficients;
+    - be able to formulate important results and theorems covered by the course;
+    - be able to use the theory, methods and techniques of the course to solve mathematical problems;
+  content: 'Linear spaces: subspaces, linear span, linear dependence, basis, dimension, change of bases.
+    Matrices: rank, column space and row space. Linear transformations: their matrix and its dependence
+    on the bases, composition and inverse, range and nullspace, the dimension theorem. Euclidean spaces:
+    inner product, the Cauchy-Schwarz inequality, orthogonality, ON-basis, orthogonalisation, orthogonal
+    projection, isometry. Quadratic forms: diagonalisation. Spectral theory: eigenvalues, eigenvectors,
+    eigenspaces, characteristic polynomial, diagonalisability, the spectral theorem, second degree surfaces.
+    Systems of linear ordinary differential equations.'
+  instruction: Lectures and problem solving sessions. Test or written assignment.
+  assessment: |-
+    Written examination at the end of the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49380
+  sha256: 6538d6a1f0a3075905634847322426c983d64ea3a3d838864b171d9b741fdafa
+  id: '49380'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

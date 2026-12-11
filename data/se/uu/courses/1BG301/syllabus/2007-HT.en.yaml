@@ -1,0 +1,81 @@
+course: 1BG301
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Protein Engineering
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Applied Biotechnology
+    progression: A1F
+  - field: Biology
+    progression: A1F
+  - field: Chemistry
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+prerequisites:
+  text: Microbial genetics MN1, 10 points or Molecular cell biology 10 points.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Microbial genetics
+          code: 1BG201
+        - kind: course
+          title: Molecular cell biology
+          code: 1BG320
+sections:
+  entry_requirements: Microbial genetics MN1, 10 points or Molecular cell biology 10 points.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12761
+  sha256: e8a9b928b7930e6a02866e4e847794e636484cef6ac9838c18d6d50e3f807e4e
+  id: '12761'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

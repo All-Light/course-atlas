@@ -1,0 +1,109 @@
+course: 1MS008
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Statistics for Engineers
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-03-18'
+learning_outcomes:
+- id: LO1
+  text: know a number of methods and techniques for visualisation of data sets
+- id: LO2
+  text: be able to compute probabilities in simple cases
+- id: LO3
+  text: have a basic knowledge of stochastic variables and some common probability distributions
+- id: LO4
+  text: understand the meaning of the central limit theorem
+- id: LO5
+  text: have developed an intuitive understanding of randomness and random behaviour
+- id: LO6
+  text: understand the use of point and interval estimates for some typical statistical problems
+- id: LO7
+  text: know the method of regression for fitting measured data
+- id: LO8
+  text: be aware of some typical engineering applications of probability and statistics, e.g. reliability
+    and quality control
+prerequisites:
+  text: Calculus for Engineers, Algebra and Vector Geometry
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Calculus for Engineers, Algebra and Vector Geometry
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - know a number of methods and techniques for visualisation of data sets;
+
+    - be able to compute probabilities in simple cases;
+
+    - have a basic knowledge of stochastic variables and some common probability distributions;
+
+    - understand the meaning of the central limit theorem;
+
+    - have developed an intuitive understanding of randomness and random behaviour;
+
+    - understand the use of point and interval estimates for some typical statistical problems;
+
+    - know the method of regression for fitting measured data;
+
+    - be aware of some typical engineering applications of probability and statistics, e.g. reliability and quality control.
+  content: 'Descriptive statistics: measures of location and variation, frequency tables, bar diagrams,
+    histograms, other diagrams and tools for visualisation. Introductory combinatorics and probability
+    theory. Probability distributions: binomial, Poisson, normal, exponential. Central limit theorem.
+    Point and interval estimation. The method of regression. Engineering applications, selected examples.'
+  instruction: Lectures and problem solving sessions.
+  assessment: Written examination at the end of the course. Moreover, compulsory assignments may be given
+    during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10179
+  sha256: 1b442d356ceeb2843a16ffac11cb20d2c7285513b026dcb4d40c91bd3ada8f10
+  id: '10179'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.857)

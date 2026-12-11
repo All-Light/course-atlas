@@ -1,0 +1,86 @@
+course: 1FA466
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Advanced Course on Topics in Applied Physics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-10-24'
+prerequisites:
+  text: 180 credits in science/engineering including 20 credits in physics at Master's level and 10 credits
+    in physics/mathematics/engineering at Master's level. Admission requires a project plan accepted by
+    the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: physics at Master's level
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: physics/mathematics/engineering at Master's level
+sections:
+  entry_requirements: 180 credits in science/engineering including 20 credits in physics at Master's level
+    and 10 credits in physics/mathematics/engineering at Master's level. Admission requires a project
+    plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41696
+  sha256: 2495cc7ea19296c709748f5b178c449c42a8491a40e6857a39054cde078cae51
+  id: '41696'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.708
+      decision: provisional
+      reasons:
+      - score 0.708 < 0.85 (residual_ratio 0.161)

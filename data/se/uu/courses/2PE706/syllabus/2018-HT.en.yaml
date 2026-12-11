@@ -1,0 +1,71 @@
+course: 2PE706
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Educational Philosophy and History of Pedagogical Ideas
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Education
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-11-09'
+prerequisites:
+  text: A first-cycle qualification of at least 180 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+sections:
+  entry_requirements: A first-cycle qualification of at least 180 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35611
+  sha256: eb2b0df072a42c5f2a4d062733518a79ed26f53b5055f0f0a514e01bd17e677d
+  id: '35611'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

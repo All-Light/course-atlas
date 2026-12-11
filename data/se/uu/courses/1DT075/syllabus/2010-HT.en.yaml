@@ -1,0 +1,79 @@
+course: 1DT075
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Cryptology
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+prerequisites:
+  text: At least 120 credits, including Discrete math and Algorithms and data structures or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Algorithms and data structures
+          code: 2IS206
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 120 credits, including Discrete math and Algorithms and data structures
+    or the equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20302
+  sha256: 3c1d8f05a6843767d78165888f59b67f4a05648ee9fb5aeeb4d51a702c861685
+  id: '20302'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

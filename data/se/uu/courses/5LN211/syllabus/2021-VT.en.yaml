@@ -1,0 +1,70 @@
+course: 5LN211
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Linguistics A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: General Linguistics
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-09-04'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=43696
+  sha256: acd0bcae17c00cd1c068d3950420ec3660908b429fd6372d4d05e702b6bc0a88
+  id: '43696'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

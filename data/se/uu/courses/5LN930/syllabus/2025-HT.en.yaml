@@ -1,0 +1,95 @@
+course: 5LN930
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: 'Linguistics: Degree Project'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: General Linguistics
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-10-11'
+prerequisites:
+  text: A Bachelor's degree with Linguistics as the main field of study and at least 30 credits in Linguistics
+    or other language subject at advanced level
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Linguistics
+sections:
+  entry_requirements: A Bachelor's degree with Linguistics as the main field of study and at least 30
+    credits in Linguistics or other language subject at advanced level
+  learning_outcomes: |-
+    The student is expected to carry out an empirical study within linguistics that
+
+    shows ability to critically, independently and creatively identify and formulate a scientific issue with relevance in the area, shows advanced knowledge of theory and method within the specific subject within linguistics that the work pertains to, shows ability to plan and carry out a scientific research project within given time frames, shows ability to present a scientific study clearly in writing according to given models and using technical terminology, shows ability to discuss another scientific project at the equivalent level orally and shows ability to present and defend the student's own work orally, according to prevalent norms.
+  content: |-
+    The course consists of an individual project in the form of a dissertation that presents a critical review of a selection of the scientific literature and an original empirical study.
+
+    The specific subject for the degree project is decided in consultation with the course convenor and the supervisor.
+
+    Only topics for which supervision can be offered are accepted.
+  instruction: |-
+    Teaching is given in the form of supervision.
+
+    This supervision can be carried out both individually and in groups.
+  assessment: |-
+    The course examination consists of the venting and defence of the student's essay, which should consist of 30-60 pages, as well as the opposition of another student's essay. The form of the latter may vary depending on the availability of topical essays. The essay is written in english or swedish. Venting is performed in english or swedish. After venting, the student will have agreed upon a period of time with an examiner (normally two-three weeks) to submit a final version of the independent work, in which comments submitted during the venting have been considered.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+  other_directives: The course may not be included in a higher education qualification together with 5LN920.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51305
+  sha256: 82c295c9902e3726c895f9d27c82f06dda3a314165730aeee1f8979f111496ac
+  id: '51305'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.41
+      decision: review
+      reasons:
+      - score 0.41 < 0.85 (residual_ratio 0.36)

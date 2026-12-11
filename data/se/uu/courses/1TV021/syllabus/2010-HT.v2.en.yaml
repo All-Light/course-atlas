@@ -1,0 +1,124 @@
+course: 1TV021
+institution: uu
+lang: en
+valid_from: 2010-HT
+variant: 2
+title: Aquatic Environmental Analysis
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+  - field: Earth Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-04-20'
+learning_outcomes:
+- id: LO1
+  text: Apply an effect-load-sensitivity analysis for studying effects of environmental problems in aquatic
+    ecosystems
+- id: LO2
+  text: Explain the most important aquatic environmental threats against society and aquatic ecosystems
+    in Sweden and its immediate vicinity
+- id: LO3
+  text: Rank these problems quantitatively
+- id: LO4
+  text: Analyse aquatic environmental problems with a great areal distribution by means of geographical
+    information systems
+- id: LO5
+  text: Master basic principles for modelling expected results from measures against aquatic environmental
+    problems
+modules:
+- name: A report from the lab exercises
+  credits: 1.0
+- name: A written exam which is taken at the end of the course
+  credits: 4.0
+prerequisites:
+  text: Biology 5 credits, Ecology for engineers 5 credits and Probability and Statistics 5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+          credits: 5.0
+sections:
+  entry_requirements: Biology 5 credits, Ecology for engineers 5 credits and Probability and Statistics
+    5 credits.
+  learning_outcomes: |-
+    After completion of the course the student should be able to
+
+    - Apply an effect-load-sensitivity analysis for studying effects of environmental problems in aquatic ecosystems.
+    - Explain the most important aquatic environmental threats against society and aquatic ecosystems in Sweden and its immediate vicinity
+    - Rank these problems quantitatively
+    - Analyse aquatic environmental problems with a great areal distribution by means of geographical information systems
+    - Master basic principles for modelling expected results from measures against aquatic environmental problems
+  content: This course consists of two main parts. The part Aquatic pollution deals primarily with the
+    major chemical threats to aquatic ecosystems, i. e., acidification (of lakes), eutrophication of lakes
+    and coastal waters, contamination of lakes and coastal waters by metals, radionuclides and organic
+    pollutants. A system for ranking environmental threats is covered, as well as basic effect-load-sensitivity
+    analysis for ecosystems. The part Ecosystems modelling covers principles and processes regulating
+    the spread, bio-uptake and effects of environmentally harmful substances in aquatic ecosystems. The
+    course describes various methods for analysing environmental data (regression analysis, transformations,
+    etc.) and mass.
+  instruction: Lectures and exercises.
+  assessment: A report from the lab exercises (1 credit) and a written exam which is taken at the end
+    of the course (4 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=22506
+  sha256: e97e41e04b1a5b21473865b5d6f9651152bad98666d936276a0f7839183b5da0
+  id: '22506'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.491
+      decision: review
+      reasons:
+      - score 0.491 < 0.85 (residual_ratio 0.273)

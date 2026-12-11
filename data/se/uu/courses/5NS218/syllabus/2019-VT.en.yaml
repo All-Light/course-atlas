@@ -1,0 +1,77 @@
+course: 5NS218
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Linguistic Contrast and Continuity in the North
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-09-11'
+prerequisites:
+  text: 30 credits in Swedish language, Scandinavian languages or linguistics, or 7.5 credits in Danish,
+    Norwegian or Icelandic
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Swedish language
+        - kind: credits
+          min: 7.5
+          field: Danish
+sections:
+  entry_requirements: 30 credits in Swedish language, Scandinavian languages or linguistics, or 7.5 credits
+    in Danish, Norwegian or Icelandic
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37930
+  sha256: 30eaaaa74b99fdc6befa221a6cc205243252fe0614d1db33f54a9ee8dc033053
+  id: '37930'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

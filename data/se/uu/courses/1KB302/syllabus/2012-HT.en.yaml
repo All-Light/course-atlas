@@ -1,0 +1,107 @@
+course: 1KB302
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Physics for Chemists
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G1F
+  - field: Physics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-12-16'
+learning_outcomes:
+- id: LO1
+  text: account for the meaning of Newton's equations and solve model problems based on these
+- id: LO2
+  text: define basic quantities in electrostatics and solve problems in electrostatics of relevance for
+    chemistry
+- id: LO3
+  text: account for the basic concepts and the relationships in wave physics and apply these on model
+    problems
+- id: LO4
+  text: discuss about the effects of the basic relationships in fluid mechanics and solve model problems
+    of relevance within chemistry
+modules:
+- name: Written tests are organised at the end of the course and/or during the course and correspond
+  credits: 4.0
+- name: The laboratory sessions correspond to
+  credits: 1.0
+prerequisites:
+  text: Linear Algebra and geometry I, 5 credits or the equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: or the equivalent
+    equivalent_ok: true
+sections:
+  entry_requirements: Linear Algebra and geometry I, 5 credits or the equivalent
+  learning_outcomes: |-
+    After completion the course, the student should be able to
+
+    - account for the meaning of Newton's equations and solve model problems based on these.
+    - define basic quantities in electrostatics and solve problems in electrostatics of relevance for chemistry.
+    - account for the basic concepts and the relationships in wave physics and apply these on model problems.
+    - discuss about the effects of the basic relationships in fluid mechanics and solve model problems of relevance within chemistry.
+  content: 'Mechanics: Newton''s equations, linear momentum, angular momentum, work, energy, rotational
+    motion. Electrostatics: Coulomb''s law, electric field strength, and potential, Gauss'' theorem. Capacitors,
+    electrostatic energy. Wave Physics: wave velocity, Doppler effect, reflection, refraction, dispersion,
+    polarisation, interference and diffraction. Fluid Mechanics.'
+  instruction: Lectures, problem solving sessions and laboratory work.
+  assessment: Written tests are organised at the end of the course and/or during the course and correspond
+    4 credits. The laboratory sessions correspond to 1 credit. All subparts must be passed in order to
+    receive a pass grade on the course. The final grade corresponds to a joining of the weighted average
+    of the written examination and the laboratory sessions.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24369
+  sha256: 7e339259f191b2f1ca6e244b7806a5585918dc2e0c669fef7c37c471533e0612
+  id: '24369'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

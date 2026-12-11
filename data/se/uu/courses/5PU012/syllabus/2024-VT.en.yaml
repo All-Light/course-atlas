@@ -1,0 +1,81 @@
+course: 5PU012
+institution: uu
+lang: en
+valid_from: 2024-VT
+title: Qualifying Course in Swedish as a Foreign Language (Level 2)
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2023-06-13'
+prerequisites:
+  text: General entry requirements (except the Swedish language requirement). (Exemption may be granted
+    from the English language requirement.) Proficiency in Swedish is required and is verified through
+    a specific entrance examination or by passing the Qualifying Course in Swedish as a Foreign Language,
+    Level 1. The Qualifying Course in Swedish as a Foreign Language, Level 1, grants eligibility for a
+    period of two semesters after completing the course. Students enrolled in any of the courses Qualifying
+    Course in Swedish as a Foreign Language Level 1, Level 2, or Level 3 are given the opportunity to
+    take the entrance examination every third semester at most.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements (except the Swedish language requirement). (Exemption
+    may be granted from the English language requirement.) Proficiency in Swedish is required and is verified
+    through a specific entrance examination or by passing the Qualifying Course in Swedish as a Foreign
+    Language, Level 1. The Qualifying Course in Swedish as a Foreign Language, Level 1, grants eligibility
+    for a period of two semesters after completing the course. Students enrolled in any of the courses
+    Qualifying Course in Swedish as a Foreign Language Level 1, Level 2, or Level 3 are given the opportunity
+    to take the entrance examination every third semester at most.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49377
+  sha256: 2f371bbee4dc8bb52d43b9708e8caa20bee7e6bf299d867317d334a2c788bafb
+  id: '49377'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.108
+      decision: review
+      reasons:
+      - score 0.108 < 0.85 (residual_ratio 0.561)

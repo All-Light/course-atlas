@@ -1,0 +1,80 @@
+course: 1TV445
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Engineering Geology and Geotechnical Engineering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-16'
+prerequisites:
+  text: 120 credits of which 90 credits should be in the main area of studies natural sciences or technology
+    including the course Fluid mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which 90 credits should be in the main area of studies natural sciences
+        - kind: course
+          title: Fluid mechanics
+          candidates:
+          - 1EL016
+          - 1FA253
+          - 1TV024
+sections:
+  entry_requirements: 120 credits of which 90 credits should be in the main area of studies natural sciences
+    or technology including the course Fluid mechanics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20548
+  sha256: bf51bba5b4f6f74a92aa4618ce4de6d425519bbf2c2b31bef55613bb816a4390
+  id: '20548'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.829
+      decision: provisional
+      reasons:
+      - score 0.829 < 0.85 (residual_ratio 0.048)

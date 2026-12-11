@@ -1,0 +1,59 @@
+course: 4PE302
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: Education B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Education
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2025-06-09'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=52067
+  sha256: 53179b1fc0991011f7b4c1af7adbfcc20dc002c0bd3696072921a26f2654c915
+  id: '52067'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

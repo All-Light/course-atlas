@@ -1,0 +1,139 @@
+course: 1RT705
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Advanced Probabilistic Machine Learning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Data Science
+    progression: A1F
+  - field: Mathematics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: discuss and determine if an engineering-related problem can be formulated as a supervised or unsupervised
+    machine learning problem, and to make this formulation
+- id: LO2
+  text: discuss similarities and differences (both practical and theoretical) between probabilistic and
+    "traditional" machine learning methods
+- id: LO3
+  text: account and argue for a probabilistic approach, and be able to interpret and explain the outcome
+    from probabilistic machine learning methods
+- id: LO4
+  text: analyze, implement and use the probabilistic models and methods that are included in the course
+- id: LO5
+  text: critically examine and provide constructive criticism on other student's reports about machine
+    learning
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Combined with oral and written presentation of assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable Calculus,
+    Statistical Machine Learning, a course in several variable analysis and a course in introductory programming.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Statistical Machine Learning
+          code: 1RT700
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Probability and Statistics, Linear Algebra II, Single Variable
+    Calculus, Statistical Machine Learning, a course in several variable analysis and a course in introductory
+    programming. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - discuss and determine if an engineering-related problem can be formulated as a supervised or unsupervised machine learning problem, and to make this formulation.
+    - discuss similarities and differences (both practical and theoretical) between probabilistic and "traditional" machine learning methods.
+    - account and argue for a probabilistic approach, and be able to interpret and explain the outcome from probabilistic machine learning methods.
+    - analyze, implement and use the probabilistic models and methods that are included in the course.
+    - critically examine and provide constructive criticism on other student's reports about machine learning.
+  content: 'This is an advanced course in machine learning, focusing on modern probabilistic/Bayesian
+    methods: Bayesian linear regression and graphical models, as well as methods for exact and approximate
+    inference in such models: Monte Carlo methods and moment matching. The course also contains necessary
+    probability theory.'
+  instruction: Lectures, problem solving sessions (both with and without computer), laboratory work, feedback
+    on written assignments.
+  assessment: |-
+    Written exam (3 credits) combined with oral and written presentation of assignments (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in the same degree as 1RT003 Advanced probabilistic
+    machine learning.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45074
+  sha256: ab930e04801ee4a042f8dc99bb4a0484065febbef3099caaf7f5db0b2abedd81
+  id: '45074'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.545
+      decision: review
+      reasons:
+      - score 0.545 < 0.85 (residual_ratio 0.27)

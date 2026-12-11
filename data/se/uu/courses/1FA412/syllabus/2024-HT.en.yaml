@@ -1,0 +1,85 @@
+course: 1FA412
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Future Nuclear Energy Systems - Analyses and Simulations
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-12'
+prerequisites:
+  text: 120 credits in science and technology including Modern Physics. Participation in Nuclear Power
+    - Technology and Systems. Proficiency in Swedish and English equivalent to the general entry requirements
+    for Bachelor's level (first-cycle) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science
+      - any_of:
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science and technology including Modern Physics. Participation in
+    Nuclear Power - Technology and Systems. Proficiency in Swedish and English equivalent to the general
+    entry requirements for Bachelor's level (first-cycle) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49602
+  sha256: 3871912396c57e3517bc1e3ed45d3a5a4d5d078743ef5212f2bfb9430951c3cd
+  id: '49602'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.268
+      decision: review
+      reasons:
+      - score 0.268 < 0.85 (residual_ratio 0.455)

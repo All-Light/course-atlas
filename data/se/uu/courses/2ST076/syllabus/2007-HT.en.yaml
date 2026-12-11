@@ -1,0 +1,70 @@
+course: 2ST076
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Essay/Research Paper
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Social Sciences
+  'on': '2007-01-24'
+prerequisites:
+  text: 60 credits in statistics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistics
+sections:
+  entry_requirements: 60 credits in statistics
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12321
+  sha256: a4bf5d3b9162f1a683cdeb5670c80d4c786142761e1a1afd9e0f0fcbaf57140d
+  id: '12321'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,128 @@
+course: 2ST111
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Time Series Econometrics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2016-03-15'
+learning_outcomes:
+- id: LO1
+  text: have a solid knowledge about basic themes in modern time series analysis
+- id: LO2
+  text: know and be able to use concepts and notation that is frequently used in time series analysis
+- id: LO3
+  text: know and be able to use different probabilistic results for serially dependent observations
+- id: LO4
+  text: be familiar with different methods to estimate time series models
+- id: LO5
+  text: be able to choose on appropriate model and estimation method for a given time series
+- id: LO6
+  text: be able to interpret the results of an fitted model
+- id: LO7
+  text: be aware of limitations and possible sources of errors in the analysis
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 90 credits in statistics and the course Econometric Theory and Methodology,
+    15 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistics
+      - any_of:
+        - kind: course
+          title: Theory and Methodology
+          code: 5EE306
+          credits: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 90 credits in statistics and the course Econometric Theory
+    and Methodology, 15 credits.
+  learning_outcomes: |-
+    The course is an introduction to time series econometrics for second-cycle studies and treats basic themes in modern time series analysis. A student who has taken the course should:
+
+    • have a solid knowledge about basic themes in modern time series analysis
+
+    • know and be able to use concepts and notation that is frequently used in time series analysis
+
+    • know and be able to use different probabilistic results for serially dependent observations
+
+    • be familiar with different methods to estimate time series models
+
+    • be able to choose on appropriate model and estimation method for a given time series
+
+    • be able to interpret the results of an fitted model
+
+    • be aware of limitations and possible sources of errors in the analysis
+  content: 'Difference equations. White noise, stationarity and ergodicity. Stationary ARMA processes:
+    The Box-Jenkins approach. Prediction: Wold’s theorem, test for predictive accuracy. Maximum Estimation.
+    Asymptotic theory for serial dependent Vector autoregressive (BE) processes. Kalman filter: State.cpace
+    representation Generalised Method of Moments. Models of non--stationary time series: unit root theory.
+    Cointegraton. Time series models of heteroskedasticity ARCH, GARCH. Models of long memory time series:
+    ARFIMA.'
+  instruction: Teaching is given in the form of lectures.
+  assessment: The examination takes place through a written examination at the end of the course and compulsory
+    written assignments.
+  other_directives: The course is included in the Master's programme in statistics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32868
+  sha256: e0691b59e582a252321d27aa8f208c58304baf083f585f8d135ef53c34d91c37
+  id: '32868'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.682
+      decision: provisional
+      reasons:
+      - score 0.682 < 0.85 (residual_ratio 0.179)

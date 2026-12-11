@@ -1,0 +1,77 @@
+course: 1MA194
+institution: uu
+lang: en
+valid_from: 2020-HT
+variant: 2
+title: Affine and Projective Geometry
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-10'
+prerequisites:
+  text: Algebra I, Linear algebra II and Several Variable Calculus M.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+sections:
+  entry_requirements: Algebra I, Linear algebra II and Several Variable Calculus M.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42592
+  sha256: 5ed86264430fd65e6defa974ddd60fa5099075c7843948b0665c50f7b80cd7c8
+  id: '42592'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

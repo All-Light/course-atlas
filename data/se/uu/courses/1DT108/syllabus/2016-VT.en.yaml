@@ -1,0 +1,109 @@
+course: 1DT108
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Programming Embedded Systems, Project
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Embedded Systems
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: Develop embedded software of high quality using high level programming in e.g. C
+- id: LO2
+  text: Develop embedded systems based on real time operating systems
+- id: LO3
+  text: Develop software on embedded hardware platforms taking limitations such as memory size, processor
+    capacity, and bandwidth into account
+- id: LO4
+  text: Develop correct and efficient software using fault detection and other test systems
+prerequisites:
+  text: 120 credits including Computer Architecture and Operating Systems. Real Time Systems, and Programming
+    of Embedded Systems.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Real Time Systems
+          code: 1DT004
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+sections:
+  entry_requirements: 120 credits including Computer Architecture and Operating Systems. Real Time Systems,
+    and Programming of Embedded Systems.
+  learning_outcomes: |-
+    To pass, a student must be able to:
+
+    - Develop embedded software of high quality using high level programming in e.g. C.
+    - Develop embedded systems based on real time operating systems.
+    - Develop software on embedded hardware platforms taking limitations such as memory size, processor capacity, and bandwidth into account.
+    - Develop correct and efficient software using fault detection and other test systems.
+  content: 'Prroject work in groups covering the following areas: development environments for embedded
+    software, resource aware programming, hardware programming, developing multi-threaded software, inter-process
+    communication with shared memory and message passing, programming using real time operating systems,
+    fault detection and testing, and fault tolerance and fault recovery.'
+  instruction: Project.
+  assessment: Written and oral reporting on the project.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32275
+  sha256: 1deebb438404f678ebd5933e97b0b34b4c99e03c590a99a6a60b3b1b7c06d738
+  id: '32275'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

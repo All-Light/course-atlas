@@ -1,0 +1,79 @@
+course: 5NS100
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: Norwegian 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-08-27'
+prerequisites:
+  text: Norwegian 1, 7.5 credits, or Danish and Norwegian, 7.5 credits, or Neighbouring Languages in the
+    Nordic Countries,7.5 credits, or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+      - any_of:
+        - kind: credits
+          min: 7.5
+        - kind: credits
+          min: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Norwegian 1, 7.5 credits, or Danish and Norwegian, 7.5 credits, or Neighbouring
+    Languages in the Nordic Countries,7.5 credits, or the equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50877
+  sha256: 6a30b0eb8fd32b251fe39fc9dc9c5e2f732133ef8b125844bef52d7159924f85
+  id: '50877'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.367
+      decision: review
+      reasons:
+      - score 0.367 < 0.85 (residual_ratio 0.389)

@@ -1,0 +1,102 @@
+course: 1KB155
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Forensic Chemistry
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+grading: U-G-VG
+decision:
+  'on': '2008-05-26'
+prerequisites:
+  text: Bachelor's degree 120 credit points/180 credits. Knowledge in chemistry/biochemistry equivalent
+    20 credit points/30 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+        - kind: credits
+          min: 180.0
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+        - kind: credits
+          min: 30.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Bachelor's degree 120 credit points/180 credits. Knowledge in chemistry/biochemistry
+    equivalent 20 credit points/30 credits.
+  learning_outcomes: 'On completion of the course the student shall be able to: - describe the chemistry
+    that is utilised in different methods to visualise fingerprints - describe the chemistry that is utulized
+    indifferent methods to identify explosives - account for the principles for the instrumental techniques
+    that are presented during the course - use spectroscopic techniques to investigate for example documents
+    bullets, tools - suggest and use appropriate method for determination of fire accelerators - utilise
+    multivariate methods to distinguish chemical traces as glass fragments, and other pigments - evaluate
+    results received with different methods with respect to selectivity and sensitivity'
+  content: Methods for the analysis of samples taken at fires to find the cause. Fingerprint with different
+    techniques will be illustrated. Methods to connect bullets to manufacturer and weapons is discussed.
+    Identification of paper with spectroscopic techniques. Analysis of pigments from documents and samples
+    from car accidents such as flakes from inc and glass where identification by means of multivariate
+    data analysis is discussed. Identification of tools from their steel composition. Methods to distinguish
+    different explosives is demonstrated. The course comprises lectures and a number of laboratory sessions
+    where the methods are used on relevant samples. In the course, a larger literature project is also
+    included that is presented orally and with a written report.
+  instruction: Lectures, demonstrations, seminars, laboratory sessions, eventually study visit
+  assessment: Written examination at the end of the course. For approval, passed laboratory course and
+    passed project are also required. Laboratory sessions that are part of the course and projects are
+    marked to 6 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=17115
+  sha256: 329f31c1799d0ce7e71578f2dd47dc8a28e0d00aecc641c69cf97fc78acd9dab
+  id: '17115'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 6.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

@@ -1,0 +1,91 @@
+course: 1DT097
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Independent Project in Technology with Specialisation in Computer Science
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1E
+grading: U-G
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2020-09-10'
+prerequisites:
+  text: 150 credits including 75 credits in computer science, including 15 credits at G2F-level or higher
+    and also including a thesis work at the C level, and 20 credits in mathematics. Admission requires
+    a project plan accepted by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at G2F-level
+      - any_of:
+        - kind: course
+          title: thesis
+          code: 2SK084
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+sections:
+  entry_requirements: 150 credits including 75 credits in computer science, including 15 credits at G2F-level
+    or higher and also including a thesis work at the C level, and 20 credits in mathematics. Admission
+    requires a project plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=43727
+  sha256: 56a7da4027605ce157a7eb7c1a5b3c32a9043705f7d215dd463c12946355c41d
+  id: '43727'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.626
+      decision: provisional
+      reasons:
+      - score 0.626 < 0.85 (residual_ratio 0.216)

@@ -1,0 +1,73 @@
+course: 5EN177
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Internship in English
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2022-03-02'
+prerequisites:
+  text: English A1 and English B1
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: English A1
+          code: 5EN114
+      - any_of:
+        - kind: course
+          title: English B1
+          code: 5EN121
+sections:
+  entry_requirements: English A1 and English B1
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46384
+  sha256: 5c774c6ccaf4c730a99b7af599c946de510812d2ece18bbca675154db18ae843
+  id: '46384'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

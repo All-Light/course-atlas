@@ -1,0 +1,126 @@
+course: 1TD076
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Data Engineering II
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+  - field: Data Science
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: explain the use of OS-level virtualization (containers) and work with application contextualization
+- id: LO2
+  text: describe pros and cons of modern systems for handling data streams and use them in practice to
+    address application needs
+- id: LO3
+  text: analyse properties of data intensive applications relying on streaming data and apply it to propose
+    suitable solution architectures, including combination or batch and streaming data
+- id: LO4
+  text: implement software where the analysis from the previous point and technology addressed in the
+    course is used
+- id: LO5
+  text: account for and handle practical aspects related to putting machine learning models into production
+- id: LO6
+  text: use frameworks for large-scale distributed machine learning
+- id: LO7
+  text: critically analyse, discuss and present solutions and implementations in writing and orally
+modules:
+- name: Written report and ctive participation in literature seminars
+  credits: 1.0
+- name: Written reports for the assignments
+  credits: 5.0
+- name: Oral and written report for the software project
+  credits: 4.0
+prerequisites:
+  text: 120 credits. Participation in Data Engineering I. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Data Engineering I
+          code: 1TD169
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits. Participation in Data Engineering I. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - explain the use of OS-level virtualization (containers) and work with application contextualization;
+    - describe pros and cons of modern systems for handling data streams and use them in practice to address application needs;
+    - analyse properties of data intensive applications relying on streaming data and apply it to propose suitable solution architectures, including combination or batch and streaming data;
+    - implement software where the analysis from the previous point and technology addressed in the course is used;
+    - account for and handle practical aspects related to putting machine learning models into production;
+    - use frameworks for large-scale distributed machine learning;
+    - critically analyse, discuss and present solutions and implementations in writing and orally.
+  content: Advanced concepts in cloud computing such as container orchestration and automation. Theory
+    and frameworks for streaming data such as Apache Pulsar. Deployment and use of frameworks for distributed
+    machine learning. Software and systems for continuous analytics, monitoring and model serving. Lifecycle
+    management of machine learning models.
+  instruction: Lectures, laboratory work, seminars and group supervision.
+  assessment: |-
+    Written report and ctive participation in literature seminars (1 hp). Written reports for the assignments (5 hp), and oral and written report for the software project (4 hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in the same degree as 1TD075.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49524
+  sha256: 80a6deffa515cef86832505be17e33796144c871fe7af285341cef13c4d7e453
+  id: '49524'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.332
+      decision: review
+      reasons:
+      - score 0.332 < 0.85 (residual_ratio 0.412)

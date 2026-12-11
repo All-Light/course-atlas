@@ -1,0 +1,75 @@
+course: 1KB409
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Biochemistry
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+  - field: Chemistry
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-03-12'
+prerequisites:
+  text: Participation in Chemical Principles I/Basic Chemistry, 10 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+sections:
+  entry_requirements: Participation in Chemical Principles I/Basic Chemistry, 10 credits.
+  other_directives: This course cannot be included in a degree together with the course 1KB408 (Biochemistry
+    I).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30490
+  sha256: 4739531cc07dfcbafd053eaa48dfd810597bde8c884f47e92112e23c4fa5e3dd
+  id: '30490'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.012
+      decision: review
+      reasons:
+      - score 0.012 < 0.85 (residual_ratio 0.625)

@@ -1,0 +1,130 @@
+course: 1RT885
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: System Identification
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-02-04'
+learning_outcomes:
+- id: LO1
+  text: describe the different phases that constitute the process of building models, from design of the
+    identification experiment to model validation
+- id: LO2
+  text: analyze system identification methods using statistical methods
+- id: LO3
+  text: describe and motivate basic properties of classical identification methods
+- id: LO4
+  text: show working knowledge of the available tools and software
+- id: LO5
+  text: discuss relations to similar fields of research
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Laboratory work
+  credits: 1.0
+- name: Mini project
+  credits: 1.0
+prerequisites:
+  text: |-
+    120 credits including Linear Algebra II, Probability and Statistics, Signals and Systems, and Signal Processing or Automatic
+
+    Control II. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Signals and Systems
+          code: 1TE661
+      - any_of:
+        - kind: course
+          title: Signal Processing
+          code: 1TE651
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    120 credits including Linear Algebra II, Probability and Statistics, Signals and Systems, and Signal Processing or Automatic
+
+    Control II. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    The aim of this course is to guide the student how to translate theoretical concepts into engineering practice.
+
+    On completion of the course, the student should be able to:
+
+    - describe the different phases that constitute the process of building models, from design of the identification experiment to model validation
+    - analyze system identification methods using statistical methods
+    - describe and motivate basic properties of classical identification methods
+    - show working knowledge of the available tools and software
+    - discuss relations to similar fields of research
+  content: Examples of models for systems and signals. Correlation analysis and spectral analysis. Linear
+    regression, the least squares method and prediction error methods. Black box and gray box modeling.
+    Model validation and practical aspects. Possibilities and limitations with empirical modeling. Recursive
+    identification methods and applications. Orientation on non-linear modeling and related research areas
+    (eg machine learning).
+  instruction: Lectures, problem solving sessions, mini project and laboratory work.
+  assessment: |-
+    Written examination (3 credits), laboratory work (1 credit) and mini project (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44425
+  sha256: 123f084ce82ca36f3ee632bf15f65d8b8cab6afe6a1a96a79415058e2b6dcc5a
+  id: '44425'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.536
+      decision: review
+      reasons:
+      - score 0.536 < 0.85 (residual_ratio 0.276)

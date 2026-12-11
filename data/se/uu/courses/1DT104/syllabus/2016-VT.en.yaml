@@ -1,0 +1,91 @@
+course: 1DT104
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Project in Computer Systems
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-10'
+prerequisites:
+  text: 150 credits in computer science/technology, including at least 30 credits at Master's level in
+    computer science. A second course in programming and a basic course in computer networks must be included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: computer science/technology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level in computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: 150 credits in computer science/technology, including at least 30 credits at Master's
+    level in computer science. A second course in programming and a basic course in computer networks
+    must be included.
+  content: The beginning of the course consists of introduction to key areas that are related to the project
+    task, followed with a team-working and planning phase. After this, the project is carried out, and
+    demonstrated both internally and externally at the end of the semester.
+  instruction: Lectures, project work, supervision.
+  other_directives: This course can not be included in the same degree as any of the courses 1DT062,1DT054,
+    1IT170, 1DT021 or 1DT065.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32003
+  sha256: 9e9e910abc6c1be23cebc6c9d7e3b0756acb5a27c673c099c7cc815134ffd01f
+  id: '32003'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.708
+      decision: provisional
+      reasons:
+      - score 0.708 < 0.85 (residual_ratio 0.161)

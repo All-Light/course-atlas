@@ -1,0 +1,80 @@
+course: 1FA466
+institution: uu
+lang: en
+valid_from: 2011-HT
+variant: 2
+title: Advanced Course on Topics in Applied Physics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-09-06'
+prerequisites:
+  text: 180 credits including 30 credits at Master's level. Admission requires a project plan accepted
+    by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level
+sections:
+  entry_requirements: 180 credits including 30 credits at Master's level. Admission requires a project
+    plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23755
+  sha256: 8d6dd10d843d4f943352632c4f84d5db26f8152f7c7b64064221905cdf689f6e
+  id: '23755'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

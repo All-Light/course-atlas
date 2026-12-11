@@ -1,0 +1,86 @@
+course: 1TV022
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Project Air Quality Management and Climate
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1F
+  - field: Physics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: Climate, 10 credits, Air quality management, 10 credits. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: quality management
+          candidates:
+          - 1TG243
+          - 1TG285
+          - 1TS336
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Climate, 10 credits, Air quality management, 10 credits. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45098
+  sha256: f6de4e4a84f6dacd11e4e64c021809029e2a55c3cddea0fae67cfaf32614405e
+  id: '45098'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.194
+      decision: review
+      reasons:
+      - score 0.194 < 0.85 (residual_ratio 0.471)

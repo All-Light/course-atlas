@@ -1,0 +1,67 @@
+course: 5TY000
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: German A1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: German
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2010-05-21'
+prerequisites:
+  text: English B, German, stage 3
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: English B, German, stage 3
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20105
+  sha256: e5c698cdd72555c2b3459bd105dbffb0dd01bc7ee2a4f959ff95ad47a0d51c84
+  id: '20105'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.75)

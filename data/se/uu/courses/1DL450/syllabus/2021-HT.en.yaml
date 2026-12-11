@@ -1,0 +1,126 @@
+course: 1DL450
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Advanced Functional Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-02-02'
+learning_outcomes:
+- id: LO1
+  text: explain and apply different evaluation strategies such as strict and non-strict, lazy, sequential
+    and parallel evaluation
+- id: LO2
+  text: explain and apply lazy evaluation, particularly how it can be used to simplify program structures
+    and to define infinite data structures
+- id: LO3
+  text: explain and apply the macro concept, particularly how it can be used to define new program constructs
+- id: LO4
+  text: explain and apply the actor model in functional programming
+- id: LO5
+  text: explain and apply the concepts binding, currying, continuation, meta programming, monad, tail
+    recursion, types, parametric and ad-hoc polymorphism
+- id: LO6
+  text: construct programs in various functional programming languages using the concepts and techniques
+    mentioned above
+- id: LO7
+  text: analyse and evaluate differences and similarities between these programming languages
+prerequisites:
+  text: 120 credits including 40 credits in computer science and 20 credits in mathematics. Computer Programming
+    II and Functional Programming I, or Program Design, or the equivalent. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Functional Programming I
+          code: 1DL330
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 40 credits in computer science and 20 credits in mathematics.
+    Computer Programming II and Functional Programming I, or Program Design, or the equivalent. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    The course will introduce students to different functional programming languages as well as discuss functional programming concepts and techniques. On completion of the course the student shall be able to:
+
+    - explain and apply different evaluation strategies such as strict and non-strict, lazy, sequential and parallel evaluation,
+    - explain and apply lazy evaluation, particularly how it can be used to simplify program structures and to define infinite data structures,
+    - explain and apply the macro concept, particularly how it can be used to define new program constructs,
+    - explain and apply the actor model in functional programming,
+    - explain and apply the concepts binding, currying, continuation, meta programming, monad, tail recursion, types, parametric and ad-hoc polymorphism,
+    - construct programs in various functional programming languages using the concepts and techniques mentioned above,
+    - analyse and evaluate differences and similarities between these programming languages.
+  content: Programming in a selection of functional programming languages (e.g. Haskell, Erlang and Lisp).
+    Lazy evaluation, parallellism, concurrency, meta programming. Concepts such as bindings and polymorphism.
+    Programming techniques such as continuations and monads. Comparisons between the languages.
+  instruction: Lectures, labs, seminars and programming assignments.
+  assessment: |-
+    Oral presentations, written assignments and programming assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44352
+  sha256: 162f877a28e2bd9b3ae06afbd891faff50b7c5a3d49e854eb7bd6975f3565291
+  id: '44352'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

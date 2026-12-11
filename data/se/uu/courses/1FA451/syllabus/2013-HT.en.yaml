@@ -1,0 +1,109 @@
+course: 1FA451
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Modelling and Simulation Methods of Particle Transport
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-06-18'
+learning_outcomes:
+- id: LO1
+  text: model and simulate experimental systems with different tools for particle transport
+- id: LO2
+  text: choose the correct tools for a given situation, motivate the choice and identify the pros and
+    cons
+- id: LO3
+  text: evaluate the result from the simulation and describe methods to verify the tool
+prerequisites:
+  text: 120 credits. Basic knowledge of ionising radiation corresponding to Modern Physics (1TE046) or
+    Nuclear and particle physics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+      - any_of:
+        - kind: course
+          code: 1TE046
+          unresolved: true
+sections:
+  entry_requirements: 120 credits. Basic knowledge of ionising radiation corresponding to Modern Physics
+    (1TE046) or Nuclear and particle physics.
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    - model and simulate experimental systems with different tools for particle transport
+    - choose the correct tools for a given situation, motivate the choice and identify the pros and cons.
+    - evaluate the result from the simulation and describe methods to verify the tool.
+  content: |-
+    The course will treat a number of modelling methods for ionising and non-ionising radiation used in nuclear , particle and in space physics but also very useful for calculations in industry. The course will introduce the most common simulation and modelling tools in this field.
+
+    PENELOPE - Monte Carlo simulation package for photon and electron transport (www.nea.fr)
+
+    MNCP - Monte Carlo package for neutron and photon simulation (www.lanl.gov)
+
+    GEANT - Simulation package for particle transport trough matter (geant4.cern.ch)
+
+    FLUKA - Calculation of particle transport and interactions with matter (www.fluka.org)
+
+    Differences between deterministic and Monte-Carlo methods and variance reduction are introduced.
+  instruction: The course consists of a series of lectures where the student is introduced to the different
+    tools, the principles by which they work, their strengths and weaknesses. Introductory lectures to
+    how selected tools work are given. The students work with the tools using tutorials, demos, reading
+    material and guidance.
+  assessment: Assignments
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27227
+  sha256: 6dd79f74ff440463cfc44bdc3ed63b77f6ed2f63f7b746159c5cdff8c10d9c61
+  id: '27227'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

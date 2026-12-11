@@ -1,0 +1,142 @@
+course: 1KB274
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Batteries and Storage
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energy Technology
+    progression: A1N
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-03-05'
+learning_outcomes:
+- id: LO1
+  text: acoount for considerable in-depth knoweledge on the most important battery systems and their role
+    in the energy system and as consumer products
+- id: LO2
+  text: calculate the energy density and storage capabilities of batteries
+- id: LO3
+  text: analyse charge/discharge curves for the most common types of rechargeable batteries and interpret
+    concepts describing battery performance (SOC, SOH, etc.)
+- id: LO4
+  text: value and analyse computer simulations of energy storage alternatives from a system perspective
+- id: LO5
+  text: discuss the content in scientific reports, and value pros and cons of different energy storage
+    alternatives in relation to specific needs
+modules:
+- name: Written test at the end of the course
+  credits: 4.0
+- name: Laboratory practical with report written in english
+  credits: 1.0
+prerequisites:
+  text: 'Alternative 1: 120 credits in science and technology, including 5 credits power engineering,
+    5 credits automatic control, and 5 credits scientific computing. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6. Alternative 2: 130 credits in science and technology,
+    including 10 credits in Energy Technology at Master''s level. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science
+      - any_of:
+        - kind: course
+          title: power engineering
+          code: 1TE655
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: automatic control
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: scientific computing
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: science
+      - any_of:
+        - kind: course
+          title: Energy Technology
+          code: 1FA333
+    equivalent_ok: true
+sections:
+  entry_requirements: 'Alternative 1: 120 credits in science and technology, including 5 credits power
+    engineering, 5 credits automatic control, and 5 credits scientific computing. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6. Alternative 2: 130 credits in science
+    and technology, including 10 credits in Energy Technology at Master''s level. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.'
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - acoount for considerable in-depth knoweledge on the most important battery systems and their role in the energy system and as consumer products,
+    - calculate the energy density and storage capabilities of batteries,
+    - analyse charge/discharge curves for the most common types of rechargeable batteries and interpret concepts describing battery performance (SOC, SOH, etc.),
+    - value and analyse computer simulations of energy storage alternatives from a system perspective,
+    - discuss the content in scientific reports, and value pros and cons of different energy storage alternatives in relation to specific needs.
+  content: 'Description of primary and secondary batteries and their role in the energy system: different
+    battery types, concepts describing the storage capabilities of batteries in context of both energy
+    and power. How an electric power system can affect the operation of a battery, for example, in a vehicle
+    or for large scale storage. Different modelling techniques from atomic to systems level. Description
+    of other storage systems: water power, flywheels, supercapacitors, fuel cells, etc. Computer simulation
+    of the performance of energy storage alternatives from a system perspective. Pros and cons for different
+    energy storage alternatives in relation to specific needs.'
+  instruction: Lectures, tutorials, literature seminar, and laboratory practical.
+  assessment: |-
+    Written test at the end of the course (4 credits) and laboratory practical with report written in english (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38010
+  sha256: fda137453fec5367decce25da2e435320a39d84db5889eb86ea386959ae16e5c
+  id: '38010'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.506
+      decision: review
+      reasons:
+      - score 0.506 < 0.85 (residual_ratio 0.296)

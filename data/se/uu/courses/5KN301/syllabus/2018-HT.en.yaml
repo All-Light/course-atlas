@@ -1,0 +1,74 @@
+course: 5KN301
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Chinese C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chinese
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-03-12'
+prerequisites:
+  text: Chinese A and at least 22.5 credits from Chinese B.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Chinese A
+          code: 5KN121
+      - any_of:
+        - kind: course
+          title: Chinese B
+          code: 5KN211
+sections:
+  entry_requirements: Chinese A and at least 22.5 credits from Chinese B.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36545
+  sha256: fc322c5cbb0e07800ca7e25fdf482ac5c74888c5b75eac1f391f6c15ff6383c8
+  id: '36545'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

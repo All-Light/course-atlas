@@ -1,0 +1,59 @@
+course: 5SV272
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: School Placement 3, Swedish, Upper Secondary School
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2021-05-27'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45310
+  sha256: 7c5edfe0810ef67c025fc49062a515c8e7896dac7e90c13c0944e1c513164333
+  id: '45310'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

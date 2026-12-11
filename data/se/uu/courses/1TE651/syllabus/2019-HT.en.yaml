@@ -1,0 +1,120 @@
+course: 1TE651
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Signal Processing
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-02-13'
+learning_outcomes:
+- id: LO1
+  text: design digital frequency selective filters according to practical limitations of a given problem
+- id: LO2
+  text: interpret and use the concepts of covariance matrices, auto-covariance, cross-covariance, wide-sense
+    stationary processes and power density spectrum
+- id: LO3
+  text: design and implement optimal linear filters, such as Kalman and Wiener filters, and evaluate their
+    applicability, optimality conditions and limitations for a given problem
+- id: LO4
+  text: design and implement parameter estimation methods, such as least-square (LS) solutions, and evaluate
+    their limitations for a given problem
+- id: LO5
+  text: design and implement adaptive filters, with adaptation schemes such as LMS, RLS and evaluate their
+    limitations for a given problem
+- id: LO6
+  text: implement the estimation methods introduced in the course using a numerical platform, such as
+    MATLAB, and perform real-time or batch processing as appropriate
+modules:
+- name: Written exam at the end of the course
+  credits: 7.0
+- name: Oral and written presentation of assignments
+  credits: 1.0
+- name: Oral and written presentation of project assignment
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering including Signals and Systems as well as Probability and Statistics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Signals and Systems
+          code: 1TE661
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+sections:
+  entry_requirements: 120 credits in science/engineering including Signals and Systems as well as Probability
+    and Statistics.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - design digital frequency selective filters according to practical limitations of a given problem,
+    - interpret and use the concepts of covariance matrices, auto-covariance, cross-covariance, wide-sense stationary processes and power density spectrum,
+    - design and implement optimal linear filters, such as Kalman and Wiener filters, and evaluate their applicability, optimality conditions and limitations for a given problem,
+    - design and implement parameter estimation methods, such as least-square (LS) solutions, and evaluate their limitations for a given problem,
+    - design and implement adaptive filters, with adaptation schemes such as LMS, RLS and evaluate their limitations for a given problem,
+    - implement the estimation methods introduced in the course using a numerical platform, such as MATLAB, and perform real-time or batch processing as appropriate.
+  content: Digital frequency selective filters. Basic theory of stationary stochastic processes. Auto-covariance,
+    cross-covariance. Power spectral density. Optimal linear estimation. Wiener filter. Kalman filter.
+    Least mean square (LMS). Parameter estimation. Least-square estimation. Recursive least square (RLS).
+  instruction: Lectures, guest lectures, assignments, tutorials and project supervision.
+  assessment: |-
+    Written exam at the end of the course (7 hp), oral and written presentation of assignments (1 hp), and oral and written presentation of project assignment (2 hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38838
+  sha256: 9740830a7241b26b39cf7bbda46e9b0c4c2750267095b1ea2453f80089434377
+  id: '38838'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)

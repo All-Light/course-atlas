@@ -1,0 +1,115 @@
+course: 1KB700
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Chemical Physics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2F
+  - field: Physics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-12-14'
+learning_outcomes:
+- id: LO1
+  text: Describe fundamental theoretical principles and models in chemical reaction dynamics in the gas
+    phase and in solutions
+- id: LO2
+  text: Perform calculations based on experimental data and models
+- id: LO3
+  text: Describe fundamental photochemical and photophysical principles and reactions, and perform elementary
+    calculations
+- id: LO4
+  text: Describe the functional principles of solid and molecular solar cells, and perform elementary
+    calculations on such systems
+- id: LO5
+  text: Describe the function of basic electronic components and circuits, perform calculations on these,
+    and connect electronic components to perform simple measurements and control functions in physical-chemical
+    experiments
+modules:
+- name: Written or/and oral examination
+  credits: 8.0
+- name: The laboratory course corresponds to
+  credits: 2.0
+prerequisites:
+  text: 60 credits Chemistry including Quantum Mechanic, Chemical Bonding and Spectroscopy, 10 credits,
+    or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Chemistry
+      - any_of:
+        - kind: course
+          title: Spectroscopy
+          code: 1KB750
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 60 credits Chemistry including Quantum Mechanic, Chemical Bonding and Spectroscopy,
+    10 credits, or equivalent.
+  learning_outcomes: |-
+    After completion of the course the students should be able to:
+
+    - Describe fundamental theoretical principles and models in chemical reaction dynamics in the gas phase and in solutions.
+    - Perform calculations based on experimental data and models
+    - Describe fundamental photochemical and photophysical principles and reactions, and perform elementary calculations
+    - Describe the functional principles of solid and molecular solar cells, and perform elementary calculations on such systems
+    - Describe the function of basic electronic components and circuits, perform calculations on these, and connect electronic components to perform simple measurements and control functions in physical-chemical experiments
+  content: |-
+    Chemical reaction dynamics: collision theory; activated complex; potential energy surfaces, barriers and transitions; reaction dynamics in solution; bimolecular diffusion-reaction models; electron and energy transfer; excited states and basic photochemistry; semiconductors and solar cells.
+
+    Lasers in chemistry; ultra-fast dynamics. Optics. Electronic circuits, applied physical measurements, sources of interference and noice.
+  instruction: Lectures, problem solving classes, demonstrations and laboratory exercises.
+  assessment: Written or/and oral examination (8 credits) at the end of the course. The laboratory course
+    corresponds to 2 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20529
+  sha256: 5fa9da4dee22c03bc706740c91f4559ed06b23710e9de4c6bc32535fc114d7ac
+  id: '20529'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

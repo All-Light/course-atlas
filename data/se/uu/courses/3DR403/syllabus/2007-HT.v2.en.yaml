@@ -1,0 +1,118 @@
+course: 3DR403
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Detection Techniques and Dosimetry
+credits: 12.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medical Nuclide Techniques
+    progression: A1F
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2016-03-16'
+prerequisites:
+  text: A university degree after at least three years of study (180 credits) in life sciences (e.g. physics,
+    radiophysics, chemistry or biology), medicine, pharmacy, nursing, or other relevant university education.
+    Radiation Protection and Medical Effects, 6 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+        - kind: course
+          title: Radiation Protection and Medical Effects
+          code: 3DR401
+          credits: 6.0
+sections:
+  entry_requirements: A university degree after at least three years of study (180 credits) in life sciences
+    (e.g. physics, radiophysics, chemistry or biology), medicine, pharmacy, nursing, or other relevant
+    university education. Radiation Protection and Medical Effects, 6 credits.
+  learning_outcomes: |-
+    The course applies knowledge from the course Radiation protection and medical effects, 6 ECTS credits (4 p), and prepares for further studies within the program. The goal is to give basic knowledge of techniques regarding radiation detectors, for preclinical as well as clinical applications, and to understand the construction of radiation detectors enough to be able to handle them. After passed course it is expected that the student can:
+
+    -explain principles for different kinds of radiation detectors
+
+    -give details about detectors used in lab and for radiation protection
+
+    -give details about function and use of gamma and liquid scintillation detectors
+
+    -give details about function and use of semiconductors and other detectors
+
+    -describe gamma cameras for clinical and experimental use
+
+    -describe PET and SPECT, also in combination with CT, for clinical and experimental use
+
+    -explain procedures for analysis and quantification with PET and SPECT
+
+    -describe clinical applications in nuclear medicine
+
+    -perform spectrum analysis of different radionuclides, also during quenching and multi nuclide measurements
+
+    -define dosimetric units
+
+    -handle dosimetric calculations and advanced simulations; point kernel, Monte Carlo
+
+    -plan and independently perform experiments with different radiation detectors and be able to analyse results
+  content: History and future perspectives. Radiation detectors, general principles. Detectors in lab
+    and for radiation protection. Gamma- and liquid-scintillation detectors. Semi conductors and other
+    detectors. Gamma cameras for clinical and experimental use. SPECT and SPECT-CT, and clinical applications.
+    PET and PET-CT, and clinical applications. Analysis and quantification with PET and SPECT. Laborations
+    with well counter, liquid scintillation counter and phosphor imager. The need of dosimetry in preclinical
+    and clinical applications. Definition of dosimetric units; absorbed dose, kerma, fluence, equivalent
+    dose, effective dose. Measuring methods; ion chamber, TLD, diodes, film etc. Simple calculation methods;
+    gamma constant. Dosimetry of radionuclides (MIRD). Advanced calculation methods; point kernel, Monte
+    Carlo.
+  instruction: Lectures, projects, seminars, laboratory work, demonstrations, study visit. Course-specific
+    web site information and education material.
+  assessment: Written examination and presentation of individual literature. To pass examination, seminars
+    and laboratory work must be passed. The grades "Pass" or "Fail" are given.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26712
+  sha256: e861c632c054546109e0c631bb6a2abddb6b600304c0236c75c0c7421fdd7c61
+  id: '26712'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.136
+      decision: review
+      reasons:
+      - score 0.136 < 0.85 (residual_ratio 0.543)

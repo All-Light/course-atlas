@@ -1,0 +1,87 @@
+course: 5GN004
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Gender Research A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Gender Research
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Arts
+  'on': '2021-04-20'
+modules:
+- name: Introducion to Gender Studies
+  credits: 7.5
+- name: Work and Family
+  credits: 7.5
+- name: Sexualities and Bodies
+  credits: 7.5
+- name: Cultural Representations
+  credits: 7.5
+prerequisites:
+  text: General entry requirements and Social Studies 1b or 1a1+1a2
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Social Studies 1b or 1a1+1a2
+  content: |-
+    **A1. Introducion to Gender Studies 7.5 credits
+
+    A2. Work and Family 7.5 credits
+
+    A3. Sexualities and Bodies 7.5 credits
+
+    A4. Cultural Representations 7.5 credits**
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45480
+  sha256: c97473b4404aecd29c11c87853b206fde342c81dbc292b769a9c45f3a29079cb
+  id: '45480'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

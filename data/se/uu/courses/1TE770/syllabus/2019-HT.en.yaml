@@ -1,0 +1,123 @@
+course: 1TE770
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Analogue Electronics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-02-13'
+learning_outcomes:
+- id: LO1
+  text: calculate the gain for a resistive OP circuit with negative feedback
+- id: LO2
+  text: analyse and synthesize a first order filter (capacitive) with Bode charts; both passive and voltage-switched
+    OP
+- id: LO3
+  text: analyse and synthesize the resting point (GE, GC and GB for bit and GS, GD and GG for MOS) for
+    transistors (DC and signal parameters)
+- id: LO4
+  text: drawing and applying signal circuitry for transistor circuits as above to determine input and
+    output resistance, bandwidth and gain
+- id: LO5
+  text: analyse and synthesize the Wien and phase shift oscillators
+- id: LO6
+  text: calculate maximum loss and output power for Class A, Class B and Class AB steps for a sinusoidal
+    signal
+- id: LO7
+  text: analyse output voltage and output power of a linear voltage generator built with an OP and a zener
+    diode
+- id: LO8
+  text: using simulation software for analysis and design of electronic circuits
+modules:
+- name: Written examination
+  credits: 5.0
+- name: Written assignments
+  credits: 5.0
+prerequisites:
+  text: '30 credits in science/engineering including Electrical Engineering II: Electric Circuit Theory
+    as well as Calculus for Engineers/Single Variable Calculus.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: '30 credits in science/engineering including Electrical Engineering II: Electric
+    Circuit Theory as well as Calculus for Engineers/Single Variable Calculus.'
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - calculate the gain for a resistive OP circuit with negative feedback,
+    - analyse and synthesize a first order filter (capacitive) with Bode charts; both passive and voltage-switched OP,
+    - analyse and synthesize the resting point (GE, GC and GB for bit and GS, GD and GG for MOS) for transistors (DC and signal parameters),
+    - drawing and applying signal circuitry for transistor circuits as above to determine input and output resistance, bandwidth and gain,
+    - analyse and synthesize the Wien and phase shift oscillators,
+    - calculate maximum loss and output power for Class A, Class B and Class AB steps for a sinusoidal signal,
+    - analyse output voltage and output power of a linear voltage generator built with an OP and a zener diode
+    - using simulation software for analysis and design of electronic circuits.
+  content: Operational amplifiers, diodes, bipolar and field-effect transistor (FET) transistors, transistor
+    amplifiers, analog oscillators, fins, frequency characteristics of basic electronic components and
+    circuits, fabrication of printed circuit boards, soldering circuit boards, regulatory requirements
+    for CE marking. Thermal resistance and cooling. Principles for printed circuit boards (PCB) design.
+  instruction: Lectures, laboratory exercises, supervision, group work and seminars.
+  assessment: |-
+    Written examination (5 credits). Written assignments (5 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in a degree together with 1TE646 Electronics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38996
+  sha256: 5b3d73f5e20e92d559f0a0413cfe381cd07af5f526a36c2866493775f0427fac
+  id: '38996'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.275
+      decision: review
+      reasons:
+      - score 0.275 < 0.85 (residual_ratio 0.45)

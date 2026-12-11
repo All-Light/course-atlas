@@ -1,0 +1,83 @@
+course: 1DT096
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Operating Systems and Process-Oriented Programming
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 60 credits including Computer Architecture and participation in Imperative and Object-Oriented
+    Methods of Programming.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+sections:
+  entry_requirements: 60 credits including Computer Architecture and participation in Imperative and Object-Oriented
+    Methods of Programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39224
+  sha256: 6eaa7b2651946696c5c69fffd1d64887641d9d5ba74f61419f76757ecb417dfc
+  id: '39224'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

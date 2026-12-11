@@ -1,0 +1,122 @@
+course: 1MS014
+institution: uu
+lang: en
+valid_from: 2019-VT
+variant: 2
+title: Analysis of Time Series
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A1N
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-12-18'
+learning_outcomes:
+- id: LO1
+  text: give an account for the concepts stationary time series and autocorrelation and know how to estimate
+    autocorrelation based on an observed time series
+- id: LO2
+  text: apply methods for estimation of trend and seasonal variation in time series
+- id: LO3
+  text: estimate parameters of ARIMA-processes and assess the validity of the fitted models
+- id: LO4
+  text: make predictions, in particular for ARIMA-processes
+- id: LO5
+  text: explain the foundations of spectral theory and how to estimate spectral density
+- id: LO6
+  text: evaluate results from statistical computer software (for example R) for model fitting of time
+    series
+modules:
+- name: Written examination
+  credits: 8.0
+- name: Assignments and laboratory work
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering including Inference Theory I or Probability and Statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Inference Theory I
+          code: 1MS035
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Inference Theory I or Probability and
+    Statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account for the concepts stationary time series and autocorrelation and know how to estimate autocorrelation based on an observed time series;
+    - apply methods for estimation of trend and seasonal variation in time series;
+    - estimate parameters of ARIMA-processes and assess the validity of the fitted models.
+    - make predictions, in particular for ARIMA-processes;
+    - explain the foundations of spectral theory and how to estimate spectral density;
+    - evaluate results from statistical computer software (for example R) for model fitting of time series.
+  content: Stationary time series. ARIMA processes. Box-Jenkin's method for model adaptation. Prediction.
+    Seasonal modelling. Spectral theory, smoothing methods for spectral estimation. Software for analysis
+    of time series. Overview of multivariate models, Kalman-filters och non-linear models such as ARCH-
+    and GARCH-models.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: |-
+    Written examination (8 credit points) at the end of the course. Assignments and laboratory work (2 credit points) during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38881
+  sha256: d4c861b625dd7d6cd2bee74064f836e0cc821c3e8e22a4c24ea0f11080874133
+  id: '38881'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

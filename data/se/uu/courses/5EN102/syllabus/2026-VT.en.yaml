@@ -1,0 +1,85 @@
+course: 5EN102
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: 'English for Grades 4-6: Social Studies'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: English
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-11-13'
+prerequisites:
+  text: 5EN218 English for Teachers in Preschool Class and Primary School, Years 1-3 or 15 credits in
+    English for primary school teachers including modules in language structure and oral and written production.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 5EN218
+      - any_of:
+        - kind: course
+          title: English for Teachers in Preschool Class and Primary School, Years 1-3
+          code: 5EN218
+        - kind: credits
+          min: 15.0
+          field: English for primary school teachers
+      - any_of:
+        - kind: course
+          title: language structure
+          code: 5NS211
+sections:
+  entry_requirements: 5EN218 English for Teachers in Preschool Class and Primary School, Years 1-3 or
+    15 credits in English for primary school teachers including modules in language structure and oral
+    and written production.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51269
+  sha256: 75f4f39a53ea9388bb6ba49685e2b603c7667d9985e6b66f90963132043d04ca
+  id: '51269'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.743
+      decision: provisional
+      reasons:
+      - score 0.743 < 0.85 (residual_ratio 0.138)

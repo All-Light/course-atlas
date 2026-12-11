@@ -1,0 +1,128 @@
+course: 3FF042
+institution: uu
+lang: en
+valid_from: 2024-VT
+title: Pharmaceutical Bioinformatics for Drug Discovery and Development
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+  - field: Drug Discovery and Development
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2023-10-12'
+learning_outcomes:
+- id: LO1
+  text: describe bioinformatics tools and methods and how they can be used within pharmaceutical research
+- id: LO2
+  text: use bio- and cheminformatics programs for e.g. sequence analysis, expression analysis, and structure-activity
+    relationship based methods
+- id: LO3
+  text: configure, populate and extract information from relational databases with Structured Query Language
+    (SQL)
+- id: LO4
+  text: locate relevant information in biological and chemical databases
+- id: LO5
+  text: train, validate and use predictive models based on biochemical data
+- id: LO6
+  text: describe and carry out basic sequence analysis tasks
+- id: LO7
+  text: describe questions regarding systems biology and biological networks
+prerequisites:
+  text: 150 credits, including 120 credits in biomedicine, pharmaceutical science, chemistry, drug discovery,
+    science and/or engineering. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicine
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits, including 120 credits in biomedicine, pharmaceutical science, chemistry,
+    drug discovery, science and/or engineering. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    After having completed the course, the students should be able to:
+
+    - describe bioinformatics tools and methods and how they can be used within pharmaceutical research
+    - use bio- and cheminformatics programs for e.g. sequence analysis, expression analysis, and structure-activity relationship based methods
+    - configure, populate and extract information from relational databases with Structured Query Language (SQL)
+    - locate relevant information in biological and chemical databases
+    - train, validate and use predictive models based on biochemical data
+    - describe and carry out basic sequence analysis tasks
+    - describe questions regarding systems biology and biological networks
+  content: The course contains theory and methods for bioinformatics analysis and the basics of how bioinformatics
+    can be used within the pharmacutical area. The course presents introduction and historical account
+    of pharmaceutical bioinformatics, representation of biological and chemical data in computers, biological
+    and chemical databases, theory and methods for analysis of experimental data, sequence analysis, expression
+    analysis, predictive modelling, mode! validation, design of experiments, structure-activity relationships,
+    deep learning and applications in pharmaceutical bioinformatics. The course starts with a short intense
+    introduction to Linux and working with computer clusters. For computationally demanding analysis high
+    performance computing resources will be used.
+  instruction: 'Teaching is in the form of lecture and computer exercises. Compulsory parts: computer
+    exercises and assignments. The course is given in English.'
+  assessment: Passed course demands a passed written individual examination (4.5 hp) and passed compulsory
+    parts (1+1+1 hp). Completion of compulsory parts of the course may be done earliest at next course
+    instance, if space permits.If there are special reasons for doing so, an examiner may make an exception
+    from the method of assessment indicated and allow a student to be assessed by another method. An example
+    of special reasons might be a certificate regarding special pedagogical support from the University's
+    disability coordinator.
+  other_directives: The course can not be combined with Pharmaceutical bioinformatics 3FF575 or 8FF575,
+    and pharmaceutical bioinformatics with sequence analysis 3FF276 due to overlap in course contents.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49692
+  sha256: 59d35f0a6d16dcbce00e9e814b01c394de6efe715912ec83f53fb5ba0da97531
+  id: '49692'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.5 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.17
+      decision: review
+      reasons:
+      - score 0.17 < 0.85 (residual_ratio 0.52)

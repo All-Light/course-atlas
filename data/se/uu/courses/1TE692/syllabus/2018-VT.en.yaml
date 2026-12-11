@@ -1,0 +1,117 @@
+course: 1TE692
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Electric Propulsion Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Electrical Engineering
+    progression: A1F
+  - field: Renewable Electricity Production
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-02-12'
+learning_outcomes:
+- id: LO1
+  text: generate a PWM signal using a microcontroller
+- id: LO2
+  text: use a microcontroller for analog and digital measurements
+- id: LO3
+  text: explain how a number of industrial sensors function
+- id: LO4
+  text: use the digital communication protocols I2C and SPI
+- id: LO5
+  text: model the thermal losses in an inverter
+- id: LO6
+  text: explain how a BLDC motor works
+- id: LO7
+  text: use power electronics for controlling a BLDC motor
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Written report
+  credits: 1.0
+- name: A project demonstration
+  credits: 1.0
+prerequisites:
+  text: 130 credits in Science/Technology including Power Engineering and Power Electronics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: Science/Technology
+      - any_of:
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Power Electronics
+          code: 1TE300
+sections:
+  entry_requirements: 130 credits in Science/Technology including Power Engineering and Power Electronics.
+  learning_outcomes: |-
+    After a successfully completed course the students should be able to:
+
+    - generate a PWM signal using a microcontroller,
+    - use a microcontroller for analog and digital measurements,
+    - explain how a number of industrial sensors function,
+    - use the digital communication protocols I2C and SPI,
+    - model the thermal losses in an inverter,
+    - explain how a BLDC motor works,
+    - use power electronics for controlling a BLDC motor.
+  content: |-
+    Microcontroller structure, timers and interrupts. Digital communication (I2C and SPI). Analog to digital conversion.
+
+    Industrial sensors (Hall-effect, ultrasound, temperature). Thermal losses in semiconductors (diodes / IGBT / MOSFET). Use of the power electronics for the motor control. Function and control of electric motors (DC / BLDC).
+  instruction: Lectures, laboratory exercises and project supervision.
+  assessment: Written exam (3 credits), written report (1 credits) and a project demonstration (1 credit).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36193
+  sha256: f551b1557e47db8efd689d433e93b57a3a7fd14dba8e0c71771db28a1e47f6bf
+  id: '36193'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

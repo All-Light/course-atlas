@@ -1,0 +1,154 @@
+course: 1MD110
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Introduction to Image Analysis
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Image Analysis and Machine Learning
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-27'
+learning_outcomes:
+- id: LO1
+  text: explain basic concepts in computerized image analysis, such as discretization, image enhancement,
+    segmentation and classification based on image features
+- id: LO2
+  text: use advanced filtering methods to reduce noise and enhance edges
+- id: LO3
+  text: critically evaluate a number of sophisticated segmentation methods
+- id: LO4
+  text: describe and analyse digital topology and geometry in 2 and 3 dimensions
+- id: LO5
+  text: apply and critically analyse classification algorithms for image interpretation
+- id: LO6
+  text: apply different techniques for quality assessment of segmentation, quantitative analysis and classification
+- id: LO7
+  text: compare different specific methods for image processing and image analysis
+- id: LO8
+  text: use software to implement algorithms that solve simple image analysis problems
+- id: LO9
+  text: analyse and independently plan all the steps needed to solve a realistic image analysis problem
+- id: LO10
+  text: give examples of applications in research and industry where image analysis is used
+- id: LO11
+  text: assess the possibilities and limitations of using digital image analysis for various purposes
+- id: LO12
+  text: orally and in writing report and discuss problems and solutions in dialogue with different groups
+modules:
+- name: Written exam
+  credits: 5.0
+- name: Mandatory assignments and active participation in seminars
+  credits: 5.0
+prerequisites:
+  text: 120 credits including 30 credits mathematics and 30 credits computer science. Basic programming,
+    statistics and probability theory, linear algebra, and calculus. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: probability theory
+          code: 2ST080
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 30 credits mathematics and 30 credits computer science. Basic
+    programming, statistics and probability theory, linear algebra, and calculus. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    - explain basic concepts in computerized image analysis, such as discretization, image enhancement, segmentation and classification based on image features;
+    - use advanced filtering methods to reduce noise and enhance edges;
+    - critically evaluate a number of sophisticated segmentation methods;
+    - describe and analyse digital topology and geometry in 2 and 3 dimensions;
+    - apply and critically analyse classification algorithms for image interpretation;
+    - apply different techniques for quality assessment of segmentation, quantitative analysis and classification;
+    - compare different specific methods for image processing and image analysis;
+    - use software to implement algorithms that solve simple image analysis problems;
+    - analyse and independently plan all the steps needed to solve a realistic image analysis problem;
+    - give examples of applications in research and industry where image analysis is used;
+    - assess the possibilities and limitations of using digital image analysis for various purposes;
+    - orally and in writing report and discuss problems and solutions in dialogue with different groups.
+  content: Methodology for solving image analysis problems. An overview of the basic components included
+    in a typical image analysis system. Representation of images in a computer. Image types. Colour Theory.
+    Sampling and interpolation. Image encoding and compression. Image enhancement and image restoration.
+    Basic frequency analysis. Histogram operations. Point and neighbourhood operations. Segmentation and
+    edge detection in images. Image registration and motion analysis. Computer vision. Mathematical morphology,
+    discrete geometry and combinatorial optimization. Shape analysis and feature extraction. Classification
+    and decision theory. Experimental design and evaluation. Examples of applications in research and
+    industry. Opportunities and limitations of computerized image analysis.
+  instruction: Lectures, computer exercises, assignments, and seminars.
+  assessment: |-
+    Written exam (5hp).
+
+    Mandatory assignments and active participation in seminars (5 hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: This course cannot be included in the same degree as 1TD396 Computer Assisted Image
+    Analysis I, 1TD398 Computer Assisted Image Analysis II, and 1MD160 Computer Assisted Image Analysis.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41724
+  sha256: 66ff6b8a8b2cf862aea96b568ad1d8baaeba4a1ceca5dd3ae93f179f63f8fd7a
+  id: '41724'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.381
+      decision: review
+      reasons:
+      - score 0.381 < 0.85 (residual_ratio 0.379)

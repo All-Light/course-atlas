@@ -1,0 +1,111 @@
+course: 1DT075
+institution: uu
+lang: en
+valid_from: 2019-VT
+variant: 2
+title: Cryptology
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: give examples of how theories, principles, and techniques based on cryptology can be used to achieve
+    data security
+- id: LO2
+  text: explain the theories underpinning common cryptographic methods, such as different types of hash-functions,
+    symmetric and asymmetric ciphers, digital signatures and random numbers
+- id: LO3
+  text: analyse, use and implement such methods and reflect on their limits and applicability
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Oral and written reports
+  credits: 2.0
+prerequisites:
+  text: 120 credits, including a second course in programming, Algorithms and Data Structures, and Discrete
+    Mathematics or Algebra I. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Algorithms and Data Structures
+          code: 2IS206
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits, including a second course in programming, Algorithms and Data Structures,
+    and Discrete Mathematics or Algebra I. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give examples of how theories, principles, and techniques based on cryptology can be used to achieve data security.
+    - explain the theories underpinning common cryptographic methods, such as different types of hash-functions, symmetric and asymmetric ciphers, digital signatures and random numbers.
+    - analyse, use and implement such methods and reflect on their limits and applicability.
+  content: Theory and practice of different forms of ciphers, e.g. classical, block, flow, affine, and
+    public. Hash-functions with and without keys, handling of keys, random numbers.
+  instruction: Lecture, labs, seminars.
+  assessment: |-
+    Written exam (3 credits) and oral and written reports (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38743
+  sha256: 1df84ba2c4874b409e7bd0464e0ca967d544139ddc8cafccfb0f32ce78bd0ea8
+  id: '38743'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

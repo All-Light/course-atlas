@@ -1,0 +1,70 @@
+course: 5BA001
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Balochi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Iranian Languages
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-09-06'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37897
+  sha256: 7db9c92b1edfbfbc8a2c17f35f7a53f337ec2cae03acced5b6f2301cc2c34959
+  id: '37897'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

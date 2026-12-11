@@ -1,0 +1,99 @@
+course: 1MA211
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Fourier Analysis
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: account for basic concept and theorems within the Fourier analysis
+- id: LO2
+  text: demonstrate basic numeracy skill concerning the concepts in the previous point
+- id: LO3
+  text: use the numeracy skill at the solution of mathematical and physical problems formulated as ordinary
+    or partial differential equations
+prerequisites:
+  text: Several variable analysis, or Geometry and analysis III and Linear algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Geometry and analysis III
+          code: 1MA212
+      - any_of:
+        - kind: course
+          title: Linear algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Several variable analysis, or Geometry and analysis III and Linear algebra II.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to
+
+    - account for basic concept and theorems within the Fourier analysis;
+    - demonstrate basic numeracy skill concerning the concepts in the previous point;
+    - use the numeracy skill at the solution of mathematical and physical problems formulated as ordinary or partial differential equations.
+  content: |-
+    Fourier series on complex and trigonometric form. Pointwise and uniform convergence. The Dirichlet kernel. The Cesàro summability and the Fejér kernel. **L**2-theory: Orthogonality, completeness, ON system. Applications to partial differential equations. Separation of variables. Something about Sturm-Liouville theory and eigenfunction developments.
+
+    The Fourier transform and its properties. Convolution. The inversion formula. The Plancherel theorem.
+
+    The Laplace transform and its properties. Convolution. Applications to initial value problems and
+
+    integral equations.
+  instruction: Lessons in large and small groups.
+  assessment: Written examination at the end of the course.
+  other_directives: The course may not be included in higher education qualification together with Fourier
+    Analysis (1MA035), 5 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24191
+  sha256: b3298b72137c7bcd2f95cb4f104624e815c9386a8190e6f1bb96bc088b5b7dc8
+  id: '24191'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

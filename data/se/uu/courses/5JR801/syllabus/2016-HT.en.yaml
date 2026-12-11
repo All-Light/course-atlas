@@ -1,0 +1,71 @@
+course: 5JR801
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: 'Iranian Languages: Degree Project'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Iranian Languages
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2016-12-21'
+prerequisites:
+  text: A Bachelor's degree with Iranian Languages as the main field of study
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: A Bachelor's degree with Iranian Languages as the main field of study
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34157
+  sha256: 37c015dbae44ed24dc543b99b3cc5b05951c92f5e4ed327a24e8b10b95daa8fb
+  id: '34157'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.373
+      decision: review
+      reasons:
+      - score 0.373 < 0.85 (residual_ratio 0.385)

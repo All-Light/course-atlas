@@ -1,0 +1,116 @@
+course: 1MA034
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Transform Methods
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: give an account of important concepts and definitions in the area of the course
+- id: LO2
+  text: exemplify and interpret important concepts in specific cases
+- id: LO3
+  text: formulate important results and theorems covered by the course
+- id: LO4
+  text: describe the main features of the proofs of important theorems
+- id: LO5
+  text: express problems from relevant areas of applications in a mathematical form suitable for further
+    analysis
+- id: LO6
+  text: use the theory, methods and techniques of the course to solve mathematical problems
+- id: LO7
+  text: present mathematical arguments to others
+prerequisites:
+  text: Linear Algebra II, Single Variable Calculus or Series and Ordinary Differential Equations
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: Linear Algebra II, Single Variable Calculus or Series and Ordinary Differential
+    Equations
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of important concepts and definitions in the area of the course;
+
+    - exemplify and interpret important concepts in specific cases;
+
+    - formulate important results and theorems covered by the course;
+
+    - describe the main features of the proofs of important theorems;
+
+    - express problems from relevant areas of applications in a mathematical form suitable for further analysis;
+
+    - use the theory, methods and techniques of the course to solve mathematical problems;
+
+    - present mathematical arguments to others.
+
+    Higher grades, 4 or 5, require a higher level of proficiency. The student should be able to solve problems of greater complexity, i.e. problems requiring a combination of ideas and methods for their solution, and be able to give a more detailed account of the proofs of important theorems and by examples and counter-examples be able to motivate the scope of various results. Requirements concerning the student's ability to present mathematical arguments and reasoning are greater.
+  content: The Laplace transform, the z-transform, Fourier coefficients and Fourier series. Briefly about
+    the Fourier transform. Applications to ordinary and partial differential equations.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written examination at the end of the course. Moreover, compulsory assignments may be given
+    during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10116
+  sha256: 805a172d5a1b808d648bee77ac0b0e85865fb68a6a5934759154e7f23c3802d2
+  id: '10116'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.587
+      decision: review
+      reasons:
+      - 'unparsed line: Higher grades, 4 or 5, require a higher level of proficiency. The student should'
+      - score 0.587 < 0.85 (unexplained_ratio 0.454)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

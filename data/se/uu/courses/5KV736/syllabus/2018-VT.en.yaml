@@ -1,0 +1,72 @@
+course: 5KV736
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Conservation Science
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Conservation
+    progression: G1N
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2018-04-16'
+prerequisites:
+  text: General entry requirements and Mathematics 2a/2b/2c, Science Studies 2, Social Studies 1b/1a1+1a2
+    or Mathematics B, Science Studies B, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 2a/2b/2c, Science Studies 2, Social Studies
+    1b/1a1+1a2 or Mathematics B, Science Studies B, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36886
+  sha256: 4ff4c68ba0fefb06b48239fd5642bc4a2a09451232934fc6aa1c56a8ddf9e87b
+  id: '36886'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.363
+      decision: review
+      reasons:
+      - score 0.363 < 0.85 (residual_ratio 0.391)

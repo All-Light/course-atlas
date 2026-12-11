@@ -1,0 +1,58 @@
+course: 5EN215
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: 'School Placement 3: English, Upper Secondary School'
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2025-02-27'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51863
+  sha256: d5d9beb8e0a4f7305890631761c60859b303c93c24aa14b4146a9b2780928751
+  id: '51863'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

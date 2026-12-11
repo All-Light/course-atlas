@@ -1,0 +1,121 @@
+course: 1BG309
+institution: uu
+lang: en
+valid_from: 2010-HT
+variant: 2
+title: Population and Community Ecology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-04-15'
+prerequisites:
+  text: 150 credits complete courses including alternative 1) 60 credits biology and 30 credits chemistry
+    or 30 credits earth sciences; alternative 2) 90 credits biology. In both cases, the biology should
+    contain Ecology or Limnology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: complete courses
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+        - kind: course
+          title: Limnology
+          code: 1BG227
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: complete courses
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: *id001
+        - kind: course
+          title: Limnology
+          code: 1BG227
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 150 credits complete courses including alternative 1) 60 credits biology and 30
+    credits chemistry or 30 credits earth sciences; alternative 2) 90 credits biology. In both cases,
+    the biology should contain Ecology or Limnology.
+  content: |-
+    The course is based on the students' background in ecology from basic courses and provides a deeper knowledge in ecological theory. The course comprises a considerable amount of group assignments stressing the planning scientific investigations and the analysis of ecological data (computer simulation, numerical and statistical calculations) that are presented orally and in written form.
+
+    The course gives training in evaluation and critical assessment of research results. The emphasis is on how to handle ecological data to answer problems relevant for ecological research and for practical applications within the nature conservation and sustainable development. The course gives skills in using mathematical and graphic models to analyse population and community processes and from these interpreting results and formulating new hypotheses.
+  instruction: The teaching is given in the form of lectures, laboratory practicals, seminars, computer
+    exercises, literature assignments and project work. Participation in lab practicals, seminars, computer
+    exercises, literature assignment and project work is compulsory.
+  assessment: .
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21094
+  sha256: f88c86d012fd29ede5742bd7f652a212fffeb049d69c2811962afab605dc4fd1
+  id: '21094'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.622
+      decision: provisional
+      reasons:
+      - score 0.622 < 0.85 (residual_ratio 0.185)

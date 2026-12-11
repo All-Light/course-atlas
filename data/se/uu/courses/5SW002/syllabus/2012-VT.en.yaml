@@ -1,0 +1,58 @@
+course: 5SW002
+institution: uu
+lang: en
+valid_from: 2012-VT
+title: Swahili 1
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2011-09-23'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24379
+  sha256: bec82cae7f6395f222ff4b47f1302d37be5c478b5407463ecb888a641419d8a3
+  id: '24379'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

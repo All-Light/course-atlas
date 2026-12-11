@@ -1,0 +1,95 @@
+course: 5MU074
+institution: uu
+lang: en
+valid_from: 2018-HT
+variant: 2
+title: Master's Thesis Proposal
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Musicology
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-02-13'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Proficiency in English equivalent to the general entry requirements for first-cycle (Bachelor's
+    level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Proficiency in English equivalent to the general entry requirements for first-cycle
+    (Bachelor's level) studies.
+  learning_outcomes: At the end of the course the student shall have chosen and specified a research project
+    for his or her master thesis, posed research questions and identified methodological and theoretical
+    tools to address the same, completed an overview of source material and literature and a bibliography
+    of the field in question.
+  content: This course aims at creating a potentially successful and well-reflected structure and plan
+    for independent work on a master thesis. This includes setting a topic, identifying research questions
+    and locating the place, importance and nature of these in relation to previous and current scholarship
+    in the chosen scholarly context. Contents and perspectives of this module are adapted to the individual
+    project of each student.
+  instruction: Seminars and lectures.
+  assessment: |-
+    Seminar participation and presentations, written assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36535
+  sha256: fb3d0bafe5cf57989e08558fa42ff4c53c4e7a02296277ff28d2c9e219187d95
+  id: '36535'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

@@ -1,0 +1,127 @@
+course: 1DT072
+institution: uu
+lang: en
+valid_from: 2011-VT
+title: Secure Computer Systems I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-10-27'
+learning_outcomes:
+- id: LO1
+  text: account for the underlying theories and principles for computer security
+- id: LO2
+  text: identify weaknesses and strengths concerning the security in computer systems
+- id: LO3
+  text: account for the underlying principles and techniques used to remedy weaknesses and enhance strengths
+    concerning security
+- id: LO4
+  text: demonstrate group working skills
+- id: LO5
+  text: demonstrate skills in written and oral presentation of technical material
+prerequisites:
+  text: 120 credits including at least 15 credits within mathematics and 30 credits in computer science,
+    including computer architecture, operating systems/process-oriented programming, computer networks,
+    and a type programming II course.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: computer architecture
+          code: 1DT093
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: 120 credits including at least 15 credits within mathematics and 30 credits in computer
+    science, including computer architecture, operating systems/process-oriented programming, computer
+    networks, and a type programming II course.
+  learning_outcomes: |-
+    The student should after the course be able to:
+
+    - account for the underlying theories and principles for computer security
+    - identify weaknesses and strengths concerning the security in computer systems
+    - account for the underlying principles and techniques used to remedy weaknesses and enhance strengths concerning security
+    - demonstrate group working skills
+    - demonstrate skills in written and oral presentation of technical material
+  content: |-
+    Theoretical models for security and their use;
+
+    Principles for, and practical examples of, methods for identification,
+
+    authentication, access control, reference monitoring;
+
+    Overview of cryptographic mechanisms, in particular asymmetric variants;
+
+    Applied security in operating systems, networks, distributed systems,
+
+    and in software for general and distributed environments.
+  instruction: Lectures, seminars, labs, assignments
+  assessment: The course is examined by oral and written examination spread out through the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21986
+  sha256: 13ecbdacd62359b10925a8a1a48f2935caec918f78e96161115b9ac9e3dcd4a6
+  id: '21986'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

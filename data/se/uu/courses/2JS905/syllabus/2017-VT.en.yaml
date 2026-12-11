@@ -1,0 +1,69 @@
+course: 2JS905
+institution: uu
+lang: en
+valid_from: 2017-VT
+title: Environmental Law
+credits: 5.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Educational Board of Law
+  'on': '2016-05-19'
+prerequisites:
+  text: 30 credits in science/engineering
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: science/engineering
+sections:
+  entry_requirements: 30 credits in science/engineering
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32603
+  sha256: 6c11f48a2271f16b53418f9488c34bc0f552e6c34d0cba7dd2beeaceaf51d381
+  id: '32603'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

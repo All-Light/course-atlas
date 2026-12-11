@@ -1,0 +1,127 @@
+course: 1MS014
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Analysis of Time Series
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A1N
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: be familiar with stationary time series and the autocorrelation of a time series, and know how
+    to estimate autocorrelation based on an observed time series
+- id: LO2
+  text: know methods for estimation of trend and seasonal variation
+- id: LO3
+  text: be familiar with some common time series models, in particular ARIMA processes
+- id: LO4
+  text: be able to estimate the parameters of ARIMA processes and know how to test the validity of the
+    adapted model
+- id: LO5
+  text: be able to make predictions, in particular for ARIMA processes
+- id: LO6
+  text: know the foundations of spectral theory and how to estimate spectral density
+- id: LO7
+  text: possess a basic knowledge of multivariate models, Kalman filters and non-linear models such as
+    ARCH and GARCH models
+- id: LO8
+  text: be able to use software for analysis and model adaptation of time series
+modules:
+- name: Written examination
+  credits: 8.0
+- name: Assignments and laboratory work
+  credits: 2.0
+prerequisites:
+  text: 120 credits and Inference Theory, or Probability and Statistics and Stochastic Modelling
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Inference
+          code: 2ST120
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+sections:
+  entry_requirements: 120 credits and Inference Theory, or Probability and Statistics and Stochastic Modelling
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - be familiar with stationary time series and the autocorrelation of a time series, and know how to estimate autocorrelation based on an observed time series;
+
+    - know methods for estimation of trend and seasonal variation;
+
+    - be familiar with some common time series models, in particular ARIMA processes;
+
+    - be able to estimate the parameters of ARIMA processes and know how to test the validity of the adapted model;
+
+    - be able to make predictions, in particular for ARIMA processes;
+
+    - know the foundations of spectral theory and how to estimate spectral density;
+
+    - possess a basic knowledge of multivariate models, Kalman filters and non-linear models such as ARCH and GARCH models;
+
+    - be able to use software for analysis and model adaptation of time series.
+  content: Stationary time series. ARIMA processes. Box–Jenkin's method for model adaptation. Prediction.
+    Seasonal modelling. Spectral theory, smoothing methods for spectral estimation, Kalman filter. ARCH
+    and GARCH models. Software for analysis of time series.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: Written examination (8 credit points) at the end of the course. Assignments and laboratory
+    work (2 credit points) during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15953
+  sha256: 08413fbf77721a22f336bc09f630755d91b8d48d0a3b6e6e2681cc6b063f26d6
+  id: '15953'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

@@ -1,0 +1,115 @@
+course: 1MA148
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Applied Mathematics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: solve standard problems within the areas covered by the course
+- id: LO2
+  text: analyse and qualitatively describe the behaviour of solutions of dynamical systems and differential
+    equations
+- id: LO3
+  text: give mathematical formulations of the most relevant problems in applied mathematics that are covered
+    during the course
+prerequisites:
+  text: 120 credits including 60 credits in mathematics including Ordinary Differential Equations I or
+    Transform Methods. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Ordinary Differential Equations I
+          code: 1MA032
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 60 credits in mathematics including Ordinary Differential
+    Equations I or Transform Methods. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - solve standard problems within the areas covered by the course;
+    - analyse and qualitatively describe the behaviour of solutions of dynamical systems and differential equations;
+    - give mathematical formulations of the most relevant problems in applied mathematics that are covered during the course.
+
+    - .
+  content: |-
+    The course gives an introduction to a number of modern methods and techniques in applied mathematics via examples from applied areas. The course consists of the following topics:
+
+    - Dynamical systems;
+    - Perturbation methods;
+    - Calculus of variation;
+    - Introduction to the theory of partial differential equations;
+    - Sturm-Liouville problems and eigenfunctions expansions;
+    - Integral equations.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course. Moreover, compulsory assignments may be given during the course in accordance with instructions at the beginning of the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37709
+  sha256: d1383fb1ec8f131fd0ec237a677b0c75e524c3541ec05cc1ab8da84674ec0453
+  id: '37709'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

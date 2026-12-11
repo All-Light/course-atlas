@@ -1,0 +1,107 @@
+course: 1FA410
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: 'Nuclear Power: Technology and Systems'
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-11-11'
+prerequisites:
+  text: 120 credits in science/engineering including Scientific Programming I/Programming in Python. Participation
+    in Technical Thermodynamics and Modern Physics. Technical Thermodynamics and Modern Physics can be
+    exchanged for Energy System Physics. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+        - kind: course
+          title: Programming in Python
+          code: 2IS244
+      - any_of:
+        - kind: course
+          title: Technical Thermodynamics
+          code: 1FA527
+      - any_of:
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+      - any_of:
+        - kind: course
+          title: Technical Thermodynamics
+          code: 1FA527
+      - any_of:
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+      - any_of:
+        - kind: course
+          title: Energy System Physics
+          code: 1FA401
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Scientific Programming I/Programming
+    in Python. Participation in Technical Thermodynamics and Modern Physics. Technical Thermodynamics
+    and Modern Physics can be exchanged for Energy System Physics. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45997
+  sha256: 91e886db51d9a2fb2e99f90bc9355766c16a7d1551d6c961a011545e81dbca4c
+  id: '45997'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.548
+      decision: review
+      reasons:
+      - score 0.548 < 0.85 (residual_ratio 0.268)

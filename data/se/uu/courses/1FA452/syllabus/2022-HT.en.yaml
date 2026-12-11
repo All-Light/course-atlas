@@ -1,0 +1,86 @@
+course: 1FA452
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Applied Reactor Physics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: 120 credits in science/engineering including 30 credits in mathematics and 35 credits in physics.
+    Nuclear Power Technology or Nuclear Power - Technology and Systems or Energy Physics II with Nuclear
+    Energy. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: physics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including 30 credits in mathematics and 35 credits
+    in physics. Nuclear Power Technology or Nuclear Power - Technology and Systems or Energy Physics II
+    with Nuclear Energy. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44975
+  sha256: 04730a7f618b8813d1717342f5ff2e8dab3e94269dd496668aa5e1e89b66cb76
+  id: '44975'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.296
+      decision: review
+      reasons:
+      - score 0.296 < 0.85 (residual_ratio 0.436)

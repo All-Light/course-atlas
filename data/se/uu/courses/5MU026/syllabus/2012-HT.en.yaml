@@ -1,0 +1,76 @@
+course: 5MU026
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Music Theory 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musicology
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Arts
+  'on': '2007-02-27'
+prerequisites:
+  text: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or History A, Civics
+    A, as well as elementary knowledge in reading music
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: History A
+          code: 5HA302
+sections:
+  entry_requirements: General entry requirements and History 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or
+    History A, Civics A, as well as elementary knowledge in reading music
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26444
+  sha256: f7ab681869d89dc302e8fb3aa788def4ad2bd90746acae437551dd5e2355a537
+  id: '26444'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

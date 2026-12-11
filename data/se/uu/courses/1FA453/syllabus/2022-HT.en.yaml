@@ -1,0 +1,103 @@
+course: 1FA453
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Scientific Programming in Python with Applications in Physics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: account for basic components in a Python programme
+- id: LO2
+  text: use fundamental Python packages
+- id: LO3
+  text: implement numerical algorithms in Python
+- id: LO4
+  text: use Python for solving computational problems from different fields of physics
+prerequisites:
+  text: 120 credits in science/engineering with Quantum Physics. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering with Quantum Physics. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - account for basic components in a Python programme
+    - use fundamental Python packages
+    - implement numerical algorithms in Python
+    - use Python for solving computational problems from different fields of physics
+  content: |-
+    The course gives an introduction into programming in Python and programming related solution methods.
+
+    Introduction to Python: Installation, Anaconda3, Python3, NumPy, SciPy, Spyder.
+
+    Python components: Variables (integers, floats, strings, Booleans, complex). Containers (lists, dictionaries, sets, tuples, arrays). Operators. Input/output (open, read, write, append, print). Control flow (indentation, if, while, for, else, try). Functions (def, parameters, keywords, docstrings, return).
+
+    Programming: Basic concepts. Numerical integration. Solutions for non-linear equations. Approximation of data. Least squares approximation. Convergence analysis and optimization. Solution methods: Break-up of problems in sub-problems, implementation in Python, debugging. Central examples for applications are taken from physics main fields like classical mechanics, electromagnetism, thermodynamics and quantum physics.
+  instruction: Lectures and computer exercises.
+  assessment: |-
+    Computer exercises and hand-in exercises.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44976
+  sha256: c5ddea50bd45d076ea7cd7a8f0cbd2b0caa9913e3e864a7a930c7d2f1438186b
+  id: '44976'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

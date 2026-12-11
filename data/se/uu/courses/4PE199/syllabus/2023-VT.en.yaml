@@ -1,0 +1,61 @@
+course: 4PE199
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: 'School Placement 1: Primary School, Years 4-6'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Curriculum Studies
+    progression: G1N
+  - field: Education
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2022-05-19'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47370
+  sha256: 2fb23b114f5de7afedc06573037dd4d6c3a56f6628f9c0fd2e067b0f3b2f0db2
+  id: '47370'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

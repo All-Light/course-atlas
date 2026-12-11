@@ -1,0 +1,77 @@
+course: 2IS062
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: 'Information Systems C: Object-Oriented Programming II'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-02-08'
+prerequisites:
+  text: 52.5 credits in information systems or equivalent, including 7.5 credits object-oriented programming.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: information systems
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 52.5 credits in information systems or equivalent, including 7.5 credits object-oriented
+    programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35559
+  sha256: a195935c6b586d0eb0df3d9ebd5ba91bfdc7cb02427d66c2f99e7a9ed22d8db4
+  id: '35559'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

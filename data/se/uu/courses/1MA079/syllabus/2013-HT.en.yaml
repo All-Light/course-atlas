@@ -1,0 +1,76 @@
+course: 1MA079
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Degree Project C in Mathematics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-10-22'
+prerequisites:
+  text: 75 credits in Mathematics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: Mathematics
+sections:
+  entry_requirements: 75 credits in Mathematics.
+  learning_outcomes: To pass the course the student should be able to plan, carry out and present an independent
+    work in Mathematics within a given time frame.
+  content: The student should apply his or her knowledge from previous courses in Mathematics on some
+    practical or theoretical problems. Alternatively, the student should deepen and expand her or his
+    previous knowledge by an independent study of some new area and by then giving a summary of the area.
+  instruction: Individual supervision or supervision in groups by a supervisor.
+  assessment: A report should be written and then presented and discussed at a seminar.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26556
+  sha256: b608340f12074988676e3fd2ecebde9bacae6d49a6f5c03e104ccab096b71e4b
+  id: '26556'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

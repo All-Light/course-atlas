@@ -1,0 +1,107 @@
+course: 1DT034
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Programming Theory
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits with 30 credits in mathematics and 30 credits in computer science, including basic
+    programming, data structures, and elementary logic. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 30 credits in mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: elementary logic
+          code: 5FT066
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with 30 credits in mathematics and 30 credits in computer science, including
+    basic programming, data structures, and elementary logic. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    write rigorous descriptions of implementations and specifications of programs,
+
+    verify programs, i.e. prove that the implementation of a program meets its specification, and
+
+    synthesise programs, i.e. to derive a correct program from a given specification.
+  content: |-
+    The course will contain the following topics:
+
+    logical proofs, specification and correctness of programs, weakest preconditions, invariants, partial correctness, termination proofs, total correctness, and program synthesis.
+  instruction: Lectures and tutorials.
+  assessment: |-
+    Written exam and assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38765
+  sha256: 0aa740b2e254c082a9c77dfbef142e66b9b397bc68ff975ab5d2028253e8b085
+  id: '38765'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.484
+      decision: review
+      reasons:
+      - score 0.484 < 0.85 (residual_ratio 0.31)

@@ -1,0 +1,86 @@
+course: 1DL931
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Independent Project in Sociotechnical Systems Engineering - IT Systems
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits in the Sociotechnical Systems Engineering Programme, including Algorithms and data
+    structures I, Distributed Information Systems, Database Design I and Human Computer Interaction.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the Sociotechnical Systems Engineering Programme
+      - any_of:
+        - kind: course
+          title: Algorithms and data structures I
+          code: 1DL210
+      - any_of:
+        - kind: course
+          title: Distributed Information Systems
+          code: 1DT066
+      - any_of:
+        - kind: course
+          title: Database Design I
+          code: 1DL301
+sections:
+  entry_requirements: 120 credits in the Sociotechnical Systems Engineering Programme, including Algorithms
+    and data structures I, Distributed Information Systems, Database Design I and Human Computer Interaction.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39207
+  sha256: 4a9de6b28890dbc08fbb8f72837355a2c14a84544432191c297ce1aeb03e727e
+  id: '39207'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.754
+      decision: provisional
+      reasons:
+      - score 0.754 < 0.85 (residual_ratio 0.13)

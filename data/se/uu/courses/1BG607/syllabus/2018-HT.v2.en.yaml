@@ -1,0 +1,71 @@
+course: 1BG607
+institution: uu
+lang: en
+valid_from: 2018-HT
+variant: 2
+title: Field Botany and Faunal Studies
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-06-07'
+prerequisites:
+  text: General entry requirements and Science Studies 2 or Science Studies B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Science Studies 2 or Science Studies B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36658
+  sha256: 29ee46b260719b05e56b9816a8ada0b7e4acb7909072bed8d4ae5853b8a30af3
+  id: '36658'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

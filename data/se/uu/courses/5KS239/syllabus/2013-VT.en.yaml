@@ -1,0 +1,69 @@
+course: 5KS239
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Modern Irish Reading
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Board of the Department of English
+  'on': '2013-02-13'
+prerequisites:
+  text: Modern Irish III
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Modern Irish III
+          code: 5KS224
+sections:
+  entry_requirements: Modern Irish III
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24159
+  sha256: be07e7d53670cd621e8bfc65080e71ab366406930a1ba722d02897339515fac9
+  id: '24159'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

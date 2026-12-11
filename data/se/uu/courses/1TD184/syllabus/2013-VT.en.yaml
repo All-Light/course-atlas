@@ -1,0 +1,120 @@
+course: 1TD184
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Optimisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: formulate problems in science and engineering as optimisation problems
+- id: LO2
+  text: formulate fundamental optimisation problems as linear programs
+- id: LO3
+  text: describe and explain the principles behind algorithms covered in the course, e.g. the simplex
+    method and quasi-Newton methods
+- id: LO4
+  text: explain and apply basic concepts in optimisation, such as convexity, basic solutions, extreme
+    values, duality, convergence rate, Lagrangian, KKT conditions
+- id: LO5
+  text: choose appropriate numerical method for different classes of optimisation problems using the methods
+    advantages and limitations as a starting-point
+- id: LO6
+  text: choose and use software for solving optimisation problems
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits of which at least 30 credits in mathematics, Computer programming I and Scientific
+    computing II or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 30 credits in mathematics
+      - any_of:
+        - kind: course
+          title: Computer programming I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which at least 30 credits in mathematics, Computer programming I
+    and Scientific computing II or the equivalent.
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    - formulate problems in science and engineering as optimisation problems;
+    - formulate fundamental optimisation problems as linear programs;
+    - describe and explain the principles behind algorithms covered in the course, e.g. the simplex method and quasi-Newton methods;
+    - explain and apply basic concepts in optimisation, such as convexity, basic solutions, extreme values, duality, convergence rate, Lagrangian, KKT conditions;
+    - choose appropriate numerical method for different classes of optimisation problems using the methods advantages and limitations as a starting-point;
+    - choose and use software for solving optimisation problems.
+  content: |-
+    Examples of optimisation problems in operations research and for technical, scientific and financial applications. Formulating optimisation problems arising form these application areas. Linear programs, reformulations, graphical solutions. The simplex method for LP, duality and complementarity for LP.
+
+    Convexity and optimality. Optimality condition for unlimited optimisation. Numerical methods for unlimited optimisation: Newton's method, Steepest descent method, and quasi-Newton methods. Methods to guarantee descent directions, line search. Non-linear least squares methods (Gauss-Newton).
+
+    Optimality condition for optimisation with constraint (KKT condition). Quadratic programs. Introduction to methods for optimisation with constraint (penalty and barrier methods).
+  instruction: Lectures, laboratory work and assignments.
+  assessment: Written exam (3 credits) and assignments (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27806
+  sha256: 2e71d307edc87ae9ec38e176d9208759407df1e40bde8b58653e7365822eab90
+  id: '27806'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

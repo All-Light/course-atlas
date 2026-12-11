@@ -1,0 +1,80 @@
+course: 3FG203
+institution: uu
+lang: en
+valid_from: 2026-VT
+title: Drug Formulation and Drug Delivery
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Chair Anja Sandström
+  'on': '2025-09-02'
+prerequisites:
+  text: Participation in Pharmaceutics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pharmaceutics
+          code: 3FG202
+sections:
+  entry_requirements: Participation in Pharmaceutics
+  other_directives: |-
+    Ersätter och motsvarar 3FG101.
+
+    Kursen ingår i läkemedelsinriktningen på Civilingenjörsprogrammet i kemiteknik.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=52311
+  sha256: d7246b6fbfab9c11230b73624a163efd09486a286dc417cad304dd6215237999
+  id: '52311'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

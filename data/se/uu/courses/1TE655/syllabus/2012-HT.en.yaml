@@ -1,0 +1,75 @@
+course: 1TE655
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Power Engineering
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Sociotechnical Systems
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-06-15'
+prerequisites:
+  text: Electric circuit theory, or similar course.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Electric circuit theory, or similar course.
+  learning_outcomes: To give an introduction to electric power engineering.
+  content: 'The electric power system, three phase currents, symmetric components, AC transmission. Equivalent
+    circuits for transformers, rotating machines (motors and generators) cables and transmission lines.
+    Power devices: Transformers, rotating machines, switchgear, transmission lines and cables and ancillary
+    equipment. Visit at a substation and at a transformer production site.'
+  instruction: Lectures and classes.
+  assessment: Written examination.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25264
+  sha256: a2877d9d95021f620410a2060a72a5f94ccc21eada1fa3acc1bb5db3462a668c
+  id: '25264'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.667)

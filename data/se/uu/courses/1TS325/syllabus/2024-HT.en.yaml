@@ -1,0 +1,145 @@
+course: 1TS325
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Statistical Inference for Technological Applications
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+  - field: Industrial Engineering and Management
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-19'
+learning_outcomes:
+- id: LO1
+  text: generate simulated univariate, multivariate and temporal data sets relevant to applications within
+    industrial analytics, bioinformatics and biotechnology
+- id: LO2
+  text: apply computer intensive statistical inference methods based on resampling and Bayesian based
+    methods for analysis of one and many variables, as alternatives to frequentistic methods, for problems
+    relevant in industrial analytics, bioinformatics and biotechnology
+- id: LO3
+  text: explain pros and cons regarding data modelling and algorithmic modelling (machine learning), respectively,
+    for statistical inference problems
+- id: LO4
+  text: explain about experimental design methods including active machine learning for problems relevant
+    in industrial analytics, bioinformatics and biotechnology
+prerequisites:
+  text: 120 credits, of which 60 credits in science/engineering. Participation in courses of 25 credits
+    in mathematics/statistics/scientific computing, of which 15 credits must be completed. Among these
+    25 credits, 5 credits in statistics should be included. Participation in a course in computer programming
+    of 5 credits. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 25.0
+          field: mathematics/statistics/scientific computing
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: must be completed
+      - any_of:
+        - kind: credits
+          min: 25.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: statistics should be included
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 5.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits, of which 60 credits in science/engineering. Participation in courses
+    of 25 credits in mathematics/statistics/scientific computing, of which 15 credits must be completed.
+    Among these 25 credits, 5 credits in statistics should be included. Participation in a course in computer
+    programming of 5 credits. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to
+
+    - generate simulated univariate, multivariate and temporal data sets relevant to applications within industrial analytics, bioinformatics and biotechnology,
+    - apply computer intensive statistical inference methods based on resampling and Bayesian based methods for analysis of one and many variables, as alternatives to frequentistic methods, for problems relevant in industrial analytics, bioinformatics and biotechnology,
+    - explain pros and cons regarding data modelling and algorithmic modelling (machine learning), respectively, for statistical inference problems,
+    - explain about experimental design methods including active machine learning for problems relevant in industrial analytics, bioinformatics and biotechnology.
+  content: Statistical inference in a technological perspective. Simulation of data from urn models, mixtures
+    of probability distributions, multivariate distributions, linear and nonlinear regression models,
+    Markov models, Hidden Markov Models, including additive/multiplicative experimental noise. Resampling
+    based statistical inference in one and several variables for interval estimation and hypothesis testing.
+    Bayesian inference in one and several variables for parameter estimation and confidence intervals,
+    model family selection, as well as prediction. Practical and concetural comparison of data modelling
+    with algorithm modelling (machine learning) approaches to statistical inference. Experimental design
+    methodologies including optimal experimental design, practical approximations, and active machine
+    learning.
+  instruction: Lectures, seminars and laboratory sessions.
+  assessment: |-
+    Written examination (2 credits), and also active participation in seminars and presentation of laboratory work (3 cr).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding targeted pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in the same degree as 1TS322 Statistical Inference
+    for Industrial Analytics or 1MB459 Statistical Inference for Bioinformatics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49494
+  sha256: 4bb70ca491175bc9c7e9c0a8c08ec2309a777920b53d6c2e48688f2923888b4d
+  id: '49494'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

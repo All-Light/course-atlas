@@ -1,0 +1,70 @@
+course: 2SK059
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Political Science B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Political Science
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Social Sciences
+  'on': '2007-01-24'
+prerequisites:
+  text: Political science basic level.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Political science basic level
+          unresolved: true
+sections:
+  entry_requirements: Political science basic level.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=11446
+  sha256: 7400e2728357c549ca19b50b4c1339479c4d40ea5cdf40e35ba3b833ad638f05
+  id: '11446'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

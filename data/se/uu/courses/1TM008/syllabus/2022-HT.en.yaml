@@ -1,0 +1,128 @@
+course: 1TM008
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Optoelectronics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+  - field: Quantum Technology
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: describe from a quantum mechanics perspective how light interacts with matter
+- id: LO2
+  text: explain the photoelectric and photovoltaic effects, photoconductivity, recombination and stimulated
+    emission, from a quantum physics perspective
+- id: LO3
+  text: describe and compare techniques for converting optical energy into electrical energy and electrical
+    energy into optical energy
+- id: LO4
+  text: compare and explain physical limitations for different optoelectronic components
+- id: LO5
+  text: explain and compare the environmental impact of different optoelectronic technologies
+- id: LO6
+  text: communicate orally how an optoelectronic system works
+- id: LO7
+  text: apply measurement methods that characterize optoelectronic systems
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Oral and written project presentation
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering. Participation in the courses Quantum Mechanics and Solid State
+    Physics I/F. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Solid State Physics I
+          code: 1TG300
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Participation in the courses Quantum Mechanics
+    and Solid State Physics I/F. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  learning_outcomes: |-
+    On completion of the course the student should be able to:
+
+    - describe from a quantum mechanics perspective how light interacts with matter,
+    - explain the photoelectric and photovoltaic effects, photoconductivity, recombination and stimulated emission, from a quantum physics perspective,
+    - describe and compare techniques for converting optical energy into electrical energy and electrical energy into optical energy,
+    - compare and explain physical limitations for different optoelectronic components,
+    - explain and compare the environmental impact of different optoelectronic technologies,
+    - communicate orally how an optoelectronic system works,
+    - apply measurement methods that characterize optoelectronic systems
+  content: Quantum mechanical description of the interactions between light and matter. Optoelectronic
+    energy conversion processes in technologies based on classical semiconductor devices, components which
+    contain ferroelectric effects as well as technologies based on hybrid and organic electronics. Electronic
+    control of conversion processes and minimization of energy losses. Solar cells, LED technology, lasers
+    and detectors (e.g. CCDs). Efficiency from an environmental perspective. The course also provides
+    insight into energy conversion processes outside the visible spectral range. Oral presentation technique
+  instruction: Lectures, laboratory exercises and problem solving classes. Project work.
+  assessment: |-
+    Written exam (3 credits), oral and written project presentation (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45975
+  sha256: ddf46858bd9a7e0a95066933fa99e2dbaf22d4518fdfd8e4dc2d5cc36dffdd1f
+  id: '45975'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.506
+      decision: review
+      reasons:
+      - score 0.506 < 0.85 (residual_ratio 0.296)

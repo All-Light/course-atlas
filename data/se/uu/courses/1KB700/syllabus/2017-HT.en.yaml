@@ -1,0 +1,118 @@
+course: 1KB700
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Chemical Physics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2F
+  - field: Physics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-11-13'
+learning_outcomes:
+- id: LO1
+  text: discuss fundamental theoretical principles and models and solve conceptual problems in chemical
+    reaction dynamics, electron- and energy transfer
+- id: LO2
+  text: describe the basic principles of photophysics, photochemistry and lasers
+- id: LO3
+  text: solve numerical problems related to the course content
+- id: LO4
+  text: perform advanced laboratory experiments related to the course content, analyse and report the
+    results and discuss them in context
+modules:
+- name: Written
+  credits: 8.0
+- name: The laboratory course corresponds to
+  credits: 2.0
+prerequisites:
+  text: 60 credits in chemistry including 1KB011 Quantum Mechanic, Chemical Bonding and Spectroscopy 10
+    credits or 1KB309 Physical Chemistry I 10 credits, or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: chemistry
+      - any_of:
+        - kind: course
+          code: 1KB011
+          unresolved: true
+      - any_of:
+        - kind: course
+          title: Spectroscopy
+          code: 1KB750
+        - kind: course
+          code: 1KB309
+      - any_of:
+        - kind: course
+          title: Physical Chemistry I
+          code: 1KB309
+    equivalent_ok: true
+sections:
+  entry_requirements: 60 credits in chemistry including 1KB011 Quantum Mechanic, Chemical Bonding and
+    Spectroscopy 10 credits or 1KB309 Physical Chemistry I 10 credits, or equivalent.
+  learning_outcomes: |-
+    After completion of the course the students should be able to:
+
+    - discuss fundamental theoretical principles and models and solve conceptual problems in chemical reaction dynamics, electron- and energy transfer
+    - describe the basic principles of photophysics, photochemistry and lasers
+    - solve numerical problems related to the course content
+    - perform advanced laboratory experiments related to the course content, analyse and report the results and discuss them in context
+  content: 'Chemical reaction dynamics: collision theory, transition state theory, bimolecular diffusion-reaction
+    models, potential energy surfaces, barriers and transitions, ultra-fast dynamics, electron and energy
+    transfer. Excited states and basic photochemistry. Semiconductors and solar cells. Lasers in chemistry.
+    Electronic circuits. Optical and electronic measurements. Sources and reduction of noise.'
+  instruction: Lectures, problem solving classes, demonstrations and laboratory exercises.
+  assessment: Written (8 credits) at the end of the course. The laboratory course corresponds to 2 credits.
+    The final grade comprises a weighed sum of the of the written examination and the laboratory course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35242
+  sha256: abf1ecb90a945d6a6fb73022f1027291b394f0a90efe51f2a5351b3354203746
+  id: '35242'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

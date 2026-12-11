@@ -1,0 +1,116 @@
+course: 1DT109
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Accelerating Systems with Programmable Logic Components
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: define complex digital circuits using hardware description languages such as VHDL or Verilog
+- id: LO2
+  text: test, debug, and verify digital designs using test benches and simulation tools
+- id: LO3
+  text: integrate custom programmable logic components with processor-based systems
+- id: LO4
+  text: analyse power and performance of accelerating key system components
+- id: LO5
+  text: demonstrate how a processor interacts with an accelerator through software
+prerequisites:
+  text: 120 credits including Computer Architecture, a basic course in digital circuits (especially state
+    machines) and a basic course in programming. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Architecture, a basic course in digital circuits
+    (especially state machines) and a basic course in programming. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - define complex digital circuits using hardware description languages such as VHDL or Verilog
+    - test, debug, and verify digital designs using test benches and simulation tools
+    - integrate custom programmable logic components with processor-based systems
+    - analyse power and performance of accelerating key system components
+    - demonstrate how a processor interacts with an accelerator through software
+  content: |-
+    - Syntax and semantics of hardware description languages, and their use to define digital systems.
+    - Design and implementation of test benches and the use of simulation-based and on-chip debugging facilities for verifying system designs.
+    - Parallelisation of key algorithms for higher throughput and lower latency.
+    - Integration of hardware accelerators at the system- and software-levels.
+    - Overview of different design styles and abstraction methods.
+    - An extensive project in simulation and synthesis, designing a realistic accelerator for a system on chip processor system.
+  instruction: Lectures, labs, exercises, project.
+  assessment: |-
+    Exercises, project work with report and presentation.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38379
+  sha256: 16c5a9cd644494cae614969de6ac982e3844bc368fd35d0ac21e6961858102b2
+  id: '38379'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.3
+      decision: review
+      reasons:
+      - score 0.3 < 0.85 (residual_ratio 0.433)

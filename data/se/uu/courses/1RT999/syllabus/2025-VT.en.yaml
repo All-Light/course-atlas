@@ -1,0 +1,84 @@
+course: 1RT999
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: Introduction to Process Control
+credits: 4.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-06'
+prerequisites:
+  text: A Bachelor's degree of at least 180 credits with at least 90 credits in science/engineering, including
+    20 credits in mathematics. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: with at least 90 credits in science/engineering
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree of at least 180 credits with at least 90 credits in science/engineering,
+    including 20 credits in mathematics. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49359
+  sha256: fd9fbcd8756dbd67662944956bd380aa23898e03a5cb24d27a905d8f21c9774f
+  id: '49359'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

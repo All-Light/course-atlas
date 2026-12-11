@@ -1,0 +1,123 @@
+course: 1FA455
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Complex Systems in Technology and Society - Technology
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: use probabilistic methods and tools for safety assessment
+- id: LO2
+  text: conduct comprehensive analyses of complex systems taking humans, technology and organisation into
+    account
+- id: LO3
+  text: identify, apply and assess different models for PSA and MTO risk analysis in real situations
+- id: LO4
+  text: discuss the possibilities of technology, its risks and the interaction between technology and
+    humans
+- id: LO5
+  text: orally and in writing present and discuss problems, solutions and conclusions
+- id: LO6
+  text: review and provide constructive criticism on a technical report
+modules:
+- name: Written project reports of PSA
+  credits: 4.0
+- name: MTO
+  credits: 4.0
+- name: Oral project presentation
+  credits: 1.0
+- name: Written opposition
+  credits: 1.0
+prerequisites:
+  text: 145 credits including Thesis Project STS and 90 credits in engineering. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 145.0
+      - any_of:
+        - kind: course
+          title: Thesis
+          code: 2SK084
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: engineering
+    equivalent_ok: true
+sections:
+  entry_requirements: 145 credits including Thesis Project STS and 90 credits in engineering. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - use probabilistic methods and tools for safety assessment,
+    - conduct comprehensive analyses of complex systems taking humans, technology and organisation into account,
+    - identify, apply and assess different models for PSA and MTO risk analysis in real situations,
+    - discuss the possibilities of technology, its risks and the interaction between technology and humans,
+    - orally and in writing present and discuss problems, solutions and conclusions,
+    - review and provide constructive criticism on a technical report.
+  content: |-
+    The course is a project based course where students do a risk analysis of a complex dynamic system. Students work in groups to implement a Probabilistic Safety Analysis (PSA) and a Man, Technology and Organisation (MTO) analysis. Depending on project selection and supervisor access, projects can be made in nuclear activities, IT systems, industry, transport, or any other complex system.
+
+    PSA: risk, risk assessment, risk management, event trees, fault trees, basic and top events, minimal cut and path sets, reliability block diagram, structure function, reliability and unreliability, failure distributions, common cause failure, uncertainties in PSA, databases.
+
+    MTO: systems concept, human reliability analysis, safety culture, organisational security, sharp-end blunt end, human errors and violations, barriers, behaviour, cognitive ergonomics, human factors engineering, human cognition, cognitive system, resilience engineering.
+  instruction: Lectures, computer lab, group and project work.
+  assessment: |-
+    Written project reports of PSA (4 credits) and MTO (4 credits). Oral project presentation (1 credit). Written opposition (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44978
+  sha256: d0762206325b45ae0fae1cdc61b690524f89028f926eef1c1be19f2202d5d684
+  id: '44978'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

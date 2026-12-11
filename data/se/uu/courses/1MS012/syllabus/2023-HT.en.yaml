@@ -1,0 +1,122 @@
+course: 1MS012
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Markov Processes
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: have a general knowledge of the theory of stochastic processes, in particular Markov processes,
+    and be prepared to use Markov processes in various areas of applications
+- id: LO2
+  text: be familiar with Markov chains in discrete and continuous time with respect to state diagram,
+    recurrence and transience, classification of states, periodicity, irreducibility, etc., and be able
+    to calculate transition probabilities and intensities
+- id: LO3
+  text: be able to give an account of existence and uniqueness for stationary and asymptotic distributions
+    of Markov chains and, whenever applicable, compute such distributions as solutions of a balance equation
+- id: LO4
+  text: be able to calculate absorption probabilities and expected absorption time for Markov chains using
+    the principle of conditioning with respect to the first jump
+- id: LO5
+  text: be able to choose a suitable Markov model in various cases and make suitable calculations, in
+    particular modelling of birth-death processes
+- id: LO6
+  text: have a knowledge of Markov processes with a continuous state space, in particular a preparatory
+    knowledge of Brownian motion and diffusion, and some understanding of the connection between the theory
+    of Markov processes and differential equations
+- id: LO7
+  text: have a knowledge of some general Markov method, e.g. Markov Chain Monte Carlo
+modules:
+- name: Written examination
+  credits: 10.0
+prerequisites:
+  text: 120 credits. Probability Theory I. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Probability Theory I
+          code: 1MS034
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits. Probability Theory I. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - have a general knowledge of the theory of stochastic processes, in particular Markov processes, and be prepared to use Markov processes in various areas of applications;
+    - be familiar with Markov chains in discrete and continuous time with respect to state diagram, recurrence and transience, classification of states, periodicity, irreducibility, etc., and be able to calculate transition probabilities and intensities;
+    - be able to give an account of existence and uniqueness for stationary and asymptotic distributions of Markov chains and, whenever applicable, compute such distributions as solutions of a balance equation;
+    - be able to calculate absorption probabilities and expected absorption time for Markov chains using the principle of conditioning with respect to the first jump;
+    - be able to choose a suitable Markov model in various cases and make suitable calculations, in particular modelling of birth-death processes;
+    - have a knowledge of Markov processes with a continuous state space, in particular a preparatory knowledge of Brownian motion and diffusion, and some understanding of the connection between the theory of Markov processes and differential equations;
+    - have a knowledge of some general Markov method, e.g. Markov Chain Monte Carlo.
+  content: The Markov property. Chapman-Kolmogorov's relation, classification of Markov processes and
+    transition probability. Transition intensity, forward and backward equations. Stationary and asymptotic
+    distribution. Convergence of Markov chains. Birth-death processes. Absorption probabilities and absorption
+    time. Brownian motion and diffusion as well as Geometric Brownian motion. Generalised Markov models.
+    Applications of Markov chains.
+  instruction: Lectures and problem solving sessions. Written assignments as well as project which is
+    presented orally.
+  assessment: |-
+    Written examination (10 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47676
+  sha256: f448d1439847d25a19d217d86c82ae09bb6c3317611cd125ce1438ff24d7049e
+  id: '47676'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

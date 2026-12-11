@@ -1,0 +1,129 @@
+course: 1TE765
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Power Electronics I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Electrical Engineering
+    progression: A1N
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-05-03'
+learning_outcomes:
+- id: LO1
+  text: explain the static and dynamic characteristics of fundamental power semiconductor devices
+- id: LO2
+  text: explain the working principle of uncontrolled rectifiers and calculate the performance parameters
+    from the average, RMS and peak values of the related circuit parameters
+- id: LO3
+  text: calculate harmonics in the output and input currents for rectifier operations
+- id: LO4
+  text: design and analyse various types of switch-mode DC converters
+- id: LO5
+  text: explain the control of power converters using pulse-width modulation (PWM)
+- id: LO6
+  text: describe the basic working principle of switch-mode inverters
+- id: LO7
+  text: simulate simple power electronic circuits using simulation packages like Spice or MATLAB/Simulink
+- id: LO8
+  text: conduct experiments with converters and compare the results with theoretical concepts and simulations
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Laboratory exercises
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering, including basic knowledge in electric circuit theory, electronics,
+    transform methods (spec. Fourier series) and power engineering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: electronics
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: transform methods
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: power engineering
+          code: 1TE655
+sections:
+  entry_requirements: 120 credits in science/engineering, including basic knowledge in electric circuit
+    theory, electronics, transform methods (spec. Fourier series) and power engineering.
+  learning_outcomes: |-
+    After a successfully completed course the student should be able to:
+
+    - explain the static and dynamic characteristics of fundamental power semiconductor devices.
+    - explain the working principle of uncontrolled rectifiers and calculate the performance parameters from the average, RMS and peak values of the related circuit parameters.
+    - calculate harmonics in the output and input currents for rectifier operations.
+    - design and analyse various types of switch-mode DC converters.
+    - explain the control of power converters using pulse-width modulation (PWM) .
+    - describe the basic working principle of switch-mode inverters,
+    - simulate simple power electronic circuits using simulation packages like Spice or MATLAB/Simulink.
+    - conduct experiments with converters and compare the results with theoretical concepts and simulations..
+  content: 'Overview of power semiconductor devices: Diodes, Thyristors, transistors such as BJT, MOSFET,
+    IGBT. Rectifiers: Single-phase and three-phase diode rectifiers with different types of loads, Average
+    power output, Performance parameters, Harmonic analysis. Switch-mode DC-DC converters: Design, analysis
+    and control of Step-down (Buck), Step-Up (Boost), Buck-Boost and Full-bridge topologies, Pulse-width
+    modulation (PWM) scheme, characteristics of controllable switches, continuous and discontinuous current
+    mode. Switch-mode DC-AC converters: Basic inverter concept, Sinusoidal PWM.'
+  instruction: Lectures and tutorials, laboratory work including simulation exercises.
+  assessment: Written exam (3 credits), laboratory exercises (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34641
+  sha256: 003a511cdddf5dbd98c111a10c3afbab4123915ac8ad36d4c3ccc41e294c5fe1
+  id: '34641'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

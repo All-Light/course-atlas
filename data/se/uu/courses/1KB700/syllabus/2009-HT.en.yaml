@@ -1,0 +1,108 @@
+course: 1KB700
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Chemical Physics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2F
+  - field: Physics
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: Describe fundamental theoretical principles and models in chemical reaction dynamics in the gas
+    phase and in solutions
+- id: LO2
+  text: Perform calculations based on experimental data and models
+- id: LO3
+  text: Describe fundamental photochemical and photophysical principles and reactions, and perform elementary
+    calculations
+- id: LO4
+  text: Describe the functional principles of solid and molecular solar cells, and perform elementary
+    calculations on such systems
+- id: LO5
+  text: Describe the function of basic electronic components and circuits, perform calculations on these,
+    and connect electronic components to perform simple measurements and control functions in physical-chemical
+    experiments
+modules:
+- name: Written or/and oral examination
+  credits: 8.0
+- name: The laboratory course corresponds to
+  credits: 2.0
+prerequisites:
+  text: Quantum Mechanic, Chemical Bonding and Spectroscopy, 10 creditst, or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Spectroscopy
+          code: 1KB750
+    equivalent_ok: true
+sections:
+  entry_requirements: Quantum Mechanic, Chemical Bonding and Spectroscopy, 10 creditst, or equivalent.
+  learning_outcomes: |-
+    After completion of the course the students should be able to:
+
+    - Describe fundamental theoretical principles and models in chemical reaction dynamics in the gas phase and in solutions.
+    - Perform calculations based on experimental data and models
+    - Describe fundamental photochemical and photophysical principles and reactions, and perform elementary calculations
+    - Describe the functional principles of solid and molecular solar cells, and perform elementary calculations on such systems
+    - Describe the function of basic electronic components and circuits, perform calculations on these, and connect electronic components to perform simple measurements and control functions in physical-chemical experiments
+  content: |-
+    Chemical reaction dynamics: collision theory; activated complex; potential energy surfaces, barriers and transitions; reaction dynamics in solution; bimolecular diffusion-reaction models; electron and energy transfer; excited states and basic photochemistry; semiconductors and solar cells.
+
+    Lasers in chemistry; ultra-fast dynamics. Optics. Electronic circuits, applied physical measurements, sources of interference and noice.
+  instruction: Lectures, problem solving classes, demonstrations and laboratory exercises.
+  assessment: Written or/and oral examination (8 credits) at the end of the course. The laboratory course
+    corresponds to 2 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15662
+  sha256: c73ae79f22c7c87f8c83ac11f4ec22596c77bcb6e45d7f3b5719b1ea0e3d43d8
+  id: '15662'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.117
+      decision: review
+      reasons:
+      - score 0.117 < 0.85 (residual_ratio 0.556)

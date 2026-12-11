@@ -1,0 +1,72 @@
+course: 1DT350
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Independent Project in Information Engineering
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-27'
+prerequisites:
+  text: 120 credits in the Master of Science Programme in Computer and Information Engineering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the Master of Science Programme in Computer
+sections:
+  entry_requirements: 120 credits in the Master of Science Programme in Computer and Information Engineering.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32786
+  sha256: b5522bde6e08de306468794e6196ac95282621a4fce4a66a824035b9e62cb254
+  id: '32786'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

@@ -1,0 +1,131 @@
+course: 1BG396
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Trends in Molecular Biology and Biotechnology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Applied Biotechnology
+    progression: A1N
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-15'
+prerequisites:
+  text: 150 credits including (1) 60 credits in biology and 30 credits in chemistry or 30 credits in earth
+    science, or (2) 90 credits in biology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth science
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 150 credits including (1) 60 credits in biology and 30 credits in chemistry or 30
+    credits in earth science, or (2) 90 credits in biology.
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    - analyse and address scientific questions in molecular biology and biotechnology
+    - demonstrate an insight in current research and understand and evaluate techniques used in
+    - scientific articles
+    - implement standard techniques used in molecular and cell biology and
+    - apply "Good Laboratory Practice"
+    - communicate efficiently in a team, prepare and give a scientific presentation, organise the work according to an agreed time plan.
+
+    In the course, an introduction to Master's studies is included. After passing this module, the
+
+    student should be able to
+
+    - demonstrate awareness of ethical aspects of research and development, including questions
+
+    of plagiarism
+    - demonstrate insight into the potential and limitations of biology and its role in society
+    - demonstrate an ability to identify his/her need of further knowledge.
+  content: Advanced knowledge of DNA and chromosomes. DNA-replication, recombination and repair. RNA transcription.
+    Protein synthesis. Regulation of gene expression. Comparing these systems in bacteria and eukaryotes.
+    Protein structure and function. Protein folding and degradation. Ahlzheimer's and prion diseases.
+    Cells components. Protein sorting and transport. Application to molecular biology research and Good
+    Laboratory Practice (GLP).
+  instruction: The teaching will be given in the form of lectures, seminars, laboratory sessions, and
+    project work. Students who do not participate in Introduction to Master Studies, which runs as a seminar
+    series during the entire course, perform a literature project. Participation in seminars, laboratory
+    sessions, and project work is mandatory.
+  assessment: |-
+    The following requirements apply to pass the modules:
+
+    For the theory module (5 credits) passing a written examination and active participation in seminars are required.
+
+    For the research affiliation module (6 credits) passing a written examination as well as completed lab reports and active participation in seminars are required.
+
+    For passing the group project module (2 credits) oral seminar presentation in group is required.
+
+    For the introduction to the Master's studies (2 credits) active participation in seminars, written report and study planning will be required. The alternative literature project requires a written report (2 credits).
+  other_directives: The course has students from various backgrounds, and teaching will partially be given
+    with individual approach.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31246
+  sha256: 19c831fc49103f8c45581984a853a70e1bb5a9cd699f80354bd179b5e331e1a4
+  id: '31246'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.863
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''communicate efficiently in a team, prepare and give a scientific
+        presentation, o'''
+      - 'unparsed line: In the course, an introduction to Master''s studies is included. After passing
+        th'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 17.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

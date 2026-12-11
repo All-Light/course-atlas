@@ -1,0 +1,113 @@
+course: 1MB102
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: Cell Biology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2014-10-29'
+modules:
+- name: The course consists of a theoretical part
+  credits: 9.0
+- name: 'With lectures and group work and two practical parts: laboratory sessions'
+  credits: 5.0
+- name: An independent literature study
+  credits: 1.0
+prerequisites:
+  text: Introduction to biotechnology and bioinformatics 5 credits. Basic chemistry 10 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: bioinformatics
+          code: 3MR103
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 10.0
+sections:
+  entry_requirements: Introduction to biotechnology and bioinformatics 5 credits. Basic chemistry 10 credits.
+  content: |-
+    The course gives basic knowledge about the structure and function of cells and biotechnical applications according to basic methods within biochemistry, molecular biology, genetics and bioinformatics.
+
+    Cell Biology is an interdisciplinary subject, and an important aim of the course is to integrate the fields of biochemistry, molecular cell biology, genetics and energetics.
+
+    The course discusses the following subjects:
+
+    The chemical composition of the cell. Cell organelles. Evolution from molecules to cells. How to study cells and cell components
+
+    microscopy techniques, methods to fractionate cells and cell components. The structure and information content of macromolecules.
+
+    Structure of nucleic acids, proteins, polysaccharides and lipids.
+
+    The structure and function of enzymes. The kinetics of enzyme reactions. Biochemical techniques
+
+    chromatography, electrophoresis, centrifugation. The structure of cell walls. Organisation of lipids, polysaccharides and proteins in the plasma membrane. Membrane transport of small molecules. Membrane potential. Biosynthesis of lipids and polysaccharides. Cellular energy metabolism. Catabolism and anabolism. Energy gain from organic and inorganic compounds in respiration and fermentation. Structure of mitochondria and chloroplasts. Photosynthesis. Nutrients. The structure, function and dynamics of the cytoskeleton. The coordination of the different membrane systems of the cell. The mechanisms behind: organelle transport, secretion, endocytosis and cell division. Cell communication; intercellular contacts, cell surface receptors, cell adhesion. Extracellular matrices. Signals over the plasma membrane. Cell motility and chemotaxis in eukaryotic and prokaryotic cells.
+
+    Biosynthesis of DNA, RNA and proteins. Genome organisation. Gene expression. Mutations. Genetic recombination. DNA repair The mechanisms behind genetic constancy and variation. The organisation of the cell nucleus. Chromatin. Chromosomes. The cell cycle. Mitosis and meiosis. Basic gene technology; cloning of DNA, plasmids, viruses. Laboratory sessions: Light microscopy.
+
+    Centrifugation. Electrophoresis. Chromatography. Spectroscopy. Culture of bacteria.
+
+    Reactions catalysed by enzymes.
+
+    Reconstruction of complex enzymatic reactions in vitro. PCR. DNA sequencing. Computer exercises. Ethic seminars.
+  instruction: The teaching comprises lectures, group work, seminars and laboratory sessions.
+  assessment: 'The course consists of a theoretical part (9 credits) with lectures and group work and
+    two practical parts: laboratory sessions (5 credits) and an independent literature study (1 credit)
+    that has to be presented orally and in writing.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30548
+  sha256: 5d4d25610bb34307e2f53fcb1e8e876c9465047d2a405890bbc3d60b07680f88
+  id: '30548'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

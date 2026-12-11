@@ -1,0 +1,117 @@
+course: 1DL210
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Algorithms and Data Structures I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-19'
+learning_outcomes:
+- id: LO1
+  text: analyse the runtime performance of a (simple) algorithm/program in terms of the size of its inputs,
+    and this in the average, best, and worst cases
+- id: LO2
+  text: 'answer evaluation questions such as the following: If the inputs double in size, will the runtime
+    be the same, doubled, quadrupled, squared, or what? Which algorithm/program should one choose among
+    several alternatives for the same specification? Which data structure should one choose when implementing
+    an algorithm, considering its basic operations (add, modify, delete, find, order) on its data? Does
+    it make a difference in runtime (for large inputs) if one replaces a part of an algorithm/program
+    by a faster alternative?'
+- id: LO3
+  text: state in a precise way the assumptions underlying such a runtime performance analysis
+- id: LO4
+  text: know (and analyse) the runtime performance of the basic operations (add, modify, delete, find,
+    order) for some of the most common (simple) data structures (lists, arrays, first-in first-out queues,
+    priority queues, stacks, trees, heaps)
+- id: LO5
+  text: explain the trade-off of using a so-called greedy algorithm (that makes opportunistic choices
+    without any sense of regret) for an optimisation problem where the expected runtime performance is
+    very bad for the typically occurring size of the inputs
+prerequisites:
+  text: Program Design 1DL200 or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 1DL200
+          unresolved: true
+    equivalent_ok: true
+sections:
+  entry_requirements: Program Design 1DL200 or equivalent.
+  learning_outcomes: |-
+    In order to pass, the student must be able to
+
+    - analyse the runtime performance of a (simple) algorithm/program in terms of the size of its inputs, and this in the average, best, and worst cases.
+    - answer evaluation questions such as the following: If the inputs double in size, will the runtime be the same, doubled, quadrupled, squared, or what? Which algorithm/program should one choose among several alternatives for the same specification? Which data structure should one choose when implementing an algorithm, considering its basic operations (add, modify, delete, find, order) on its data? Does it make a difference in runtime (for large inputs) if one replaces a part of an algorithm/program by a faster alternative?
+    - state in a precise way the assumptions underlying such a runtime performance analysis.
+    - know (and analyse) the runtime performance of the basic operations (add, modify, delete, find, order) for some of the most common (simple) data structures (lists, arrays, first-in first-out queues, priority queues, stacks, trees, heaps).
+    - explain the trade-off of using a so-called greedy algorithm (that makes opportunistic choices without any sense of regret) for an optimisation problem where the expected runtime performance is very bad for the typically occurring size of the inputs.
+  content: |-
+    Mathematical foundations: asymptotic notation, summations, recurrence relations.
+
+    Data structures: stacks, first-in first-out queues, trees, heaps, priority queues.
+
+    Searching: binary search trees, balanced search trees, hash tables.
+
+    Sorting.
+
+    Graph algorithms (simple ones).
+
+    Greedy algorithms.
+
+    Implementation in a functional programming language.
+  instruction: Lectures, laboratory work, lessons, and mandatory assignments.
+  assessment: Written exam (4 p). Assignments (1 p).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12013
+  sha256: 868989cbdea410d42bcbd21fbe1cee2a7a329fb5d745ac887c2fbddc8183bf6d
+  id: '12013'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

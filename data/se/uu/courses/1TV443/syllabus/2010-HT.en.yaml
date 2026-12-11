@@ -1,0 +1,85 @@
+course: 1TV443
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Runoff
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-16'
+prerequisites:
+  text: 120 credits of which 90 credits in Technical or Natural Sciences including Meteorology, Hydrology,
+    Environmental Measurement Techniques 15 credits and Soil Science 15 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which 90 credits in Technical
+        - kind: credits
+          min: 15.0
+          field: and Soil Science 15 credits
+sections:
+  entry_requirements: 120 credits of which 90 credits in Technical or Natural Sciences including Meteorology,
+    Hydrology, Environmental Measurement Techniques 15 credits and Soil Science 15 credits.
+  learning_outcomes: The aim of the course is to give practical knowledge of estimations of runoff from
+    natural catchments as from catchments under human impact.
+  content: Theories of runoff formation. Methods for calculating runoff from natural catchments and paved
+    surfaces. Dynamic-wave calculations. Statistical methods. Runoff modelling. Dimensioning the flows.
+    Urban hydrology. Transport of pollutants in surface waters. Impact of human activities on runoff.
+  instruction: Lectures, lessons and computer exercises.
+  assessment: Written examination with problems and theory questions at the end of the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19940
+  sha256: 3e8caa429589d392c29b10b7954f3ee2c2b80f315ec0535ec3f39daee870b5e6
+  id: '19940'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

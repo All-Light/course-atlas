@@ -1,0 +1,100 @@
+course: 2ST065
+institution: uu
+lang: en
+valid_from: 2022-VT
+variant: 2
+title: Probability Theory and Statistical Inference I
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-10'
+prerequisites:
+  text: At least 15 credits from Statistics A, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Statistics A
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: At least 15 credits from Statistics A, 30 credits
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    ? have obtained sufficient knowledge in probability theory that in general principles for inference to be able to understand and apply statistical methods.
+
+    ? have demonstrated ability to understanding and to use the independently theoretical concepts that occur in the basic theory of applied statistical methods
+
+    ? have knowledge of how statistical methods can be evaluated by means of computer simulations
+
+    ? have knowledge about the mathematical methods that are used in theoretical statistics
+
+    ? be able to assess the prerequisites for a statistical method are satisfied
+  content: |-
+    Calculus: Limits, differentiation and integration
+
+    Probability: Discrete and continuous random variables. The expectation and the variance as operators. Linear combinations of random variables. Bivariate distributions. Conditional expectation and variande. Conditional and Marginal distributions. Sampling distributions, and the central limit theorem.
+
+    Inference theory: Point and interval estimation. The maximum likelihood method andlast-squares estimation methods. The properties of estimators: unbiasedness, consistency, relative efficiency. Hypothesis test. The power function.
+  instruction: Lectures ( 6-10 hours a week).
+  assessment: |-
+    The examination comprises a written test at the end of the course and compulsory assignments, (laboratory sessions). Three grades are awarded for the course: not passed, passed, and passed with distinction.
+
+    "If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator."
+  other_directives: |-
+    The course can be included in the Economy programme, the Finsamprogrammet, the Master of Political Sciences programme and the Social scientist programme. The course is compulsory in the Finsamprogrammet with financial specialisation.
+
+    The course can also be read as separate course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45852
+  sha256: 005fb6bc0149a560310d8c0fd00869c10000da9470946736448f7cabf4423845
+  id: '45852'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

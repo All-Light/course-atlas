@@ -1,0 +1,127 @@
+course: 1FA226
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Physics of Planetary Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+modules:
+- name: Oral and written presentations of seminar topics
+  credits: 4.0
+- name: Presentation of individual essay topic
+  credits: 4.0
+- name: Subsequent report
+  credits: 2.0
+prerequisites:
+  text: 120 credits including 30 credits in mathematics and 60 credits in physics. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: physics
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 30 credits in mathematics and 60 credits in physics. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - identify and explain the physical processes that are thought to govern
+
+    the formation of planetary systems in connection with star formation, and
+
+    provide an outline of the structure and evolution of planets
+    - identify and explain similarities and differences between our solar
+
+    system and extrasolar planetary systems
+    - explain the nature of the minor bodies in the solar system, their
+
+    formation and evolution, and their mutual relationships
+    - account for dynamical and collisional processes which affect planets and
+
+    minor bodies, as well as how these processes govern the evolution of
+
+    planetary systems
+    - evaluate new developments in the research on our solar system as one of
+
+    many in the Milky Way galaxy, including the observed properties of other
+
+    planetary systems
+  content: Planetary interiors and atmospheres. Detection and physical properties of extrasolar planetary
+    systems. The small bodies of the Solar System. Plasmas and magnetic fields in the Solar System. The
+    dynamics of planetary systems. The formation of planetary systems including the physics of accretion
+    discs around protostars, and the physics and chemistry of the solar nebula. Meteorites, and their
+    testimony of the formation and evolution of the Solar System.
+  instruction: Seminars, exercises, och lectures.
+  assessment: |-
+    Oral and written presentations of seminar topics (4 credits), oral and written
+
+    presentation of individual essay topic (4 credits), project work in groups and
+
+    subsequent report (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44947
+  sha256: 4dfdc313251b477eeee08bbe9ba7e71649cf8f7825319f501228a3adef75121e
+  id: '44947'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''identify and explain the physical processes that are thought
+        to govern the forma'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

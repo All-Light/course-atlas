@@ -1,0 +1,162 @@
+course: 3MG329
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Bioimaging and Cell Analysis
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medical Science
+    progression: A1N
+  - field: Molecular Medicine
+    progression: A1N
+decision:
+  by: The Master Programmes Board of the Faculty of Medicine
+  'on': '2025-01-29'
+learning_outcomes:
+- id: LO1
+  text: describe the principles of different types of microscopy techniques and their applications
+  category: knowledge
+- id: LO2
+  text: account for different types of image analysis techniques and their applications
+  category: knowledge
+- id: LO3
+  text: explain the concept of fluorescence and how it is applied in the context of microscopy
+  category: knowledge
+- id: LO4
+  text: compile, evaluate and analyse research results and present these both orally and in writing
+  category: skills
+- id: LO5
+  text: carry out basic image analysis tasks
+  category: skills
+- id: LO6
+  text: critically evaluate obtained results and explain reasons for deviations
+  category: judgement
+- id: LO7
+  text: account for and evaluate current microscopy methods and techniques, including their practical
+    execution and application
+  category: judgement
+prerequisites:
+  text: 180 credits in biology, bio-/medicine, biotechnology, pharmaceutical biosciences, medical science
+    or equivalent education providing relevant knowledge in cell biology, genetics, biochemistry and molecular
+    biology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: biology
+        - kind: course
+          title: cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits in biology, bio-/medicine, biotechnology, pharmaceutical biosciences,
+    medical science or equivalent education providing relevant knowledge in cell biology, genetics, biochemistry
+    and molecular biology. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  learning_outcomes: |-
+    **Knowledge and understanding**
+
+    On completing the course, the student shall demonstrate the ability to:
+
+    - describe the principles of different types of microscopy techniques and their applications.
+    - account for different types of image analysis techniques and their applications.
+    - explain the concept of fluorescence and how it is applied in the context of microscopy.
+
+    **Competence and skills**
+
+    On completing the course, the student shall demonstrate the ability to:
+
+    - compile, evaluate and analyse research results and present these both orally and in writing.
+    - carry out basic image analysis tasks.
+
+    **Judgement and approac**h
+
+    On completing the course, the student shall demonstrate the ability to:
+
+    - critically evaluate obtained results and explain reasons for deviations.
+    - account for and evaluate current microscopy methods and techniques, including their practical execution and application.
+  content: |-
+    The course gives an introduction to the widely used bioimaging methods as analytical and diagnostic tools in research and health care.
+
+    Principles and applications of various microscopy methods will be covered, including fluorescence, confocal, multiphoton and electron microscopy. Medical imaging methods used in clinical research and diagnostics will also be discussed.
+
+    Digital image analysis approaches will be discussed and illustrated both theoretically and in practical exercises.
+  instruction: The teaching is given in English in form of lectures, compulsory seminars, demonstrations,
+    presentations as well as theoretical and practical microscopy and computational laboratory sessions.
+    Teaching methods other than those specified may be used on the course.
+  assessment: |-
+    **Modes of assessment**
+
+    There is a written assignment and an oral presentation. In addition, active participation is required, to pass the compulsory course components. The course concludes with a written examination.
+
+    **Exceptions to modes of assessmen**t
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+
+    **Requirements for a passing grade**
+
+    To achieve a passing grade for the course, the student requires a passing grade for the written examination and assignment, plus a pass for active participation in all compulsory course elements.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51547
+  sha256: 2fd3a529c50351ad57773c8b8331fec2f5d79414a682f31132ab04418367c965
+  id: '51547'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.822
+      decision: provisional
+      reasons:
+      - 'unparsed line: On completing the course, the student shall demonstrate the ability to:'
+      - 'unparsed line: On completing the course, the student shall demonstrate the ability to:'
+      - score 0.822 < 0.85 (unexplained_ratio 0.16)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.129
+      decision: review
+      reasons:
+      - score 0.129 < 0.85 (residual_ratio 0.514)

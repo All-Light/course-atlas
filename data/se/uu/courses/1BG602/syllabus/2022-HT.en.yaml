@@ -1,0 +1,71 @@
+course: 1BG602
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Cell and Microbiology
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-04'
+prerequisites:
+  text: General entry requirements and Mathematics 3b or 3c/Mathematics C, Science Studies 2
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 3b or 3c/Mathematics C, Science Studies
+    2
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45236
+  sha256: 6a1820e826c7d403404c04976dfefd0ce0904aabdcd2e425c9c5e42bf0f4d123
+  id: '45236'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

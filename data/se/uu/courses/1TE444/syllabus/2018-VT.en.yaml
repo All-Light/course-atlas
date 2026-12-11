@@ -1,0 +1,84 @@
+course: 1TE444
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: 'Project 2: Detailed Design of Detached Houses'
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-03-06'
+prerequisites:
+  text: '30 credits within the Bachelor''s Programme in Construction Engineering including Introduction
+    to Construction Engineering, Construction Materials as well as Project 1: Designing of Detached House.
+    Structural Mechanics should have been attended.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: the Bachelor's Programme in Construction Engineering
+      - any_of:
+        - kind: course
+          title: Construction Materials
+          code: 1TE442
+      - any_of:
+        - kind: course
+          title: Structural Mechanics
+          code: 1TE601
+sections:
+  entry_requirements: '30 credits within the Bachelor''s Programme in Construction Engineering including
+    Introduction to Construction Engineering, Construction Materials as well as Project 1: Designing of
+    Detached House. Structural Mechanics should have been attended.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35521
+  sha256: 989d40ea5145462062a7d95c17ca70d63eb623ac24412913573c25aeb869ff2e
+  id: '35521'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

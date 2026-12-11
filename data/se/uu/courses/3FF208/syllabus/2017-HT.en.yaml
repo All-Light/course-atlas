@@ -1,0 +1,92 @@
+course: 3FF208
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Applied Pharmaceutical Bioinformatics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Pharmaceutical Sciences
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2016-05-26'
+prerequisites:
+  text: 150 credits in chemistry, biology, biochemistry, pharmacy, medicine or dentistry and completed
+    course in Pharmaceutical Bioinformatics 3FF575 or Pharmaceutical Bioinformatics 3FF275.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: chemistry
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: Pharmaceutical Bioinformatics
+          code: 3FF275
+      - any_of:
+        - kind: course
+          code: 3FF575
+          unresolved: true
+        - kind: course
+          title: Pharmaceutical Bioinformatics
+          code: 3FF275
+      - any_of:
+        - kind: course
+          code: 3FF275
+sections:
+  entry_requirements: 150 credits in chemistry, biology, biochemistry, pharmacy, medicine or dentistry
+    and completed course in Pharmaceutical Bioinformatics 3FF575 or Pharmaceutical Bioinformatics 3FF275.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33309
+  sha256: 36e6594480c21606c49cdfe609b596e511d6ff818b15bcb5f5d57fa97949be7d
+  id: '33309'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

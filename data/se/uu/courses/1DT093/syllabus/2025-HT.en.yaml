@@ -1,0 +1,113 @@
+course: 1DT093
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Computer Architecture
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-07'
+learning_outcomes:
+- id: LO1
+  text: Explain how modern computer systems are constructed, including details about pipelines, memory
+    organization, virtual and physical memory, and memory technology
+- id: LO2
+  text: Explain the principles of instruction set design, and broadly describe what limits computer systems
+    in terms of bandwidth, power consumption, and cooling
+- id: LO3
+  text: Explain how computer systems interact with the outside world through input and output systems
+    and interrupts
+- id: LO4
+  text: Write short programs in assembly language to control a computer system
+- id: LO5
+  text: Explain the different approaches of parallelism, the challenges associated with them, and some
+    solutions to overcome the challenges
+- id: LO6
+  text: Present and discuss the course content orally and in writing with skills appropriate for the educational
+    level
+prerequisites:
+  text: 15 credits in science/engineering. Participation in Algebra I and Program Design and Data Structures.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: science/engineering
+sections:
+  entry_requirements: 15 credits in science/engineering. Participation in Algebra I and Program Design
+    and Data Structures.
+  learning_outcomes: |-
+    After completing the course, the student should be able to:
+
+    - Explain how modern computer systems are constructed, including details about pipelines, memory organization, virtual and physical memory, and memory technology.
+    - Explain the principles of instruction set design, and broadly describe what limits computer systems in terms of bandwidth, power consumption, and cooling.
+    - Explain how computer systems interact with the outside world through input and output systems and interrupts.
+    - Write short programs in assembly language to control a computer system.
+    - Explain the different approaches of parallelism, the challenges associated with them, and some solutions to overcome the challenges.
+    - Present and discuss the course content orally and in writing with skills appropriate for the educational level.
+  content: 'Models and principles of modern computer systems. Assembly programming, machine operations,
+    and instructions. Memory organization, buses, input and output devices. Structure of the central processing
+    unit, control unit, ALU, pipelining. Parallel computing approaches within computer architecture: pipelining,
+    multicore systems, GPUs, and other coprocessors. Practical application of aquired knowledge through
+    group work. Presentation techniques.'
+  instruction: Lectures, laboratory work, workshops, and assignments.
+  assessment: |-
+    Written exam (5 credits), oral and written presentation of laboratory work and assignments (3 credits), and presentations (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in a degree with 1DT038 Computer Architecture I or 1DT016
+    Computer Architecture I.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51562
+  sha256: 17778f05c31131bb1b359593e4e1f453c32f8f963ec80983cfe8a5b85e98ea28
+  id: '51562'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

@@ -1,0 +1,87 @@
+course: 1DT003
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Computer Systems with Project Work
+credits: 20.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-17'
+prerequisites:
+  text: 60 credits including participation in Computer Architecture, of which at least 5 credits must
+    be completed, and participation in Imperative and Object-Oriented Methods of Programming.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Computer Architecture
+          code: 1DT093
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: must be completed
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+sections:
+  entry_requirements: 60 credits including participation in Computer Architecture, of which at least 5
+    credits must be completed, and participation in Imperative and Object-Oriented Methods of Programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48390
+  sha256: 22a179a996a817d9134f429d2b29fba8246d0ca4a6b15d09e7eff8792a181adf
+  id: '48390'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.512
+      decision: review
+      reasons:
+      - score 0.512 < 0.85 (residual_ratio 0.292)

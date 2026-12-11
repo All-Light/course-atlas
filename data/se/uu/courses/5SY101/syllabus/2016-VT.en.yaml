@@ -1,0 +1,94 @@
+course: 5SY101
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Aramaic/Syriac A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitic Languages
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2015-10-19'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    With respect to module 1, Basic course in Syriac 15 hp: see Basic course in Syriac (5SY122)
+
+    With respect to module 2, Texts in Classical Syriac 7,5 hp: see Texts in Classical Syriac (5SY102)
+
+    With respect to module 3: Aramaic/Syriac history 7,5 hp: see Aramaic/Syriac history (5SY121)
+  content: 'The course intends to give an introduction to the grammar of classical Syriac and give an
+    orientation to the cultures in the Near East. The course consists of three modules: Basic course in
+    Syriac (15 credits), Texts in Classical Syriac (7.5 credits), and Aramaic/Syriac history (7.5 credits).'
+  instruction: The instruction consists of lectures, exercises and assessment. The student's own learning
+    activities are crucial for completion of the course.
+  assessment: The course is assessed through oral and/or written assignments and/or a final exam. The
+    teacher can as part of the examination require compulsory attendance They can take place at a scheduled
+    time and location (for instance within the framework of regular teaching), or be such that the student
+    carry out alone. The course requirements are announced in writing at the start of the course by the
+    convenor of the course. For the grade Pass with distinction, Pass with distinction in at least three
+    of the included modules is required.
+  other_directives: The course may not be included in a degree if equivalent parts have been studied within
+    another course included in the degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32048
+  sha256: 2e2171a0f70e4172c419f42ff4807f8cbb7e3bfb4b99348495ebb0b902d22603
+  id: '32048'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''The course consists of three modules: Basic course in
+        Syriac'''
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

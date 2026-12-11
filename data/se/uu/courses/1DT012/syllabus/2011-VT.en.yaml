@@ -1,0 +1,94 @@
+course: 1DT012
+institution: uu
+lang: en
+valid_from: 2011-VT
+title: IT and Society
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Human-Computer Interaction
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-10-27'
+modules:
+- name: The joint project, comprising
+  credits: 9.0
+- name: The individual part, comprising
+  credits: 6.0
+prerequisites:
+  text: 120 credits with at least 60 credits in Computer Science/Engineering/Information Systems
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with at least 60 credits in Computer Science/Engineering/Information Systems
+sections:
+  entry_requirements: 120 credits with at least 60 credits in Computer Science/Engineering/Information
+    Systems
+  learning_outcomes: The students should after the course be able to show substantial knowledge and ability
+    concerning the interplay between technology, users and designers based on relevant areas in psychology
+    and system construction, as well as experiences in real systems developing projects. This includes
+    knowledge about, as experiences with, work in projects with real users and be able to participate
+    in a project with an external from the university customer. The students should be able to constructively
+    participate in a project group dealing with a complex and multifaceted problem and to present solutions,
+    both orally and in writing.
+  content: The course comprises areas such as system construction, group dynamics, communication within
+    a project group as well as with users, and reasoning in moral and ethical issues. A real project will
+    be the main model of delivery in the course, where e.g. design of a prototype for a contemporary problem
+    will be used to illuminate the different areas in the course. Writing a report and delivering oral
+    presentations is part of the course.
+  instruction: Lectures, seminars, assignments and project work.
+  assessment: The joint project, comprising 9 credits, is examined with participation and a written report.
+    The individual part, comprising 6 credits, is examined with assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21982
+  sha256: faec321ddd8908d6c8c8dbf46da7927b606b5588964f41589f87996fb20a1e30
+  id: '21982'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

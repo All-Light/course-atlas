@@ -1,0 +1,73 @@
+course: 5KD031
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Kurdish Literature
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Iranian Languages
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Languages
+  'on': '2006-10-12'
+prerequisites:
+  text: Swedish B/Swedish as a Second Language B, and English B or a Third Language B/stage 3
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish as a Second Language B
+          code: 5NS187
+sections:
+  entry_requirements: Swedish B/Swedish as a Second Language B, and English B or a Third Language B/stage
+    3
+source:
+  url: https://www.uu.se/en/study/syllabus?query=11869
+  sha256: 37a69b9688259f37ff3ecf45b9e18a11698c9a36bcf14c9d20690610bb593f68
+  id: '11869'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.509
+      decision: review
+      reasons:
+      - score 0.509 < 0.85 (residual_ratio 0.294)

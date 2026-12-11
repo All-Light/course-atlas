@@ -1,0 +1,129 @@
+course: 3FB034
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Big Data in Life Sciences
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-05-10'
+learning_outcomes:
+- id: LO1
+  text: Explain theories and methods that are relevant for handling and analysis of massive datasets in
+    life science
+- id: LO2
+  text: Use modern systems for handling and analysis of massive datasets in life science
+- id: LO3
+  text: Analyze properties of data-intensive life science applications and based on this suggest suitable
+    strategies and architectures to meet application needs
+- id: LO4
+  text: Critically analyse, discuss and present solutions in writing and orally
+prerequisites:
+  text: 120 credits including (1) 15 credits in computer science, including 5 credits in programming,
+    and 15 credits in biology, or (2) 15 credits within the Master's Programme in Bioinformatics, including
+    5 credits in programming. Proficiency in English equivalent to the Swedish upper secondary course
+    English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: biology
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including (1) 15 credits in computer science, including 5 credits in
+    programming, and 15 credits in biology, or (2) 15 credits within the Master's Programme in Bioinformatics,
+    including 5 credits in programming. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - Explain theories and methods that are relevant for handling and analysis of massive datasets in life science;
+    - Use modern systems for handling and analysis of massive datasets in life science;
+    - Analyze properties of data-intensive life science applications and based on this suggest suitable strategies and architectures to meet application needs;
+    - Critically analyse, discuss and present solutions in writing and orally.
+  content: Methodology in life science applications where concepts and methods for large scale data management
+    are used. Processing of life science data using the programming model MapReduce such as Apache Spark.
+    Batch system on computational clusters. Reproducible data analysis using workflow systems. Analysis
+    using software containers and micro-service frameworks such as Kubernetes. Use of large-scale storage
+    systems and virtualised environments. Applications in life science, for example genomics, proteomics,
+    metabolomics, cell biology, pharmaceutical development, and AI/Machine learning.
+  instruction: Lectures, guest lectures, laboratory work, seminars and group supervision. Laboratory work
+    and seminar classes are mandatory.
+  assessment: |-
+    Written exam. Written and oral presentation of assignments. Active participation in seminars and laboratory work.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: This course cannot be included in the same degree as 1TD065 Big Data in Life Sciences.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44880
+  sha256: 6145e9e9aa9fc60403ea19967a47177a46387e1fca8a3ecd988bf1105599d4b8
+  id: '44880'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.595
+      decision: review
+      reasons:
+      - score 0.595 < 0.85 (residual_ratio 0.237)

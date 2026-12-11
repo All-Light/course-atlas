@@ -1,0 +1,70 @@
+course: 5KN121
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Chinese A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chinese
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-03'
+prerequisites:
+  text: General entry requirements and English 6 or English B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6 or English B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45610
+  sha256: 0e64b25ed6bb171b3de2e05a5bc3aa86d5770f8fbe58fb87885604d8e4513a4a
+  id: '45610'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,142 @@
+course: 2PS109
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: 'Addiction: An Introduction'
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psychology
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2022-12-09'
+learning_outcomes:
+- id: LO1
+  text: Describe the view on addiction from a historical perspective
+- id: LO2
+  text: Explain psychological, biological and epidemiological models for the emergence and maintenance
+    of addiction
+- id: LO3
+  text: Describe the state of knowledge regarding prevention and treatment of addiction
+- id: LO4
+  text: Assess how the historical perspective relates to current research on addiction
+- id: LO5
+  text: Compare biological, psychological and epidemiological explanatory models for the emergence and
+    maintenance of addiction
+- id: LO6
+  text: Discuss prevention and treatment regarding addiction
+- id: LO7
+  text: Reflect on the implications of different types of addiction and the boundaries around what constitutes
+    addiction
+- id: LO8
+  text: Reflect on limitations regarding prevention and treatment for addiction
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 90 credits in psychology with at least 7.5 credits in methods and statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psychology with at least 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: methods
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 90 credits in psychology with at least 7.5 credits in methods
+    and statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After completing the course, the student should be able to:
+
+    *Knowledge:*
+
+    - Describe the view on addiction from a historical perspective.
+    - Explain psychological, biological and epidemiological models for the emergence and maintenance of addiction.
+    - Describe the state of knowledge regarding prevention and treatment of addiction.
+
+    *Comprehension:*
+
+    - Assess how the historical perspective relates to current research on addiction.
+    - Compare biological, psychological and epidemiological explanatory models for the emergence and maintenance of addiction.
+    - Discuss prevention and treatment regarding addiction.
+
+    *Application:*
+
+    - Reflect on the implications of different types of addiction and the boundaries around what constitutes addiction.
+    - Reflect on limitations regarding prevention and treatment for addiction.
+  content: |-
+    This course aims to provide an introduction to the field of addiction. The course provides a historical overview of the field, presents psychological, epidemiological, and neurobiological explanatory models for the emergence and maintenance of addiction, as well as evidence-based public health, psychological and pharmacological prevention. In addition to lectures, the course offers seminars to discuss more broadly different aspects of addiction.
+
+    The course is divided into four parts:
+
+    1. Alcohol. The content of this module includes basic knowledge of alcohol, its epidemiology, psychology, and neurobiology as well as prevention and treatment (2 credits).
+    2. Drugs and tobacco. The content of this module includes basic knowledge about drugs and tobacco, their epidemiology, psychology, and neurobiology as well as prevention and treatment (2 credits).
+    3. Behavioral addictions. The content of this module includes basic knowledge of "behavioral addictions" (e.g. gambling for money, shopping, internet, etc.), their epidemiology, psychology, and neurobiology as well as prevention and treatment (2 credits).
+    4. Overarching perspective. The content of this part includes obtaining an overarching understanding of different forms of addiction as well as what unites and separates them (1.5 credits).
+  instruction: Teaching is given in the form of lectures, seminars, and group presentations.
+  assessment: |-
+    Assessment is in the form of active participation in seminars, group presentations and active participation in subsequent discussions as well as through a written homework assignment.
+
+    If there are special reasons, the examiner may make exceptions to the specified examination method and allow a student to be examined in a different way. Special reasons can be, for example, notification of special pedagogical support from the university's coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48486
+  sha256: 4dc5c2c0fd8b2e99d4bee94e1c0ecaa5bf770348b27d2ac4bca82f971615c639
+  id: '48486'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.92
+      decision: accept
+    modules:
+      method: rule
+      score: 0.32
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''The content of this module includes basic knowledge of
+        alcohol, its epidemiology'''
+    prerequisites:
+      method: rule
+      score: 0.527
+      decision: review
+      reasons:
+      - score 0.527 < 0.85 (residual_ratio 0.282)

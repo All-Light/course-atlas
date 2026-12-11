@@ -1,0 +1,140 @@
+course: 1MS048
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Foundations of Data Science
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A1F
+  - field: Mathematics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: formulate decision problems, including action space and loss function, in particular for hypothesis
+    testing and estimation problems
+- id: LO2
+  text: derive confidence bounds using limit theorems such as Glivenko-Cantelli lemma and Dvoretzky-Kiefer-Wolfowitz
+    inequality
+- id: LO3
+  text: use concentration inequalities to derive bounds for specific distributions and give proofs of
+    basic inequalities
+- id: LO4
+  text: derive Bayes-optimal rules for simple decision problems
+- id: LO5
+  text: obtain finite sample bounds for estimators via Vapnik-Chervonenkis dimension
+- id: LO6
+  text: obtain lower bounds on minimax risk
+- id: LO7
+  text: select appropriate model complexity measures to balance bias and variance, for example by penalization
+- id: LO8
+  text: apply the above to derive/implement algorithms, including those designed for use under resource
+    constraints
+prerequisites:
+  text: 120 credits including 30 credits in mathematics och 10 credits in computer science. Participation
+    in Introduction to Data Science. Participation in Linear Algebra for Data Science or Linear Algebra
+    II. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: Introduction to Data Science
+          code: 1MS041
+      - any_of:
+        - kind: course
+          title: Linear Algebra for Data Science
+          code: 1MA330
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 30 credits in mathematics och 10 credits in computer science.
+    Participation in Introduction to Data Science. Participation in Linear Algebra for Data Science or
+    Linear Algebra II. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  learning_outcomes: |-
+    On the completion of the course the student should be able to:
+
+    - formulate decision problems, including action space and loss function, in particular for hypothesis testing and estimation problems,
+    - derive confidence bounds using limit theorems such as Glivenko-Cantelli lemma and Dvoretzky-Kiefer-Wolfowitz inequality,
+    - use concentration inequalities to derive bounds for specific distributions and give proofs of basic inequalities,
+    - derive Bayes-optimal rules for simple decision problems,
+    - obtain finite sample bounds for estimators via Vapnik-Chervonenkis dimension,
+    - obtain lower bounds on minimax risk,
+    - select appropriate model complexity measures to balance bias and variance, for example by penalization,
+    - apply the above to derive/implement algorithms, including those designed for use under resource constraints.
+  content: Uniform limit theorems and empirical processes, concentration of measure, optimality criteria
+    in statistical decision theory, generalisation bounds and learning theory, minimax lower-bounds and
+    information theory, low-dimensional approximations, algorithms for decision procedures under constraints,
+    for eg. computing resources and applicable law.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Assignments during the course with an oral follow-up exam at the end of the course. The examination is divided into two parts concerning basic statistical decision theory and a priori estimates of generalization errors and model selection. These parts comprise 5 ECTS credits each and are addressed in corresponding assignments and also in the oral exam.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in the same higher education qualifications as Theoretical
+    Foundations for Data Science 1MS047
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49469
+  sha256: 9daedc386c2ab37480d553d9263acd1fa0abc871295647cb470232fa7a316d9e
+  id: '49469'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.634
+      decision: provisional
+      reasons:
+      - score 0.634 < 0.85 (residual_ratio 0.211)

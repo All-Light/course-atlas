@@ -1,0 +1,117 @@
+course: 1MB462
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Genome Analysis
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: assemble raw sequence data to genome sequences and/or align them to existing reference genomes
+- id: LO2
+  text: analyse genome sequence data with regard to e.g. gene expressions, functional genomics, genome
+    evolution and variation in populations
+- id: LO3
+  text: choose as well as apply methods in comparative genomics to analyse and draw conclusions about
+    the biology and evolution of organisms
+- id: LO4
+  text: choose sequence technology and apply existing software for given biological problems in the area
+- id: LO5
+  text: critically analyse, evaluate and compile achieved results of genome analyses
+- id: LO6
+  text: discuss and present social, ethical and scientific aspects of genomics
+modules:
+- name: Written examination
+  credits: 5.0
+- name: Participation in at least 80% of the seminars and presentation of computer exercises
+  credits: 5.0
+prerequisites:
+  text: 120 credits. Molecular Evolution, Script programming
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Molecular Evolution
+          code: 1MB461
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: 120 credits. Molecular Evolution, Script programming
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    - assemble raw sequence data to genome sequences and/or align them to existing reference genomes
+    - analyse genome sequence data with regard to e.g. gene expressions, functional genomics, genome evolution and variation in populations
+    - choose as well as apply methods in comparative genomics to analyse and draw conclusions about the biology and evolution of organisms
+    - choose sequence technology and apply existing software for given biological problems in the area
+    - critically analyse, evaluate and compile achieved results of genome analyses
+    - discuss and present social, ethical and scientific aspects of genomics.
+  content: 'The course covers bioinformatics with a focus on analysis of genome sequence datasets, and
+    contains the following components and aspects: Methods for large-scale sequencing and its different
+    applications. Assembly of raw sequence data to complete genomes. Mapping of raw sequence data to existing
+    reference genomes. Principles for annotation of genes and other biological information, annotation
+    system, the problems with automatic annotation. Bioinformatic aspects on different methods to study
+    the function, variation and evolution using large-scale sequencing of the genome. Bioinformatic aspects
+    of metagenomics.'
+  instruction: Lectures, seminars and computer exercises.
+  assessment: Written examination (5 credits). Participation in at least 80% of the seminars and presentation
+    of computer exercises (5 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33781
+  sha256: 0db67750443953946ff9958959127666a235bc7f12a43ccb6b2d1ab5ebd2dcce
+  id: '33781'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

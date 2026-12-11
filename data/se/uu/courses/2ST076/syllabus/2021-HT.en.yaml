@@ -1,0 +1,89 @@
+course: 2ST076
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Essay/Research Paper
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-08-13'
+prerequisites:
+  text: Entry requirements are Statistics A 30 credits and Statistics B 30 credits, or alternatively Statistics
+    A 30 credits, Statistics B 15 credits and course registration on the remaining courses of Statistics
+    B (or equivalent).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: and Statistics B 30 credits
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: and course registration on the remaining courses of Statistics B
+    equivalent_ok: true
+sections:
+  entry_requirements: Entry requirements are Statistics A 30 credits and Statistics B 30 credits, or alternatively
+    Statistics A 30 credits, Statistics B 15 credits and course registration on the remaining courses
+    of Statistics B (or equivalent).
+  assessment: '"If there are special reasons for doing so, an examiner may make an exception from the
+    method of assessment indicated and allow a student to be assessed by another method. An example of
+    special reasons might be a certificate regarding special pedagogical support from the University''s
+    disability coordinator."'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45470
+  sha256: 7f6245f986a333ce61c3854a831ef024fcbbac03af1843d35305819e5b998a90
+  id: '45470'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.133)

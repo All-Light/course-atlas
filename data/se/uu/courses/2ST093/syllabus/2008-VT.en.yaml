@@ -1,0 +1,92 @@
+course: 2ST093
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Time Series Analysis
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Social Sciences
+  'on': '2007-05-31'
+prerequisites:
+  text: Statistics, 30 credits points or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: points
+    equivalent_ok: true
+sections:
+  entry_requirements: Statistics, 30 credits points or equivalent
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    � have deeper knowledge of statistical theory and methods particularly common problems in economical social sciences especially economics.
+
+    � be able to estimate models for time-series data.
+
+    � be able to interpret the results of an implemented statistical analysis
+
+    � be aware of limitations and possible sources of errors in the analysis
+
+    � have ability to present results in oral and written form
+  content: |-
+    Overview of forecasting. Models for time series: Time-dependent seasonal components. Autoregressiva (AR), moving average (MA) and mixed ARMA-modeller. The Random Walk Model. Box-Jenkins methodology. Forecasts with ARIMA and VAR models.
+
+    Dynamic models with time-shifted explanatory variables. The Koyck transformation . �Partial adjustment� and �adaptive expectation� models. Granger's causality tests. Stationarity, unit roots and cointegration. Modelling of volatility: ARCH - and the GARCH-models.
+  instruction: Lectures 6-10 hours a week.
+  assessment: 'The examination comprises a written test at the end of the course and compulsory assignments,
+    (laboratory sessions). Three grades are awarded for the course: not passed, passed, and passed with
+    distinction.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14572
+  sha256: abb364fe5f18411784a6935a7e74b32f25941d06a89679b6df680ce4de3c5d24
+  id: '14572'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

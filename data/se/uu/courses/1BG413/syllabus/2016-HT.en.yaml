@@ -1,0 +1,70 @@
+course: 1BG413
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Microbiology
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-25'
+prerequisites:
+  text: 30 credits in biology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: biology
+sections:
+  entry_requirements: 30 credits in biology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33011
+  sha256: 8ee39b9abc4808d772705590f5bd6de333cfc7495c192a87f71855f1d130abf3
+  id: '33011'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

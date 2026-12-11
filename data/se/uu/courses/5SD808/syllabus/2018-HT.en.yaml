@@ -1,0 +1,123 @@
+course: 5SD808
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Network Programming for Games 1
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-11-01'
+learning_outcomes:
+- id: LO1
+  text: explain characteristics in the different transport protocols
+- id: LO2
+  text: describe inter-process communication in distributed computing
+- id: LO3
+  text: describe commonly used topologies in networked games
+- id: LO4
+  text: use appropriate techniques for latency hiding in networked games
+- id: LO5
+  text: use BSD sockets or WinSock with C/C++ to implement application level protocols
+prerequisites:
+  text: '22.5 credits in computer science including Programming with C/C++ 1: Introduction, 5 credits
+    and Programming with C/C++ 2: Algorithms, Data Structures and Design Patterns, 5 credits or 10 credits
+    from courses with corresponding content.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: computer science
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: or 10 credits from courses with corresponding content
+sections:
+  entry_requirements: '22.5 credits in computer science including Programming with C/C++ 1: Introduction,
+    5 credits and Programming with C/C++ 2: Algorithms, Data Structures and Design Patterns, 5 credits
+    or 10 credits from courses with corresponding content.'
+  learning_outcomes: |-
+    Upon completing the course, students will be able to:
+
+    - explain characteristics in the different transport protocols,
+    - describe inter-process communication in distributed computing,
+    - describe commonly used topologies in networked games,
+    - use appropriate techniques for latency hiding in networked games,
+    - use BSD sockets or WinSock with C/C++ to implement application level protocols.
+  content: 'The objective of the course is to give an introduction to network programming with C/C++ using
+    a low-level API such as BSD socket or WinSock. The course goes through inter-process communication
+    in distributed computing, the internet protocol suite with IPv4, IPv6, TCP, UDP and DNS as well as
+    common network topology models: Client/server and peer-to-peer. The course also covers techniques
+    for latency hiding used when developing networked games such as client-side prediction, entity interpolation
+    and lag compensation as well as implementing an application level protocol aimed at games.'
+  instruction: Lectures, teacher led exercises, laboratory work and compulsory hand-in assignment.
+  assessment: |-
+    Examination is based on assignments handed in during the course
+
+    **GRADES**
+
+    The possible grades for the course are Pass with Distinction, Pass or Fail.
+
+    **PLAGIARISM AND CHEATING**
+
+    Uppsala University takes cheating and plagiarism seriously and disciplinary actions will be taken against students suspected of being involved in any form of cheating and / or plagiarism. The disciplinary measurements are warning and shutdown for a limited time
+
+    NB: Only a completed course may be counted towards a degree
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35590
+  sha256: adcbdfb30a6b32d0ecbb6d223737cb0b7bcdeb99761beb1d1ffbc700d7d56bd5
+  id: '35590'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

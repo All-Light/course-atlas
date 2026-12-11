@@ -1,0 +1,126 @@
+course: 2IS222
+institution: uu
+lang: en
+valid_from: 2017-HT
+variant: 2
+title: Databases 1
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-06-16'
+learning_outcomes:
+- id: LO1
+  text: Account for basic database concepts
+- id: LO2
+  text: Explain concepts, structure and safety in relational databases
+- id: LO3
+  text: Account for technologies and models for design of a database
+- id: LO4
+  text: Describe laws and regulations regarding data storage and personal integrity
+- id: LO5
+  text: Design data models based on business needs
+- id: LO6
+  text: Analyse a conceptual data model and based on that implement a relational database
+- id: LO7
+  text: Design a relational database and also insert, change and search data from the database
+- id: LO8
+  text: Improve database design by applying normalisation
+- id: LO9
+  text: Evaluate the quality of data models given different criteria
+prerequisites:
+  text: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2 or English
+    B, Mathematics C, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2
+    or English B, Mathematics C, Civics A
+  learning_outcomes: |-
+    Regarding knowledge and understanding the student is expected to be able to on completion of the course:
+
+    - Account for basic database concepts
+    - Explain concepts, structure and safety in relational databases
+    - Account for technologies and models for design of a database
+    - Describe laws and regulations regarding data storage and personal integrity
+
+    Regarding competence and skills the student is expected to be able to on completion of the course:
+
+    - Design data models based on business needs
+    - Analyse a conceptual data model and based on that implement a relational database
+    - Design a relational database and also insert, change and search data from the database
+    - Improve database design by applying normalisation
+
+    Regarding judgement and approach the student should, on completion of the course, be able to:
+
+    - Evaluate the quality of data models given different criteria
+  content: |-
+    The course gives an introduction to databases with a focus on design of relational databases. The course includes conceptual data modelling based on ER-diagram and design of databases and work with storing and fetching of data in relational databases with the Structured Query Language (SQL). The course also deals with how the database manager provides services as well as maintains data integrity. Finally, the course gives an overview of laws and ethics that influence the work with stored data.
+
+    *Component 1:* *Introduction to databases, 2 credits* Overview of basic principles of relational databases. The course also deals with the history of databases and alternative types of databases used in software engineering.
+
+    *Component 2:* *Database development, 3.5 credits* The component brings up data modeling with ER-diagram at the conceptual, logical and physical level as well as implementation of data models. The student carries out exercises in SQL for definition of databases as well as for search in and updating of databases.
+
+    *Component 3:* *Ethical and legal evaluation, 2 credits* The component deals with safety and the risks with data storage based on both relevant sections of the law and ethical aspects.
+  instruction: The course is given in the form of lectures, practical assignments and group assignment.
+  assessment: |-
+    The course is examined through written assignments individually and in groups, oral presentation and peer review as well as an written exam.
+
+    For the grade Pass in the whole course, it is required that all components are passed. For Pass with distinction in the whole course is required passed on all components as well as passed on final written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34986
+  sha256: 592d13f32fd42785b01e6b003a5c082a33b890c5e7f517b208eaeaf20d7f0ffd
+  id: '34986'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.773
+      decision: provisional
+      reasons:
+      - 'unparsed line: Regarding competence and skills the student is expected to be able to on complet'
+      - 'unparsed line: Regarding judgement and approach the student should, on completion of the course'
+      - score 0.773 < 0.85 (unexplained_ratio 0.221)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''*Component 1:* *Introduction to databases'''
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

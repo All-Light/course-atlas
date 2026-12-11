@@ -1,0 +1,76 @@
+course: 1BG220
+institution: uu
+lang: en
+valid_from: 2015-VT
+variant: 2
+title: 'Floristics: Vascular Plants'
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-10'
+prerequisites:
+  text: 60 credits in biology including Floristics and Faunistics, 7.5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: course
+          title: Floristics and Faunistics
+          code: 1BG106
+          credits: 7.5
+sections:
+  entry_requirements: 60 credits in biology including Floristics and Faunistics, 7.5 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31447
+  sha256: 76196d7ac1e04a196ae205588cc28a58fc1a9a2313268b4202db6980c37ba8c8
+  id: '31447'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

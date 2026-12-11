@@ -1,0 +1,138 @@
+course: 1GV160
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Specialisation in Wind Resource Assessment
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Wind Power Project Management
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-12'
+learning_outcomes:
+- id: LO1
+  text: Apply meteorological theory in order to determine wind resources
+- id: LO2
+  text: Apply fluid mechanics and numeric methods to determine wind resources
+- id: LO3
+  text: Plan the execution of a measurement campaign
+- id: LO4
+  text: Evaluate measurement data
+modules:
+- name: Written assignments, active participation at seminars as well as oral presentations
+  credits: 3.0
+- name: Written exam
+  credits: 6.0
+- name: Project work
+  credits: 6.0
+prerequisites:
+  text: 'A Bachelor''s degree in engineering, science or social science. Also required is 60 credits at
+    Master''s level in wind power project management including Project Course: Feasibility Study of a
+    Wind Power Project, 10 credits, and Wind Resource Assessment, 5 credits, as well as 30 credits in
+    mathematics, and 15 credits in Physics and/or Mechanics. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+        - kind: course
+          title: project management
+          code: 1TG318
+      - any_of:
+        - kind: course
+          title: 'Project Course: Feasibility Study of a Wind Power Project'
+          code: 1GV222
+          credits: 10.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Physics
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: 'A Bachelor''s degree in engineering, science or social science. Also required is
+    60 credits at Master''s level in wind power project management including Project Course: Feasibility
+    Study of a Wind Power Project, 10 credits, and Wind Resource Assessment, 5 credits, as well as 30
+    credits in mathematics, and 15 credits in Physics and/or Mechanics. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.'
+  learning_outcomes: |-
+    After having passed the course the student should be able to
+
+    - Apply meteorological theory in order to determine wind resources
+    - Apply fluid mechanics and numeric methods to determine wind resources
+    - Plan the execution of a measurement campaign
+    - Evaluate measurement data
+  content: The course focuses on wind resources and combines theory with practice. The theory is studied
+    in terms of meteorology and fluid mechanics. In the portion concerning fluid mechanics, the essential
+    theoretical background for numerical methods is covered. The applied portion contains a measurement
+    campaign, which gives knowledge about equipment and data storage, analysis and filtration, and a simulation
+    task which is solved using computational fluid dynamics (CFD).
+  instruction: Lectures, seminars, laboratory classes and group work.
+  assessment: |-
+    Written assignments, active participation at seminars as well as oral presentations (3 credits)
+
+    Written exam (6 credits)
+
+    Project work (6 credits)
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45787
+  sha256: aa74d24460dd18781343f14659304b00db01c84e1fac85141c6b7840169beacc
+  id: '45787'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

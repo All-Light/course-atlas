@@ -1,0 +1,77 @@
+course: 5SY401
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: Aramaic/Syriac D
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitic Languages
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-09-06'
+prerequisites:
+  text: Aramaic/Syriac A, Aramaic/Syriac B and at least 22.5 credits from Aramaic/Syriac C
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Aramaic/Syriac A
+          code: 5SY101
+      - any_of:
+        - kind: course
+          title: Aramaic/Syriac C
+          code: 5SY325
+sections:
+  entry_requirements: Aramaic/Syriac A, Aramaic/Syriac B and at least 22.5 credits from Aramaic/Syriac
+    C
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50903
+  sha256: ec80c6f3f9c5e4c4bd0140ba8a58a723e3f6a19a482aa9a3e1be6834015393d9
+  id: '50903'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

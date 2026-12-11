@@ -1,0 +1,116 @@
+course: 1MA255
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Partial Differential Equations with Applications to Finance
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-11'
+learning_outcomes:
+- id: LO1
+  text: give an account of the Ito-integral and use stochastic differential calculus
+- id: LO2
+  text: use Feynman - Kac's representation formula and the Kolmogorov equations
+- id: LO3
+  text: give an account of the theory for stochastic control, optimal stopping problems and free boundary
+    problems
+- id: LO4
+  text: apply the theory to financial problems
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Financial Derivatives. Participation in Probability
+    Theory II or Integration Theory. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Financial Derivatives
+          code: 1MA209
+      - any_of:
+        - kind: course
+          title: Probability Theory II
+          code: 1MS036
+        - kind: course
+          title: Integration Theory
+          code: 1MA215
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. Financial Derivatives. Participation
+    in Probability Theory II or Integration Theory. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    The course aims to provide basic knowledge of parabolic partial differential equations and their relationship with stochastic differential equations and related applications.
+
+    On completion of the course, the student should be able to:
+
+    - give an account of the Ito-integral and use stochastic differential calculus;
+    - use Feynman - Kac's representation formula and the Kolmogorov equations;
+    - give an account of the theory for stochastic control, optimal stopping problems and free boundary problems;
+    - apply the theory to financial problems;
+  content: Stochastic calculus and diffusion processes. The Kolmogorov equations. Stochastic control theory,
+    optimal stopping problems and free boundary problems. Integro-differential equations.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course combined with assignments given during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45895
+  sha256: 8709422be46a3e54ba293ee86e513871504d5f0b0de3d1d70da6a2ba59d1c66c
+  id: '45895'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.546
+      decision: review
+      reasons:
+      - score 0.546 < 0.85 (residual_ratio 0.269)

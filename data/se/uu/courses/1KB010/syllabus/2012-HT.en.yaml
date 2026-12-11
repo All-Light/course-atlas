@@ -1,0 +1,77 @@
+course: 1KB010
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Degree Project C in Chemistry
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-12-16'
+prerequisites:
+  text: Chemistry 75 credits including 15 credits necessary for the project. Admission requires a project
+    plan accepted by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: necessary for the project
+sections:
+  entry_requirements: Chemistry 75 credits including 15 credits necessary for the project. Admission requires
+    a project plan accepted by the department.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24375
+  sha256: 1d4c8fa78c89263dd10857ccfd5eeee7cd49f0f508743e24765a8adfb3a792d2
+  id: '24375'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

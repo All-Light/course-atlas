@@ -1,0 +1,142 @@
+course: 1BG319
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Behavioural Ecology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+modules:
+- name: Participation in seminars, practical studies, group and individual work is compulsory and corresponds
+  credits: 5.0
+- name: The theory part is comprised by a written examination equivalent to
+  credits: 10.0
+prerequisites:
+  text: Bachelor's degree including alternative 1) 40 credit points/60 credits biology and 20 credit points/30
+    credits chemistry or 20 credit points/30 credits earth sciences; alternative 2) 60 credit points/90
+    credits biology. In both cases, the biology should contain Ecology MN1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: Bachelor's degree including alternative 1) 40 credit points/60 credits biology and
+    20 credit points/30 credits chemistry or 20 credit points/30 credits earth sciences; alternative 2)
+    60 credit points/90 credits biology. In both cases, the biology should contain Ecology MN1.
+  learning_outcomes: |-
+    All animals including mankind, are selected to observe each others behaviour, whether it applies to conspecifics, preys or predators. The course deals with these behaviours that evolved with a value for survival and reproduction. After the course, the student should be able to
+
+    � understand, report and critically evaluate
+
+    � apply behavioural ecology theories and models in practical studies of behavioural ecology for an understanding of how a behavioural ecology study can be planned and carried out.
+
+    � carry out behavioural ecology literature assignments in group and individually, and present these in writing and orally. This aims to develop a specialised understanding of problems with behavioural ecology and to present such problems
+
+    � actively participate in discussions where scientific texts are evaluated critically. This aims to develop an independent and critical working method
+
+    � actively participate in discussions over problem that connects to the lectures
+  content: |-
+    � The theoretical contents of the course is provided in lectures and texts
+
+    � Individual work as well as discussions and group assignments are an important element in the course
+
+    � The course contains practical parts in the form of behavioural ecology studies
+
+    � The course demonstrates current research
+
+    � The course contains integrated communication training with feedback and self-assessment
+
+    � The course gives behavioural ecology backgrounds to conservation of species diversity, design of the nature reserves and breeding programs for the preservation of threatened species, which is a part of the work with sustainable development
+
+    � The course develops and deepens the behavioural ecology that has been taken up on the candidate course in ecology and puts emphasis on current and controversial areas within behavioural ecology
+
+    Theory 10 credits; exercises 5 credits.
+  instruction: 'Teaching methods: Lectures, seminars, tutorials, laboratory sessions. Attendance at the
+    laboratory work and connected lessons is compulsory.'
+  assessment: Participation in seminars, practical studies, group and individual work is compulsory and
+    corresponds 5 credits. The theory part is comprised by a written examination equivalent to 10 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12789
+  sha256: 3ef2a95c97f968dc126f04121bd98542942ff90b607b74c7f69aa92928f54235
+  id: '12789'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.326
+      decision: review
+      reasons:
+      - score 0.326 < 0.85 (residual_ratio 0.382)

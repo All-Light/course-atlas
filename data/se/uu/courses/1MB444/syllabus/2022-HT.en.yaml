@@ -1,0 +1,169 @@
+course: 1MB444
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Biophotonics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biophysics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: give an account of basic physical properties of light and the most important interactions between
+    light and matter and their use in biophysics
+- id: LO2
+  text: analyse paradigmatic light-driven biological phenomena
+- id: LO3
+  text: simulate and use optical microscopy and light-based imaging techniques
+- id: LO4
+  text: use calculation tools to interpret image data
+- id: LO5
+  text: relate the latest developments in optical microscopy to their consequences in biophysics
+- id: LO6
+  text: assess possibilities and limitations of instrumentation and measuring techniques
+- id: LO7
+  text: discuss orally and in writing and give an account of biophotonics concepts in interdisciplinary
+    groups
+- id: LO8
+  text: analyse sustainability aspects of biophotonics and its contribution to a sustainable society
+modules:
+- name: Written examination
+  credits: 6.0
+- name: Written reports and oral tests for seminars, exercises and laboratory sessions
+  credits: 4.0
+prerequisites:
+  text: |-
+    Alternative 1: 120 credits. Participation in Computer Programming I, Introduction to Statistics for Life Sciences and Introduction to Modern Physics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 2: 120 credits. 5 credits programming and participation in Introduction to Biochemistry and Introduction to Molecular Biology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 3: 120 credits within the Master's Programme in Molecular Biotechnology Engineering including Cell Biology, Computer Programming I and Applied Physics for Molecular Biotechnology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Modern Physics
+          code: 1TE078
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Biochemistry
+          code: 1KB409
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the Master's Programme in Molecular Biotechnology Engineering
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Applied Physics for Molecular Biotechnology
+          code: 1FA533
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Alternative 1: 120 credits. Participation in Computer Programming I, Introduction to Statistics for Life Sciences and Introduction to Modern Physics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 2: 120 credits. 5 credits programming and participation in Introduction to Biochemistry and Introduction to Molecular Biology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+
+    Alternative 3: 120 credits within the Master's Programme in Molecular Biotechnology Engineering including Cell Biology, Computer Programming I and Applied Physics for Molecular Biotechnology. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After completing the course, students should be able to:
+
+    - give an account of basic physical properties of light and the most important interactions between light and matter and their use in biophysics
+    - analyse paradigmatic light-driven biological phenomena
+    - simulate and use optical microscopy and light-based imaging techniques
+    - use calculation tools to interpret image data
+    - relate the latest developments in optical microscopy to their consequences in biophysics
+    - assess possibilities and limitations of instrumentation and measuring techniques
+    - discuss orally and in writing and give an account of biophotonics concepts in interdisciplinary groups
+    - analyse sustainability aspects of biophotonics and its contribution to a sustainable society
+  content: 'The development of light-based methods from the first microscopes to the laser and modern
+    access to high performance image sensors. Exploration of how light can be used in various ways to
+    examine biological systems on micro-, meso- and nano scales. Interaction between light and matter:
+    absorption, reflection and transmission of light. Light-activating proteins: photosynthesis and photo
+    receptors. Spectrophotometry: applications in biochemistry. Dispersion-based methods. Optical tweezers
+    and radiation pressure. Basis of fluorescence and fluorescence resonance energy transfer (FRET). Light
+    microscopy and its specialisations: bright field microscopy, dark field microscopy, phase contrast
+    microscopy, differential interference contrast microscopy, confocal microscopy. Super-resolution microscopy:
+    stimulated emission depletion (STED), stochastic optical reconstruction microscopy (STORM) and photo-activated
+    localization microscopy (PALM). Simulations and computer analysis of microscopy data using Python.
+    Biophotonics for sustainable development.'
+  instruction: Lectures, laboratory sessions, computer exercises and seminars.
+  assessment: Written examination (6 credits). Written reports and oral tests for seminars, exercises
+    and laboratory sessions (4 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45972
+  sha256: 05131141754439fc7aac01b97b70e17bb6ebb3b5bf8cc4255ada7769025a5e5e
+  id: '45972'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.394
+      decision: review
+      reasons:
+      - score 0.394 < 0.85 (residual_ratio 0.337)

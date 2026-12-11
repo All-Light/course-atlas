@@ -1,0 +1,99 @@
+course: 1MA079
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Degree Project C in Mathematics
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-11'
+prerequisites:
+  text: 75 credits in mathematics including Several Variable Calculus M and Linear Algebra II and 15 credits
+    at G2F level. The courses at G2F level may be taken the same semester, prior to or concurrently with
+    the degree project. Admission requires a project plan accepted by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: at G2F level
+sections:
+  entry_requirements: 75 credits in mathematics including Several Variable Calculus M and Linear Algebra
+    II and 15 credits at G2F level. The courses at G2F level may be taken the same semester, prior to
+    or concurrently with the degree project. Admission requires a project plan accepted by the department.
+  learning_outcomes: On completion of the course, the student should be able to plan, carry out and present
+    an independent work in Mathematics within a given time frame.
+  content: The student should apply his or her knowledge from previous courses in Mathematics on some
+    practical or theoretical problems. Alternatively, the student should deepen and expand her or his
+    previous knowledge by an independent study of some new area and by then giving a summary of the area.
+  instruction: Individual supervision or supervision in groups by a supervisor.
+  assessment: |-
+    A report should be written and then presented and discussed at a seminar.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45534
+  sha256: 4a6179be8a578f51061e342e8667c348dd0bcfcb09d8b524a61a7e4e4799aeb3
+  id: '45534'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.567
+      decision: review
+      reasons:
+      - score 0.567 < 0.85 (residual_ratio 0.255)

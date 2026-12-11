@@ -1,0 +1,71 @@
+course: 5SD901
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Linear Algebra, Trigonometry and Geometry
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2016-02-03'
+prerequisites:
+  text: Algebra and Discrete Mathematics, 7.5 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+sections:
+  entry_requirements: Algebra and Discrete Mathematics, 7.5 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32667
+  sha256: a56ad829cf86ba56416855e159192e97be8d6df132a3539514459a59a56fc54d
+  id: '32667'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - score 0.05 < 0.85 (residual_ratio 0.6)

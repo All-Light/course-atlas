@@ -1,0 +1,87 @@
+course: 5SY401
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Aramaic/Syriac D
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitic Languages
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2013-07-18'
+modules:
+- name: 'Course 1: Introduction to the theory of science and linguistics'
+  credits: 7.5
+- name: 'Course 2: Introduction to Aramaic/Syriac philology'
+  credits: 7.5
+- name: 'Course 3: Exam paper for the Bachelor’s degree'
+  credits: 15.0
+prerequisites:
+  text: Aramaic/Syriac A and B at least 22.5 credits from Aramaic/Syriac C
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Aramaic/Syriac A
+          code: 5SY101
+      - any_of:
+        - kind: course
+          title: Aramaic/Syriac C
+          code: 5SY325
+sections:
+  entry_requirements: Aramaic/Syriac A and B at least 22.5 credits from Aramaic/Syriac C
+  content: |-
+    Course 1: Introduction to the theory of science and linguistics, 7.5 credits
+
+    Course 2: Introduction to Aramaic/Syriac philology, 7.5 credits
+
+    Course 3: Exam paper for the Bachelor’s degree, 15 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20773
+  sha256: 3b94b0b3da853ed5974b08402e609878808394c12a7716fd079f0d82120afda5
+  id: '20773'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

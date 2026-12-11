@@ -1,0 +1,94 @@
+course: 1MD004
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: IT, Ethics and Organisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Human-Computer Interaction
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-11-06'
+prerequisites:
+  text: 120 credits with 60 credit points/90 credits computer science and 20 credit points/30 credits
+    mathematics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 60 credit points/90 credits computer science
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+sections:
+  entry_requirements: 120 credits with 60 credit points/90 credits computer science and 20 credit points/30
+    credits mathematics.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    Report for which ethical theories and organisation theories that are relevant to use at analysis at design and using IT-system;
+
+    Show knowledge and skills when it will handle and solve ethical problems in connection with design and using IT-systems;
+
+    Show skills in using questionnaires, surveys, interviews and the like in connection with software development and IT-use.
+  content: Lectures, seminars and group exercises with typical problem discussions, individual assignment
+    about ethical issues related to information technology activities. Using special tools to identify
+    real IT ethical problems and to plan development, introduction and use of specific systems. Group
+    exercises where the participants train their ethical skills on real ethical conflicts and problems.
+  instruction: The teaching contains lectures, supervision of the assignment and compulsory seminars and
+    group exercises.
+  assessment: Written examination, assignment and participation in seminars and group exercises.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=16039
+  sha256: 3f2b5b6f33eca93648aa4f0266617ed31b6eecc6d461587fc0cf473f8b006ca5
+  id: '16039'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

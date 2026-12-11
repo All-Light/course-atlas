@@ -1,0 +1,83 @@
+course: 1TE661
+institution: uu
+lang: en
+valid_from: 2009-VT
+title: Signals and Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-03-16'
+prerequisites:
+  text: Transform Methods. Electronics I. Scientific Computing I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+sections:
+  entry_requirements: Transform Methods. Electronics I. Scientific Computing I.
+  learning_outcomes: The course presents the basic tools and mathematical techniques used in the analysis
+    of continuous and discrete signals and systems and the interactions between the signals and systems.
+  content: Fourier, Laplace and z-transforms. Description of continuous and discrete signals and systems.
+    The sampling theorem. The concept of poles, zeros and magnitude surfaces. Stability and causality.
+    Analysis and synthesis of analogue and digital filters. Auto and cross correlation, matched filters.
+    Applications.
+  instruction: Lectures, lessons and exercises.
+  assessment: Written and/or oral examination at the end of the course. Passed exercises is also required.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=18750
+  sha256: 58a98c71b902a6bbf9473e27c72b9a13bad35a36e920e617dd39a608e1fade83
+  id: '18750'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

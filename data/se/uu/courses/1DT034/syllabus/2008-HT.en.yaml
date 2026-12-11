@@ -1,0 +1,101 @@
+course: 1DT034
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Programming Theory
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Embedded Systems
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-11-06'
+prerequisites:
+  text: 120 credits with 30 credits in mathematics and 30 credits in computer science, including basic
+    programming, data structures, and elementary logic.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 30 credits in mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: elementary logic
+          code: 5FT066
+sections:
+  entry_requirements: 120 credits with 30 credits in mathematics and 30 credits in computer science, including
+    basic programming, data structures, and elementary logic.
+  learning_outcomes: |-
+    After completing this courses students will understand what it means to
+
+    write rigorous descriptions of implementations and specifications of programs,
+
+    verify programs, i.e. prove that the implementation of a program meets its specification, and
+
+    synthesise programs, i.e. to derive a correct program from a given specification.
+  content: |-
+    The course will contain the following topics:
+
+    logical proofs, specification and correctness of programs, weakest preconditions, invariants, partial correctness, termination proofs, total correctness, and program synthesis.
+  instruction: Lectures and tutorials.
+  assessment: Written exam and assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=16050
+  sha256: d4dbb8fc1ae856d0a14620190f06d0e1bc5b697bf53209c356e4151f08a961b0
+  id: '16050'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

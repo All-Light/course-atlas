@@ -1,0 +1,106 @@
+course: 3MG018
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Immune, Gene and Cell Therapy
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medical Science
+    progression: A1N
+grading: U-G
+decision:
+  by: The Educational Board of Medicine/Chair
+  'on': '2011-11-29'
+prerequisites:
+  text: At least 120 credits within medicine, biomedicine, biomedical laboratory science, pharmacy, biology
+    or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: medicine
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 120 credits within medicine, biomedicine, biomedical laboratory science,
+    pharmacy, biology or equivalent.
+  learning_outcomes: |-
+    After the course the student should be able to:
+
+    Discuss different diseases that can benefit from immune-, gene-, or cell therapy Discuss the principle of
+
+    immunotherapy
+
+    Discuss the principle of gene therapy
+
+    Discuss the principle of cell therapy
+
+    Describe the role of the immune system in diseases such as cancer and autoimmunity
+
+    Discuss adoptive T cell therapy for cancer or infectious disease
+
+    Describe the process of Langerhans islet transplantation to patients with diabetes
+
+    Discuss how genes can be transferred to patients for therapy (e.g. describe a vector system, ex adenovirus)
+
+    Write an essay in the topic of immune-, gene-, or cell therapy with references included.
+  content: |-
+    The course gives an overview of new and established treatments based on immune, gene and cell therapy. The
+
+    course will discuss new opportunities as well as difficulties with these kind of therapies. Some areas that will be at
+
+    focus are: transplantation of endocrine cells, immunotherapy of cancer and stem cell transplantation.
+  instruction: |-
+    The course is a seminar series consisting of 10 meetings. The seminars will be held by scientists and/or medical
+
+    doctors in the field. The seminars will be held in English.
+  assessment: 'Home examination: written essay'
+  other_directives: 'Course leader: Peetra Magnusson phone 018-6119185'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21815
+  sha256: c08ad8eb4983ecd5ea554a838681d082c8b48c3e2c5861e6e3325db52b970377
+  id: '21815'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.258
+      decision: review
+      reasons:
+      - score 0.258 < 0.85 (residual_ratio 0.462)

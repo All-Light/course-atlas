@@ -1,0 +1,58 @@
+course: 5UN004
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Hungarian B
+credits: 30.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-09-06'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37563
+  sha256: 47dc40ed875e634dd603149f114e82997c43b8fa9bc62ebe26121cd1bacf6749
+  id: '37563'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

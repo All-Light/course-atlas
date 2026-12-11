@@ -1,0 +1,104 @@
+course: 1TE635
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Solid Mechanics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-18'
+learning_outcomes:
+- id: LO1
+  text: identify the purpose and function of different structures
+- id: LO2
+  text: analyse rods, shafts, beams, simple trusses, thin-walled pressure vessels and circular disks with
+    respect to internal forces, stresses and deformations
+- id: LO3
+  text: determine internal forces and deformations for rods, beams and simple trusses by using Castigliano’s
+    theorems and the theorem of minimum potential energy
+- id: LO4
+  text: design structures to avoid failure by plastic deformations, fracture, fatigue and elastic instability
+prerequisites:
+  text: 30 credits in science/engineering. Mechanics I and Single Variable Calculus should have been attended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: 30 credits in science/engineering. Mechanics I and Single Variable Calculus should
+    have been attended.
+  learning_outcomes: |-
+    After a successfully completed course the student should be able to:
+
+    - identify the purpose and function of different structures,
+    - analyse rods, shafts, beams, simple trusses, thin-walled pressure vessels and circular disks with respect to internal forces, stresses and deformations,
+    - determine internal forces and deformations for rods, beams and simple trusses by using Castigliano’s theorems and the theorem of minimum potential energy,
+    - design structures to avoid failure by plastic deformations, fracture, fatigue and elastic instability.
+  content: 'Axially loaded rods. Material properties: elastic, plastic and viscoelastic materials. Simple
+    trusses. Torsion of circular shafts. Bending of beams. Stress and strain analysis. Hooke’s law. Yield
+    criteria. Fracture mechanics. Fatigue. Elastic instability of beams. Design requirements. Castigliano’s
+    theorems and the theorem of minimum potential energy.'
+  instruction: Lectures, lessons and laboratory work.
+  assessment: Written examination at the end of the course (10 credits). Laboratory work (1 credit)
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32971
+  sha256: d209b8eac6b0762094ac48a98f8373138704704e40de82cbad3dfa86a4dbbd71
+  id: '32971'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 11.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

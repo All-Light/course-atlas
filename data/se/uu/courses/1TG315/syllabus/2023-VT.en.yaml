@@ -1,0 +1,69 @@
+course: 1TG315
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: Leadership for Sustainability
+credits: 7.5
+level:
+  cycle: first
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-08-22'
+prerequisites:
+  text: 30 credits within any main subject
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: any main subject
+sections:
+  entry_requirements: 30 credits within any main subject
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47295
+  sha256: 68c89d9d76675002350c7d40e3a2e953d5a40e5f97b18b7816c53391c6db2176
+  id: '47295'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

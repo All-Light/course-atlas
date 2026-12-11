@@ -1,0 +1,126 @@
+course: 1FA514
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Electromagnetism I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-06-19'
+learning_outcomes:
+- id: LO1
+  text: performing calculations of electric and magnetic fields in space in some simple geometries with
+    simple boundary conditions
+- id: LO2
+  text: performing calculations of stationary and time-dependent electrical currents in simple circuits
+    containing resistors, capacitors, and inductors
+- id: LO3
+  text: accounting for the operational principles of simple electrical devices
+- id: LO4
+  text: handling the most common instruments for electrical measurements
+prerequisites:
+  text: |-
+    Linear Algebra and Geometry I, Single Variable Calculus, Several Variable Calculus (curve integrals and surface integrals), Scientific Computing I (MATLAB), Mechanics I (force, energy, particle motion).
+
+    The course Measuring Techniques is strongly recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Measuring Techniques
+          code: 1FA513
+sections:
+  entry_requirements: |-
+    Linear Algebra and Geometry I, Single Variable Calculus, Several Variable Calculus (curve integrals and surface integrals), Scientific Computing I (MATLAB), Mechanics I (force, energy, particle motion).
+
+    The course Measuring Techniques is strongly recommended.
+  learning_outcomes: |-
+    Electromagnetism is a fundamental part of classical physics with considerable technological applications. The course constitutes a basis for further studies in physics, electrical engineering and materials science. After passing the course, the student will be able to account for basic theories in electrostatics, electrical circuits, stationary electromagnetism and electromagnetic induction, and further be able to apply the theory by
+
+    - performing calculations of electric and magnetic fields in space in some simple geometries with simple boundary conditions.
+    - performing calculations of stationary and time-dependent electrical currents in simple circuits containing resistors, capacitors, and inductors.
+    - accounting for the operational principles of simple electrical devices.
+    - handling the most common instruments for electrical measurements.
+  content: |-
+    - Electrostatics: electric charge and electric field electric potential, electric dipole Gauss's law for electric field on integral form. Capacitors, electrostatic energy.
+    - Electric current: Ohm's law, resistivity and conductivity. Kirchhoff's laws, emf. Charging and discharging of capacitors, RC circuits. Overview of AC circuits, AC power and the ideal transformer.
+    - Stationary electromagnetism: magnetic fields and flux density and magnetic forces. Ampere's law for B-field on integral form and magnetic materials.
+    - Electromagnetic induction: Faraday's and Lenz' laws. Inductance. LR circuits.
+    - Principles of electric motors. Overview about safety considerations in electricity.
+    - Laboratory exercise: Capacitor experiments. Measurement of capacitance and effect of dielectrics. Measurements of charging and discharging, derivation of equations, and fitting of data using a model.
+    - Laboratory exercise: Induction. Demonstration of Faraday's and Lenz's laws and the inductance, as well as derivation of equations and fitting of data using a model.
+    - Laboratory exercise: Magnetic fields. Measurements of magnetic fields in simple geometries and theoretical calculation of the field for the same geometries, as well as comparison with measured data.
+    - Preparatory laboratory exercise: electric measurement techniques for those who lack necessary prerequisites (corresponding to the course Measuring Techniques). Introductory practice with the instruments used in the laboratory exercises.
+  instruction: Lectures, problem solving sessions and laboratory work. Hand-in assignments may be given.
+    Guest lecture.
+  assessment: Written examination at the end of the course (4 of 5 credits). For passing the course the
+    laboratory exercises must also have been passed (1 credit of 5). Laboratory reports, any hand-in assignments
+    and/or half-time examination(s), together with the written exam, constitute the basis for the final
+    grade on the course. If a system with bonus credits is used, the bonus is only valid at the final
+    examination at the end of the course and at the first scheduled re-examination.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25653
+  sha256: 9a689e23412e8b3eaea3f17f480e2b3ac1f04cb3141bdd01c28fc51fb3e1cdad
+  id: '25653'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 6.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.223
+      decision: review
+      reasons:
+      - score 0.223 < 0.85 (residual_ratio 0.485)

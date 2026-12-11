@@ -1,0 +1,138 @@
+course: 1DL451
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Modelling for Combinatorial Optimisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-10-14'
+learning_outcomes:
+- id: LO1
+  text: define the concept of combinatorial (optimisation or satisfaction) problem
+- id: LO2
+  text: explain the concept of constraint, as used in a constraint-based modelling language
+- id: LO3
+  text: model a combinatorial problem in a constraint-based solving-technology-independent modelling language
+- id: LO4
+  text: compare (empirically) several models, say by introducing redundancy or by detecting and breaking
+    symmetries
+- id: LO5
+  text: describe and compare solving technologies that can be used by the backends to a constraint-based
+    modelling language, including constraint programming, local search, Boolean satisfiability (modulo
+    theories), and mixed integer programming
+- id: LO6
+  text: choose suitable solving technologies for a combinatorial problem, and motivate this choice
+- id: LO7
+  text: present and discuss topics related to the course content, orally and in writing, with a skill
+    appropriate for the level of education
+modules:
+- name: Oral and written presentations of assignments
+  credits: 3.0
+- name: Oral and written presentations of a project
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Basic Course in Mathematics and Algebra I or Basic Algebra, and a second
+    course in computer programming or another combination of courses containing basic concepts in algebra,
+    combinatorics, logic, graph theory, set theory and implementation of basic search algorithms. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Basic Algebra
+          code: 1MA348
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+        - kind: course
+          title: combinatorics
+          code: 1MA020
+      - any_of:
+        - kind: course
+          title: graph theory
+          code: 1MA170
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Basic Course in Mathematics and Algebra I or Basic Algebra,
+    and a second course in computer programming or another combination of courses containing basic concepts
+    in algebra, combinatorics, logic, graph theory, set theory and implementation of basic search algorithms.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - define the concept of combinatorial (optimisation or satisfaction) problem
+    - explain the concept of constraint, as used in a constraint-based modelling language
+    - model a combinatorial problem in a constraint-based solving-technology-independent modelling language
+    - compare (empirically) several models, say by introducing redundancy or by detecting and breaking symmetries
+    - describe and compare solving technologies that can be used by the backends to a constraint-based modelling language, including constraint programming, local search, Boolean satisfiability (modulo theories), and mixed integer programming
+    - choose suitable solving technologies for a combinatorial problem, and motivate this choice
+    - present and discuss topics related to the course content, orally and in writing, with a skill appropriate for the level of education
+  content: The use of tools for solving a combinatorial problem, by first modelling it in a solving-technology-independent
+    constraint-based modelling language and then running the model on an off-the-shelf solver.
+  instruction: Lectures, help sessions, solution sessions and project
+  assessment: |-
+    Oral and written presentations of assignments (3 credits).
+
+    Oral and written presentations of a project (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: This course cannot be included in the same degree as 1DL448 Modelling for Combinatorial
+    Optimisation or 1DL449 Constraint Modelling for Combinatorial Optimisation or 1DL441 Combinatorial
+    Optimisation using Constraint Programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51385
+  sha256: 6a521b0f5ba3a7f18f34288ce8aa257f095829e65a9d92432b4fea538512ced4
+  id: '51385'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.258
+      decision: review
+      reasons:
+      - score 0.258 < 0.85 (residual_ratio 0.462)

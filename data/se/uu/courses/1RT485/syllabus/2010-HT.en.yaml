@@ -1,0 +1,100 @@
+course: 1RT485
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Introduction to Computer Control Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-16'
+learning_outcomes:
+- id: LO1
+  text: define basic concepts in automatic control
+- id: LO2
+  text: determine relations between different model representations
+- id: LO3
+  text: analyse linear time-invariant systems with respect to relevant properties
+- id: LO4
+  text: design and implement simple controllers
+prerequisites:
+  text: 60 credits science/technology, including Single variable calculus and Linear algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: science/technology
+      - any_of:
+        - kind: course
+          title: Single variable calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Linear algebra II
+          code: 1MA024
+sections:
+  entry_requirements: 60 credits science/technology, including Single variable calculus and Linear algebra
+    II.
+  learning_outcomes: |-
+    Students who pass the course should be able to
+
+    - define basic concepts in automatic control
+    - determine relations between different model representations
+    - analyse linear time-invariant systems with respect to relevant properties
+    - design and implement simple controllers
+  content: |-
+    *System models:* State-space forms and the solution of the state-space equation in discrete and continuous time. Sampling. Transfer functions and transfer operators. Model transformations from transfer functions to state-space models and vice versa.
+
+    *System properties:* Controllability and observability. Static gain. Step and impulse responses in discrete and continuous time. Frequency domain properties (connection to sampling). Stability in discrete and continuous time; asymptotic stability, bounded-input bounded-output stability, the Nyquist criterion.
+
+    *Controller design:* Pole placement in state-space form. State feedback with observer. PID controllers. Stability margins. Sensitivity functions. The notion of robustness. Computer implementation (sampling, word length, time delays, aliasing, windup).
+  instruction: Lectures, problem solving sessions and laboratory work.
+  assessment: Written examination at the end of the course. Passed laboratory course is also required.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20336
+  sha256: f393183c11e957d4acd815a565e7ec75217fc0b70607ed79ce60097e2c50f774
+  id: '20336'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

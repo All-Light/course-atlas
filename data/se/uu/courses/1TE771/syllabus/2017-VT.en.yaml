@@ -1,0 +1,112 @@
+course: 1TE771
+institution: uu
+lang: en
+valid_from: 2017-VT
+title: Digital Electronics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: use binary arithmetic
+- id: LO2
+  text: design a combinatorial logic circuit that solves binary logical tasks
+- id: LO3
+  text: design a sequential circuit that solves binary logical tasks
+- id: LO4
+  text: describe the structure of a logic gate
+- id: LO5
+  text: explain the principles of programmable circuits
+- id: LO6
+  text: explain the principles of analog-to-digital (AD) - and digital-to-analog (DA) conversion
+- id: LO7
+  text: design synchronous networks with sequential flow charts
+- id: LO8
+  text: realize sequential circuits for programmable logic device (PLD) circuits
+- id: LO9
+  text: program a microcomputer and describe the code with logic
+prerequisites:
+  text: '30 credits in science/engineering including Electrical Engineering II: Electric Circuit Theory
+    as well as Calculus for Engineers/Single Variable Calculus.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: '30 credits in science/engineering including Electrical Engineering II: Electric
+    Circuit Theory as well as Calculus for Engineers/Single Variable Calculus.'
+  learning_outcomes: |-
+    After a successful completion the student should be able to:
+
+    - use binary arithmetic,
+    - design a combinatorial logic circuit that solves binary logical tasks,
+    - design a sequential circuit that solves binary logical tasks,
+    - describe the structure of a logic gate,
+    - explain the principles of programmable circuits,
+    - explain the principles of analog-to-digital (AD) - and digital-to-analog (DA) conversion,
+    - design synchronous networks with sequential flow charts,
+    - realize sequential circuits for programmable logic device (PLD) circuits,
+    - program a microcomputer and describe the code with logic.
+  content: Number systems and codes, logic gates, Boolean algebra, combinational circuits, memory elements,
+    sequential circuits, structure of logic elements structure on a transistor level, programmable logic,
+    a microcomputer, AD and DA conversion.
+  instruction: Lectures, laboratory excercises, supervision and seminars.
+  assessment: Written examination.
+  other_directives: The course may not be included in a degree together with 1TE646 Electronics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34289
+  sha256: 5b4a0e91bf2f16f6707e3f26ec0c6ac200bae4ffce01c4a5c888167b740abf29
+  id: '34289'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.275
+      decision: review
+      reasons:
+      - score 0.275 < 0.85 (residual_ratio 0.45)

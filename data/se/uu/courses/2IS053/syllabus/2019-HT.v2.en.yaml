@@ -1,0 +1,83 @@
+course: 2IS053
+institution: uu
+lang: en
+valid_from: 2019-HT
+variant: 2
+title: 'Information Systems C: Internet-Based Systems'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2019-01-24'
+prerequisites:
+  text: 60 credits in information systems or the equivalent including 7.5 credits in databases and 7.5
+    credits in object-oriented programming.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: information systems
+        - kind: credits
+          min: 7.5
+          field: databases
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 60 credits in information systems or the equivalent including 7.5 credits in databases
+    and 7.5 credits in object-oriented programming.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39355
+  sha256: 265c9442085f04eea4ce72d1fec57db8466c757a80bf268f3bd045cd4f6dc82b
+  id: '39355'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.774
+      decision: provisional
+      reasons:
+      - score 0.774 < 0.85 (residual_ratio 0.118)

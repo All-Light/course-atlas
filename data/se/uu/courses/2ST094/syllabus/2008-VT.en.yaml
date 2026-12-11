@@ -1,0 +1,85 @@
+course: 2ST094
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Applied Statistical Methods
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Social Sciences
+  'on': '2007-05-31'
+prerequisites:
+  text: 30 credits in statistics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: statistics
+sections:
+  entry_requirements: 30 credits in statistics
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    � be practiced in the application of advanced statistical methods
+
+    � be able to use statistical software to analyse data
+
+    � be able to interpret the results of a statistical analysis
+
+    � be aware of limitations and possible sources of errors in the analysis
+
+    � have ability to present results in oral and written form.
+  content: Practical application of statistical methods from different application fields.
+  instruction: Teaching is given in the form of lectures and supervision.
+  assessment: 'The examination comprises compulsory assignments (orally and in written form). Three grades
+    are awarded for the course: not passed, passed and passed with distinction'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14573
+  sha256: 6b81f8e76fbb3a42180678af1f0634c84e7dd461e281f5c6659def0f8389598b
+  id: '14573'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

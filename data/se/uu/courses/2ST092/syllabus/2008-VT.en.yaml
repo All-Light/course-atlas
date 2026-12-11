@@ -1,0 +1,94 @@
+course: 2ST092
+institution: uu
+lang: en
+valid_from: 2008-VT
+title: Econometrics
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Social Sciences
+  'on': '2007-05-31'
+prerequisites:
+  text: Statistics, 30 credits points or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: points
+    equivalent_ok: true
+sections:
+  entry_requirements: Statistics, 30 credits points or equivalent
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    � have deeper knowledge of statistical theory and methodology particularly in economical and social science applications
+
+    � be able to estimate models for cross-sectional data and time series data
+
+    � be able to interpret the results of an implemented model adaptation
+
+    � be aware of limitations and common sources of errors in the analysis
+
+    � have ability to present results in oral and written form.
+  content: 'General about econometric models and their application within economic planning. Linear-regression
+    models with one or several explanatory variables. Nonlinear models. Estimation and hypothesis testing.
+    Gauss-Markovs Nonlinear theorem. Heteroscedasticity and autocorrelation. Multicollinearity. Measurement
+    errors. Instrumental variables. Dummy variables. Models with a dichotomous variable as dependent variable:
+    LPM - and the Logit-model. Simultaneous equation models: the simultanity bias, identification. The
+    two-stage least square method.'
+  instruction: Lectures 6-10 hours a week.
+  assessment: 'The examination comprises a written test at the end of the course and compulsory assignments,
+    (laboratory sessions). Three grades are awarded for the course: not passed, passed, and passed with
+    distinction.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14569
+  sha256: e03e46788cc74114bb8d7271dcf0dc931f0758e971578679511c86ee954e1474
+  id: '14569'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

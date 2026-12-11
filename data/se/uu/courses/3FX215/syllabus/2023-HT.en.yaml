@@ -1,0 +1,95 @@
+course: 3FX215
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Drugs in Pregnancy and Lactation
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Drug Management
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2022-08-25'
+prerequisites:
+  text: 150 credits, including 120 credits in biomedicine, pharmaceutical science, public health and caring
+    sciences, medicine or veterinary medicine, including biomedical courses in physiology or pharmacology.
+    Proficiency in Swedish and English equivalent to the general entry requirements for first-cycle (Bachelor's
+    level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicine
+      - any_of:
+        - kind: course
+          title: physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+        - kind: course
+          title: pharmacology
+          code: 3FF204
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits, including 120 credits in biomedicine, pharmaceutical science, public
+    health and caring sciences, medicine or veterinary medicine, including biomedical courses in physiology
+    or pharmacology. Proficiency in Swedish and English equivalent to the general entry requirements for
+    first-cycle (Bachelor's level) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47364
+  sha256: 87b68d9ad5f9dc215b7453dd15a514b2a3f011a1cd522b120cdae7ea3cf2f97e
+  id: '47364'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.205
+      decision: review
+      reasons:
+      - score 0.205 < 0.85 (residual_ratio 0.463)

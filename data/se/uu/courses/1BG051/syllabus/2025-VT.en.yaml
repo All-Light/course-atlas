@@ -1,0 +1,58 @@
+course: 1BG051
+institution: uu
+lang: en
+valid_from: 2025-VT
+title: 'School Placement 3: Science, Upper Secondary School'
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2024-05-23'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50776
+  sha256: 78045f0a96fb90243ecd781e7a9c5daf6ce9a8655f27427a99dfd4200631c888
+  id: '50776'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

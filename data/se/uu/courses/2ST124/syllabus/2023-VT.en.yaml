@@ -1,0 +1,118 @@
+course: 2ST124
+institution: uu
+lang: en
+valid_from: 2023-VT
+title: Causal Inference
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-10-14'
+prerequisites:
+  text: 120 credits including 90 credits in statistics, or 120 credits including 60 credits in statistics
+    and 30 credits in mathematics and/or computer science.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistics
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+sections:
+  entry_requirements: 120 credits including 90 credits in statistics, or 120 credits including 60 credits
+    in statistics and 30 credits in mathematics and/or computer science.
+  learning_outcomes: |-
+    A student who has taken this course will:
+
+    show an in-depth knowledge of the potential outcomes framework and use of directed acyclic graphs for causal inference,
+
+    show an in-depth understanding of assumptions underlying causal analyses with experimental and observational data,
+
+    master theory presented for estimation of causal parameters in randomized experiments and observational studies,
+
+    master the application of parametric and non/semiparametric estimators of causal effects presented in the course,
+
+    be able to perform sensitivity analyses on estimates of a causal effect.
+  content: |-
+    Potential outcomes, theory and assumptions
+
+    Fisher's exact test and Neymans approach to completely randomized experiments
+
+    Causal effect estimators, propensity score - model building, stratification and matching
+
+    Variance estimation
+
+    Instrumental variable methods
+
+    Directed acyclic graphs (causal DAGs), construction, application and interpretation
+
+    Mediation analysis - parameters - estimatorsSensitivity analysis and boundsUndervisning
+  instruction: Instruction is given in the form of in-class lectures and computer exercises.
+  assessment: |-
+    The examination takes place through a written examination and/or through written and/or oral presentation of take-home assignments.
+
+    "If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator."
+  other_directives: The course is included in the Master´s programme in statistics
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48073
+  sha256: e892188889c2d7c3f3213cc75f47aafdc431819247a3463f44351a7a35dd7938
+  id: '48073'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.792
+      decision: provisional
+      reasons:
+      - score 0.792 < 0.85 (residual_ratio 0.105)

@@ -1,0 +1,76 @@
+course: 2NE776
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Public Economics with Environmental Policy Applications
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Economics
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-28'
+prerequisites:
+  text: At least 52.5 credits from Economics A and B and 15 credits in statistics or mathematics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: Economics A
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+sections:
+  entry_requirements: At least 52.5 credits from Economics A and B and 15 credits in statistics or mathematics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46124
+  sha256: f562ea9933a7605777d628b6ef0f3b327966815a8c29c339619e419aca2f5865
+  id: '46124'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)

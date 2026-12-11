@@ -1,0 +1,117 @@
+course: 1MS900
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Bayesian Statistics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-15'
+learning_outcomes:
+- id: LO1
+  text: give an account of the philosophy of Bayesian models and their specific model assumptions
+- id: LO2
+  text: choose suitable informative and non-informative prior distributions
+- id: LO3
+  text: derive posterior distributions
+- id: LO4
+  text: apply computer intensive methods for approximating the posterior distribution using R
+- id: LO5
+  text: make correct inference from theoretical and approximated posterior distributions
+- id: LO6
+  text: be able to interpret the results obtained by Bayesian methods
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Participation in Regression Analysis. Participation
+    in Inference Theory II. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Regression Analysis
+          code: 1MS555
+      - any_of:
+        - kind: course
+          title: Inference Theory II
+          code: 1MS037
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. Participation in Regression Analysis.
+    Participation in Inference Theory II. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of the philosophy of Bayesian models and their specific model assumptions;
+    - choose suitable informative and non-informative prior distributions;
+    - derive posterior distributions;
+    - apply computer intensive methods for approximating the posterior distribution using R;
+    - make correct inference from theoretical and approximated posterior distributions;
+    - be able to interpret the results obtained by Bayesian methods.
+  content: Decision theoretic foundations. The minimaxity. The choice of prior distributions. Conjugate
+    families. Bayesian point estimation. Bayesian tests. MCMC. Gibbs sampler. Bayesian model choice. Empirical
+    Bayes extension.
+  instruction: Lectures and computer sessions.
+  assessment: |-
+    Written examination at the end of the course. Compulsory assignments during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45581
+  sha256: da9ce2f4d22643499e509e3cf2a04aae0a958d2459b72a21785172e4cff33887
+  id: '45581'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.47
+      decision: review
+      reasons:
+      - score 0.47 < 0.85 (residual_ratio 0.32)

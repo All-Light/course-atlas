@@ -1,0 +1,76 @@
+course: 5KV751
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Artefacts and Design
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Conservation
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2015-10-19'
+prerequisites:
+  text: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2 or English
+    B, Mathematics C, Civics A or 15 credits in conservation
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: conservation
+sections:
+  entry_requirements: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2
+    or English B, Mathematics C, Civics A or 15 credits in conservation
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32218
+  sha256: 001a6a3fa91c14914796a0b2168cb8f5b3135dfe71797e7ba4fb662db8c46213
+  id: '32218'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.512
+      decision: review
+      reasons:
+      - score 0.512 < 0.85 (residual_ratio 0.292)

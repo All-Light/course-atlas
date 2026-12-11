@@ -1,0 +1,144 @@
+course: 1TS316
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Advanced Simulation and Prescriptive Analytics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Industrial Engineering and Management
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-11'
+learning_outcomes:
+- id: LO1
+  text: account for how simulation technologies can be used to support descriptive, predictive and prescriptive
+    analytics in an industrial context
+- id: LO2
+  text: explain how various types of analytics, including process mapping, optimization, data mining and
+    visualization as well as machine learning, in combination with simulation for the purpose of understanding
+    and analyzing industrial and business systems performance
+- id: LO3
+  text: reflect on the advantages and challenges when various types of techniques covered in the course,
+    including process mapping, simulation, optimization, data mining and visualization, are applied in
+    real-world industrial settings
+- id: LO4
+  text: model, simulate and optimize a self-designed production system
+- id: LO5
+  text: analyze, reflect on, and replicate experiments from the literature of simulation and optimization
+    using an experimentation platform
+prerequisites:
+  text: 130 credits in science/engineering, including 5 credits in computer programming, 20 credits in
+    mathematics, 5 credits in statistics and probability theory, and 5 credits at Master's level in Industrial
+    Engineering and Management and/or Computer Science. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: statistics
+      - any_of:
+        - kind: course
+          title: probability theory
+          code: 2ST080
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: at Master's level in Industrial Engineering
+      - any_of:
+        - kind: course
+          title: Management
+          code: 2FE030
+    equivalent_ok: true
+sections:
+  entry_requirements: 130 credits in science/engineering, including 5 credits in computer programming,
+    20 credits in mathematics, 5 credits in statistics and probability theory, and 5 credits at Master's
+    level in Industrial Engineering and Management and/or Computer Science. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to
+
+    - account for how simulation technologies can be used to support descriptive, predictive and prescriptive analytics in an industrial context,
+    - explain how various types of analytics, including process mapping, optimization, data mining and visualization as well as machine learning, in combination with simulation for the purpose of understanding and analyzing industrial and business systems performance,
+    - reflect on the advantages and challenges when various types of techniques covered in the course, including process mapping, simulation, optimization, data mining and visualization, are applied in real-world industrial settings,
+    - model, simulate and optimize a self-designed production system,
+    - analyze, reflect on, and replicate experiments from the literature of simulation and optimization using an experimentation platform.
+  content: Design of event-driven simulation models, use of multi-objective optimization and data mining
+    for production, business and healthcare systems. Various forms of non-interactive and interactive
+    metaheuristic algorithms, together with analysis methods such as clustering, decision trees and association
+    rules, for performance analysis and improvement. Application of different production management strategies,
+    buffering, delivery and scheduling, batch and demand, pull and constant work-in-process (CONWIP),
+    assembly system, quality control and resource sharing. Methods and algorithms for processing input
+    and output data for simulation and optimization to perform descriptive, predictive and prescriptive
+    analysis using MATLAB and open-source code in the PlatEMO platform.
+  instruction: Lectures, seminars, laboratory work and supervision of project work.
+  assessment: |-
+    Written assignments and laboratory work (1 credit), active participation in seminars (1 cr), and written and oral presentation of project work (3 cr).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding targeted pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49785
+  sha256: 0506ee7ee52461687c8d1853771d38d63112512df2cde106fb9c618ecd384585
+  id: '49785'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 1.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.643
+      decision: provisional
+      reasons:
+      - score 0.643 < 0.85 (residual_ratio 0.205)

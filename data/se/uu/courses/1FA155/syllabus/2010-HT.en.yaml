@@ -1,0 +1,83 @@
+course: 1FA155
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Mathematical Methods of Physics II
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+prerequisites:
+  text: 120 credits with Mathematical Methods of Physics or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mathematical Methods of Physics
+          code: 1FA121
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with Mathematical Methods of Physics or equivalent.
+  learning_outcomes: After completing the course, the student should acquire basic knowledge of some advanced
+    topics in Mathematical Physics, such as the elements of functional analysis, the elements of algebra
+    and group theory and the elements of differential geometry. The student should be able to solve problems
+    within these topics and describe their significance in modern physics.
+  content: 'The course is the direct continuation of the course in Mathematical methods of Physics (1FA121).
+    The course deals with advanced topics in mathematical physics: the elements of functional analysis
+    (topological space, metric space, Hilbert space, self-adjoint operators and their application in quantum
+    mechanics), the elements of abstract algebra and group theory (associative, Lie algebra, Lie group,
+    matrix groups, representations), the elements of topology and differential geometry with their application
+    in physics (smooth manifolds, tensors, differential forms, fibre bundles, gauge theory, Yang-Mills
+    theory).'
+  instruction: Lectures and lessons.
+  assessment: Examination at the end of the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19887
+  sha256: 786da07fa810cfc8aa8c86462626da5643c5a1c6c29ca768f17bb8c82859e43a
+  id: '19887'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

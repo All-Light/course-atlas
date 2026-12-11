@@ -1,0 +1,106 @@
+course: 1FA158
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Symmetry in Physics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+prerequisites:
+  text: 120 credits with Analytical Mechanics and Special Relativity Theory or similar.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Analytical Mechanics
+          code: 1FA163
+      - any_of:
+        - kind: course
+          title: Special Relativity
+          code: 1FA156
+sections:
+  entry_requirements: 120 credits with Analytical Mechanics and Special Relativity Theory or similar.
+  learning_outcomes: |-
+    After passing the course the student should be able to:
+
+    &#60;ul&#62;
+
+    &#60;li&#62;apply reduction via moment maps to new systems in mechanics and field theory &#60;/li&#62;
+
+    &#60;li&#62;relate the traditional to the modern mathematical formulation of mechanics &#60;/li&#62;
+
+    &#60;li&#62;analyse the role of symmetries in quantum mechanics, quantum field theory and string theory &#60;/li&#62;
+
+    &#60;li&#62;derive supercurrents for a supersymmetric model. &#60;/li&#62;
+
+    &#60;/ul&#62;
+  content: |-
+    Symmetries in classical mechanics:
+
+    The Hamilton funktion. Symplectic geometri. Hamilton flow. Action of Lie groups. Moment maps. Reduction of phase space.
+
+    Symmetries in quantum mechanics:
+
+    Wiegners theorem. Representations of the rotation group. Noether currents. Induced representation of Poincare'gruppen. Spinors.
+
+    Symmetries in quantum field theory:
+
+    Gaugesymmetries. Supersymmetry. Superspace. Becchi-Rouet-Stora-Tyutin (BRST)-symmetries..
+
+    Symmetries in stringteori: Sigmamodels, Duality.
+  instruction: Lectures and seminars with active participation.
+  assessment: Problem assignments possibly with additional oral or written exam.
+  other_directives: The course is given as freestanding course and third-cycle course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20080
+  sha256: f2f7982304f78147ad8e7719dc33bc6b9c054dae2e15873888ec67ae75cf292c
+  id: '20080'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

@@ -1,0 +1,72 @@
+course: 1TS362
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Manufacturing Methodologies I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-25'
+prerequisites:
+  text: Participation in Computer Aided Design and Engineering Materials.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Engineering Materials
+          code: 1TM143
+sections:
+  entry_requirements: Participation in Computer Aided Design and Engineering Materials.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51611
+  sha256: bd13808e4fa1309cc6aa7c828212d1197fda00e687890a6a0d8ad146d4bb31eb
+  id: '51611'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

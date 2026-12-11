@@ -1,0 +1,118 @@
+course: 1MS012
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Markov Processes
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-04-23'
+learning_outcomes:
+- id: LO1
+  text: have a general knowledge of the theory of stochastic processes, in particular Markov processes,
+    and be prepared to use Markov processes in various areas of applications
+- id: LO2
+  text: be familiar with Markov chains in discrete and continuous time with respect to state diagram,
+    recurrence and transience, classification of states, periodicity, irreducibility, etc., and be able
+    to calculate transition probabilities and intensities
+- id: LO3
+  text: be able to give an account of existence and uniqueness for stationary and asymptotic distributions
+    of Markov chains and, whenever applicable, compute such distributions as solutions of a balance equation
+- id: LO4
+  text: be able to calculate absorption probabilities and expected absorption time for Markov chains using
+    the principle of conditioning with respect to the first jump
+- id: LO5
+  text: be able to choose a suitable Markov model in various cases and make suitable calculations, in
+    particular modelling of birth-death processes
+- id: LO6
+  text: have a knowledge of Markov processes with a continuous state space, in particular a preparatory
+    knowledge of Brownian motion and diffusion, and some understanding of the connection between the theory
+    of Markov processes and differential equations
+- id: LO7
+  text: have a knowledge of some general Markov method, e.g. Markov Chain Monte Carlo
+prerequisites:
+  text: 120 credits including Inference Theory, or Probability and Statistics and Stochastic Modelling
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Inference
+          code: 2ST120
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+sections:
+  entry_requirements: 120 credits including Inference Theory, or Probability and Statistics and Stochastic
+    Modelling
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - have a general knowledge of the theory of stochastic processes, in particular Markov processes, and be prepared to use Markov processes in various areas of applications;
+    - be familiar with Markov chains in discrete and continuous time with respect to state diagram, recurrence and transience, classification of states, periodicity, irreducibility, etc., and be able to calculate transition probabilities and intensities;
+    - be able to give an account of existence and uniqueness for stationary and asymptotic distributions of Markov chains and, whenever applicable, compute such distributions as solutions of a balance equation;
+    - be able to calculate absorption probabilities and expected absorption time for Markov chains using the principle of conditioning with respect to the first jump;
+    - be able to choose a suitable Markov model in various cases and make suitable calculations, in particular modelling of birth-death processes;
+    - have a knowledge of Markov processes with a continuous state space, in particular a preparatory knowledge of Brownian motion and diffusion, and some understanding of the connection between the theory of Markov processes and differential equations;
+    - have a knowledge of some general Markov method, e.g. Markov Chain Monte Carlo.
+  content: The Markov property. Chapman-Kolmogorov's relation, classification of Markov processes, transition
+    probability. Transition intensity, forward and backward equations. Stationary and asymptotic distribution.
+    Convergence of Markov chains. Birth-death processes. Absorption probabilities, absorption time. Brownian
+    motion and diffusion. Geometric Brownian motion. Generalised Markov models. Applications of Markov
+    chains.
+  instruction: Lectures and problem solving sessions.
+  assessment: Compulsory assignments during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27421
+  sha256: 283b4f72911e1dd1f22757f464e72000c5a74c392146a62fae2a04a13db1d874
+  id: '27421'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

@@ -1,0 +1,134 @@
+course: 1TD389
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Scientific Visualisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-14'
+learning_outcomes:
+- id: LO1
+  text: characterize the nature of datasets and the properties of the visual display medium
+- id: LO2
+  text: describe the data- and process-flow to transform data and information into visual representations
+- id: LO3
+  text: explain visualisation methods and techniques for graphical representation of the most common types
+    of data
+- id: LO4
+  text: use and program interactive software for various visualisation techniques
+- id: LO5
+  text: assess computer-generated visualisations by drawing upon design principles and theories about
+    the human visual system
+- id: LO6
+  text: identify appropriate visualisation strategies and justify the chosen approaches
+modules:
+- name: Written test
+  credits: 3.0
+- name: Passed laboratory course and approved compulsory assignments are also required
+  credits: 2.0
+prerequisites:
+  text: 120 credits including Computer Programming I and Scientific Computing II. Scientific Computing
+    II may be replaced by Numerical Methods and Simulation, 5 credits, Scientific Computing, Bridging
+    Course, 5 credits, or Scientific Computing and Calculus, 10 credits. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Numerical Methods and Simulation
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Computer Programming I and Scientific Computing II. Scientific
+    Computing II may be replaced by Numerical Methods and Simulation, 5 credits, Scientific Computing,
+    Bridging Course, 5 credits, or Scientific Computing and Calculus, 10 credits. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - characterize the nature of datasets and the properties of the visual display medium;
+    - describe the data- and process-flow to transform data and information into visual representations;
+    - explain visualisation methods and techniques for graphical representation of the most common types of data
+    - use and program interactive software for various visualisation techniques;
+    - assess computer-generated visualisations by drawing upon design principles and theories about the human visual system;
+    - identify appropriate visualisation strategies and justify the chosen approaches.
+  content: Classification of data and properties of visual displays. The visualisation process pipeline
+    including classical algorithms for rendering. Visualisation techniques for discrete and continuous
+    data (scalar, vector, tensor fields) in 1D, 2D, and 3D spatial domains. Visualisation techniques for
+    independent quantitative observations (amounts, proportions, frequencies, associations), data in multiple
+    categories, and relations. Relevant aspects of human visual perception and cognition. Evaluation approaches
+    in visualisation.
+  instruction: Lectures, laboratory work and compulsory assignments.
+  assessment: |-
+    Written test (3 credits). Passed laboratory course and approved compulsory assignments are also required (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45954
+  sha256: 892b5883790741a4be57ecfedd76e41b80625445e47463c2dfcfb9a65b88edc7
+  id: '45954'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.322
+      decision: review
+      reasons:
+      - score 0.322 < 0.85 (residual_ratio 0.419)

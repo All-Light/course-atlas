@@ -1,0 +1,124 @@
+course: 1MD032
+institution: uu
+lang: en
+valid_from: 2015-VT
+title: Intelligent Interactive Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Human-Computer Interaction
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-03-12'
+learning_outcomes:
+- id: LO1
+  text: implement computational techniques for detection and tracking of features describing human behaviour
+    in different modalities of perception
+- id: LO2
+  text: use machine learning methods for automatic detection of human behaviours and states
+- id: LO3
+  text: determine appropriate design approaches to build social perception abilities such as recognising
+    humans, behaviours and higher level social states and variables (e.g., emotions) based on low-level
+    features from different modalities of perception
+- id: LO4
+  text: describe basic principles of socially adaptive behaviour in robots and embodied interactive systems
+- id: LO5
+  text: apply basic principles of design and evaluation of human-machine interaction
+- id: LO6
+  text: evaluate the impact that affect recognition, behaviour detection, and similar technologies may
+    have on ethical values like privacy and autonomy, and to suggest strategies for fulfiling values that
+    are important for users and society at large, including minimisation of negative consequences
+modules:
+- name: Written assignments
+  credits: 2.0
+- name: Oral and written presentation of a project
+  credits: 3.0
+prerequisites:
+  text: 120 credits including 15 credits in mathematics and 60 credits in computer science/information
+    systems, including 20 credits in programming/algorithms/data structures.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: computer science/information systems
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: 120 credits including 15 credits in mathematics and 60 credits in computer science/information
+    systems, including 20 credits in programming/algorithms/data structures.
+  learning_outcomes: |-
+    After successful completion of the course, a student should be able to
+
+    - implement computational techniques for detection and tracking of features describing human behaviour in different modalities of perception
+    - use machine learning methods for automatic detection of human behaviours and states
+    - determine appropriate design approaches to build social perception abilities such as recognising humans, behaviours and higher level social states and variables (e.g., emotions) based on low-level features from different modalities of perception
+    - describe basic principles of socially adaptive behaviour in robots and embodied interactive systems
+    - apply basic principles of design and evaluation of human-machine interaction
+    - evaluate the impact that affect recognition, behaviour detection, and similar technologies may have on ethical values like privacy and autonomy, and to suggest strategies for fulfiling values that are important for users and society at large, including minimisation of negative consequences
+  content: Topics include face detection and tracking, facial feature detection and tracking, facial expression
+    and gesture recognition, automatic analysis of multimodal behaviour, automatic inference of affect
+    and social signals, reinforcement learning for adaptive machines, machine embodiment and behaviour
+    generation, control and planning, human-agent and human-robot interaction.
+  instruction: Lectures and assignments.
+  assessment: Written assignments (2 credits), oral and written presentation of a project (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30676
+  sha256: c5461215467249a5e3d3292412a2db199bd53af771b26358fae17565757726b9
+  id: '30676'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.713
+      decision: provisional
+      reasons:
+      - score 0.713 < 0.85 (residual_ratio 0.158)

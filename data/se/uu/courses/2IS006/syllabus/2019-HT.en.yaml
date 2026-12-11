@@ -1,0 +1,72 @@
+course: 2IS006
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: 'Information Systems A: Object-Oriented Programming I'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Information Systems
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-10-25'
+prerequisites:
+  text: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2 or English
+    B, Mathematics C, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6, Mathematics 3b/3c, Social Studies 1b/1a1+1a2
+    or English B, Mathematics C, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38614
+  sha256: bd391c10da3cd26045841e6fd0261f4769564f9a7bf1146db2901f322f533336
+  id: '38614'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

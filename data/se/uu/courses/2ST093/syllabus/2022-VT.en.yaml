@@ -1,0 +1,93 @@
+course: 2ST093
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: Time Series Analysis
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistics
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2021-09-09'
+prerequisites:
+  text: At least 15 credits from Statistics A, 30 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Statistics A
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: At least 15 credits from Statistics A, 30 credits
+  learning_outcomes: |-
+    A student that has completed the course should
+
+    ? have deeper knowledge of statistical theory and methods particularly common problems in economical social sciences especially economics.
+
+    ? be able to estimate models for time-series data.
+
+    ? be able to interpret the results of an implemented statistical analysis
+
+    ? be aware of limitations and possible sources of errors in the analysis
+
+    ? have ability to present results in oral and written form
+  content: |-
+    Overview of forecasting. Models for time series: Time-dependent seasonal components. Autoregressiva (AR), moving average (MA) and mixed ARMA-modeller. The Random Walk Model. Box-Jenkins methodology. Forecasts with ARIMA and VAR models.
+
+    Dynamic models with time-shifted explanatory variables. The Koyck transformation . ?Partial adjustment? and ?adaptive expectation? models. Granger's causality tests. Stationarity, unit roots and cointegration. Modelling of volatility: ARCH - and the GARCH-models.
+  instruction: Lectures
+  assessment: |-
+    The examination comprises a written test at the end of the course and compulsory assignments, (laboratory sessions). Three grades are awarded for the course: not passed, passed, and passed with distinction.
+
+    "If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator."
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45725
+  sha256: 47aa0d438224acb4ca33783d544fd11a088d0a75442d1dc9fad5c5a08f8b4739
+  id: '45725'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

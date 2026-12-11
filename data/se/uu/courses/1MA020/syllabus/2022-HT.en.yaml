@@ -1,0 +1,108 @@
+course: 1MA020
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Combinatorics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: give an account of basic combinatorial concepts and principles
+- id: LO2
+  text: use these to solve combinatorial problems
+- id: LO3
+  text: formulate important results and theorems covered by the course
+- id: LO4
+  text: describe the main features of the proofs of important theorems
+- id: LO5
+  text: present mathematical arguments to others
+prerequisites:
+  text: 5 credits in mathematics. Participation in Single Variable Calculus or Single Variable Calculus
+    M and in Linear Algebra and Geometry I or Algebra and Geometry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: 5 credits in mathematics. Participation in Single Variable Calculus or Single Variable
+    Calculus M and in Linear Algebra and Geometry I or Algebra and Geometry.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of basic combinatorial concepts and principles;
+
+    - use these to solve combinatorial problems;
+
+    - formulate important results and theorems covered by the course;
+
+    - describe the main features of the proofs of important theorems;
+
+    - present mathematical arguments to others.
+  content: Fundamental enumeration principles. Permutations. Combinations. The Dirichlet box principle.
+    Inclusion-exclusion. Recursion. Generating functions. Classical probability theory.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course and assignments during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45542
+  sha256: 1a63396952105121eb8124b37d91a4cb19d01142ff139ac92e6bd587c00b54a7
+  id: '45542'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

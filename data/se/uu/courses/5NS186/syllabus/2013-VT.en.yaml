@@ -1,0 +1,72 @@
+course: 5NS186
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Swedish as a Second Language A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish as a Second Language
+    progression: G1N
+grading: U-G-VG
+decision:
+  'on': '2013-02-20'
+prerequisites:
+  text: General entry requirements and English 6, Social Studies 1b/1a1+1a2 or English B, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and English 6, Social Studies 1b/1a1+1a2 or English B,
+    Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26417
+  sha256: 95287c4c8e17ec701d94b89271810705e5d7643005f632408571013c1839ab43
+  id: '26417'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

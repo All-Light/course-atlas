@@ -1,0 +1,74 @@
+course: 5LV511
+institution: uu
+lang: en
+valid_from: 2014-VT
+variant: 2
+title: 'Sung, Said, Written: Scandinavian Cultural Expressions from 1600 to the Present'
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Literature
+    progression: A1N
+  - field: Scandinavian Studies
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2013-10-16'
+prerequisites:
+  text: Fulfilment of the requirements for a Bachelor's degree.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: Fulfilment of the requirements for a Bachelor's degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=28746
+  sha256: 2282453ea445308b7f5fbd15bda9831417f6ce1f0fae87eaccf16a7fb590caa2
+  id: '28746'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

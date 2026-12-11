@@ -1,0 +1,73 @@
+course: 2ST117
+institution: uu
+lang: en
+valid_from: 2015-VT
+title: Essay/Research Paper in Statistics
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Statistics
+    progression: A1E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2014-10-23'
+prerequisites:
+  text: Admitted to the Master Programme in Statistics. 30 credits in Statistics at Master's level.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Statistics at Master's level
+sections:
+  entry_requirements: Admitted to the Master Programme in Statistics. 30 credits in Statistics at Master's
+    level.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30582
+  sha256: 78c40be1c41f8c42781321b6431437f2b57fdfa417140315466e199c63521a3a
+  id: '30582'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

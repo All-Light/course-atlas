@@ -1,0 +1,101 @@
+course: 1FA006
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Advanced Applied Deep Learning in Physics and Engineering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: create and design different advanced network architectures within Keras and PyTorch for problems
+    in physics and engineering
+- id: LO2
+  text: read, understand and handle complex data sets and prepare them for the training of neural networks
+- id: LO3
+  text: identify the right tool to tackle specific deep learning problems and apply the tools to the problems
+    in the correct way
+prerequisites:
+  text: 120 credits in science/engineering. Applied Deep Learning in Physics and Engineering. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Applied Deep Learning in Physics and Engineering
+          code: 1FA370
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Applied Deep Learning in Physics and Engineering.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - create and design different advanced network architectures within Keras and PyTorch for problems in physics and engineering
+    - read, understand and handle complex data sets and prepare them for the training of neural networks
+    - identify the right tool to tackle specific deep learning problems and apply the tools to the problems in the correct way
+  content: Advanced deep learning architectures and concepts such as Graph Neural Networks, Transformers,
+    Generative models (GANs and diffusion models), Normalizing Flows, uncertainty predictions, quantized
+    networks, large language models, and text-to-image. Interpretability, ethics, and sustainability of
+    deep learning. Practical skills in using common deep learning libraries and tools (TensorFlow/KERAS,
+    PyTorch, JAX, scikit-learn, tensorboard, data loaders and data pipelines). All topics will be studied
+    with examples from state-of-the-art research in physics and engineering.
+  instruction: Lectures and exercise classes
+  assessment: Hand-in problems
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49839
+  sha256: bdddc771dc8383210f88a91bb52bfe9d858cb2df686bfa94bc0eb85db7b7bf0e
+  id: '49839'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

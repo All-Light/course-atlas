@@ -1,0 +1,76 @@
+course: 5FR009
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: French A1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: French
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2022-02-22'
+prerequisites:
+  text: General entry requirements and French 3 or Introductory Course in French A11 and A12
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: Introductory Course in French A11
+          code: 5FR000
+sections:
+  entry_requirements: General entry requirements and French 3 or Introductory Course in French A11 and
+    A12
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47097
+  sha256: e9c7bcd71d1ac2a642c5fa5795dfd8980b4956ca9f5417367c93f0213ec64fab
+  id: '47097'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.835
+      decision: provisional
+      reasons:
+      - score 0.835 < 0.85 (residual_ratio 0.077)

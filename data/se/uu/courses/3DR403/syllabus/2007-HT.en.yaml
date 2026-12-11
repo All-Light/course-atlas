@@ -1,0 +1,132 @@
+course: 3DR403
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Detection Techniques and Dosimetry
+credits: 12.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medical Nuclide Techniques
+    progression: A1F
+grading: U-G
+decision:
+  'on': '2007-08-22'
+prerequisites:
+  text: |-
+    Radiation Protection and Medical Effects, 4 credit points/6 credits (6 ECTS credits), or corresponding knowledge and:
+
+    1) Accepted participant in the Master programme in Medical Nuclide Techniques
+
+    --or--
+
+    2) University degree (BSc or MSc) after at least three years of study (minimum 120 credit points/180 credits or 180 ECTS credits) in life sciences (e.g. physics, radiophysics, chemistry or biology), medicine, pharmacy, nursing, or other relevant University education.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Radiation Protection and Medical Effects
+          code: 3DR401
+        - kind: credits
+          min: 6.0
+          field: credits
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: or 180 ECTS credits
+sections:
+  entry_requirements: |-
+    Radiation Protection and Medical Effects, 4 credit points/6 credits (6 ECTS credits), or corresponding knowledge and:
+
+    1) Accepted participant in the Master programme in Medical Nuclide Techniques
+
+    --or--
+
+    2) University degree (BSc or MSc) after at least three years of study (minimum 120 credit points/180 credits or 180 ECTS credits) in life sciences (e.g. physics, radiophysics, chemistry or biology), medicine, pharmacy, nursing, or other relevant University education.
+  learning_outcomes: |-
+    The course applies knowledge from the course Radiation protection and medical effects, 6 ECTS credits (4 p), and prepares for further studies within the program. The goal is to give basic knowledge of techniques regarding radiation detectors, for preclinical as well as clinical applications, and to understand the construction of radiation detectors enough to be able to handle them. After passed course it is expected that the student can:
+
+    -explain principles for different kinds of radiation detectors
+
+    -give details about detectors used in lab and for radiation protection
+
+    -give details about function and use of gamma and liquid scintillation detectors
+
+    -give details about function and use of semiconductors and other detectors
+
+    -describe gamma cameras for clinical and experimental use
+
+    -describe PET and SPECT, also in combination with CT, for clinical and experimental use
+
+    -explain procedures for analysis and quantification with PET and SPECT
+
+    -describe clinical applications in nuclear medicine
+
+    -perform spectrum analysis of different radionuclides, also during quenching and multi nuclide measurements
+
+    -define dosimetric units
+
+    -handle dosimetric calculations and advanced simulations; point kernel, Monte Carlo
+
+    -plan and independently perform experiments with different radiation detectors and be able to analyse results
+  content: History and future perspectives. Radiation detectors, general principles. Detectors in lab
+    and for radiation protection. Gamma- and liquid-scintillation detectors. Semi conductors and other
+    detectors. Gamma cameras for clinical and experimental use. SPECT and SPECT-CT, and clinical applications.
+    PET and PET-CT, and clinical applications. Analysis and quantification with PET and SPECT. Laborations
+    with well counter, liquid scintillation counter and phosphor imager. The need of dosimetry in preclinical
+    and clinical applications. Definition of dosimetric units; absorbed dose, kerma, fluence, equivalent
+    dose, effective dose. Measuring methods; ion chamber, TLD, diodes, film etc. Simple calculation methods;
+    gamma constant. Dosimetry of radionuclides (MIRD). Advanced calculation methods; point kernel, Monte
+    Carlo.
+  instruction: Lectures, projects, seminars, laboratory work, demonstrations, study visit. Course-specific
+    web site information and education material.
+  assessment: Written examination and presentation of individual literature. To pass examination, seminars
+    and laboratory work must be passed. The grades "Pass" or "Fail" are given.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10718
+  sha256: c87eb6e5444d12c405932d7a5991d4555b7d5dd7426d4e555afe38b7308cedbe
+  id: '10718'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.152
+      decision: review
+      reasons:
+      - score 0.152 < 0.85 (residual_ratio 0.532)

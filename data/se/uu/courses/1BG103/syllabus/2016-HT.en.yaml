@@ -1,0 +1,106 @@
+course: 1BG103
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Physiology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-10-23'
+prerequisites:
+  text: Evolution and Diversity of Organisms, 10 credits, Professional Qualifications in Biology and Scientific
+    Methods, 5 credits, Molecular Biology and Genetics, 10 credits, Cell Biology, 15 credits, Microbiology
+    with Infection Biology, 5 credits, and 30 credits in chemistry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Molecular Biology and Genetics
+          code: 1BG113
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+sections:
+  entry_requirements: Evolution and Diversity of Organisms, 10 credits, Professional Qualifications in
+    Biology and Scientific Methods, 5 credits, Molecular Biology and Genetics, 10 credits, Cell Biology,
+    15 credits, Microbiology with Infection Biology, 5 credits, and 30 credits in chemistry.
+  instruction: The teaching is given as lectures, laboratory sessions, seminars, literature presentations
+    and group assignments. Participation in the group exercises and the laboratory sessions is compulsory.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32055
+  sha256: 272ef343c551ba1fd3a1b7d1230472d2454d7eb3bb9b58cfac2745862f53102f
+  id: '32055'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.366
+      decision: review
+      reasons:
+      - score 0.366 < 0.85 (residual_ratio 0.323)

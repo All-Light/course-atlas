@@ -1,0 +1,60 @@
+course: 5SP025
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Spanish C, Degree Project
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Spanish
+    progression: G2E
+grading: U-G-VG
+decision:
+  'on': '2011-03-02'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=22267
+  sha256: aafe430033cba437c78063cd012ec435d8f10db1235c912b51adffaa770411ae
+  id: '22267'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

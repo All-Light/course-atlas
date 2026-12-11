@@ -1,0 +1,90 @@
+course: 1FA103
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Mechanics III
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-18'
+prerequisites:
+  text: Several Variable Calculus, Limited Version. Participation in Linear Algebra II and Mechanics II/Applied
+    Mechanics I/Mechanics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus, Limited Version
+          code: 1MA017
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+sections:
+  entry_requirements: Several Variable Calculus, Limited Version. Participation in Linear Algebra II and
+    Mechanics II/Applied Mechanics I/Mechanics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46016
+  sha256: e78041402cfce5cbc510ebd789efe1bb1ca81cc44f1a22399f34a99ae4b5622d
+  id: '46016'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.774
+      decision: provisional
+      reasons:
+      - score 0.774 < 0.85 (residual_ratio 0.118)

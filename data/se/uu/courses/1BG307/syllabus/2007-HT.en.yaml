@@ -1,0 +1,128 @@
+course: 1BG307
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Microbiology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+prerequisites:
+  text: 'Alternative 1): Biology 75 ECTS credits including Evolution and Diversity of Organisms, Genetics
+    and Gene Technology , Cell Biology, and Ecology and Population Genetics, and in addition Chemistry
+    30 ECTS credits; alt. 2): Chemistry 60 ECTS credits including Biochemistry 15 ECTS credits and in
+    addition Biology 45 ECTS credits including Evolution and Diversity of Organisms, Genetics and Gene
+    Technology, and Cell Biology, alt. 3) corresponding knowledge from other courses.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: credits
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Ecology and Population Genetics
+          code: 1BG105
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: credits
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: credits
+      - any_of:
+        - kind: course
+          title: Biochemistry
+          code: 1KB409
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: credits
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: credits
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+sections:
+  entry_requirements: 'Alternative 1): Biology 75 ECTS credits including Evolution and Diversity of Organisms,
+    Genetics and Gene Technology , Cell Biology, and Ecology and Population Genetics, and in addition
+    Chemistry 30 ECTS credits; alt. 2): Chemistry 60 ECTS credits including Biochemistry 15 ECTS credits
+    and in addition Biology 45 ECTS credits including Evolution and Diversity of Organisms, Genetics and
+    Gene Technology, and Cell Biology, alt. 3) corresponding knowledge from other courses.'
+  instruction: mandatory.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12804
+  sha256: 7ec7df083e60608986fe10c1aecb1c3b0e9bf16327c13b10e776a10d669dde23
+  id: '12804'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.283)

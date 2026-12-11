@@ -1,0 +1,120 @@
+course: 1DL011
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Information Management Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-25'
+prerequisites:
+  text: 120 credits including (1) Database Design I, 10 credits in programming, Genomics and Bioinformatics,
+    or (2) Introduction to Bioinformatics, Computer Programming I, Computational Methods for Scientific
+    Applications and Database Design I, or (3) 30 credits in mathematics and 30 credits in computer science
+    including 5 credits in database design. Introduction to Bioinformatics. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Database Design I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Genomics and Bioinformatics
+          code: 1MB335
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Database Design I
+          code: 1DL301
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: database design
+      - any_of:
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including (1) Database Design I, 10 credits in programming, Genomics
+    and Bioinformatics, or (2) Introduction to Bioinformatics, Computer Programming I, Computational Methods
+    for Scientific Applications and Database Design I, or (3) 30 credits in mathematics and 30 credits
+    in computer science including 5 credits in database design. Introduction to Bioinformatics. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50917
+  sha256: 15503d815151470d7435750c20383592193c13422bb74025a1736b650663e822
+  id: '50917'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.595
+      decision: review
+      reasons:
+      - score 0.595 < 0.85 (residual_ratio 0.236)

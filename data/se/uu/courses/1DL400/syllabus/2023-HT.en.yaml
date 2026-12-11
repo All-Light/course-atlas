@@ -1,0 +1,124 @@
+course: 1DL400
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Database Design II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-23'
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits of which 15 credits in mathematics and 30 credits in computer science or information
+    systems, including a second course in computer programming. Participation in Database Design I or
+    some other first course in databases. Participation in Algorithms and Data Structures I. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which 15 credits in mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Database Design I
+          code: 1DL301
+        - kind: course
+          title: Algorithms and Data Structures I
+          code: 1DL210
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which 15 credits in mathematics and 30 credits in computer science
+    or information systems, including a second course in computer programming. Participation in Database
+    Design I or some other first course in databases. Participation in Algorithms and Data Structures
+    I. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: On completion of the course, the student should be able to use design, techniques
+    and representation methods that are used in modern database management systems for advanced applications.
+  content: |-
+    The course contains a deeper treatment of the database area that comprises
+
+    - introduction to safety and access control,
+    - mechanisms for data integrity,
+    - an overview of advanced design of database systems with procedural SQL and application interfaces,
+    - functions of active databases with database rules or triggers,
+    - an overview of the functions of object-oriented and object relational databases,
+    - query processing of database queries including relational algebra, relational calculus and query optimisation
+    - the structure and the functions of a data warehouse
+    - handling of non-conventional data within multimedia and spatial databases,
+    - the structure and the functions of distributed database systems,
+    - handling of distributed databases,
+    - the tuning of database parameters, and
+    - an overview of requirements from, and design of, advanced database applications.
+  instruction: Lectures, problem solving sessions, laboratory work and assignments. Also seminars and
+    guest lectures can occur.
+  assessment: |-
+    Written examination (3 credits) and assignments (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47710
+  sha256: cc9f2be7c0755268a98d401c6b25d5ed33b88bf8d3638304a057c79df88242d8
+  id: '47710'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.479
+      decision: review
+      reasons:
+      - score 0.479 < 0.85 (residual_ratio 0.314)

@@ -1,0 +1,113 @@
+course: 1MA034
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Transform Methods
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-05-08'
+learning_outcomes:
+- id: LO1
+  text: give an account of the definitions and properties of the Laplace transform, the z-transform and
+    the Fourier transform
+- id: LO2
+  text: use transformation rules to compute transforms, and to use tables to compute inverse transforms
+- id: LO3
+  text: compute Fourier coefficients and know some criterion for pointwise convergence of a Fourier series
+- id: LO4
+  text: give an account of the concept of a complete ON-system and be familiar with and know how to apply
+    the theorems of Parseval and Plancherel
+- id: LO5
+  text: formulate important results and theorems covered by the course
+- id: LO6
+  text: use transforms as a technique for solving differential equations and difference equations
+- id: LO7
+  text: use transform methods in some area of applications that is characteristic for the education program
+    of the student and to demonstrate this ability by accomplishing a minor project
+modules:
+- name: Written examination
+  credits: 4.0
+- name: Written project report
+  credits: 1.0
+prerequisites:
+  text: Linear Algebra II, Single Variable Calculus or Series and Ordinary Differential Equations
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+sections:
+  entry_requirements: Linear Algebra II, Single Variable Calculus or Series and Ordinary Differential
+    Equations
+  learning_outcomes: |-
+    In order to pass the course the student should be able to:
+
+    - give an account of the definitions and properties of the Laplace transform, the z-transform and the Fourier transform;
+    - use transformation rules to compute transforms, and to use tables to compute inverse transforms;
+    - compute Fourier coefficients and know some criterion for pointwise convergence of a Fourier series;
+    - give an account of the concept of a complete ON-system and be familiar with and know how to apply the theorems of Parseval and Plancherel;
+    - formulate important results and theorems covered by the course;
+    - use transforms as a technique for solving differential equations and difference equations;
+    - use transform methods in some area of applications that is characteristic for the education program of the student and to demonstrate this ability by accomplishing a minor project.
+  content: The Laplace transform, the z-transform, Fourier series, the Fourier transform. Applications
+    to ordinary and partial differential equations. A project in a selected area of applications, e.g.
+    circuit electronics, spectral analysis, the discrete Fourier transform.
+  instruction: Lectures and problem solving sessions. Laboratory work may occur as part of the project.
+  assessment: Written examination (4 credit points) at the end of the course. Written project report (1
+    credit point). Moreover, compulsory assignments may be given during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25269
+  sha256: d789c97af7fb28c7237eab9a7eec48f7a53555a3962e30dcb223f94cd2fc1a68
+  id: '25269'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

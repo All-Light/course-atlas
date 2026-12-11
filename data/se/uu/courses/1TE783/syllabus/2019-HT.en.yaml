@@ -1,0 +1,149 @@
+course: 1TE783
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Robotics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-03-05'
+learning_outcomes:
+- id: LO1
+  text: account for common problems for robotics
+- id: LO2
+  text: briefly describe basic elements in robotics such as joints and axes and communication systems
+- id: LO3
+  text: analyse kinematics and dynamics of industrial and mobile robots employing experiments and simulations
+- id: LO4
+  text: program robot systems and analyse robot control systems as well as coopering robots
+- id: LO5
+  text: account for common types of sensors and actuators for robots and briefly account for research
+    and development in the field
+- id: LO6
+  text: analyse different methods of motion control, positioning and navigation
+- id: LO7
+  text: describe how artificial intelligence can be used to identify objects and to enhance the perception
+    and social interaction of robots
+- id: LO8
+  text: orally and in writing present the results of performed simulations and experiments
+modules:
+- name: Written and oral laboratory report
+  credits: 2.0
+- name: Peer review of report
+  credits: 1.0
+- name: Written exam
+  credits: 7.0
+prerequisites:
+  text: 120 credits in science/engineering including Automatic Control I, Electronics I, Applied Mechanics
+    II or Mechanics III, Scientific Computing II, Transform Methods, Linear Algebra II. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Automatic Control I
+          code: 1RT490
+      - any_of:
+        - kind: course
+          title: Electronics I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: Mechanics III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Automatic Control I, Electronics I,
+    Applied Mechanics II or Mechanics III, Scientific Computing II, Transform Methods, Linear Algebra
+    II. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    Upon completing the course the student should be able to
+
+    - account for common problems for robotics,
+    - briefly describe basic elements in robotics such as joints and axes and communication systems,
+    - analyse kinematics and dynamics of industrial and mobile robots employing experiments and simulations,
+    - program robot systems and analyse robot control systems as well as coopering robots,
+    - account for common types of sensors and actuators for robots and briefly account for research and development in the field,
+    - analyse different methods of motion control, positioning and navigation,
+    - describe how artificial intelligence can be used to identify objects and to enhance the perception and social interaction of robots,
+    - orally and in writing present the results of performed simulations and experiments.
+  content: Overview of problems and applications of robotics. Kinematics and dynamics for robotic arms
+    and mobile robots, variables for describing robotic motion. Common detectors and actuators for robots
+    with an overview of research and development in the area. Communication systems for robots. Programming
+    of robot systems and analysis of robotic control systems. Personal and machine safety. Multifysical
+    robot simulation tool (Robot studio). Introduction to mobile robots. Motion control. Machine Learning
+    and Artificial Intelligence (AI), especially deterministic AI for governance and planning as well
+    as introduction to stochastic AI with image analysis and object identification. Positioning and navigation.
+    Seeing and social robots. Presentation skills.
+  instruction: Lectures, lesson exercises, laboratory exercises. Guest lecture or study visit that illustrates
+    current developments in robotics.
+  assessment: |-
+    Written and oral laboratory report (2 credits), peer review of report (1 credit), written exam (7 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in a degree together with 1TE752 Robot Mechanics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37620
+  sha256: b37c50fbf2e7b7261f8171c22c1609044aefa72f6a7c1eb26ffabc38038ef48e
+  id: '37620'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.564
+      decision: review
+      reasons:
+      - score 0.564 < 0.85 (residual_ratio 0.257)

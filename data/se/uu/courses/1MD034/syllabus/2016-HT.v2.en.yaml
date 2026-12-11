@@ -1,0 +1,80 @@
+course: 1MD034
+institution: uu
+lang: en
+valid_from: 2016-HT
+variant: 2
+title: System Design with a User Perspective
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+  - field: Human-Computer Interaction
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-10-24'
+prerequisites:
+  text: 60 credits. Participation in Imperative and Object-Oriented Programming Methodology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Imperative and Object-Oriented Programming Methodology
+          code: 1DL221
+sections:
+  entry_requirements: 60 credits. Participation in Imperative and Object-Oriented Programming Methodology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33820
+  sha256: be6e459d7d22ea4045517e35e17e8a7b1c1d6ff3dc2261651dd6370b951e4eb9
+  id: '33820'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

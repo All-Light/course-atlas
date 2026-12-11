@@ -1,0 +1,71 @@
+course: 4PE059
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Education Policy, Governance and Evaluation
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Education
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-11-09'
+prerequisites:
+  text: A first-cycle qualification of at least 180 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+sections:
+  entry_requirements: A first-cycle qualification of at least 180 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35621
+  sha256: 99d8d175748ebe6e2e12f27ac6b371a4e39085e06e0e8f6ae1858b0b75837032
+  id: '35621'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

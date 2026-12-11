@@ -1,0 +1,89 @@
+course: 1MA209
+institution: uu
+lang: en
+valid_from: 2012-HT
+variant: 2
+title: Financial Derivatives
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-03-08'
+prerequisites:
+  text: 120 credit points including 40 credit points of Mathematics. Financial Theory I recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Financial Theory
+          code: 2NE831
+sections:
+  entry_requirements: 120 credit points including 40 credit points of Mathematics. Financial Theory I
+    recommended.
+  learning_outcomes: In order to pass the course (grade 3) the student should<br /><ul> <li> be able to
+    construct models for pricing finansial derivatives;</li> <li> be able to price simple financial derivatives
+    with risk neutral valuation;</li> <li> be able to present financial models and pricing to various
+    users of financial instruments;</li> <li> be able to use stochastic calculus in various areas of application;</li>
+    <li> know Feyman-Kac's representation formula and be able to use it to find solutions of parabolic
+    partial differential equations.</li></ul>
+  content: Diffusion processes, stochastic integration and Ito's formula. Arbitrage theory in continuous
+    time. Black-Scholes' equation for pricing financial instruments. Feynman-Kac's representation formula.
+    Risk neutral valuation and hedging. Complete and incomplete markets. Applications to financial instruments
+    such as options, forwards, futures, swaps, interest rate and currency derivatives.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written examination at the end of the course.
+  other_directives: The course can not be included in higher education qualification together with Financial
+    mathematics II or the equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25287
+  sha256: eae220a1480a57eccfc6e55ad8f1047379ae70bda713877d28cffa3b529afe0b
+  id: '25287'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

@@ -1,0 +1,86 @@
+course: 5SV268
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Multilingualism and Education
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Swedish
+    progression: A1N
+  - field: Swedish as a Second Language
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2024-10-01'
+prerequisites:
+  text: 120 credits, of which 90 credits including a Bachelor's thesis in one subject, alternatively a
+    Bachelor's degree in a linguistic subject or admission to the Master's programme in Swedish
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+      - any_of:
+        - kind: course
+          title: thesis
+          code: 2SK084
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+sections:
+  entry_requirements: 120 credits, of which 90 credits including a Bachelor's thesis in one subject, alternatively
+    a Bachelor's degree in a linguistic subject or admission to the Master's programme in Swedish
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51244
+  sha256: 0d79f32414b4f3e01434ad54e51096d03568c8d4c3c364153fc0cc2b10ed5ecd
+  id: '51244'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

@@ -1,0 +1,94 @@
+course: 1MA255
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Partial Differential Equations with Applications to Finance
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Financial Mathematics
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-08-27'
+learning_outcomes:
+- id: LO1
+  text: know the Ito-integral and how to use stochastic differential calculus
+- id: LO2
+  text: know how to use Feynman - Kac's representation formula and the Kolmogrov equations
+- id: LO3
+  text: know the theory for stochastic control, optimal stopping problems and free boundary problems
+- id: LO4
+  text: be able to apply the theory to financial problems
+prerequisites:
+  text: 120 credit points including Introduction to Partial Differential Equations
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduction to Partial Differential Equations
+          code: 1MA053
+sections:
+  entry_requirements: 120 credit points including Introduction to Partial Differential Equations
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - know the Ito-integral and how to use stochastic differential calculus;
+    - know how to use Feynman - Kac's representation formula and the Kolmogrov equations;
+    - know the theory for stochastic control, optimal stopping problems and free boundary problems;
+    - be able to apply the theory to financial problems;
+  content: Stochastic calculus and diffusion processes. The Kolmogorov equations. Stochastic control theory,
+    optimal stopping problems and free boundary problems. Integro-differential equations.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written and, possibly, oral examination at the end of the course. Moreover, compulsory assignments
+    may be given during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19744
+  sha256: 7b2e777b54e34488a3cf2e7fe895a1a7b6b2d7f9c6b4641e72478c6be120e87b
+  id: '19744'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

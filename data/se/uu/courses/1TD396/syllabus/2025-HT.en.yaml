@@ -1,0 +1,123 @@
+course: 1TD396
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Computer-Assisted Image Analysis I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-04'
+learning_outcomes:
+- id: LO1
+  text: explain fundamental notions on computerised image analysis, such as digitizing, image enhancement,
+    segmentation and classification of features
+- id: LO2
+  text: use methods for image compression, distance computation, frequency analysis, etc
+- id: LO3
+  text: Implement algorithms for solving image analysis problems
+- id: LO4
+  text: analyse and outline the steps necessary to solve a realistic image analysis problem
+- id: LO5
+  text: give examples of applications in research and industry where image analysis is used
+prerequisites:
+  text: 120 credits including 30 credits in mathematics and 10 credits in computer science, including
+    Scientific Computing I/Introduction to Scientific Computing and Computer Programming I, Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: computer science
+        - kind: course
+          title: Introduction to Scientific Computing
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 30 credits in mathematics and 10 credits in computer science,
+    including Scientific Computing I/Introduction to Scientific Computing and Computer Programming I,
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - explain fundamental notions on computerised image analysis, such as digitizing, image enhancement, segmentation and classification of features;
+
+    - use methods for image compression, distance computation, frequency analysis, etc.
+
+    - Implement algorithms for solving image analysis problems;
+
+    - analyse and outline the steps necessary to solve a realistic image analysis problem;
+
+    - give examples of applications in research and industry where image analysis is used.
+  content: Representation of images in computers. Image types. Sampling. Image coding and compression.Image
+    processing and image restoration. Point operators. Fundamentals of frequency analysis. Histogram operations.
+    Neighbourhood operators. Mathematical morphology. Segmentation. Shape analysis and feature extraction.
+    Classification and decision theory. Examples of applications from research and industry.
+  instruction: Lectures, laboratory work, compulsory assignments.
+  assessment: |-
+    Written examination at the end of the course and approved assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50896
+  sha256: 16f5b5cb75abccea78d5a5fc087dcdee0bf7722cb92f917e1f26592adcbf3156
+  id: '50896'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.586
+      decision: review
+      reasons:
+      - score 0.586 < 0.85 (residual_ratio 0.242)

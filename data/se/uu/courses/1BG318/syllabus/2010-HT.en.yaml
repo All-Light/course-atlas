@@ -1,0 +1,151 @@
+course: 1BG318
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Conservation Biology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-04-15'
+learning_outcomes:
+- id: LO1
+  text: analyse the causes behind the vulnerability and extinction risks of small and large populations
+- id: LO2
+  text: 'master models current unstructured and structured populations and metapopulations and with and
+    without the following factors: Density dependency (positive and negative), environmental and demographic
+    uncertainty and autocorrelation'
+- id: LO3
+  text: account for models of genetic variation within and between populations
+- id: LO4
+  text: explain the history, origin and the history of the boreal and nemoral forest of the cultural landscape
+    and the ecology of the wetlands
+- id: LO5
+  text: plan and carry out a demographic study and analyse by means of demographic models
+- id: LO6
+  text: independent evaluate conservation assessments
+- id: LO7
+  text: review scientific literature critically
+- id: LO8
+  text: orally and present in writing own and others' material
+modules:
+- name: 'Modules: Theory'
+  credits: 11.0
+- name: Project
+  credits: 4.0
+prerequisites:
+  text: 120 credits including alt 1) 40 credit points/60 credits biology and 20 credit points/30 credits
+    chemistry or 20 credit points/30 credits earth sciences. alt 2) 60 credit points/90 credits biology.
+    In both cases furthermore Ecology MN1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 120 credits including alt 1) 40 credit points/60 credits biology and 20 credit points/30
+    credits chemistry or 20 credit points/30 credits earth sciences. alt 2) 60 credit points/90 credits
+    biology. In both cases furthermore Ecology MN1.
+  learning_outcomes: |-
+    The general aim is that the student after the course should have advanced knowledge within ecology and conservation genetics to a large extent be able to use them in nature conservation applications.
+
+    On completion of the course, the student should be able to
+
+    - analyse the causes behind the vulnerability and extinction risks of small and large populations
+    - master models current unstructured and structured populations and metapopulations and with and without the following factors: Density dependency (positive and negative), environmental and demographic uncertainty and autocorrelation.
+    - account for models of genetic variation within and between populations
+    - explain the history, origin and the history of the boreal and nemoral forest of the cultural landscape and the ecology of the wetlands
+    - plan and carry out a demographic study and analyse by means of demographic models
+    - independent evaluate conservation assessments
+    - review scientific literature critically
+    - orally and present in writing own and others' material.
+  content: |-
+    The course comprises theories and concept of great importance to be able to tax the threat assessment for plants and animal, for example how genetic drift, inbreeding and inbreeding depression can influence the survival opportunities of threatened species. The course also focuses on population models of relevance for conservation problems. Under a project work, the students will analyse for example action programmes for threatened species or environments.
+
+    The course is based on the students ' previous knowledge in ecology and genetics and the advanced study and the labour market links are ensured through increased depth and independence and at exercises the students where apply the knowledge in work with nature conservation and sustainable development.
+  instruction: The teaching is given in the form of lectures, seminars, computer exercises, calculation
+    exercises, field trips, study visit, contacts with companies and public authorities and shorter and
+    longer project work. Participation in seminars, computer exercises, calculation exercises, field trips,
+    study visit and project work are compulsory.
+  assessment: |-
+    Modules: Theory 11 credits; Project 4 credits
+
+    The theory part is comprised by a written examination. The module project includes active participation in project work, field trips, seminars, computer-based laboratory sessions, calculation exercises and study visit and is examined through oral and/or written presentations.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21109
+  sha256: a97605b43b68b581b0bce6eca64a1bbecc5df525eeb9e1e4fec5426f17a4cb43
+  id: '21109'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.331
+      decision: review
+      reasons:
+      - score 0.331 < 0.85 (residual_ratio 0.379)

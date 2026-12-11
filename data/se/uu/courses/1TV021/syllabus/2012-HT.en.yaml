@@ -1,0 +1,128 @@
+course: 1TV021
+institution: uu
+lang: en
+valid_from: 2012-HT
+title: Aquatic Environmental Analysis
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+  - field: Earth Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-04-25'
+learning_outcomes:
+- id: LO1
+  text: Apply the environmental analysis cycle and DPRSIR for studying effects of environmental problems
+    in aquatic environments
+- id: LO2
+  text: Undertand the principles of Swedish evaluation criteria, environmental goals, and international
+    agreements. UNECE, CLTRAP, HELCOM, EU WFD
+- id: LO3
+  text: Explain the three important environmental problems that affect aquatic ecosystems in Sweden (eutrification,
+    acidification and environmental contaminants), how they affect society, and the debates regarding
+    the handling of these problems
+- id: LO4
+  text: Use evaluation criteria, publically-available environmental data, and geographical information
+    system methods in order to analyse environmental problems with a large areal distribution
+- id: LO5
+  text: Explain basic principles for modelling expected results from measures against aquatic environmental
+    problems
+modules:
+- name: Report from the lab exercises
+  credits: 1.0
+- name: A written exam which is taken at the end of the course
+  credits: 4.0
+prerequisites:
+  text: Biology 5 credits, Ecology for engineers 5 credits and Probability and Statistics 5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+          credits: 5.0
+sections:
+  entry_requirements: Biology 5 credits, Ecology for engineers 5 credits and Probability and Statistics
+    5 credits.
+  learning_outcomes: |-
+    After completion of the course the student should be able to
+
+    - Apply the environmental analysis cycle and DPRSIR for studying effects of environmental problems in aquatic environments.
+    - Undertand the principles of Swedish evaluation criteria, environmental goals, and international agreements. UNECE, CLTRAP, HELCOM, EU WFD.
+    - Explain the three important environmental problems that affect aquatic ecosystems in Sweden (eutrification, acidification and environmental contaminants), how they affect society, and the debates regarding the handling of these problems.
+    - Use evaluation criteria, publically-available environmental data, and geographical information system methods in order to analyse environmental problems with a large areal distribution
+    - Explain basic principles for modelling expected results from measures against aquatic environmental problems
+  content: This course consists of two main parts. The part Aquatic pollution deals primarily with the
+    major chemical threats to aquatic ecosystems, i. e., acidification (of lakes), eutrophication of lakes
+    and coastal waters, and contamination (metals and organic contaminants in primarily lakes, rivers
+    and coastal waters). This is the basis for the second part dealing with the Swedish system for the
+    ranking of environmental threats, evaluation criteria for lakes and streams, as well as related legislation
+    and international agreements. The theoretical part of environmental analysis addresses the principles
+    for assessing and responding to environmentally harmful substances in aquatic ecosystems, in the context
+    of the environmental analysis cycle and the DPSIR model. The course uses various forms of environmental
+    data, various models of environmentally harmful substances and different methods remediating problems,
+    including aspects of politics and public debate. This course provides an introduction to the use of
+    geographic information systems.
+  instruction: Lectures and exercises.
+  assessment: Report from the lab exercises (1 credit) and a written exam which is taken at the end of
+    the course (4 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25251
+  sha256: 5a48fd70230b83f6896d8703c28fc125e734d20f24c4fcdcfead9001727e49b5
+  id: '25251'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.491
+      decision: review
+      reasons:
+      - score 0.491 < 0.85 (residual_ratio 0.273)

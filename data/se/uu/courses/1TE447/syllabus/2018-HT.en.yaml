@@ -1,0 +1,82 @@
+course: 1TE447
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Structural Optimisation
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-03-06'
+prerequisites:
+  text: 90 credits within the Bachelor Programme in Construction Engineering including Structural Mechanics
+    and Design, Structural Mechanics and Algebra and Vector Geometry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: the Bachelor Programme in Construction Engineering
+      - any_of:
+        - kind: course
+          title: Structural Mechanics and Design
+          code: 1TE403
+      - any_of:
+        - kind: course
+          title: Structural Mechanics
+          code: 1TE601
+sections:
+  entry_requirements: 90 credits within the Bachelor Programme in Construction Engineering including Structural
+    Mechanics and Design, Structural Mechanics and Algebra and Vector Geometry.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35504
+  sha256: 30ada7a9ad9a33dbc0639901a1bbacaebe8154ba7b9f9c60b501be396d260377
+  id: '35504'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.725
+      decision: provisional
+      reasons:
+      - score 0.725 < 0.85 (residual_ratio 0.15)

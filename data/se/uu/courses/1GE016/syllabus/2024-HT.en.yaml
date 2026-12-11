@@ -1,0 +1,141 @@
+course: 1GE016
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Inversion of Geophysical Data
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Earth Science
+    progression: A1N
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-10-19'
+learning_outcomes:
+- id: LO1
+  text: Explain the connection between linear regression, parameter estimation and inverse theory
+- id: LO2
+  text: Derive the closed form solutions to a variety of linear least squares problems
+- id: LO3
+  text: Explain the connection between continuous models and representers
+- id: LO4
+  text: Derive the Singular Value Decomposition, describe the properties of the natural inverse solution
+    and implement an algorithm for solving a simple geophysical linear inverse problem
+- id: LO5
+  text: Describe the principles of Tikhonov regularisation and critically interpret the trade-off between
+    resolution, bias and uncertainty of the Tikhonov solution
+- id: LO6
+  text: Explain the basic principles behind iterative methods for solving large linear systems of equations
+    and use the conjugate gradient method to solve a simple geophysical linear inverse problem
+- id: LO7
+  text: Use Fourier transforms to solve the deconvolution problem by water levelling regularisation
+- id: LO8
+  text: Give an account of and apply the basic methods for solving non-linear equations
+- id: LO9
+  text: Solve a simple geophysical non-linear inverse problem by Occam regularisation
+- id: LO10
+  text: Explain Bayesian approaches to inverse solutions and use apriori information to solve a simple
+    geophysical inverse problem
+modules:
+- name: Oral examination
+  credits: 7.0
+- name: Compulsory part
+  credits: 3.0
+prerequisites:
+  text: 180 credits including (1) 80 credits in physics and mathematics or (2) 70 credits in earth science
+    and 45 credits in physics and mathematics. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: physics
+      - any_of:
+        - kind: credits
+          min: 70.0
+          field: earth science
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: physics
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 credits including (1) 80 credits in physics and mathematics or (2) 70 credits
+    in earth science and 45 credits in physics and mathematics. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Explain the connection between linear regression, parameter estimation and inverse theory.
+    - Derive the closed form solutions to a variety of linear least squares problems.
+    - Explain the connection between continuous models and representers.
+    - Derive the Singular Value Decomposition, describe the properties of the natural inverse solution and implement an algorithm for solving a simple geophysical linear inverse problem.
+    - Describe the principles of Tikhonov regularisation and critically interpret the trade-off between resolution, bias and uncertainty of the Tikhonov solution.
+    - Explain the basic principles behind iterative methods for solving large linear systems of equations and use the conjugate gradient method to solve a simple geophysical linear inverse problem.
+    - Use Fourier transforms to solve the deconvolution problem by water levelling regularisation.
+    - Give an account of and apply the basic methods for solving non-linear equations.
+    - Solve a simple geophysical non-linear inverse problem by Occam regularisation.
+    - Explain Bayesian approaches to inverse solutions and use apriori information to solve a simple geophysical inverse problem.
+  content: 'Short review of mathematical tools: linear algebra, statistics, and vector algebra; linear
+    regression and linear inverse problems; discretisation of continuous inverse problems; the Singular
+    Value Decomposition; Tichonov regularisation; other methods of regularisation; Fourier techniques;
+    iterative methods, including the conjugate gradient method; non-linear regression and non-linear inverse
+    problems, including Occam''s method; Bayesian methods.'
+  instruction: Lectures, homework, problem solving and computer solution of simple geophysical inverse
+    problems using MATLAB.
+  assessment: |-
+    Oral examination (7 ECTS) and compulsory part (3 ECTS).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49351
+  sha256: ae8122acfb69de4a2e645bf1f9052aae61794cea0a5e291e3eb5ca41efa301c5
+  id: '49351'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.536
+      decision: review
+      reasons:
+      - score 0.536 < 0.85 (residual_ratio 0.276)

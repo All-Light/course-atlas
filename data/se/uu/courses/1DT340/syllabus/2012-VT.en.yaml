@@ -1,0 +1,100 @@
+course: 1DT340
+institution: uu
+lang: en
+valid_from: 2012-VT
+title: Degree Project C in Computer Science
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-04-25'
+learning_outcomes:
+- id: LO1
+  text: be able to search, collect, evaluate and interpret relevant information in a problem critically
+    and to discuss phenomena, issues and situations critically
+- id: LO2
+  text: be able to identify independently, formulate and solve problems and to carry out assignments within
+    given periods
+- id: LO3
+  text: be able to report, orally and in writing, and discuss information, problems and solutions in dialogue
+    with different groups
+- id: LO4
+  text: be able to work independently in the area of the education
+prerequisites:
+  text: 150 credits, of which at least 60 in Computer Science. Admission requires a project plan accepted
+    by the department.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+sections:
+  entry_requirements: 150 credits, of which at least 60 in Computer Science. Admission requires a project
+    plan accepted by the department.
+  learning_outcomes: |-
+    On completion of the course, the student should
+
+    - be able to search, collect, evaluate and interpret relevant information in a problem critically and to discuss phenomena, issues and situations critically
+    - be able to identify independently, formulate and solve problems and to carry out assignments within given periods
+    - be able to report, orally and in writing, and discuss information, problems and solutions in dialogue with different groups
+    - be able to work independently in the area of the education
+  content: Within the course, the student carries out an independent project in computer science. In this
+    project, the skills and abilities that should be achieved according to the aims for a Bachelor's degree
+    are used and trained. Within the project, the student applies the acquired knowledge and experience
+    in computer science on a specific problem. The project is normally of research or development nature.
+  instruction: The teaching is formed individually dependent on the specialisation of the project. Supervision
+    is given individually or in groups, but also other tuition forms can occur. Have contact with research
+    or development work,
+  assessment: The course is examined based on the implemented work and the written and oral presentation
+    of this in either Swedish or English.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25148
+  sha256: 6fc28132c8dc41992a272cd06245406733d39232aee645ab346a8f4f61c7b482
+  id: '25148'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.244
+      decision: review
+      reasons:
+      - score 0.244 < 0.85 (residual_ratio 0.471)

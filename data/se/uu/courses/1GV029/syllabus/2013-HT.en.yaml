@@ -1,0 +1,72 @@
+course: 1GV029
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Independent Project in Earth Science
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Earth Science
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-04-26'
+prerequisites:
+  text: 75 credits in earth science including progression.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: earth science
+sections:
+  entry_requirements: 75 credits in earth science including progression.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=25886
+  sha256: 556ba66883e795974e23fabfcd95336a946d83fe269614afe9b6b7326f9e552b
+  id: '25886'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

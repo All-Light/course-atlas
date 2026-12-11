@@ -1,0 +1,130 @@
+course: 1DT052
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Computer Networks I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-10'
+learning_outcomes:
+- id: LO1
+  text: Explain in a concise manner how the Internet is constructed and functions
+- id: LO2
+  text: Reason about design choices at different layers in the TCP/IP protocol stack
+- id: LO3
+  text: Use standard tools to debug a network path
+- id: LO4
+  text: Theorize about establishing and maintaining communication at different levels of abstraction
+- id: LO5
+  text: Identify and discuss usual security issues regarding computer network protocols and applications
+prerequisites:
+  text: 15 credits in mathematics and 30 credits in computer science, including at least one second course
+    in computer programming and at least 5 credits in computer architecture.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: computer architecture
+          code: 1DT093
+sections:
+  entry_requirements: 15 credits in mathematics and 30 credits in computer science, including at least
+    one second course in computer programming and at least 5 credits in computer architecture.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Explain in a concise manner how the Internet is constructed and functions.
+    - Reason about design choices at different layers in the TCP/IP protocol stack.
+    - Use standard tools to debug a network path.
+    - Theorize about establishing and maintaining communication at different levels of abstraction.
+    - Identify and discuss usual security issues regarding computer network protocols and applications.
+  content: |-
+    The course is divided into a theoretical (3 credits) and a practical part (2 credits).
+
+    Theoretical part consists of introduction to Internetworking, communicating applications, data transport, core Internet protocols (TCP, UDP, IP, ICMP), introduction to routing and forwarding, Ethernet and other physical technologies, common tools for network debugging, and introduction to data security
+
+    Practical part consists of exploring the network, data transport in practise, and setting up a small network
+  instruction: |-
+    Lectures
+
+    Supervised group work
+
+    Exercise sessions
+
+    Computer labs
+
+    Seminars
+  assessment: |-
+    The assessment in the theory section of the course consists of a combination of written and oral examinations.
+
+    The assessment in the practical section of the course consists of assignments and oral examinations.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: This course has a large overlap with 1DT094 Internet of things and therefore these
+    courses cannot be included in the same degree.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45901
+  sha256: cfb63482a1a542213da3c82f7f1ab7028ffd10ccdec0dea787a7001d9ea04587
+  id: '45901'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''The course is divided into a theoretical'''
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

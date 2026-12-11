@@ -1,0 +1,139 @@
+course: 1MA071
+institution: uu
+lang: en
+valid_from: 2016-HT
+variant: 2
+title: Mathematics and Statistics for Biologists
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-04-25'
+learning_outcomes:
+- id: LO1
+  text: master the power and logarithm laws
+- id: LO2
+  text: know the definition of the derivative and be able to compute the derivative of simple functions
+    and to use the derivative as a tool for determining extreme values
+- id: LO3
+  text: solve first and second order linear difference equations with constant coefficients
+- id: LO4
+  text: determine stable equilibria of simple discrete dynamical systems
+- id: LO5
+  text: solve simple separable differential equations, in particular the logistic equation
+- id: LO6
+  text: solve systems of linear equations, master matrix calculus and know how to compute eigenvalues
+    and eigenvectors
+- id: LO7
+  text: apply the mathematical methods covered by the course on biological models
+- id: LO8
+  text: use foundations for statistical investigations and know some methods for descriptive statistics
+- id: LO9
+  text: use basic statistical concepts and methods that are common in quantitative biology, and have a
+    general understanding of applications of statistics in some areas of biology
+- id: LO10
+  text: use simple mathematical and statistical software
+prerequisites:
+  text: 30 credits in chemistry. The Evolution and Diversity of Organism, 10 credits, Professional Qualifications
+    in Biology and Scientific Methods, 5 credits, Molecular Biology and Genetics, 5 credits, and Microbiology
+    with Infection Biology, 5 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Molecular Biology and Genetics
+          code: 1BG113
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: 30 credits in chemistry. The Evolution and Diversity of Organism, 10 credits, Professional
+    Qualifications in Biology and Scientific Methods, 5 credits, Molecular Biology and Genetics, 5 credits,
+    and Microbiology with Infection Biology, 5 credits.
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - master the power and logarithm laws;
+    - know the definition of the derivative and be able to compute the derivative of simple functions and to use the derivative as a tool for determining extreme values;
+    - solve first and second order linear difference equations with constant coefficients;
+    - determine stable equilibria of simple discrete dynamical systems;
+    - solve simple separable differential equations, in particular the logistic equation;
+    - solve systems of linear equations, master matrix calculus and know how to compute eigenvalues and eigenvectors;
+    - apply the mathematical methods covered by the course on biological models;
+    - use foundations for statistical investigations and know some methods for descriptive statistics;
+    - use basic statistical concepts and methods that are common in quantitative biology, and have a general understanding of applications of statistics in some areas of biology;
+    - use simple mathematical and statistical software.
+  content: |-
+    Powers, logarithms, allometry. The exponential function, exponential growth, difference equations. The derivative: definition, rules, derivatives of higher order, the mean value theorem, the connection between the sign of the derivative and increase/decrease of the function. Maximisation problems. Taylor’s formula. Population dynamics and discrete dynamical systems, the logistic model and the Ricker model. Matrices, vectors and linear systems of equations, determinants, eigenvalues and eigenvectors with demographic models as application. Differential equations: separable, linear and systems of linear equations. Briefly about partial differential equations.
+
+    Population, sample, natural variation. Ideas behind hypothesis-testing. Replicated experiments. Descriptive statistics. Discrete and continuous data. General ideas on sampling. Statistical tests, the binomial distribution and the sign test. The normal distribution. Estimation of mean, variance and deviation. The t-distribution, briefly about Poisson, exponential and chi2 distributions. Tests for one and two normal distributions. Paired observations. One-way and two-way analysis of variance, randomized blocks. Multiple comparisons. Correlation. Simple linear regression. Chi2 test. Wilcoxon’s rank sum test. Mathematical software.
+  instruction: Lectures ,problem solving sessions and computerlabs.
+  assessment: Written and oral presentation of a project and/or a written examination at the end of the
+    course. Compulsory assignments during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32923
+  sha256: 8f79adbb00796cc4dcab28310d2ea15c249956274cfbc2fae31fe5b8e34ac48c
+  id: '32923'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.383
+      decision: review
+      reasons:
+      - score 0.383 < 0.85 (residual_ratio 0.345)

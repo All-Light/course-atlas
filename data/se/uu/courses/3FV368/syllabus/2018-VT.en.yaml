@@ -1,0 +1,71 @@
+course: 3FV368
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Public Health A2
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Public Health
+    progression: G1F
+grading: U-G
+decision:
+  by: The Educational Board of Medicine
+  'on': '2018-03-06'
+prerequisites:
+  text: Public Health A1, 15 credits
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Public Health A1
+          code: 3FV367
+          credits: 15.0
+sections:
+  entry_requirements: Public Health A1, 15 credits
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35563
+  sha256: ffc64388c1a37902df55cb26188403e5bfea20c856df5c08e3828e65c54a657f
+  id: '35563'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

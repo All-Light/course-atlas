@@ -1,0 +1,94 @@
+course: 1TE670
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Rotating Electrical Machines
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-04-20'
+learning_outcomes:
+- id: LO1
+  text: account for the different electrical machines' functionality
+- id: LO2
+  text: perform equivalent circuit calculations for synchronous and asynchronous machines
+- id: LO3
+  text: plan and carry out measurements on electrical machines, analyse the data as well as draw and present
+    conclusions
+prerequisites:
+  text: 60 credits in Engineering and Science, including basic courses in electrical circuits and electromagnetism.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Engineering
+      - any_of:
+        - kind: course
+          title: electromagnetism
+          code: 1FA603
+sections:
+  entry_requirements: 60 credits in Engineering and Science, including basic courses in electrical circuits
+    and electromagnetism.
+  learning_outcomes: |-
+    After a successfully completed course the student should be able to:
+
+    - account for the different electrical machines' functionality,
+    - perform equivalent circuit calculations for synchronous and asynchronous machines,
+    - plan and carry out measurements on electrical machines, analyse the data as well as draw and present conclusions.
+  content: Rotating electrical machines in terms of rotating and interacting magnetic fields. Basic function
+    of DC machines. Synchronous windings, power factor and load angle. Losses, normal operation and transients
+    in synchronous machines. Asynchronous machines such as motor and generator as well as their equivalent
+    circuit. Reactive and active power.
+  instruction: Lectures, tutorials and laboratory work.
+  assessment: Written examination at the course end as well as laborative work.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34663
+  sha256: f365b86805a0ede4822f344235a8407a39dc619c302d93ae32d069adc22fa76e
+  id: '34663'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

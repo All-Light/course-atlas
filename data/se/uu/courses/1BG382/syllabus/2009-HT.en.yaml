@@ -1,0 +1,99 @@
+course: 1BG382
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Ecology D
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-04-21'
+prerequisites:
+  text: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75 credits in
+    Biology. Biology courses should include Cell Biology, Genetics and Gene Technology, Structure and
+    Physiology of Organisms, and Ecology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: Biology
+      - any_of:
+        - kind: course
+          title: Cell Biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Genetics
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: Physiology
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+    equivalent_ok: true
+sections:
+  entry_requirements: At least two years of basic courses in Natural Sciences, equivalent to 50 points/75
+    credits in Biology. Biology courses should include Cell Biology, Genetics and Gene Technology, Structure
+    and Physiology of Organisms, and Ecology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=19070
+  sha256: 5bf144245236c709487709aba10dfd33790c48bedfa4b8f138cae12af1f327c9
+  id: '19070'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.209
+      decision: review
+      reasons:
+      - score 0.209 < 0.85 (residual_ratio 0.394)

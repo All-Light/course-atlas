@@ -1,0 +1,94 @@
+course: 5NS119
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Old Norse Philology
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Scandinavian Studies
+    progression: A1N
+  - field: Swedish
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2017-10-18'
+prerequisites:
+  text: A Bachelor's degree including (1) The Emergence of the Swedish Language, 7.5 credits, and (2)
+    Older Swedish Texts, 7.5 credits, or Old Icelandic, 7.5 credits. Proficiency in Swedish and English
+    equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: course
+          title: The Emergence of the Swedish Language
+          code: 5NS219
+          credits: 7.5
+      - any_of:
+        - kind: course
+          title: Older Swedish Texts
+          code: 5NS210
+          credits: 7.5
+        - kind: course
+          title: Old Icelandic
+          code: 5NS115
+          credits: 7.5
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree including (1) The Emergence of the Swedish Language, 7.5 credits,
+    and (2) Older Swedish Texts, 7.5 credits, or Old Icelandic, 7.5 credits. Proficiency in Swedish and
+    English equivalent to the general entry requirements for first-cycle (Bachelor's level) studies.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35291
+  sha256: 1320bed3de38f4970e26ec00b3c923f1aeb821ffdf3e643bfca12f57c8040acc
+  id: '35291'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

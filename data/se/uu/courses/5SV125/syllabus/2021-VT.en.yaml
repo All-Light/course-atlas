@@ -1,0 +1,88 @@
+course: 5SV125
+institution: uu
+lang: en
+valid_from: 2021-VT
+title: Runology
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Swedish
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-09-07'
+prerequisites:
+  text: Swedish Language A, 30 credits, and Swedish Language B, 30 credits, or Scandinavian Languages
+    A, 30 credits, and Scandinavian Languages B, 30 credits, or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swedish Language A
+          code: 5SV228
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Swedish Language B
+          code: 5SV229
+          credits: 30.0
+        - kind: course
+          title: Scandinavian Languages A
+          code: 5NS310
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Scandinavian Languages B
+          code: 5NS229
+          credits: 30.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Swedish Language A, 30 credits, and Swedish Language B, 30 credits, or Scandinavian
+    Languages A, 30 credits, and Scandinavian Languages B, 30 credits, or the equivalent.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=43773
+  sha256: da1e889be07d45a77f4f4ea937d62de8ef1fd4bc314a75c8f27245219a8f3e3e
+  id: '43773'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,92 @@
+course: 1DL450
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Advanced Functional Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-10'
+prerequisites:
+  text: 120 credits including 40 credits in computer science and 20 credits in mathematics. Computer Programming
+    II and Functional Programming I, or Program Design, or the equivalent. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Functional Programming I
+          code: 1DL330
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 40 credits in computer science and 20 credits in mathematics.
+    Computer Programming II and Functional Programming I, or Program Design, or the equivalent. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42648
+  sha256: 78b53c53d7a05208cd940d0a8650df6a954984a42d33e2bdd804d06ee0a4d50e
+  id: '42648'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

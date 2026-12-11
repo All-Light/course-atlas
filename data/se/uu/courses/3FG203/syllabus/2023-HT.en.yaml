@@ -1,0 +1,76 @@
+course: 3FG203
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Drug Formulation and Drug Delivery
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+  - field: Pharmaceutical Sciences
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-10-05'
+prerequisites:
+  text: Participation in Pharmaceutics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pharmaceutics
+          code: 3FG202
+sections:
+  entry_requirements: Participation in Pharmaceutics
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47596
+  sha256: d51a45d68a35fa22180fa4ac0d85f93d39703e69b3a2a9a9dacac604ff326dae
+  id: '47596'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

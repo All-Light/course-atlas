@@ -1,0 +1,85 @@
+course: 1DT038
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Computer Architecture I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-05-14'
+modules:
+- name: The theoretical part covers
+  credits: 3.0
+- name: The practical part covers
+  credits: 2.0
+prerequisites:
+  text: Computer programming II or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Computer programming II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: Computer programming II or the equivalent.
+  learning_outcomes: The students should be able to give a thorough description of the structure and function
+    of a computer in terms of parts like its control unit, I/O system, and memory system. The students
+    should also be able to write elementary programs in assembly language.
+  content: The von Neumann architecture, RISC and CISC architectures. Assembly programming. Machine operations
+    and instructions. Memory organisation, buses, I/O. Components of the CPU, the control unit.
+  instruction: Lectures and assignments.
+  assessment: The theoretical part covers 3 credits and is examined with exam and assignments. The practical
+    part covers 2 credits and is examined with assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27826
+  sha256: 925c233a9144704878d31b638f6791e9e048e80024389960cc6abceb497dc631
+  id: '27826'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

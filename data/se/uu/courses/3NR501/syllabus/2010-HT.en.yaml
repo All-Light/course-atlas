@@ -1,0 +1,68 @@
+course: 3NR501
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: The Medical History
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Caring Sciences
+    progression: G1N
+grading: U-G
+decision:
+  by: The Educational Board of Medicine/Chair
+  'on': '2010-06-30'
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21759
+  sha256: 165336cf735d47efe9e501c0e477907337d5f3e4b713ffa2343caf0bd8902c14
+  id: '21759'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,70 @@
+course: 5LV310
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Literature A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Literature
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2023-02-13'
+prerequisites:
+  text: General entry requirements and History 1b or 1a1+1a2, Social Studies 1b or 1a1+1a2
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and History 1b or 1a1+1a2, Social Studies 1b or 1a1+1a2
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48812
+  sha256: 39126807c341707b9157e24456f99e1e9f0371dd56d3307920af5b75fbe75d5e
+  id: '48812'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

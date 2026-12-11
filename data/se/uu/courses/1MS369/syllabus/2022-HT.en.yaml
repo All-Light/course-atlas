@@ -1,0 +1,111 @@
+course: 1MS369
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Generalised Linear Models
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-10-11'
+learning_outcomes:
+- id: LO1
+  text: give an account of the idea of generalising of linear modelling
+- id: LO2
+  text: find the right link function
+- id: LO3
+  text: apply the maximum likelihood inference to general linear models
+- id: LO4
+  text: give an account of the quasi likelihood approach
+- id: LO5
+  text: carry out tests in general linear models
+- id: LO6
+  text: use R for analysing real data sets
+- id: LO7
+  text: be able to interpret the results in practical examples
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Participation in Regression Analysis. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Regression Analysis
+          code: 1MS555
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. Participation in Regression Analysis.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of the idea of generalising of linear modelling;
+    - find the right link function
+    - apply the maximum likelihood inference to general linear models;
+    - give an account of the quasi likelihood approach;
+    - carry out tests in general linear models;
+    - use R for analysing real data sets;
+    - be able to interpret the results in practical examples.
+  content: Models with different link functions. Binary (logistic) regression, Estimation and model fitting.
+    Residual analysis. Mixed effext models. Hierarchical models. Practical examples. R commands.
+  instruction: Lectures and computer sessions.
+  assessment: |-
+    Written examination at the end of the course. Complulsory assignments during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45538
+  sha256: 3410ff1e8184919668e2de94e2eafb5cd03231d13840939e571238a783753090
+  id: '45538'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

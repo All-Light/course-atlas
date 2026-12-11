@@ -1,0 +1,117 @@
+course: 1RT720
+institution: uu
+lang: en
+valid_from: 2024-HT
+title: Deep Learning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Data Science
+    progression: A1F
+  - field: Image Analysis and Machine Learning
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: describe and use backpropagation together with gradient descent and stochastic gradient descent
+    to optimize a model
+- id: LO2
+  text: implement a fully interconnected multilayer neural network from scratch
+- id: LO3
+  text: explain under- and over-fitting and what can be done to avoid these
+- id: LO4
+  text: compare and analyze different kinds of regularization techniques for deep neural networks
+- id: LO5
+  text: use modern environments for deep machine learning to solve practical data processing and analysis
+    problems
+- id: LO6
+  text: construct and analyze deep neural networks for image data, time series data, and graph data
+prerequisites:
+  text: 120 credits. Participation in Statistical Machine Learning and a second programming course. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Statistical Machine Learning
+          code: 1RT700
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits. Participation in Statistical Machine Learning and a second programming
+    course. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After passing the course the student should be able to:
+
+    - describe and use backpropagation together with gradient descent and stochastic gradient descent to optimize a model;
+    - implement a fully interconnected multilayer neural network from scratch;
+    - explain under- and over-fitting and what can be done to avoid these;
+    - compare and analyze different kinds of regularization techniques for deep neural networks;
+    - use modern environments for deep machine learning to solve practical data processing and analysis problems;
+    - construct and analyze deep neural networks for image data, time series data, and graph data;
+  content: Data-driven regression and classification, linear classification, activation functions, various
+    cost functions, gradient-based optimization with backpropagation. Convolutional neural networks (CNNs).
+    Transformers. Graph neural networks (GNNs). Large-scale optimization and regularisation techniques
+    for training deep models. Different architectures and applications. Possibilities and limitations
+    with deep learning.
+  instruction: Lectures, laboratory work, assignments.
+  assessment: Written exam, oral and written presentation of assignments.
+  other_directives: Cannot be included in the same degree as 1MD120 Deep Learning for Image Analysis.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=49438
+  sha256: bf9e5bc6056355abffafc6691682411c489462597d1f1349f5e205441ffe6937
+  id: '49438'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

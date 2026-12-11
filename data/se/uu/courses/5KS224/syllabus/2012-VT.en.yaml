@@ -1,0 +1,69 @@
+course: 5KS224
+institution: uu
+lang: en
+valid_from: 2012-VT
+title: Modern Irish III
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: The Board of the Department of English
+  'on': '2012-05-23'
+prerequisites:
+  text: Completed course Modern Irish II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Modern Irish II
+          code: 5KS234
+sections:
+  entry_requirements: Completed course Modern Irish II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=24152
+  sha256: bff85f7656caf811807afb74209f759e4e8a958ebf0d8eac403635db6cbd1721
+  id: '24152'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

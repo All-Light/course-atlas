@@ -1,0 +1,79 @@
+course: 1TM135
+institution: uu
+lang: en
+valid_from: 2021-HT
+title: Project Course in Materials for Biomedical Applications
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materials Engineering
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-02'
+prerequisites:
+  text: 120 credits in science/engineering. Biomaterials I. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Biomaterials I
+          code: 1KB263
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Biomaterials I. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=44118
+  sha256: 32c5c9c8f90366ec1c438f938c01ab2e0f7f6c5acd748969cc318186eb9a0d8f
+  id: '44118'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

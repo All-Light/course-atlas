@@ -1,0 +1,123 @@
+course: 1FA102
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Mechanics II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-11-11'
+learning_outcomes:
+- id: LO1
+  text: account for fundamental quantities for rigid body kinematics and dynamics
+- id: LO2
+  text: describe and apply the theory for rigid body mechanics, built from relations between fundamental
+    quantities starting from Eulers I and II laws
+- id: LO3
+  text: describe and apply the theory of vibrations and mechanical waves
+- id: LO4
+  text: analyse physical processes and discuss technical applications by constructing, using relevant
+    approximations, a mechanical model and using mathematical methods to analyse models for planar motion
+- id: LO5
+  text: show analytical problem solving skills for mechanical and engineering applications and be able
+    to account for relevant approximations
+- id: LO6
+  text: carry out physical experiments, explain and justify the results in writing and orally
+modules:
+- name: Written test at the end of the course combined with non-compulsory written continuous examination,
+    which may replace part of the test
+  credits: 4.0
+- name: Laboratory exercises with oral and written presentation
+  credits: 1.0
+prerequisites:
+  text: Participation in Algebra and Geometry, Mechanics Basic Course. Several Variable Calculus, Limited
+    Version can be taken in parallel.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus, Limited Version
+          code: 1MA017
+          concurrent_ok: true
+sections:
+  entry_requirements: Participation in Algebra and Geometry, Mechanics Basic Course. Several Variable
+    Calculus, Limited Version can be taken in parallel.
+  learning_outcomes: |-
+    After completing the course the student should be able to:
+
+    - account for fundamental quantities for rigid body kinematics and dynamics.
+    - describe and apply the theory for rigid body mechanics, built from relations between fundamental quantities starting from Eulers I and II laws.
+    - describe and apply the theory of vibrations and mechanical waves.
+    - analyse physical processes and discuss technical applications by constructing, using relevant approximations, a mechanical model and using mathematical methods to analyse models for planar motion
+    - show analytical problem solving skills for mechanical and engineering applications and be able to account for relevant approximations.
+    - carry out physical experiments, explain and justify the results in writing and orally.
+  content: |-
+    Planar kinematics and dynamics of rigid bodies. Force, momentum, impuls, moment (torque), angular momentum, moment of inertia.
+
+    Eulers laws for planar motion, translation and rotation. Work and energy. Collisions. Statics for rigid bodies.
+
+    Vibrations. Limitations of the rigid body approximation; elasticity and mechanical waves. Simple machine elements, for example gears and clutches. Models for the motion of rigid bodies and applications. Experimental work, labs, oral and written presentation.
+  instruction: Lectures, problem solving sessions and laboratory work. Guest lecture or study visit.
+  assessment: |-
+    Written test at the end of the course combined with non-compulsory written continuous examination, which may replace part of the test (4 credits). Laboratory exercises with oral and written presentation (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45992
+  sha256: cd9f448cc1335705e88dcf011ebafa3fb69335001c282801068945c0a620c5ae
+  id: '45992'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

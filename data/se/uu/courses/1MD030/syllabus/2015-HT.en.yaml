@@ -1,0 +1,119 @@
+course: 1MD030
+institution: uu
+lang: en
+valid_from: 2015-HT
+title: Medical Informatics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Human-Computer Interaction
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-27'
+learning_outcomes:
+- id: LO1
+  text: determine which problems in health care practice are appropriate to address, including ethical
+    and safety positions, by using computerised methods for visualisation and analysis
+- id: LO2
+  text: account for how practices within health care can be supported by computerised tools
+- id: LO3
+  text: select and apply appropriate methods, e.g. from image analysis, for addressing specific problems
+    in health care
+- id: LO4
+  text: describe how the requirements of different stakeholders within health care (e.g. physicians, nurses,
+    lab analysts) can be studied and fulfiled
+- id: LO5
+  text: describe the challenges in designing advanced data analysis and information systems for health
+    care practice
+- id: LO6
+  text: account for the challenges in deploying and using advanced data analysis and information systems
+    in health care practice
+modules:
+- name: Written tests and assignments
+  credits: 3.0
+- name: Oral and written presentation of project work
+  credits: 2.0
+prerequisites:
+  text: 120 credits with 60 credits science studies including a course at Master's level in Computer Supported
+    Image Analysis, e.g., 1TD396, or a course at Master's level in Human-Computer Interaction.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with 60 credits science studies
+      - any_of:
+        - kind: course
+          code: 1TD396
+        - kind: course
+          title: Human-Computer Interaction
+          code: 1MD016
+sections:
+  entry_requirements: 120 credits with 60 credits science studies including a course at Master's level
+    in Computer Supported Image Analysis, e.g., 1TD396, or a course at Master's level in Human-Computer
+    Interaction.
+  learning_outcomes: |-
+    In order to pass, the student must be able to
+
+    - determine which problems in health care practice are appropriate to address, including ethical and safety positions, by using computerised methods for visualisation and analysis
+    - account for how practices within health care can be supported by computerised tools
+    - select and apply appropriate methods, e.g. from image analysis, for addressing specific problems in health care
+    - describe how the requirements of different stakeholders within health care (e.g. physicians, nurses, lab analysts) can be studied and fulfiled
+    - describe the challenges in designing advanced data analysis and information systems for health care practice
+    - account for the challenges in deploying and using advanced data analysis and information systems in health care practice
+  content: Medical documentation and electronic patient records. Image capturing, analysis and processing
+    techniques. Medical terminology and standards. Modelling, simulation, and visualisation as tools for
+    diagnosis and therapy. Medical knowledge representation and decision support. User interfaces in health
+    care. Telemedicine.
+  instruction: Lectures. Project work in groups. Guest lectures. Study visits. Tutoring of group work.
+  assessment: Written tests and assignments (3 credits). Oral and written presentation of project work
+    (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31142
+  sha256: 72765fec05e68c5919dd533bce59c9578fb947767a407f6f0ed4f67b6d70d726
+  id: '31142'
+extraction:
+  pipeline: 0.1.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.563
+      decision: review
+      reasons:
+      - score 0.563 < 0.85 (residual_ratio 0.258)
