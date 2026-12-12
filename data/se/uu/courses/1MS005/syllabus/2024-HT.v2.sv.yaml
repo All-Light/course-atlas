@@ -1,0 +1,115 @@
+course: 1MS005
+institution: uu
+lang: sv
+valid_from: 2024-HT
+variant: 2
+title: Sannolikhet och statistik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-13'
+learning_outcomes:
+- id: LO1
+  text: genomföra enkla beräkningar av sannolikheter och betingade sannolikheter och därvid kunna använda
+    metoder för oberoende händelser
+- id: LO2
+  text: redogöra för grundläggande egenskaper hos stokastiska variabler och de vanligaste sannolikhetsfördelningarna,
+    samt beräkna väntevärden och varians för dessa
+- id: LO3
+  text: förklara innebörden av stora talens lag och centrala gränsvärdessatsen, samt genomföra approximativa
+    beräkningar av sannolikheter utgående från dessa, speciellt med metodik för normalfördelningen
+- id: LO4
+  text: använda probabilistiska metoder inom något tillämpningsområde
+- id: LO5
+  text: redogöra för grunderna för statistiska undersökningar och för metoder inom beskrivande statistik
+- id: LO6
+  text: konstruera punkt- och intervallskattningar för några statistiska typproblem
+- id: LO7
+  text: konstruera skattningar i samband med enkel linjär regression
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: Genomgången kurs i antingen Algebra och geometri eller Baskurs i matematik. Envariabelanalys ska
+    vara genomgången eller läsas parallellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+          concurrent_ok: true
+sections:
+  entry_requirements: Genomgången kurs i antingen Algebra och geometri eller Baskurs i matematik. Envariabelanalys
+    ska vara genomgången eller läsas parallellt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - genomföra enkla beräkningar av sannolikheter och betingade sannolikheter och därvid kunna använda metoder för oberoende händelser;
+    - redogöra för grundläggande egenskaper hos stokastiska variabler och de vanligaste sannolikhetsfördelningarna, samt beräkna väntevärden och varians för dessa;
+    - förklara innebörden av stora talens lag och centrala gränsvärdessatsen, samt genomföra approximativa beräkningar av sannolikheter utgående från dessa, speciellt med metodik för normalfördelningen;
+    - använda probabilistiska metoder inom något tillämpningsområde;
+    - redogöra för grunderna för statistiska undersökningar och för metoder inom beskrivande statistik;
+    - konstruera punkt- och intervallskattningar för några statistiska typproblem;
+    - konstruera skattningar i samband med enkel linjär regression.
+  content: Sannolikhetsbegreppet. Oberoende och betingad sannolikhet. Stokastiska variabler. Vanliga sannolikhetsfördelningar.
+    Bivariata och betingade fördelningar. Väntevärde och varians. Stora talens lag. Centrala gränsvärdessatsen.
+    Tillämpade sannolikhetsproblem. Statistiska undersökningar. Beskrivande statistik. Punkt- och intervallskattningar.
+    Regressionsanalys.
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut (4 hp), inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50192
+  sha256: 1a1f356bf76dace0dbd6f6ad950f953989c967ceac15fa6b37ae25e776e2b758
+  id: '50192'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

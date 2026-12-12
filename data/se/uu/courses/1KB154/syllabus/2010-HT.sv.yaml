@@ -1,0 +1,112 @@
+course: 1KB154
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Tillämpad analys av komplexa prover
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-22'
+learning_outcomes:
+- id: LO1
+  text: utföra för en analytisk problemställningen relevant litteratursökning
+- id: LO2
+  text: välja, planera och utföra en fullständig analysprocedur för att besvara analytiska frågeställningar
+    med relevans för dagens forskning inom analytisk kemi
+- id: LO3
+  text: utvärdering av multivariata data
+- id: LO4
+  text: redovisa erhållna resultat muntligt på svenska och engelska i form av minisymposium
+- id: LO5
+  text: redovisa erhållna resultat skriftligt på engelska i form av vetenskaplig artikel och som poster
+- id: LO6
+  text: utföra laborationsarbete på ett vetenskapligt sätt med relevant dokumentation samt risk och säkerhetsbedömning
+prerequisites:
+  text: 120 hp med 90 hp kemi, Separation och masspektrometri, 15 hp eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp kemi
+      - any_of:
+        - kind: course
+          title: Separation och masspektrometri
+          code: 1KB153
+          credits: 15.0
+sections:
+  entry_requirements: 120 hp med 90 hp kemi, Separation och masspektrometri, 15 hp eller motsv.
+  learning_outcomes: |-
+    Efter godänd kurs ska den studerande kunna
+
+    - utföra för en analytisk problemställningen relevant litteratursökning
+    - välja, planera och utföra en fullständig analysprocedur för att besvara analytiska frågeställningar med relevans för dagens forskning inom analytisk kemi
+    - utvärdering av multivariata data
+    - redovisa erhållna resultat muntligt på svenska och engelska i form av minisymposium
+    - redovisa erhållna resultat skriftligt på engelska i form av vetenskaplig artikel och som poster
+    - utföra laborationsarbete på ett vetenskapligt sätt med relevant dokumentation samt risk och säkerhetsbedömning
+  content: 'Metodik och praktisk tillämpning av fullständiga analysförfaranden omfattande avancerade metoder
+    för: provtagning, upplösningsförfarande, extraktion, fraktionering, anrikning av komponenter ur sammansatta
+    prov, separationsmetoder, slutbestämning samt utvärdering av resultat. Analys av variationsbidrag
+    i resultat från olika källor med ANOVA. Utvärdering av resultat med multivariata metoder som PCA,
+    PLS. Vetenskaplig litteratur i analytisk kemi.'
+  instruction: |-
+    Undervisningen meddelas i form av föreläsningar, demonstrationer, projektinriktade laborationer individuellt och i grupp, seminarier, minisymposium och eventuellt studiebesök.
+
+    Laborationer, projekt, seminarier, minisymposium och eventuellt studiebesök är obligatoriska.
+  assessment: Prov anordnas under kursens gång och/eller vid slutet av kursen. För att kursen skall betygsättas
+    fordras att laborationsarbetet redovisats och godkänts. I kursen ingående laborationer och projekt
+    är poängsatta till 10 hp. Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet
+    och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21111
+  sha256: bb1b7fb3d4c8fdbe9ab8087a9120b162c9e037f804ccef9f177ca9a3da711916
+  id: '21111'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 10.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

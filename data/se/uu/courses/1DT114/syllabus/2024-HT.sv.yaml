@@ -1,0 +1,119 @@
+course: 1DT114
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Datasäkerhet och integritet
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: analysera säkerhets- och integritetsaspekter från både holistiska och detaljperspektiv i datahanteringsprocessen
+- id: LO2
+  text: förklara och jämföra algoritmiska, tekniska och fysiska åtgärder och ansatser för att uppnå säkerhet
+    och integritet vid datahantering
+- id: LO3
+  text: diskutera avvägningar och gränser för säker och integritetsbevarande dataanalys
+- id: LO4
+  text: reflektera över juridiska och etiska frågor i ett dataanalysscenario
+modules:
+- name: Kursen examineras kontinuerligt genom muntlig och skriftlig redovisning
+  credits: 3.0
+- name: Genom en skriftlig rapport
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive en fortsättningskurs i programmering. Genomgången kurs i maskininlärning. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: maskininlärning
+          code: 2ST129
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive en fortsättningskurs i programmering. Genomgången kurs i maskininlärning.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera säkerhets- och integritetsaspekter från både holistiska och detaljperspektiv i datahanteringsprocessen.
+    - förklara och jämföra algoritmiska, tekniska och fysiska åtgärder och ansatser för att uppnå säkerhet och integritet vid datahantering.
+    - diskutera avvägningar och gränser för säker och integritetsbevarande dataanalys.
+    - reflektera över juridiska och etiska frågor i ett dataanalysscenario.
+  content: Kursen introducerar säkerhets- och integritetsutmaningar i datahanteringsprocessen. Koncept
+    kring säkerhetshot, säker beräkning, integritetsbevarande datahantering, samt säkerhetsfrågor relaterade
+    till maskininlärning introduceras.
+  instruction: Föreläsningar, seminarier, laborationer, uppgifter.
+  assessment: |-
+    Kursen examineras kontinuerligt genom muntlig och skriftlig redovisning (3hp) samt genom en skriftlig rapport (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte räknas in i examen med Säkerhet och integritet (1DT098).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49564
+  sha256: cf34b8502e665f9f06d5aa3b09fb42a0a2883e3af2a0fbb9b2e0dd6de174b50d
+  id: '49564'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

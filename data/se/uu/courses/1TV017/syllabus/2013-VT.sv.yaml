@@ -1,0 +1,104 @@
+course: 1TV017
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Självständigt arbete i miljö och vattenteknik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-06'
+prerequisites:
+  text: 120 hp godkända inom civilingenjörsprogrammet i miljö- och vattenteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: godkända inom civilingenjörsprogrammet i miljö-
+sections:
+  entry_requirements: 120 hp godkända inom civilingenjörsprogrammet i miljö- och vattenteknik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - visa både fördjupade och breddade kunskaper inom teknikområdet miljö- och vattenteknik,
+    - praktiskt planera och genomföra ett större projekt på ett strukturerat och organiserat sätt, som efterliknar yrkeslivet,
+    - visa förmåga att självständigt identifiera, formulera och lösa problem samt att genomföra uppgifter inom givna tidsramar,
+    - sammanställa och använda och på ett kritiskt sätt tolka information från olika relevanta teknikområden baserat på vetenskapsteori och forskningsmetodik, samt väga in samhälleliga och etiska aspekter,
+    - redovisa sina kunskaper på svenska och i viss utsträckning på engelska för olika målgrupper både i vetenskaplig och populärvetenskaplig form,
+    - ge konstruktiv kritik till andras muntliga och skriftliga presentationer samt
+
+    presentera projekt skriftligt och muntligt på ett pedagogiskt sätt.
+  content: Det självständiga arbetet görs som projekt och avser att träna hur projekt planeras, leds och
+    genomförs inom yrkeslivet. Inom kursen arbetar studenterna i större projektgrupper för att få färdighetsträning
+    i projektmetodik. Kursen integrerar, fördjupar och utvecklar studentens färdigheter inom ett avgränsat
+    område av det som behandlats inom tidigare genomförda kurser på programmet. Studenten väljer själv
+    ämnesområde genom sitt val bland de projekt som erbjuds. Särskild vikt läggs vid träning i att kunna
+    rapportera skriftligt genom att självständigt författa en hel eller del av en projektrapport som ska
+    vara läsvärd för en specificerad läsekrets. Dessutom ska arbetet redovisas både muntligt och skriftligt.
+  instruction: Undervisningen ges i form av föreläsningar, seminarier och grupphandledning. Arbetet genomförs
+    till största delen som ett projektarbete och bedrivs i en projektgrupp.
+  assessment: |-
+    Examination sker i form av
+
+    - skrivandet av en teknisk rapport, som kan vara självständigt författad omfattande hela arbetet eller en tydligt identifierbar del av en gemensam rapport,
+
+    - en muntlig presentation med opponering samt
+
+    - en skriven populärvetenskaplig sammanfattning på svenska eller engelska.
+
+    Aktivt deltagande i seminarier och gruppövningar.
+  other_directives: På grund av kursens upplägg (studenterna arbetar i projektgrupper) krävs närvaro under
+    hela kursen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27716
+  sha256: cc630bcce5225185a639bb378dce1d3c6e0e2253c37d56e69d61846f10aed389
+  id: '27716'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''ge konstruktiv kritik till andras muntliga och skriftliga
+        presentationer present'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

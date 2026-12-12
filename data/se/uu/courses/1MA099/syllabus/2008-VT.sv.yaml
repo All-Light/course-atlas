@@ -1,0 +1,104 @@
+course: 1MA099
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Variationskalkyl
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-01-17'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grunderna för variationskalkyl och för dess tillämpningar inom matematik och fysik
+- id: LO2
+  text: beskriva brakistokronproblemet på matematisk form och lösa det
+- id: LO3
+  text: lösa isoperimetriska typproblem
+- id: LO4
+  text: lösa enklare begynnelse- och randvärdesproblem genom att använda flerdimensionell analys
+- id: LO5
+  text: formulera maximumprinciper för olika ekvationer och härleda konsekvenser
+- id: LO6
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO7
+  text: använda kursens teori, metoder och tekniker för problemlösning
+- id: LO8
+  text: presentera matematiska resonemang för andra
+prerequisites:
+  text: Flerdimensionell analys, Transformmetoder.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+sections:
+  entry_requirements: Flerdimensionell analys, Transformmetoder.
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten kunna
+
+    - redogöra för grunderna för variationskalkyl och för dess tillämpningar inom matematik och fysik;
+    - beskriva brakistokronproblemet på matematisk form och lösa det;
+    - lösa isoperimetriska typproblem;
+    - lösa enklare begynnelse- och randvärdesproblem genom att använda flerdimensionell analys;
+    - formulera maximumprinciper för olika ekvationer och härleda konsekvenser;
+    - formulera viktigare resultat och satser inom kursens område;
+    - använda kursens teori, metoder och tekniker för problemlösning;
+    - presentera matematiska resonemang för andra.
+  content: |-
+    Variationskalkylen handlar om max/min-problem där variabeln inte är ändligtdimensionell utan istället utgörs av funktioner. Kursen behandlar variationskalkylens grunder och ger exempel på några (klassiska och moderna) tillämpningar inom fysik och ingenjörsvetenskap.
+
+    Euler–Lagrangeekvationen. Brakistokronen. Minimala rotationsytor. Isoperimetriska problem. Fermats princip (geometrisk optik). Hamiltons princip (partikeldynamik), Lagranges och Hamiltons rörelseekvationer, Hamilton–Jacobiekvationen, minsta verkans princip. Euler–Lagrangeekvationen för flera oberoende variabler. Minimalytor. Svängande strängar och membran, egenfunktionsutvecklingar. Kvantmekanik: Schrödingerekvationen. Noethers sats. Ritzoptimering. Maximumprincipen samt tillämpningar.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt och eventuellt muntligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter
+    under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15463
+  sha256: 0250454c7fadce53c1ec2009c9c84513e637fa34637d06ba47abba80ac0f9bbe
+  id: '15463'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

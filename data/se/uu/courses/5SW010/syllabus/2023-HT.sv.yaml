@@ -1,0 +1,91 @@
+course: 5SW010
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Swahilitexter
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-03-03'
+learning_outcomes:
+- id: LO1
+  text: läsa medelsvåra swahilitexter högt med ett begripligt uttal
+- id: LO2
+  text: översätta medelsvåra swahilitexter till svenska
+- id: LO3
+  text: använda ytterligare ca 300 ord och fraser
+- id: LO4
+  text: ta ut satsdelar och analysera ordformer i medelsvåra swahilitexter
+- id: LO5
+  text: identifiera och översiktligt diskutera sitt behov av ytterligare kunskap för ökad textförståelse
+prerequisites:
+  text: Swahili, introduktionskurs
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Swahili, introduktionskurs
+  learning_outcomes: |-
+    För betyget godkänd ska studenten efter avslutad kurs kunna
+
+    - läsa medelsvåra swahilitexter högt med ett begripligt uttal
+    - översätta medelsvåra swahilitexter till svenska
+    - använda ytterligare ca 300 ord och fraser
+    - ta ut satsdelar och analysera ordformer i medelsvåra swahilitexter
+    - identifiera och översiktligt diskutera sitt behov av ytterligare kunskap för ökad textförståelse.
+  content: Kursen syftar till att ge färdigheter i att läsa, översätta och analysera texter på swahili.
+    Detta innefattar både skönlitterär text (drama och prosa) och journalistisk och/eller facklitteratur.
+  instruction: Undervisningen består av lektioner, övningar och examinerande moment. Studentens egna lärandeaktiviteter
+    är av avgörande vikt för arbetet på kursen.
+  assessment: |-
+    Examination består av ordkunskapsprov, en muntlig examination och en skriftlig examination. För betyget G (godkänd) krävs G på samtliga examinerande moment. För betyget VG (väl godkänd) krävs dessutom VG på den skriftliga examinationen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får inte tas med i examen tillsammans med Swahili A (5SW000).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48854
+  sha256: b54ec7a30695743c94531be2eb411bbd79179cf1d4749993bedc5a9035d6c07d
+  id: '48854'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 1)

@@ -1,0 +1,129 @@
+course: 1DL450
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Avancerad funktionell programmering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: skriva program i Haskell, Erlang och Lisp
+- id: LO2
+  text: använda högre ordningens funktioner, och fortsättningar (continuations)
+- id: LO3
+  text: använda lat evaluering och oändliga datastrukturer i Haskell
+- id: LO4
+  text: använda Erlangs processbegrepp och lösa programmeringsuppgifter i Erlang genom att organisera
+    dem som system av kommunicerande processer
+- id: LO5
+  text: skriva program som interpreterar, transformerar och analyserar Lisp-program i Lisp, samt förstå
+    och använda Lisps macro-begrepp
+modules:
+- name: Tentamen
+  credits: 2.0
+- name: Obligatoriska uppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp varav 40 hp datavetenskap och 20 hp matematik. Programmeringsteknik II och Funktionell
+    Programmering I, alternativt Programkonstruktion, eller motsvarande. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Funktionell Programmering I
+          code: 1DL330
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp varav 40 hp datavetenskap och 20 hp matematik. Programmeringsteknik II och
+    Funktionell Programmering I, alternativt Programkonstruktion, eller motsvarande. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - skriva program i Haskell, Erlang och Lisp,
+    - använda högre ordningens funktioner, och fortsättningar (continuations),
+    - använda lat evaluering och oändliga datastrukturer i Haskell,
+    - använda Erlangs processbegrepp och lösa programmeringsuppgifter i Erlang genom att organisera dem som system av kommunicerande processer,
+    - skriva program som interpreterar, transformerar och analyserar Lisp-program i Lisp, samt förstå och använda Lisps macro-begrepp,
+  content: Programspråken Haskell, Erlang och Lisp. Högre ordningens funktioner, fortsättningar, lat evaluering
+    i Haskell, kommunicerande process i Erlang, program som data (metaprogrammering) i Lisp.
+  instruction: Föreläsningar, laborationer och obligatoriska uppgifter.
+  assessment: |-
+    Tentamen 2 hp och obligatoriska uppgifter 3 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38384
+  sha256: 2c8e02ca8e3285a6e980bf35250ae6ecb2edb2d8c39d8a0f0edbc9790df60ccd
+  id: '38384'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.662
+      decision: provisional
+      reasons:
+      - score 0.662 < 0.85 (residual_ratio 0.192)

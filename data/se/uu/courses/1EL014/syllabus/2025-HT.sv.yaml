@@ -1,0 +1,157 @@
+course: 1EL014
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Maskininlärning för sakernas internet
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: förklara prestandamått och algoritmer för maskininlärning för resursbegränsade enheter
+- id: LO2
+  text: identifiera och analysera möjligheter och avvägningar för maskininlärning för resursbegränsade
+    för enheter inom sakernas internet (IoT)
+- id: LO3
+  text: föreslå och kritiskt analysera lösningsdesign för typisk maskininlärning inom IoT
+- id: LO4
+  text: designa och implementera maskininlärningslösningar för resursbegränsade IoT-enheter och nätverk
+    i laborationer
+modules:
+- name: Skriftlig examination
+  credits: 3.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp varav 90 hp inom teknik/naturvetenskap inklusive 5 hp programmering med Python eller C.
+    Genomgången Datakommunikation eller Internet of Things/Sakernas internet eller Distribuerade informationssystem
+    eller Digital kommunikation. Genomgången Sannolikhet och statistik eller Statistik för ingenjörer.
+    Genomgången Naturliga beräkningsmetoder för maskininlärning eller Statistisk maskininlärning eller
+    Artificiell Intelligens för Industriell Analys. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: programmering med Python
+          code: 1TG322
+        - kind: course
+          title: Internet of Things
+          code: 1EL011
+        - kind: course
+          title: Sakernas internet
+          code: 1EL011
+        - kind: course
+          title: Distribuerade informationssystem
+          code: 1DT066
+        - kind: course
+          title: Digital kommunikation
+          code: 1TE747
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+        - kind: course
+          title: Statistik för ingenjörer
+          code: 1MS008
+      - any_of:
+        - kind: course
+          title: Naturliga beräkningsmetoder för maskininlärning
+          code: 1DL073
+        - kind: course
+          title: Statistisk maskininlärning
+          code: 1RT700
+        - kind: course
+          title: Artificiell Intelligens för Industriell Analys
+          code: 1TS321
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp inom teknik/naturvetenskap inklusive 5 hp programmering med Python
+    eller C. Genomgången Datakommunikation eller Internet of Things/Sakernas internet eller Distribuerade
+    informationssystem eller Digital kommunikation. Genomgången Sannolikhet och statistik eller Statistik
+    för ingenjörer. Genomgången Naturliga beräkningsmetoder för maskininlärning eller Statistisk maskininlärning
+    eller Artificiell Intelligens för Industriell Analys. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara prestandamått och algoritmer för maskininlärning för resursbegränsade enheter,
+    - identifiera och analysera möjligheter och avvägningar för maskininlärning för resursbegränsade för enheter inom sakernas internet (IoT),
+    - föreslå och kritiskt analysera lösningsdesign för typisk maskininlärning inom IoT,
+    - designa och implementera maskininlärningslösningar för resursbegränsade IoT-enheter och nätverk i laborationer.
+  content: Introduktion till resurseffektiva maskininlärningsalgoritmer, hårdvara och arkitekturer. Tillvägagångssätt
+    för maskininlärning på resursbegränsade enheter, inklusive kvantisering och beskärning. Distribuerad
+    maskininlärning för IoT-enheter och nätverk genom edge-lärande, distribuerat och federerat lärande.
+    Maskininlärning och datahantering för att bearbeta applikationsdata från IoT-nätverk. Optimering av
+    IoT-nätverk på olika protokollager. Maskininlärning för säkerhet och integritet. Implementering och
+    utvärdering av maskininlärningsalgoritmer för IoT (laborationer).
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftlig examination (3 hp). Laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50980
+  sha256: 6c3338fabecf6bb0a270275df8080c49131a076491167b112a7382f258730cab
+  id: '50980'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.821
+      decision: provisional
+      reasons:
+      - score 0.821 < 0.85 (residual_ratio 0.086)

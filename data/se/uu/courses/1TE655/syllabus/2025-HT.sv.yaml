@@ -1,0 +1,139 @@
+course: 1TE655
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Elkraftteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande AC-teori i trefassystem
+- id: LO2
+  text: beräkna utvecklade aktiva och reaktiva effekter i elektriska nät
+- id: LO3
+  text: redogöra för trefassystemets uppbyggnad, däri ingående komponenter och deras funktion
+- id: LO4
+  text: utföra beräkningar på förluster och effektflöden i transmissionsledningar
+- id: LO5
+  text: beräkna förluster och effektflöden i enfas och trefastransformatorer
+- id: LO6
+  text: utföra beräkningar på förluster och effektflöden för synkrongeneratorer
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter och laborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap. Transformmetoder ska vara genomgången. En av kurserna Elektronik
+    I, Elektromagnetism (10 hp), Elektromagnetism II med elkretsteknik ska vara genomgången alternativt
+    så ska både Elektromagnetism I och Elkretsanalys vara genomgångna, alternativt Elektromagnetism och
+    kretsteori vara genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+        - kind: course
+          title: Elektromagnetism
+          code: 1FA603
+        - kind: course
+          title: Elektromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 10.0
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+      - any_of:
+        - kind: course
+          title: Elkretsanalys
+          code: 1EL004
+      - any_of:
+        - kind: course
+          title: Elektromagnetism och kretsteori
+          code: 1EL015
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap. Transformmetoder ska vara genomgången. En av kurserna
+    Elektronik I, Elektromagnetism (10 hp), Elektromagnetism II med elkretsteknik ska vara genomgången
+    alternativt så ska både Elektromagnetism I och Elkretsanalys vara genomgångna, alternativt Elektromagnetism
+    och kretsteori vara genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande AC-teori i trefassystem,
+    - beräkna utvecklade aktiva och reaktiva effekter i elektriska nät,
+    - redogöra för trefassystemets uppbyggnad, däri ingående komponenter och deras funktion,
+    - utföra beräkningar på förluster och effektflöden i transmissionsledningar,
+    - beräkna förluster och effektflöden i enfas och trefastransformatorer,
+    - utföra beräkningar på förluster och effektflöden för synkrongeneratorer.
+  content: 'Elkraftsystemet: Trefassystem, AC-transmission av elkraft, enfasekvivalenter av ingående beståndsdelar
+    såsom transformatorer, roterande maskiner (generatorer), kablar, luftledningars komponenter som ställverk
+    och transmissionslinjer samt tillbehör. Introduktion till elmarknad.'
+  instruction: Föreläsningar, räkneövningar och laborationer .
+  assessment: |-
+    Skriftlig tentamen (4 hp), samt inlämningsuppgifter och laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51054
+  sha256: 9ea3db581efc4174ee259c5257e5ad61c291312dff80401ebd63a4a5f245a93e
+  id: '51054'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.871
+      decision: accept

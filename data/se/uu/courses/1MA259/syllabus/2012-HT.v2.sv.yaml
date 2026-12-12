@@ -1,0 +1,110 @@
+course: 1MA259
+institution: uu
+lang: sv
+valid_from: 2012-HT
+variant: 2
+title: Differentialtopologi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala differentialtopologiska begrepp och definitioner
+- id: LO2
+  text: återge Sards sats och beskriva några av dess tillämpningar
+- id: LO3
+  text: definiera och beräkna avbildningsgrad och snittindex mellan två delmångfalder
+- id: LO4
+  text: definiera index av ett vektorfält och återge Poincaré-Hopfs sats
+- id: LO5
+  text: definiera Morse funktion och skissa ett bevis av existens
+- id: LO6
+  text: återge klassifikationen av en- och tvådimensionella mångfalder
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Grundläggande topologi och Reell analys rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Grundläggande topologi
+          code: 1MA358
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Grundläggande topologi och Reell analys rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för centrala differentialtopologiska begrepp och definitioner;
+    - återge Sards sats och beskriva några av dess tillämpningar;
+    - definiera och beräkna avbildningsgrad och snittindex mellan två delmångfalder;
+    - definiera index av ett vektorfält och återge Poincaré-Hopfs sats;
+    - definiera Morse funktion och skissa ett bevis av existens;
+    - återge klassifikationen av en- och tvådimensionella mångfalder.
+  content: Mångfalder, delmångfalder, glatta avbildningar, tangentrum, tangentbuntar. Satsen om konstant
+    rang. Immersioner och inbäddningar. Submersioner. Transversalitet. Sards sats. Brouwers fixpunktssats.
+    Snitteori modulo 2. Jordan-Brouwers separationssats. Orientering. Orienterad snitteori. Lefschetz
+    fixpunktssats. Avbildningsgrad. Hopfs gradsats. Vektorfält på mångfalder och Poincaré-Hopfs sats.
+    Morsefunktioner. Klassifikation av en- och tvådimensionella mångfalder.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Inlämningsuppgifter. Muntlig tentamen kan förekomma.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25844
+  sha256: 071f8d4fbf744557f9948f1a24191cbe1dcc4371655f270356a816c9a654bfde
+  id: '25844'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

@@ -1,0 +1,103 @@
+course: 1TE016
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Tunnfilmsteknik I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+  - field: Materialteknik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-04-15'
+learning_outcomes:
+- id: LO1
+  text: beskriva och använda modeller för kärnbildning och filmtillväxt
+- id: LO2
+  text: redogöra för samband mellan deponeringsteknik, filmernas struktur och deras egenskaper
+- id: LO3
+  text: redogöra för skillnader och likheter mellan moderna deponeringstekniker för tunna filmer
+- id: LO4
+  text: argumentera för val av deponeringsteknik för olika applikationer
+modules:
+- name: Skriftlig och/eller muntlig tentamen
+  credits: 4.0
+- name: Godkända laborationer
+  credits: 1.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap, inklusive genomgången kurs i Materialanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap, inklusive genomgången kurs i Materialanalys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beskriva och använda modeller för kärnbildning och filmtillväxt,
+    - redogöra för samband mellan deponeringsteknik, filmernas struktur och deras egenskaper,
+    - redogöra för skillnader och likheter mellan moderna deponeringstekniker för tunna filmer,
+    - argumentera för val av deponeringsteknik för olika applikationer.
+  content: Deponering med olika plasmaprocesser och PVD-processer som förångning och sputtring samt plätering
+    och olika varianter av CVD (CVD, LPCVD, ALD, PECVD, PEALD). Substratytans betydelse för filmtillväxt
+    och olika metoder för att tillgodose kraven på substratytan såsom plasmaetsning och kemomekanisk polering.
+    Modeller för kärnbildning och filmtillväxt. Teoretisk modellering inom deponeringsteknik. Morfologi
+    och textur och deras inverkan på filmernas egenskaper.
+  instruction: Föreläsningar, lektioner och demonstrationer.
+  assessment: Skriftlig och/eller muntlig tentamen (4 hp) vid kursens slut. Godkända laborationer (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23213
+  sha256: 5c18042abddc32d29e187178ea275c0393dccfd32e487b0c7bac480c05060c8c
+  id: '23213'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

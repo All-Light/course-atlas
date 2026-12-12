@@ -1,0 +1,126 @@
+course: 1FA223
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Stjärnornas fysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-19'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de avgörande globala egenskaperna hos olika slags stjärnor under stjärnutvecklingens
+    gång
+- id: LO2
+  text: förklara de fysikaliska processer som styr en stjärnas struktur och utveckling
+- id: LO3
+  text: förklara hur en stjärnas egenskaper yttrar sig i t.ex. Hertzsprung Russell-diagrammet
+- id: LO4
+  text: redogöra för hur spektrallinjer bildas i stjärnatmosfären och tolka stjärnspektra kvalitativt
+- id: LO5
+  text: redogöra för hur man bestämmer grundämnessammansättning och andra fysikaliska parametrar
+- id: LO6
+  text: redogöra för de senaste årens framsteg inom fältet och illustrera problem som återstår att lösa
+modules:
+- name: Aktivt deltagande i seminarier
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 4.0
+- name: Skriftlig och muntlig redovisning av litteraturuppgift
+  credits: 4.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Astrofysik I. Astrofysik I kan läsas parallellt. Engelska
+    6 (med en svensk kandidatexamen uppfylls kravet på engelska).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Astrofysik I
+          code: 1FA204
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Astrofysik I
+          code: 1FA204
+          concurrent_ok: true
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Astrofysik I. Astrofysik I kan läsas
+    parallellt. Engelska 6 (med en svensk kandidatexamen uppfylls kravet på engelska).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de avgörande globala egenskaperna hos olika slags stjärnor under stjärnutvecklingens gång.
+    - förklara de fysikaliska processer som styr en stjärnas struktur och utveckling.
+    - förklara hur en stjärnas egenskaper yttrar sig i t.ex. Hertzsprung Russell-diagrammet.
+    - redogöra för hur spektrallinjer bildas i stjärnatmosfären och tolka stjärnspektra kvalitativt.
+    - redogöra för hur man bestämmer grundämnessammansättning och andra fysikaliska parametrar.
+    - redogöra för de senaste årens framsteg inom fältet och illustrera problem som återstår att lösa.
+  content: |-
+    Bakgrund: Grundläggande fysik för gas och strålning i en stjärnas inre och dess atmosfär. Växelverkan mellan elektromagnetisk strålning och materia. Materiens tillstånd i solen och stjärnor, nukleära reaktioner, opacitet. Energitransport i solen och stjärnor. Ekvationer för stjärnornas struktur.
+
+    Tillämpningar: Jämförelse mellan observationer och teoretiska förutsägelser. Stjärnbildning. Grundämnesbildning under olika faser av stjärnornas utveckling. Röda jättestjärnor som en avancerad fas av stjärnutvecklingen. Solens och stjärnornas variabilitet och pulsation. Supernovor som drivare av den galaktiska utvecklingen. Exotiska stjärnor: vita dvärgar, neutronstjärnor och svarta hål.
+  instruction: Föreläsningar, inlämningsuppgifter, seminarier och litteraturuppgift.
+  assessment: |-
+    Aktivt deltagande i seminarier (2 hp) och inlämningsuppgifter (4 hp). Skriftlig och muntlig redovisning av litteraturuppgift (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49537
+  sha256: 4eff7c5c58e7768d8974bfe63f0bcc81dc3e29ba76c8110e5330ee50bb90aa37
+  id: '49537'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

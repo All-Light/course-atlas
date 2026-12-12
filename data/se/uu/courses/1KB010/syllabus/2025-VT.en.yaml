@@ -82,9 +82,9 @@ source:
   sha256: 32cfec93974ad8e617f631bcdfd9a7a75545325d237dc7c3c0d13c4e5b3427d9
   id: '50666'
 extraction:
-  pipeline: 0.1.0
+  pipeline: 0.2.0
   structure: structured
-  status: needs_review
+  status: untranslated
   fields:
     valid_from:
       method: rule
@@ -107,16 +107,17 @@ extraction:
       score: 0.95
       decision: accept
     learning_outcomes:
-      method: rule
+      method: source
       score: 0.0
-      decision: review
+      decision: absent
       reasons:
-      - 'outcomes_present: failed'
-      - no outcomes section
+      - not in this language version
     modules:
-      method: rule
-      score: 0.9
-      decision: accept
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
     prerequisites:
       method: rule
       score: 0.73

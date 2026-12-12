@@ -1,0 +1,130 @@
+course: 1TD433
+institution: uu
+lang: sv
+valid_from: 2012-HT
+variant: 2
+title: Programmeringsteknik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1N
+  - field: Teknik
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-15'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de grundläggande begreppen klass, objekt, inkapsling och därtill hörande underbegrepp
+- id: LO2
+  text: analysera problem och designa lösningar genom att använda ovanstående begrepp
+- id: LO3
+  text: använda programmeringsspråket Java genom att
+- id: LO4
+  text: förklara vad ett givet program utför
+- id: LO5
+  text: skriva och använda klasser som innehåller instansvariabler, metoder och konstruktorer
+- id: LO6
+  text: skriva program med flera samverkande klasser
+- id: LO7
+  text: använda en programutvecklingsmiljö
+- id: LO8
+  text: testa och felsöka program
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: Ma D (områdesbehörighet 8). Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+    Dessutom rekommenderas Beräkningsvetenskap I eller motsvarande. Anledningen är att kursen kräver man
+    är bekant med algoritmbegreppet, grundläggande programmeringsstrukturer (if, while, for), underprogram
+    (t ex funktioner) och parameteröverföring.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '8'
+    equivalent_ok: true
+sections:
+  entry_requirements: Ma D (områdesbehörighet 8). Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+    Dessutom rekommenderas Beräkningsvetenskap I eller motsvarande. Anledningen är att kursen kräver man
+    är bekant med algoritmbegreppet, grundläggande programmeringsstrukturer (if, while, for), underprogram
+    (t ex funktioner) och parameteröverföring.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de grundläggande begreppen klass, objekt, inkapsling och därtill hörande underbegrepp;
+    - analysera problem och designa lösningar genom att använda ovanstående begrepp;
+    - använda programmeringsspråket Java genom att
+
+    - förklara vad ett givet program utför
+    - skriva och använda klasser som innehåller instansvariabler, metoder och konstruktorer
+    - skriva program med flera samverkande klasser;
+
+    - använda en programutvecklingsmiljö;
+    - testa och felsöka program.
+  content: |-
+    Introduktion till programmering: syftet med programmering, programmeringsprocessens faser, programmering satt i sitt sammanhang genom exempel på tillämpningar, datorsystemet ur programmerarens synvinkel, programmeringsmiljöer.
+
+    Algoritmer: programmet som algoritm, skillnaden i preciseringsgrad mellan vardagslivets algoritmer och datorprogram.
+
+    Objektorienterad problemlösning: introduktion till objektorienterad analys och design, begreppen modell, klass, objekt, inkapsling, instansvariabel, konstruktor och metod. Klassvariabel och klassmetod.
+
+    Datatyper: primitiva datatyper och referenser inklusive arrayer.
+
+    Algoritmelement: tilldelning, sekvens, selektion, iteration. Aritmetiska och logiska uttryck, terminalbaserad in- och utmatning.
+
+    Programmering: skriva program, klasser och använda färdiga klasser. Programflöde.
+
+    Programmeringsteknik: systematisk arbetsgång för problemanalys, programdesign, implementering, testning, felsökning samt dokumentation.
+  instruction: Undervisningen sker i form av föreläsningar, lektioner/laborationer och inlämningsuppgifter,
+    samt gästföreläsning.
+  assessment: Skriftligt prov (2 hp) samt inlämningsuppgifter (3 hp), där testning och felsökning ingår.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25671
+  sha256: 466ac300cb3483dff30d099505d6d84bb0a2b17bf4fbbecea830fc1645f2c3b2
+  id: '25671'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.121
+      decision: review
+      reasons:
+      - score 0.121 < 0.85 (residual_ratio 0.553)

@@ -1,0 +1,142 @@
+course: 1GE068
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Introduktion till seismologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: diskutera begreppen och begränsningarna av den grundläggande teorin för seismisk vågutbredning
+- id: LO2
+  text: förstå och tolka amplituder, faser, dämpning och anisotropi av seismiska vågor
+- id: LO3
+  text: förstå och tolka ytvågor och dispersion
+- id: LO4
+  text: redogöra för hur jordens inre struktur kan tolkas från seismologiska data och diskutera osäkerheter
+    och begränsningar i upplösningen av olika metoder
+- id: LO5
+  text: förklara principerna bakom seismiska instrument
+prerequisites:
+  text: 120 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och 45 hp fysik och
+    matematik. I båda fallen genomgången kurs Kontinuummekanik inom geofysik, 5 hp, varav 1 hp ska vara
+    avklarad, och antingen Global geofysik, 10 hp, eller Jordens fysik och dynamik, 5 hp, avklarad. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 70.0
+          field: geovetenskap
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Kontinuummekanik inom geofysik
+          code: 1GE048
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 1.0
+          field: ska vara avklarad
+      - any_of:
+        - kind: course
+          title: Global geofysik
+          code: 1GE009
+          credits: 10.0
+        - kind: course
+          title: Jordens fysik och dynamik
+          code: 1GE063
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och
+    45 hp fysik och matematik. I båda fallen genomgången kurs Kontinuummekanik inom geofysik, 5 hp, varav
+    1 hp ska vara avklarad, och antingen Global geofysik, 10 hp, eller Jordens fysik och dynamik, 5 hp,
+    avklarad. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - diskutera begreppen och begränsningarna av den grundläggande teorin för seismisk vågutbredning.
+    - förstå och tolka amplituder, faser, dämpning och anisotropi av seismiska vågor.
+    - förstå och tolka ytvågor och dispersion.
+    - redogöra för hur jordens inre struktur kan tolkas från seismologiska data och diskutera osäkerheter och begränsningar i upplösningen av olika metoder.
+    - förklara principerna bakom seismiska instrument.
+  content: Seismisk vågutbredning. Vågekvationen. Approximativa modelleringsmetoder (eikonalekvationen,
+    strålteori). Volym- och ytvågor. Jordens egensvängningar. Seismografer och seismogram. Exempel på
+    seismiska modelleringsresultat.
+  instruction: Föreläsningar, övningar, inlämningsuppgifter och seminarium.
+  assessment: |-
+    Skriftlig tentamen (2,5 hp), inlämningsuppgifter (2 hp) och seminarium (0,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49440
+  sha256: 959f9e4424d3ac2862f5eef8ef234e791e01c5b08a06db380dbca6c53b2c8f0f
+  id: '49440'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.644
+      decision: provisional
+      reasons:
+      - score 0.644 < 0.85 (residual_ratio 0.204)

@@ -1,0 +1,110 @@
+course: 1TE661
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Signaler och system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande teori för tidsdiskreta och tidskontinuerliga signaler och system, samt
+    hur dessa samverkar i tids- och frekvensdomän
+- id: LO2
+  text: analysera och syntetisera enkla analoga system
+- id: LO3
+  text: redogöra för grundläggande principer för sampling av tidskontinuerliga signaler, samplingsteoremet,
+    samt rekonstruktion
+- id: LO4
+  text: analysera och syntetisera enkla digitala filter
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: '60 hp inom teknik/naturvetenskap, inklusive Transformmetoder, Elektronik I/Elektroteknikens grunder
+    II: Kretsteori samt Beräkningsvetenskap I/Beräkningsvetenskap DV.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+sections:
+  entry_requirements: '60 hp inom teknik/naturvetenskap, inklusive Transformmetoder, Elektronik I/Elektroteknikens
+    grunder II: Kretsteori samt Beräkningsvetenskap I/Beräkningsvetenskap DV.'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande teori för tidsdiskreta och tidskontinuerliga signaler och system, samt hur dessa samverkar i tids- och frekvensdomän,
+    - analysera och syntetisera enkla analoga system,
+    - redogöra för grundläggande principer för sampling av tidskontinuerliga signaler, samplingsteoremet, samt rekonstruktion,
+    - analysera och syntetisera enkla digitala filter.
+  content: Fourier-, Laplace- och z-transformering av diskreta och kontinuerliga signaler och system.
+    Samplingsteoremet. Begreppen poler och nollställen. Stabilitet och kausalitet. Bodediagram. Analys
+    och syntes av analoga och digitala filter. Exempel på tillämpningar.
+  instruction: Föreläsningar, lektioner och inlämningsuppgifter.
+  assessment: |-
+    Skriftlig tentamen (4 hp) samt inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40426
+  sha256: 2098594157ca895e4d563bc971fd10a47f54f322778b9cc036efa8225745646a
+  id: '40426'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.509
+      decision: review
+      reasons:
+      - score 0.509 < 0.85 (residual_ratio 0.294)

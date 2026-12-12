@@ -1,0 +1,128 @@
+course: 1MA024
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Linjär algebra II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-20'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och använda sig av grundläggande begrepp inom linjär algebra, såsom linjärt rum,
+    linjärt beroende, bas, dimension, linjär avbildning
+- id: LO2
+  text: redogöra för och använda sig av grundläggande begrepp inom teorin för ändligtdimensionella euklidiska
+    rum
+- id: LO3
+  text: definiera begreppen egenvärde, egenrum och egenvektor, samt beräkna sådana i konkreta fall
+- id: LO4
+  text: formulera spektralsatsen för symmetriska operatorer samt tillämpa spektralsatsen för att diagonalisera
+    kvadratiska former
+- id: LO5
+  text: lösa system av linjära differentialekvationer med konstanta koefficienter
+- id: LO6
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO7
+  text: använda kursens teori, metoder och tekniker för att lösa matematiska problem
+prerequisites:
+  text: 'Alternativ 1: 5 hp matematik. Envariabelanalys eller Envariabelanalys M genomgången. Linjär algebra
+    och geometri I eller Algebra och geometri genomgången. Alternativ 2: 3 hp matematik. Geometri och
+    analys I och Geometri och analys II genomgångna.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Geometri och analys II
+          code: 1MA188
+sections:
+  entry_requirements: 'Alternativ 1: 5 hp matematik. Envariabelanalys eller Envariabelanalys M genomgången.
+    Linjär algebra och geometri I eller Algebra och geometri genomgången. Alternativ 2: 3 hp matematik.
+    Geometri och analys I och Geometri och analys II genomgångna.'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för och använda sig av grundläggande begrepp inom linjär algebra, såsom linjärt rum, linjärt beroende, bas, dimension, linjär avbildning;
+    - redogöra för och använda sig av grundläggande begrepp inom teorin för ändligtdimensionella euklidiska rum;
+    - definiera begreppen egenvärde, egenrum och egenvektor, samt beräkna sådana i konkreta fall;
+    - formulera spektralsatsen för symmetriska operatorer samt tillämpa spektralsatsen för att diagonalisera kvadratiska former;
+    - lösa system av linjära differentialekvationer med konstanta koefficienter;
+    - formulera viktigare resultat och satser inom kursens område;
+    - använda kursens teori, metoder och tekniker för att lösa matematiska problem;
+  content: 'Linjära rum: delrum, linjärt hölje, linjärt beroende, bas, dimension, basbyte. Matriser: rang,
+    kolonnrum, radrum. Linjära avbildningar: dess matris, matrisens beroende av baserna, sammansättning
+    och invers, värderum och nollrum, dimensionssatsen. Euklidiska rum: skalärprodukt, Cauchy-Schwarz
+    olikhet, ortogonalitet, ON-bas, ortogonalisering, ortogonal projektion, isometrier. Kvadratiska former:
+    diagonalisering. Spektralteori: egenvärden, egenvektorer, egenrum, karakteristiskt polynom, diagonaliserbarhet,
+    spektralsatsen, andragradsytor. System av linjära ordinära differentialekvationer.'
+  instruction: Föreläsningar, lektioner och räkneövningar. Dugga eller inlämningsuppgifter.
+  assessment: |-
+    Skriftligt prov vid kursens slut.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47673
+  sha256: 67de864e54eb222b228434028113477381e3f8e4b6180bf283a65a31d20f9349
+  id: '47673'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.611
+      decision: provisional
+      reasons:
+      - score 0.611 < 0.85 (residual_ratio 0.226)

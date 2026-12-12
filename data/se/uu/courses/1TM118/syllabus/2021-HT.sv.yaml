@@ -1,0 +1,132 @@
+course: 1TM118
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Verksamhetsförlagd utbildning i medicinsk teknik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-02-08'
+learning_outcomes:
+- id: LO1
+  text: redogöra för funktion och användningsområden för vanligt förekommande medicinteknisk utrustning
+- id: LO2
+  text: demonstrera funktion hos vanligt förekommande medicinteknisk utrustning
+- id: LO3
+  text: redogöra för hur underhåll och förvaltning av medicintekniska produkter utförs på sjukhus
+- id: LO4
+  text: diskutera medicintekniska frågor med vårdpersonal
+- id: LO5
+  text: redogöra för medicinteknisk verksamhet på sjukhus
+- id: LO6
+  text: redovisa processen för val av medicinteknisk utrustning, inklusive ekonomiska och juridiska aspekter
+- id: LO7
+  text: identifiera olika risker med medicintekniska produkter och genomföra praktisk riskanalys och riskhantering
+- id: LO8
+  text: förklara principerna för el- och gassäkerhet för medicinteknisk utrustning på en grundläggande
+    nivå
+prerequisites:
+  text: 60 hp inom Högskoleingenjörsprogrammet i medicinsk teknik inklusive Biologiskt basblock, Medicinsk
+    mätteknik, Medicinsk fysik och teknik samt minst 2 hp från Regelverk, patientsäkerhet och etik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Högskoleingenjörsprogrammet i medicinsk teknik
+      - any_of:
+        - kind: course
+          title: Medicinsk mätteknik
+          code: 1TE786
+      - any_of:
+        - kind: course
+          title: Medicinsk fysik och teknik
+          code: 1FA607
+      - any_of:
+        - kind: course
+          title: Regelverk, patientsäkerhet och etik
+          code: 1TE788
+sections:
+  entry_requirements: 60 hp inom Högskoleingenjörsprogrammet i medicinsk teknik inklusive Biologiskt basblock,
+    Medicinsk mätteknik, Medicinsk fysik och teknik samt minst 2 hp från Regelverk, patientsäkerhet och
+    etik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för funktion och användningsområden för vanligt förekommande medicinteknisk utrustning,
+    - demonstrera funktion hos vanligt förekommande medicinteknisk utrustning,
+    - redogöra för hur underhåll och förvaltning av medicintekniska produkter utförs på sjukhus,
+    - diskutera medicintekniska frågor med vårdpersonal,
+    - redogöra för medicinteknisk verksamhet på sjukhus,
+    - redovisa processen för val av medicinteknisk utrustning, inklusive ekonomiska och juridiska aspekter,
+    - identifiera olika risker med medicintekniska produkter och genomföra praktisk riskanalys och riskhantering,
+    - förklara principerna för el- och gassäkerhet för medicinteknisk utrustning på en grundläggande nivå.
+  content: Praktisk hantering och studier av medicinteknisk utrustning. Underhåll och förvaltning av medicintekniska
+    produkter. Medicinteknisk verksamhet på sjukhus. Processen för val av medicinteknisk utrustning. Riskanalys
+    och riskhantering av medicinteknisk utrustning. Grundläggande el- och gassäkerhet för medicinteknisk
+    utrustning. Placering vid medicinteknisk avdelning på sjukhus.
+  instruction: |-
+    Föreläsningar, seminarier, laborationer, auskultation på sjukhus. Handledning av personal från medicinskteknisk avdelning på sjukhus (närvaro motsvarande minst 80%).
+
+    Studerande kan placeras antigen inom regionen eller på andra orter i Sverige.
+  assessment: |-
+    Kontinuerlig skriftlig avrapportering av aktivitet vid medicinteknisk avdelning (5 hp), skriftlig och muntlig redovisning av placering vid medicinteknisk avdelning (3 hp), skriftlig redovisning av laborationer samt aktiv närvaro vid seminarier (1 hp), praktisk demonstration av funktion hos vanligt förekommande medicinteknisk utrustning (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student
+
+    examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare
+
+    för studenter med funktionsnedsättning.
+  transitional: Det kan finnas krav från sjukhusen att studenter som blir placerade där harvissa vaccinationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44313
+  sha256: c5b5617f6b46b5b0d9e86245972dabfcf64b8303f768d7712ac341822421d179
+  id: '44313'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.82
+      decision: provisional
+      reasons:
+      - score 0.82 < 0.85 (residual_ratio 0.087)

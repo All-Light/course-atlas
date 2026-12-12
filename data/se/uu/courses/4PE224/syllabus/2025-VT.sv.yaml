@@ -1,0 +1,107 @@
+course: 4PE224
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Specialpedagogik, gymnasielärare
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1F
+  - field: Pedagogik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2024-05-23'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika perspektiv inom specialpedagogiken och vilka konsekvenser dessa har för den
+    pedagogiska verksamheten
+- id: LO2
+  text: redogöra för elevers språk-, läs-, skriv- och matematikutveckling i ett specialpedagogiskt perspektiv
+- id: LO3
+  text: redogöra för elevers varierande behov, inklusive neuropsykiatriska svårigheter
+- id: LO4
+  text: redogöra för hur undervisningen kan anpassas utifrån elevers varierande behov
+- id: LO5
+  text: identifiera elevers behov av specialpedagogiska insatser
+- id: LO6
+  text: ge exempel på hur samverkan kring elever i behov av stödinsatser kan organiseras i enlighet med
+    styrdokumenten
+prerequisites:
+  text: 'Inom ämneslärarprogrammet inriktning gymnasieskolan: Lärande och utveckling'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: program
+          name: ämneslärarprogrammet inriktning gymnasieskolan
+sections:
+  entry_requirements: 'Inom ämneslärarprogrammet inriktning gymnasieskolan: Lärande och utveckling'
+  learning_outcomes: |-
+    Kursen syftar till att studenterna förvärvar kunskaper om hinder och möjligheter för elevers lärande samt hur detta påverkar planering och genomförande av undervisning i grundskolans senare år och gymnasiet. Studenterna ska även få kunskaper om olika perspektiv på specialpedagogik.
+
+    Efter avslutad kurs ska den studerande kunna:
+
+    - redogöra för olika perspektiv inom specialpedagogiken och vilka konsekvenser dessa har för den pedagogiska verksamheten
+    - redogöra för elevers språk-, läs-, skriv- och matematikutveckling i ett specialpedagogiskt perspektiv
+    - redogöra för elevers varierande behov, inklusive neuropsykiatriska svårigheter
+    - redogöra för hur undervisningen kan anpassas utifrån elevers varierande behov
+    - identifiera elevers behov av specialpedagogiska insatser
+    - ge exempel på hur samverkan kring elever i behov av stödinsatser kan organiseras i enlighet med styrdokumenten.
+  content: |-
+    - Specialpedagogikens teoribildningar och perspektiv
+    - Elevers språk-, läs-, skriv- och matematikutveckling i ett specialpedagogiskt perspektiv
+    - Anpassad undervisning och specialpedagogiska insatser
+    - Samverkan kring elever i behov av stödinsatser i enlighet med styrdokumenten
+  instruction: Undervisningen består av föreläsningar och seminarier. Seminarier är obligatoriska och
+    förutsätter aktivt deltagande.
+  assessment: |-
+    Kursen examineras skriftligt och muntligt, exempelvis genom skriftlig tentamen och muntlig redovisning.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att studenten får examineras på annat sätt. Särskilda skäl kan till exempel vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50625
+  sha256: 42760d5dbb567872cf8fb1514458ff00db55f6c61efe5aa92c4fd40ecabdc88c
+  id: '50625'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

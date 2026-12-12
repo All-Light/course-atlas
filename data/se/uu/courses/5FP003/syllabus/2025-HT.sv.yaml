@@ -1,0 +1,103 @@
+course: 5FP003
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Praktisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-02-24'
+learning_outcomes:
+- id: LO1
+  text: fördjupade kunskaper inom etik, samhällsfilosofi och metaetik och värdeteori
+- id: LO2
+  text: förmåga att skriva en akademisk uppsats inom praktisk filosofi
+prerequisites:
+  text: 22,5 hp från Praktisk filosofi A, inkl. delkursen Kritiskt tänkande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Praktisk filosofi A
+          code: 5FP006
+      - any_of:
+        - kind: course
+          title: Kritiskt tänkande
+          code: 5FP018
+sections:
+  entry_requirements: 22,5 hp från Praktisk filosofi A, inkl. delkursen Kritiskt tänkande
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha:
+
+    - fördjupade kunskaper inom etik, samhällsfilosofi och metaetik och värdeteori
+    - förmåga att skriva en akademisk uppsats inom praktisk filosofi.
+
+    Kursen består av delkurser, se nedan under Innehåll. Delkurserna finns som egna kurser med egna kursplaner. Se dessa kursplaner för ytterligare mål.
+  content: |-
+    Kursen består av fyra delar:
+
+    - Fördjupad kurs i etik 7,5 hp: kursen ger en fördjupning av den i Praktisk filosofi A ingående delkursen Etik.
+    - Fördjupad kurs i samhällsfilosofi 7,5 hp: kursen ger en fördjupning av den i Praktisk filosofi A ingående delkursen Politisk filosofi.
+    - Fördjupad kurs i metaetik och värdeteori 7,5 hp: kursen ger en fördjupning av den i Praktisk filosofi A ingående delkursen Metaetik och värdeteori
+    - B-uppsats 7,5 hp: delkursen avser att ge kunskaper i författandet av akademiska uppsatser. Det innebär en övning i självständigt, metodologiskt och kritiskt tänkande, och ger kunskaper om uppsatsskrivandets tekniska och formella aspekter. Efter samråd med läraren och under dennes handledning författar den studerande en uppsats som ventileras vid ett seminarium. Studenten ska även opponera på en annan students uppsats.
+  instruction: Delkurserna finns som egna kurser, se dessa för gällande undervisningssätt. Undervisningen
+    på delkursen B-uppsats består av handledning och seminarier.
+  assessment: |-
+    Varje del av kursen examineras separat. Delkurserna finns som egna kurser, se dessa för gällande examinationssätt. Examinationen på B-uppsatsen sker genom ventilering av uppsatsen och opponering på en annan students uppsats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan. t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51206
+  sha256: 27e806be6acd1edad823b9fa8de33dda8f13aa31e5d75da1831fcedbb834ee36
+  id: '51206'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.399
+      decision: review
+      reasons:
+      - 'unparsed line: Kursen består av delkurser, se nedan under Innehåll. Delkurserna finns som egna '
+      - score 0.399 < 0.85 (unexplained_ratio 0.439)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Fördjupad kurs i etik'''
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

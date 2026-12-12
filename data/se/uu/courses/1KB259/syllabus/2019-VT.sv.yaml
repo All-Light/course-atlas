@@ -1,0 +1,131 @@
+course: 1KB259
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Biomedicinsk teknik - biomaterial och design
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara designprinciper av nanomaterial för läkemedelsleverans samt beskriva vilka effekter dessa
+    nanomaterial har på celler och vävnad* in vivo*
+- id: LO2
+  text: förklara olika strategier för modifikation av celler och stödstrukturer för biomedicinska tillämpningar
+- id: LO3
+  text: beskriva och diskutera kostnader och fördelar med olika biotekniska produkter (t.ex. kroppsnära
+    apparater, diagnostiska verktyg, proteser osv.) som används inom kliniska applikationer
+- id: LO4
+  text: diskutera utmaningar för överbryggande forskning med särskilt fokus på att lösa kliniska problem
+    genom laborativ forskning, klinisk prövning och utveckling av nya medicinska produkter
+modules:
+- name: Skriftlig tentamen på slutet av kursen
+  credits: 2.5
+- name: Inlämningsuppgift
+  credits: 2.5
+prerequisites:
+  text: 120 hp varav 60 hp kemi inklusive Biomaterial II, alternativt 180 hp biologi, farmaceutisk kemi
+    eller medicinsk vetenskap inklusive Regenerativ medicin, 7,5 hp. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Biomaterial II
+          code: 1KB264
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: biologi
+        - kind: course
+          title: Regenerativ medicin
+          code: 3MG330
+          credits: 7.5
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 60 hp kemi inklusive Biomaterial II, alternativt 180 hp biologi, farmaceutisk
+    kemi eller medicinsk vetenskap inklusive Regenerativ medicin, 7,5 hp. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara designprinciper av nanomaterial för läkemedelsleverans samt beskriva vilka effekter dessa nanomaterial har på celler och vävnad* in vivo*.
+    - förklara olika strategier för modifikation av celler och stödstrukturer för biomedicinska tillämpningar.
+    - beskriva och diskutera kostnader och fördelar med olika biotekniska produkter (t.ex. kroppsnära apparater, diagnostiska verktyg, proteser osv.) som används inom kliniska applikationer.
+    - diskutera utmaningar för överbryggande forskning med särskilt fokus på att lösa kliniska problem genom laborativ forskning, klinisk prövning och utveckling av nya medicinska produkter.
+  content: Principer för design av tredimensionella stödstrukturer och friformsframställning (3D-printing)
+    av levande celler. Nanoformulering för läkemedelsleverans, farmakokinetik och farmakodynamik. Olika
+    aspekter av biomedicinska produkter och deras reglering. Regenerativ medicin och vävnadsteknik. I
+    kursen ingår även kritisk utvärdering av vetenskaplig information, vetenskaplig framställning och
+    kommunikation.
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Skriftlig tentamen på slutet av kursen (2,5 hp). Inlämningsuppgift (2,5 hp). Slutbetyget baseras på en sammanvägning av de ingående momenten.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38195
+  sha256: b927230811b662fcf022ba2553b3ed9557758c4437fa046e319516bb494d3bfd
+  id: '38195'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

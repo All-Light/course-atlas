@@ -1,0 +1,129 @@
+course: 1DL360
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Informationsutvinning I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-12'
+learning_outcomes:
+- id: LO1
+  text: förklara olika metoder att utvinna förädlad information ur stora datamängder, både i teori och
+    i praktisk tillämpning
+- id: LO2
+  text: använda dessa metoder med lämpliga verktyg
+- id: LO3
+  text: utvärdera och jämföra olika metoders lämplighet
+- id: LO4
+  text: göra bedömningar med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter i tillämpning
+    av informationsutvinning
+- id: LO5
+  text: lösa informationsutvinningsproblem i grupp
+prerequisites:
+  text: 120 hp med 25 hp matematik, inklusive matematisk statistik, och 45 hp datavetenskap och/eller
+    teknik, inklusive Databasteknik I och en fortsättningskurs i programmering. Algoritmer och datastrukturer
+    I rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 25 hp matematik
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer I
+          code: 1DL210
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 25 hp matematik, inklusive matematisk statistik, och 45 hp datavetenskap
+    och/eller teknik, inklusive Databasteknik I och en fortsättningskurs i programmering. Algoritmer och
+    datastrukturer I rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara olika metoder att utvinna förädlad information ur stora datamängder, både i teori och i praktisk tillämpning
+    - använda dessa metoder med lämpliga verktyg
+    - utvärdera och jämföra olika metoders lämplighet
+    - göra bedömningar med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter i tillämpning av informationsutvinning
+    - lösa informationsutvinningsproblem i grupp.
+  content: |-
+    Introduktion till informationsutvinning och dess terminologi, översikt över olika typer av data (t.ex. tabeller, text, grafer) och dess egenskaper, en översikt över olika metoder för att utforska stora datamängder, datapreparering (t.ex. normalisering, PCA), introduktion till klassificeringsmetoder (t.ex. k-NN, C4.5), introduktion till klustringsmetoder (t.ex. k-means, single-link, DB-Scan, grafklustringsalgoritmer), introduktion till associationsanalys (t.ex. a priori), hantering av personlig integritet inom området informationsutvinning, validering.
+
+    Ämnena behandlas både teoretiskt och praktiskt genom laborationer där utvalda metoder implementeras och testas på typiska datamängder.
+  instruction: Föreläsningar, seminarier, laborationer och projekt. Gästföreläsning.
+  assessment: |-
+    Skriftlig tentamen och ett projekt som redovisas muntligt och skriftligt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41709
+  sha256: 14d18c93504dfae5e390420d8dd937a0ff189b025fc1eef6ff70541a001cec26
+  id: '41709'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.564
+      decision: review
+      reasons:
+      - score 0.564 < 0.85 (residual_ratio 0.257)

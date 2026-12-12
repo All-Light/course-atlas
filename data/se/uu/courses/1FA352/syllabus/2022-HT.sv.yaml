@@ -1,0 +1,126 @@
+course: 1FA352
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Kvantmekanik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kvantteknologi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: göra teoretiska studier och beräkningar med tillämpningar på atomära och subatomära fenomen
+- id: LO2
+  text: utvärdera experimentella resultat i kvantmekaniska termer
+- id: LO3
+  text: redogöra för potentiella tillämpningar i framtidens teknologier
+modules:
+- name: Skriftlig tentamen vid kursens slut med teori- och räkneuppgifter
+  credits: 7.0
+- name: För godkännande fordras även godkända laborationer / projekt
+  credits: 3.0
+prerequisites:
+  text: 120 hp med Mekanik III och Kvantfysik/Kvantfysik för ingenjörer, Linjär algebra och Flerdimensionell
+    analys. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med Mekanik III och Kvantfysik/Kvantfysik för ingenjörer, Linjär algebra
+    och Flerdimensionell analys. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - göra teoretiska studier och beräkningar med tillämpningar på atomära och subatomära fenomen
+    - utvärdera experimentella resultat i kvantmekaniska termer
+    - redogöra för potentiella tillämpningar i framtidens teknologier
+  content: |-
+    Fördjupning i kvantmekanik baserat på Diracformalismen med bra- och ket-vektorer samt operatorer och observabler. Rums- och impulsrepresentationerna. Schrödinger- och Heisenbergbild. Harmoniska oscillatorn med skapelse- och förintelseoperatorer. Operatorer för translation, tidsutveckling och rotation. Kvantisering och addition av impulsmoment. Tensoroperatorer. Symmetrier och gaugetransformationer. Tidsoberoende och tidsberoende störningsteori. Grundläggande spridningsteori. Tillämpningar inom kärn- och partikelfysik samt inom neutron och synkrotronljusspridning och dess betydelse inom modern materialanalys.
+
+    Grundläggande tolkning av kvantmekaniken med dess experimentella verifikation via Bell's olikhet och brott mot Einsteins lokala realism och teorier med dolda variabler. Sammanflätade tillstånd. Kvantteknologi nu och i framtidens teknologier, främst kvantinformation och kvantoptik (kvantbitar, kvantdatorer baserad på kvantmekanikens inneboende parallellitet, kvantalgoritmer för t.ex. kryptering och sökning i databaser, kvantstyrning).
+
+    Laborationer / miniprojekt inom exempelvis:
+
+    1. Spektroskopi på molekyler (t.ex. med ESCA).
+
+    2. Simulering och grafisk visualisering med MATLAB av spridningsprocesser.
+
+    3. Kvantteknologi.
+
+    4. Numerisk lösning av atomär radiella vågfunktion med MATLAB.
+  instruction: |-
+    Föreläsningar och lektionsövningar. Gästföreläsningar om kvantmekanik i nya teknologier.
+
+    Laborationer / miniprojekt i anslutning till ovanstående teoretiska moment.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut med teori- och räkneuppgifter (7 hp). För godkännande fordras även godkända laborationer / projekt (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44961
+  sha256: 840a0119296a23a196d07e69565510d8dd391ba0e8da2a012cc95ebd4a497d8a
+  id: '44961'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.298
+      decision: review
+      reasons:
+      - score 0.298 < 0.85 (residual_ratio 0.435)

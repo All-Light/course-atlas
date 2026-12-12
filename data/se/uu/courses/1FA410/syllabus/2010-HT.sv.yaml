@@ -1,0 +1,148 @@
+course: 1FA410
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Kärnkraft - teknik och system
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-01-16'
+learning_outcomes:
+- id: LO1
+  text: förklara de tekniska och fysikaliska principerna för kärnkraft och grunderna för reaktorteknologi,
+    joniserad strålnings biologiska effekter samt uranbränslets cykel från gruva till slutförvaring
+- id: LO2
+  text: Genomföra beräkningar och skissera på tekniska lösningar inom kärnteknikområdet
+- id: LO3
+  text: Redovisa, skriftligt och muntligt att han/hon har tillgodogjort sig fördjupad kunskap om kärnkraftteknik
+    ur ett systemperspektiv
+- id: LO4
+  text: Simulera reaktorfysikaliska förlopp i egen vald simuleringsmiljö
+- id: LO5
+  text: Kritiskt jämföra olika reaktortyper ur hållbarhets- och säkerhetsperspektiv
+- id: LO6
+  text: Schematiskt designa ett kärnkraftverk och motivera de antaganden och val som gjorts
+- id: LO7
+  text: Granska och opponera på en teknisk rapport
+- id: LO8
+  text: Använda svensk kärnteknikterminologi
+modules:
+- name: Problemredovisning vid tavla och muntlig tentamen
+  credits: 5.0
+- name: Skriftlig och muntlig projektredovisning samt opponering
+  credits: 2.0
+- name: 'Skriftlig rapport: simuleringsuppgift och designuppgifter'
+  credits: 3.0
+prerequisites:
+  text: |-
+    120 hp inklusive kurserna Beräkningsvetenskap I och Termisk energiteknik eller motsvarande.
+
+    Rekommenderad förkunskap är kursen Kvantfysik fk som med fördel kan läsas parallellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: energiteknik
+          code: 1FA333
+          concurrent_ok: true
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+          concurrent_ok: true
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    120 hp inklusive kurserna Beräkningsvetenskap I och Termisk energiteknik eller motsvarande.
+
+    Rekommenderad förkunskap är kursen Kvantfysik fk som med fördel kan läsas parallellt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara de tekniska och fysikaliska principerna för kärnkraft och grunderna för reaktorteknologi, joniserad strålnings biologiska effekter samt uranbränslets cykel från gruva till slutförvaring.
+    - Genomföra beräkningar och skissera på tekniska lösningar inom kärnteknikområdet.
+    - Redovisa, skriftligt och muntligt att han/hon har tillgodogjort sig fördjupad kunskap om kärnkraftteknik ur ett systemperspektiv.
+    - Simulera reaktorfysikaliska förlopp i egen vald simuleringsmiljö.
+    - Kritiskt jämföra olika reaktortyper ur hållbarhets- och säkerhetsperspektiv.
+    - Schematiskt designa ett kärnkraftverk och motivera de antaganden och val som gjorts.
+    - Granska och opponera på en teknisk rapport.
+    - Använda svensk kärnteknikterminologi.
+  content: Reaktorfysik, neutroninducerade kärnreaktioner, biologiska effekter av strålning, neutrontvärsnitt,
+    materialval för reaktorer, neutroncykeln, kriticitet, reaktordesign, grunderna för olika reaktortyper,
+    kärnkraftens ekonomi, termohydraulik, komponenter i kärnkraftssystem, avfallshantering, värmeledning,
+    reaktordynamik inklusive reaktivitetsåterkoppling, transienta förlopp, reaktorsäkerhet, kärnkraftsolyckor,
+    avfallshantering, riskbedömning, kärnkraften i världen, kärnvapen och kärnämneskontroll.
+  instruction: |-
+    Föreläsningar: Kursinnehållet täcks av föreläsningar. Studenterna medverkar i föreläsningarna genom redovisning av förberedande uppgifter.
+
+    Problembaserat självständigt arbete: Redovisas i en rapport som presenteras och försvaras. Studenterna opponerar på varandras arbeten.
+
+    Datorlaboration 1: Studenten schematiskt designar en reaktor.
+
+    Datorlaboration 2: Studenten simulerar ett reaktorförlopp i egen vald miljö.
+
+    Laboration: Studenterna får köra en simulator hos Kärnkraft Säkerhet och Utbildning AB.
+
+    Studiebesök vid kärnteknisk anläggning.
+
+    Kursen ges endast på svenska då detta är arbetsspråket vid kärntekniska anläggningar i Sverige.
+  assessment: |-
+    Obligatoriskt studiebesök och laboration.
+
+    Problemredovisning vid tavla och muntlig tentamen (5 hp).
+
+    Skriftlig och muntlig projektredovisning samt opponering (2 hp).
+
+    Skriftlig rapport: simuleringsuppgift och designuppgifter (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19721
+  sha256: cfcf96d76647da49af2306148de8696fbca1ad86c1407c7d83d82e5ae3fadca7
+  id: '19721'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.473
+      decision: review
+      reasons:
+      - score 0.473 < 0.85 (residual_ratio 0.318)

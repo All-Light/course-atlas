@@ -1,0 +1,122 @@
+course: 1DT106
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Programmering av inbyggda system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-07'
+learning_outcomes:
+- id: LO1
+  text: Utveckla låg-nivå inbyggd programvara med hjälp av högnivåspråk som t.ex. C
+- id: LO2
+  text: Förklara de viktigaste egenskaperna hos realtidsoperativsystem och deras användning i inbyggda
+    program
+- id: LO3
+  text: Använda programmeringsmönster där hänsyn tas till begränsningar hos inbyggda maskinvaruplattformar,
+    som t.ex. minnesstorlek, processcykler och bandbredd
+- id: LO4
+  text: Förklara grundläggande mekanismer för feltolerans och felåterhämtning
+- id: LO5
+  text: Förklara grundläggande tillvägagångssätt för validering av funktionalitet hos inbyggda system
+- id: LO6
+  text: Resonera kring etik, hållbarhet och socialt ansvar i relation till inbyggda system
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur och Operativsystem. Genomgången Realtidssystem. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Realtidssystem
+          code: 1DT004
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur och Operativsystem. Genomgången Realtidssystem.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenterna kunna:
+
+    - Utveckla låg-nivå inbyggd programvara med hjälp av högnivåspråk som t.ex. C.
+    - Förklara de viktigaste egenskaperna hos realtidsoperativsystem och deras användning i inbyggda program.
+    - Använda programmeringsmönster där hänsyn tas till begränsningar hos inbyggda maskinvaruplattformar, som t.ex. minnesstorlek, processcykler och bandbredd.
+    - Förklara grundläggande mekanismer för feltolerans och felåterhämtning.
+    - Förklara grundläggande tillvägagångssätt för validering av funktionalitet hos inbyggda system.
+    - Resonera kring etik, hållbarhet och socialt ansvar i relation till inbyggda system.
+  content: 'Kursen täcker in följande områden: utvecklingsmiljöer för inbyggda programvara, resursmedveten
+    programmering, maskinnära programmering, utveckling av multi-trådad programvara, inter-processkommunikation
+    med delade minnen och meddelandeöverföring, programmering baserad på realtidsoperativsystem, felsökning
+    och testning, feltolerans, felåterhämtning och felhantering. Etiska aspekter av programmering av inbyggda
+    system.'
+  instruction: Föreläsningar, lektioner, uppgifter och laborationer.
+  assessment: |-
+    Skriftlig tentamen . Skriftliga inlämningsuppgifter med muntlig redovisning .
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51577
+  sha256: 5b973c75540d8998e0b5bd1da8ba5ac15bdc819e2be11bd07d2b31b8ed639f2f
+  id: '51577'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

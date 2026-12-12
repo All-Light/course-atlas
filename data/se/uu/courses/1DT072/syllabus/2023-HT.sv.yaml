@@ -1,0 +1,125 @@
+course: 1DT072
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Säkra datorsystem I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: förklara grundläggande begrepp, teorier och principer för säkerhet i datorsystem, såsom identifiering,
+    autenticitet och åtkomstkontroll
+- id: LO2
+  text: förklara principer för attacker och skyddsmekanismer inom olika aspekter av datorsystem, såsom
+    operativsystem, programvara, nätverk och webbaserade system
+- id: LO3
+  text: identifiera styrkor och svagheter i säkerheten för datorsystem
+- id: LO4
+  text: diskutera etiska aspekter av säkerhet för datorsystem och dess tillämpningar
+- id: LO5
+  text: presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig
+    färdighet
+prerequisites:
+  text: 120 hp inklusive 15 hp matematik och 30 hp datavetenskap eller teknik. Distribuerade informationssystem
+    eller genomgångna kurser i operativsystem och datakommunikation. 10 hp i programmering. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+        - kind: course
+          title: Distribuerade informationssystem
+          code: 1DT066
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 15 hp matematik och 30 hp datavetenskap eller teknik. Distribuerade
+    informationssystem eller genomgångna kurser i operativsystem och datakommunikation. 10 hp i programmering.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara grundläggande begrepp, teorier och principer för säkerhet i datorsystem, såsom identifiering, autenticitet och åtkomstkontroll
+    - förklara principer för attacker och skyddsmekanismer inom olika aspekter av datorsystem, såsom operativsystem, programvara, nätverk och webbaserade system
+    - identifiera styrkor och svagheter i säkerheten för datorsystem
+    - diskutera etiska aspekter av säkerhet för datorsystem och dess tillämpningar
+    - presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig färdighet
+  content: Kursen fokuserar på praktiska aspekter av säkerhet för bl.a. operativsystem, programvara, nätverk
+    och webbaserade system. Grundläggande begrepp såsom identifiering, autenticitet, och åtkomstkontroll.
+    Principer för attacker och skyddsmekanismer. Etiska aspekter av datasäkerhet och dess tillämpning.
+  instruction: Föreläsningar, seminarier, laborationer, uppgifter.
+  assessment: |-
+    Kursen examineras kontinuerligt genom muntlig och skriftlig redovisning samt genom skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47777
+  sha256: d383ecd64a022cdf3c5305108722c3815d8dfe0e163a9a0e7ff4d863159992bb
+  id: '47777'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.233)

@@ -1,0 +1,120 @@
+course: 1KB550
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kemisk bindning med beräkningskemi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva viktiga fysikaliska modeller inom teoretisk kemi och beräkningskemi
+- id: LO2
+  text: utföra olika typer av datorberäkningar relevanta för kemiska problemställningar och kritiskt analysera
+    de beräknade molekylära egenskaperna
+- id: LO3
+  text: utföra databassökningar relaterade till molekylers struktur
+- id: LO4
+  text: jämföra och redogöra för teori och modeller med anknytning till kvantmekaniska och statistisk-mekaniska
+    beräkningsmodeller som används inom molekylmodellering
+- id: LO5
+  text: föreslå och motivera val av lämplig beräkningsmetod för att studera struktur, bindning och dynamik
+    inom olika områden av kemin
+modules:
+- name: Skriftligt prov
+  credits: 6.0
+- name: Obligatoriska laborationer
+  credits: 4.0
+prerequisites:
+  text: 120 hp med 60 hp kemi. Fysikalisk kemi I, 10 hp, rekommenderas. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp kemi
+      - any_of:
+        - kind: course
+          title: Fysikalisk kemi I
+          code: 1KB309
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 60 hp kemi. Fysikalisk kemi I, 10 hp, rekommenderas. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva viktiga fysikaliska modeller inom teoretisk kemi och beräkningskemi.
+    - utföra olika typer av datorberäkningar relevanta för kemiska problemställningar och kritiskt analysera de beräknade molekylära egenskaperna.
+    - utföra databassökningar relaterade till molekylers struktur.
+    - jämföra och redogöra för teori och modeller med anknytning till kvantmekaniska och statistisk-mekaniska beräkningsmodeller som används inom molekylmodellering.
+    - föreslå och motivera val av lämplig beräkningsmetod för att studera struktur, bindning och dynamik inom olika områden av kemin
+  content: Kemisk bindning. Intra- och intermolekylär växelverkan. Analys av elektronstruktur och elektrontäthet.
+    Molekylorbital- och valensbindningsteori. Kvantmekaniska beräkningsmetoder (Hartree-Fock, DFT, kraftfältsmetoder
+    och grundläggande Hückelteori). Grundläggande statistisk, mekanik och Monte Carlo-metoder. Molekyldynamik.
+    Modellering av molekylers struktur.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftligt prov (6 hp). Obligatoriska laborationer (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47786
+  sha256: 04c84509a65ecc776989f29c422711705270a03c5e2aa9caf2a7e94b462f425f
+  id: '47786'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

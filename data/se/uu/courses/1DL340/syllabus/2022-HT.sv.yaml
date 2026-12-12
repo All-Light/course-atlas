@@ -1,0 +1,124 @@
+course: 1DL340
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Artificiell intelligens
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-20'
+learning_outcomes:
+- id: LO1
+  text: känna igen om ett problem är AI-relaterat
+- id: LO2
+  text: modellera AI-problem och ange en lämplig lösningsmetod (t.ex. expertsystem, sökalgoritmer, lärande
+    system)
+- id: LO3
+  text: beskriva och använda sökmetoder, expertsystem, statistiska metoder och enkla metoder för lärande
+- id: LO4
+  text: diskutera olika definitioner av AI, och relatera dessa till AI:s historia
+prerequisites:
+  text: 120 hp varav 15 hp matematik och 20 hp datavetenskap, inklusive en fortsättningskurs i programmering.
+    Alternativt 45 hp inom Masterprogram i språkteknologi (HSP2M). Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: Masterprogram i språkteknologi
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 15 hp matematik och 20 hp datavetenskap, inklusive en fortsättningskurs
+    i programmering. Alternativt 45 hp inom Masterprogram i språkteknologi (HSP2M). Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - känna igen om ett problem är AI-relaterat
+    - modellera AI-problem och ange en lämplig lösningsmetod (t.ex. expertsystem, sökalgoritmer, lärande system)
+    - beskriva och använda sökmetoder, expertsystem, statistiska metoder och enkla metoder för lärande
+    - diskutera olika definitioner av AI, och relatera dessa till AI:s historia
+  content: Heuristisk sökning, kunskapsrepresentation, expertsystem, statistiska metoder, lärande system.
+    Användningar av AI, t.ex. i dataspel.
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftligt prov samt uppgifter som redovisas muntligt och skriftligt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Den här kursen kan inte samtidigt tas med i examen som 1DL010.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45846
+  sha256: 85aa2dbdd30813f521f229f236581f157ec66b64e85646c89f79eb690215ca14
+  id: '45846'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.64
+      decision: provisional
+      reasons:
+      - score 0.64 < 0.85 (residual_ratio 0.207)

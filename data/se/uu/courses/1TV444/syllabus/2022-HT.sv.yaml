@@ -1,0 +1,118 @@
+course: 1TV444
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: GIS för vattenresurser
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: transformera koordinatsystem och projektioner
+- id: LO2
+  text: analysera och modellera miljörelaterade geovetenskapliga processer och miljöproblem med hjälp
+    av geografiska informationssystem (GIS)
+- id: LO3
+  text: använda digitala höjdmodeller för morfometrisk analys av avrinningsområden
+modules:
+- name: Inlämningsuppgifter
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp samt Grundvatten 5 hp och Avrinning 5 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Grundvatten
+          code: 1TV442
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Avrinning
+          code: 1TV443
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp samt Grundvatten 5 hp och Avrinning 5 hp. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - transformera koordinatsystem och projektioner
+    - analysera och modellera miljörelaterade geovetenskapliga processer och miljöproblem med hjälp av geografiska informationssystem (GIS)
+    - använda digitala höjdmodeller för morfometrisk analys av avrinningsområden
+  content: |-
+    Grundläggande principer för GIS: boolska operationer, vektor- och rastermodeller.
+
+    Grundläggande kartografi: transformation av koordinatsystem och projektioner, distribuerad statistik.
+
+    Analys av avrinningsområden, strömningsvägar och topografiskt fuktighetsindex.
+
+    Analys av miljörelaterade akvatiska transportprocesser, vattenresursplanering och miljökonsekvensbeskrivning.
+  instruction: Föreläsningar och obligatoriska datorlaborationer
+  assessment: |-
+    Inlämningsuppgifter 4 hp, laborationer 1 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45103
+  sha256: 03ee844e6b9177e1c59c7882d966ffbf93de55e267ec7f34d72487b70a14ab9d
+  id: '45103'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,137 @@
+course: 1RT700
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Statistisk maskininlärning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1N
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: strukturera och dela upp statistiska inlärningsproblem i hanterbara underproblem, formulera en
+    matematisk lösning av respektive problem och implementera denna med hjälp av statistisk mjukvara
+- id: LO2
+  text: använda och konstruera linjära och olinjära modeller för klassificering och regression
+- id: LO3
+  text: beskriva begränsningarna med linjära modeller och redogöra för hur olinjära modeller kan hantera
+    dessa begränsningar
+- id: LO4
+  text: redogöra för hur en modells kvalitet utvärderas samt användande av korsvalidering for modellselektion
+    och modelljustering
+- id: LO5
+  text: redogöra för avvägningen mellan bias och varians
+- id: LO6
+  text: redogöra för skillnaden mellan parametriska och icke-parametriska modeller
+prerequisites:
+  text: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys och en kurs i
+    grundläggande programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys
+    och en kurs i grundläggande programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - strukturera och dela upp statistiska inlärningsproblem i hanterbara underproblem, formulera en matematisk lösning av respektive problem och implementera denna med hjälp av statistisk mjukvara
+    - använda och konstruera linjära och olinjära modeller för klassificering och regression
+    - beskriva begränsningarna med linjära modeller och redogöra för hur olinjära modeller kan hantera dessa begränsningar
+    - redogöra för hur en modells kvalitet utvärderas samt användande av korsvalidering for modellselektion och modelljustering
+    - redogöra för avvägningen mellan bias och varians
+    - redogöra för skillnaden mellan parametriska och icke-parametriska modeller
+  content: 'Detta är en introduktionskurs i statistisk inlärning med fokus på klassificering och regression:
+    linjär regression, regularisering (ridge regression och LASSO), klassificering via logistisk regression,
+    linjär diskriminantanalys, klassificering- och regressionsträd, boosting, neurala nätverk, djupinlärning
+    (deep learning); praktiska aspekter så som korsvalidering, modellval, avvägning mellan bias och varians,
+    tillämpning av metoderna på riktiga data.'
+  instruction: Föreläsningar, lektioner (både med och utan dator), laboration, återkoppling på skriftliga
+    uppgifter.
+  assessment: |-
+    Skriftligt prov samt muntlig och skriftlig redovisning av uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38784
+  sha256: 7a227d712b928f25b0d3dcd1e02544e05fea9a68bbd383708c97d3c8c2e93ef5
+  id: '38784'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

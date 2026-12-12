@@ -1,0 +1,126 @@
+course: 1DL601
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Underhållsprogrammering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-20'
+learning_outcomes:
+- id: LO1
+  text: utveckla korrekt, stabil, underhållbar och effektiv kod som utökar eller förbättrar befintlig
+    kod
+- id: LO2
+  text: felsöka och optimera program
+- id: LO3
+  text: använda ändamålsenliga verktyg för programvaruutveckling samt diskutera deras omfattning och egenskaper
+- id: LO4
+  text: bidra till ett konstruktivt samarbete i programmeringsprojekt
+- id: LO5
+  text: planera projekt så att de kan genomföras inom givna ramar
+prerequisites:
+  text: 120 hp. 60 hp datavetenskap/teknik/systemvetenskap inklusive Mjukvarutestning, Algoritmer och
+    datastrukturer samt en fortsättningskurs i objektorienterad programmering. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap/teknik/systemvetenskap
+      - any_of:
+        - kind: course
+          title: Mjukvarutestning
+          code: 1DL610
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer
+          code: 2IS206
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. 60 hp datavetenskap/teknik/systemvetenskap inklusive Mjukvarutestning, Algoritmer
+    och datastrukturer samt en fortsättningskurs i objektorienterad programmering. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - utveckla korrekt, stabil, underhållbar och effektiv kod som utökar eller förbättrar befintlig kod,
+    - felsöka och optimera program,
+    - använda ändamålsenliga verktyg för programvaruutveckling samt diskutera deras omfattning och egenskaper,
+    - bidra till ett konstruktivt samarbete i programmeringsprojekt,
+    - planera projekt så att de kan genomföras inom givna ramar.
+  content: Tekniker och metoder för utveckling och utökning av korrekt, stabil, underhållbar och effektiv
+    programvara. Programutvecklingshjälpmedel och metoder såsom kodgranskning. Kod- och minnesprofilering
+    som stöd för programoptimering.
+  instruction: Föreläsningar och handledning till uppgifter som är delar i ett projektarbete.
+  assessment: |-
+    Muntlig och skriftlig redovisning av uppgifter inom projektet samt skriftlig hemtentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej tillgodoräknas i examen tillsammans med Testning och underhållsprogrammering
+    (1DL600), Storskalig programmering (1DL410).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43767
+  sha256: 3312fc566dcbe39b1f8b72e2423aee4f6b3a2b510862dfd01cad925e232c2f88
+  id: '43767'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.59
+      decision: review
+      reasons:
+      - score 0.59 < 0.85 (residual_ratio 0.24)

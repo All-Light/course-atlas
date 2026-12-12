@@ -1,0 +1,113 @@
+course: 2HT303
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Textilvetenskap C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Konstvetenskapliga institutionens styrelse
+  'on': '2008-10-24'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade kunskaper i textilvetenskapens teori och praktik
+- id: LO2
+  text: ha grundläggande kunskaper i kulturminnesvård
+- id: LO3
+  text: ha fördjupade kunskaper om textilvetenskapliga källor och textilvetenskaplig metod
+- id: LO4
+  text: ha förmåga att i ett skriftligt arbete redovisa en självständig lösning av ett begränsat textilvetenskapligt
+    problem
+prerequisites:
+  text: Textilvetenskap B eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Textilvetenskap B
+          code: 2HT302
+    equivalent_ok: true
+sections:
+  entry_requirements: Textilvetenskap B eller motsvarande.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande
+
+    - ha fördjupade kunskaper i textilvetenskapens teori och praktik
+
+    - ha grundläggande kunskaper i kulturminnesvård
+
+    - ha fördjupade kunskaper om textilvetenskapliga källor och textilvetenskaplig metod
+
+    - ha förmåga att i ett skriftligt arbete redovisa en självständig lösning av ett begränsat textilvetenskapligt problem
+  content: |-
+    INNEHÅLL
+
+    Moment 1. Tematiska studier i textil- och dräkthistoria, 9 hp
+
+    Moment 2. Kulturminnesvård, 3,5 hp
+
+    Moment 3. Källor och textilvetenskaplig metod, 3,5 hp
+
+    Moment 4. Uppsats, 15 hp
+  instruction: Undervisningen består av föreläsningar, analysseminarier, studiebesök, handledning och
+    metodseminarier. I kursen kan ingå en exkursion med muntlig uppgift.
+  assessment: Examinationen består inom moment 1 –3 av aktivt deltagande i textseminarierna och framläggande
+    av en forskningsöversikt relaterad till det egna ämnesvalet. Moment 4 examineras genom framläggande
+    och försvarande av den egna uppsatsen samt opposition på en annan uppsats vid seminariet. Som betyg
+    används betygen Väl godkänd, Godkänd eller Underkänd.
+  other_directives: |-
+    Vid kursstart skall betygssättande lärare/kursansvarig lärare informera om vilken undervisning som kräver obligatorisk närvaro. Samtidigt skall kursansvarig lärare presentera former för närvarokontroll och anvisningar för hur obligatoriska moment skall tas igen. Delar av kurslitteraturen är svår att få tag på i allmän handel men finns tillgänglig på institutionen.
+
+    Utvärdering sker efter varje avslutad kurs och resultaten skall finnas med vid planering av påföljande kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18069
+  sha256: 7273340a31d38d5099d3c4f1b38452517c8f9d012963d620baf33312a3e753fd
+  id: '18069'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Tematiska studier i textil- och dräkthistoria'''
+      - 'modules_sum_to_credits: 31.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

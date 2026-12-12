@@ -1,0 +1,132 @@
+course: 1TE692
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Elektriska framdrivningssystem
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-11-13'
+learning_outcomes:
+- id: LO1
+  text: generera en PWM-signal med hjälp av en enkapseldator
+- id: LO2
+  text: använda en enkapseldator för analog samt digital mätning
+- id: LO3
+  text: förklara hur ett antal industriella sensorer fungerar
+- id: LO4
+  text: använda de digitala kommunikationsprotokollen I2C och SPI
+- id: LO5
+  text: modellera termiska förluster i en växelriktare
+- id: LO6
+  text: förklara hur en BLDC-motor fungerar
+- id: LO7
+  text: använda kraftelektronik för styrning av en BLDC-motor
+modules:
+- name: Skriftig tentamen
+  credits: 3.0
+- name: Skriftlig rapport
+  credits: 1.0
+- name: Demonstration av projektuppgifter
+  credits: 1.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap, inkl. Elkraftteknik och Kraftelektronik. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Kraftelektronik
+          code: 1TE300
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap, inkl. Elkraftteknik och Kraftelektronik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med denna kurs är att sprida kunskap om olika typer av elfordon och de olika komponenterna i sådana system. Tyngdpunkten i kursen handlar om framdrivningssystem: elmotor och kontroll.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - generera en PWM-signal med hjälp av en enkapseldator
+    - använda en enkapseldator för analog samt digital mätning
+    - förklara hur ett antal industriella sensorer fungerar
+    - använda de digitala kommunikationsprotokollen I2C och SPI
+    - modellera termiska förluster i en växelriktare
+    - förklara hur en BLDC-motor fungerar
+    - använda kraftelektronik för styrning av en BLDC-motor
+  content: |-
+    Enkapseldatorers uppbyggnad, timers och interrupts. Digital kommunikation (I2C och SPI). Analog till digital konvertering.
+
+    Industriella sensorer (hall-effekt, ultraljud, temperatur). Termiska förluster i halvledare (dioder/IGBT/ MOSFET). Användning av kraftelektronik för motorkontroll. Funktion och styrning av elektriska motorer (DC/BLDC).
+  instruction: Föreläsningar, laborationer och projekthandledning.
+  assessment: |-
+    Skriftig tentamen (3 hp), skriftlig rapport (1 hp) samt demonstration av projektuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38813
+  sha256: 78ec01a16d2b86d29db34dab08b1a2b8b6e39d029c177a47006f92122877b0b9
+  id: '38813'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.509
+      decision: review
+      reasons:
+      - score 0.509 < 0.85 (residual_ratio 0.294)

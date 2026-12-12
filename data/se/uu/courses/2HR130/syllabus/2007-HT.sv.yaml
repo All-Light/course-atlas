@@ -1,0 +1,97 @@
+course: 2HR130
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Handelsrätt C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Handelsrätt
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-01-24'
+prerequisites:
+  text: Handelsrättsliga kurser om 60 hp eller motsvarande varav högst 30 på grundläggande nivå/A-nivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Handelsrättsliga kurser om
+          unresolved: true
+          credits: 60.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Handelsrättsliga kurser om 60 hp eller motsvarande varav högst 30 på grundläggande
+    nivå/A-nivå.
+  learning_outcomes: |-
+    Efter genomgången kurs ska deltagarna ha tillägnat sig en god förmåga att självständigt analysera rättsliga frågeställningar inom det handelsrättsliga området.
+
+    Efter avklarad kurs ska deltagarna ha tillägnat sig en god förmåga att använda gängse rättskällor samt att på ett korrekt och praktiskt användbart sätt identifiera, analysera och lösa sådana rättsliga problem som näringsidkare kan komma att möta. Vidare ska deltagarna ha utvecklat en god förmåga att kunna analysera praktiska situationer, beakta olika handlingsalternativ och därigenom förutse alternativens rättsliga konsekvenser. Deltagarna ska även ha förvärvat goda kunskaper i att på olika sätt redovisa och praktiskt använda resultatet av rättsliga undersökningar. De skall också kunna författa en större uppsats om en handelsrättslig frågeställning.
+  content: |-
+    Kursen innehåller två delkurser om vardera 15 högskolepoäng. Den inledande kursen består av två parallella seminarieserier. Den ena seminarieserien behandlar principiella problem i samband med vetenskapligt tänkande och handelsrättslig metod och hur denna metod förhåller sig till samhällsvetenskaplig forskning i allmänhet. Den andra seminarieserien är uppbyggd kring ett fiktivt företags praktiska verksamhet och de rättsliga frågor som då kan tänkas uppkomma och vid seminarierna behandlas olika frågor som då kan tänkas uppkomma. I varierande grad behandlas val av företagsform, bolagsbildning, etableringsproblem, konkurrens med andra företag, immaterialrättsligt skydd, marknadsrättsliga aspekter, offentligrättsliga begränsningar, skatterättsliga problem, regionalpolitiska frågor, företagets expansion, finansierings- och kreditproblem, fastighetsrättsliga problem, familjerätt, leverantörs- och betalningsproblem, juridiska frågor i samband med konsumentrelationen, arbetsrättsliga frågor, försäkringsrätt, skadeståndsrätt, produktansvar, generationsskifte, vissa straffrättsliga frågor, konkurs och obeståndsproblem, företagsrekonstruktion samt företagsförsäljning.
+
+    Den andra delkursen består av en 15 högskolepoängs uppsats där något eller några av nämnda ämnen blir föremål för en djupare undersökning och analys. Vid sidan av den traditionella materialhanteringen kommer därvid kursdeltagaren att ges möjlighet att etablera kontakt med praktiker. Den färdiga uppsatsen blir föremål för bedömning under ett särskilt uppsatsseminarium.
+  instruction: Undervisningen består inledningsvis av seminarier där varje deltagare, enskilt eller i
+    grupp, har att utföra och skriftligt redovisa givna uppgifter. Under den efterföljande uppsatsskrivningen
+    ges kontinuerlig handledning. Uppsatsarbetet avslutas med ett seminarium där texten prövas och bedöms.
+  assessment: |-
+    CI Metod examineras fortlöpande under kursen.
+
+    CII Uppsats examineras genom bedömning av uppsatsens kvalitet och insatsen som opponent.
+
+    Två betygsgrader tillämpas om kursdeltagaren genomfört kursen med godkänt resultat. Godkänd (G) och Väl godkänd (VG). Deltagare som fått betyget Underkänd (U) ges möjlighet att komplettera.
+
+    Betyg utfärdas på varje delkurs. När hela kursen är avklarad utfärdas ett gemensamt betyg för CI Metod och CII Uppsats.
+  other_directives: Samtliga seminarier är obligatoriska.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11595
+  sha256: 3e0499c841da4774019412198f4f22fd5de7343273ad67d9eeb8cf6df8952c28
+  id: '11595'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen innehåller två delkurser om vardera'''
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.669
+      decision: provisional
+      reasons:
+      - score 0.669 < 0.85 (residual_ratio 0.154)

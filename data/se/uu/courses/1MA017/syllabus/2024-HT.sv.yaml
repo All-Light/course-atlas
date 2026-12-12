@@ -1,0 +1,112 @@
+course: 1MA017
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Flervariabelanalys, allmän kurs
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-03-05'
+learning_outcomes:
+- id: LO1
+  text: definiera, identifiera, förklara och exemplifiera de grundläggande begreppen i differential- och
+    integralkalkyl av flera variabler
+- id: LO2
+  text: redogöra för hur begreppen i föregående punkt teoretiskt hänger samman
+- id: LO3
+  text: matematiskt beskriva och analysera kurvor och ytor i låga dimensioner
+- id: LO4
+  text: beräkna derivator och integraler av funktioner och vektorfält
+- id: LO5
+  text: tillämpa kunskaperna i ovanstående punkter vid konkret problemlösning
+- id: LO6
+  text: presentera matematiska resonemang för andra
+prerequisites:
+  text: 5 hp matematik. Envariabelanalys eller Funktionslära för ingenjörer genomgången. Linjär algebra
+    och geometri I, Algebra och geometri eller Algebra och vektorgeometri genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: 5 hp matematik. Envariabelanalys eller Funktionslära för ingenjörer genomgången.
+    Linjär algebra och geometri I, Algebra och geometri eller Algebra och vektorgeometri genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - definiera, identifiera, förklara och exemplifiera de grundläggande begreppen i differential- och integralkalkyl av flera variabler;
+    - redogöra för hur begreppen i föregående punkt teoretiskt hänger samman;
+    - matematiskt beskriva och analysera kurvor och ytor i låga dimensioner;
+    - beräkna derivator och integraler av funktioner och vektorfält;
+    - tillämpa kunskaperna i ovanstående punkter vid konkret problemlösning;
+    - presentera matematiska resonemang för andra.
+  content: 'Polära, cylindriska och sfäriska koordinater. Parameterframställning av kurvor och ytor. Nivåkurvor
+    och nivåytor. Båglängd. Skalära och vektorvärda funktioner av flera variabler. Partiella derivator,
+    differentierbarhet, gradient, riktningsderivata, differential. Derivator av högre ordning. Kedjeregeln.
+    Taylors formel. Optimeringsproblem: lokala och globala problem, problem med bivillkor i form av likheter.
+    Multipelintegraler, variabelbyten främst med polära koordinater, generaliserade integraler, tillämpningar
+    på volymberäkning, tyngdpunktsbestämning, m.m. Linjeintegraler av vektorfält. Greens sats i planet.
+    Exempel från relevanta tillämpningsområden.'
+  instruction: Föreläsningar, lektioner, grupparbeten och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som 1MA016 Flervariabelanalys. Kursen skiljer
+    sig väsentligt från 1MA016 och kan därför inte tillgodoräknas som del av denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50189
+  sha256: 1c62ea79e912a25310e238d4460364070f449d7d7b223105530387c902666fe9
+  id: '50189'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.236
+      decision: review
+      reasons:
+      - score 0.236 < 0.85 (residual_ratio 0.476)

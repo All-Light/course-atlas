@@ -1,0 +1,101 @@
+course: 5FT012
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: Teoretisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-09-04'
+learning_outcomes:
+- id: LO1
+  text: fördjupade kunskaper på centrala filosofiska problemområden
+- id: LO2
+  text: grundläggande färdigheter i probleminriktat filosofiskt arbete
+- id: LO3
+  text: förmåga att formulera filosofiska tankegångar skriftligt
+prerequisites:
+  text: 22,5 hp från Teoretisk filosofi A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+sections:
+  entry_requirements: 22,5 hp från Teoretisk filosofi A
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha:
+
+    - fördjupade kunskaper på centrala filosofiska problemområden
+    - grundläggande färdigheter i probleminriktat filosofiskt arbete
+    - förmåga att formulera filosofiska tankegångar skriftligt.
+
+    De enskilda delkurserna finns som egna kurser, se dessa för delkursernas kursmål.
+  content: |-
+    Följande delkurser ingår:
+
+    1. Logik, 6 hp
+    2. Filosofins historia, 12 hp
+    3. Språkfilosofi, 6 hp
+    4. Specialiseringskurs, 6 hp
+  instruction: Delkurserna finns som egna kurser, se dessa för undervisningssätt. Vissa delkurser kan
+    komma att undervisas på engelska.
+  assessment: Delkurserna finns som egna kurser, se dessa för examinationssätt.
+  transitional: |-
+    Studenter som tidigare på A-nivå läst kursen **Filosofins klassiker från Platon till Nietzsche** får ta ena halvan av filosofihistoriekursen på B-nivå som en fördjupningskurs med extra uppgifter samt läsa två specialiseringskurser istället för en.
+
+    Studenter som tidigare på B-nivå läst delar av kursen **Filosofins klassiker från Platon till Nietzsche** kan tillgodogöra sig dessa och ersätta motsvarande delar av Filosofins historia.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47931
+  sha256: 9b7073f4180959c683b8d3ed135cad968692abff808f1fe3507de3703ada39a1
+  id: '47931'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.542
+      decision: review
+      reasons:
+      - 'unparsed line: De enskilda delkurserna finns som egna kurser, se dessa för delkursernas kursmål'
+      - score 0.542 < 0.85 (unexplained_ratio 0.26)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Logik'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

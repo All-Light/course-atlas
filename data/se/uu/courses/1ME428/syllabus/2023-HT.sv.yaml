@@ -1,0 +1,132 @@
+course: 1ME428
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Frontsystemens uppbyggnad och dynamik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: beskriva dynamiken hos frontsystem
+- id: LO2
+  text: använda matematiska modeller som beskriver atmosfärens strömning och utveckling
+- id: LO3
+  text: göra enklare väderprognoser genom att utgå från strömningen högre upp i atmosfären
+- id: LO4
+  text: redogöra för de processer som påverkar hög- och lågtrycksutveckling
+- id: LO5
+  text: beskriva inverkan som jordytan har på strömningen i atmosfären
+- id: LO6
+  text: tolka och analysera synoptiska väderkartor
+- id: LO7
+  text: tillämpa atmosfärsdynamik på synoptiska vädersituationer
+modules:
+- name: Skriftlig tentamen
+  credits: 8.0
+- name: Skriftlig redovising av laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive 35 hp matematik och 35 hp fysik. Genomgången kurs Atmosfärens och klimatets fysik
+    15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Atmosfärens och klimatets fysik
+          code: 1ME400
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 35 hp matematik och 35 hp fysik. Genomgången kurs Atmosfärens och
+    klimatets fysik 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - beskriva dynamiken hos frontsystem
+    - använda matematiska modeller som beskriver atmosfärens strömning och utveckling
+    - göra enklare väderprognoser genom att utgå från strömningen högre upp i atmosfären
+    - redogöra för de processer som påverkar hög- och lågtrycksutveckling
+    - beskriva inverkan som jordytan har på strömningen i atmosfären
+    - tolka och analysera synoptiska väderkartor
+    - tillämpa atmosfärsdynamik på synoptiska vädersituationer
+  content: Atmosfärens tredimensionella struktur från en dynamisk och synoptisk synvinkel, baroklin instabilitet,
+    frontutveckling, luftmassor, virvlingsändring i atmosfären och dess koppling till vädret, jordytans
+    växelverkan med atmosfären, analys och tolkning av väderkartor på olika skalor, jetströmmar, termisk
+    vind.
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen (8 hp), skriftlig redovising av laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1ME424 Atmosfärsdynamik och synoptik,
+    10 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47721
+  sha256: 38d93b96ca03fb061c2071d30e5e10fd7628e8f27a9c45ed353f4f376f951aec
+  id: '47721'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.624
+      decision: provisional
+      reasons:
+      - score 0.624 < 0.85 (residual_ratio 0.217)

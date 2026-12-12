@@ -1,0 +1,97 @@
+course: 5FP019
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Politisk filosofi
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2015-02-12'
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1)
+  learning_outcomes: Efter genomgången kurs förväntas studenten kunna redogöra för huvuddragen i modern
+    politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter.
+  content: En översikt av några centrala rättsfilosofiska och politisk-filosofiska frågor grupperade kring
+    begreppen rättvisa, gällande rätt och rättigheter. Diskussion av frågor om den rättvisa fördelningens
+    natur, rättvisans förhållande till marknadsekonomin, jämlikheten och välfärden.
+  instruction: Undervisningen sker i form av föreläsningar och obligatoriska seminarier..
+  assessment: Examination sker genom skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31208
+  sha256: ffb1ff75827edd4eae87e92a2df9321c1ed8f6ae815f2ad1161c90291825c044
+  id: '31208'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

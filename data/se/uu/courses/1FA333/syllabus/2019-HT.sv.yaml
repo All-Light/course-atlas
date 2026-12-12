@@ -1,0 +1,102 @@
+course: 1FA333
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Energiteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande energitekniska processer och system samt kunna välja lösningar som
+    är så effektiva och miljömässigt hållbara som möjligt
+- id: LO2
+  text: genomföra enkla beräkningar gällande energiomvandlande maskiner inom strömningslära, värmeöverföring
+    och termodynamik t.ex. pumpar, värmeväxlare och värmepumpar
+- id: LO3
+  text: genomföra energitekniska experiment samt på ett ingenjörsmässigt sätt rapportera och försvara
+    resultaten samt deras noggrannhet och precision
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: Algebra och vektorgeometri, Funktionslära för ingenjörer. Genomgången Mekanik HI.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik HI
+          code: 1FA518
+sections:
+  entry_requirements: Algebra och vektorgeometri, Funktionslära för ingenjörer. Genomgången Mekanik HI.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande energitekniska processer och system samt kunna välja lösningar som är så effektiva och miljömässigt hållbara som möjligt.
+    - genomföra enkla beräkningar gällande energiomvandlande maskiner inom strömningslära, värmeöverföring och termodynamik t.ex. pumpar, värmeväxlare och värmepumpar
+    - genomföra energitekniska experiment samt på ett ingenjörsmässigt sätt rapportera och försvara resultaten samt deras noggrannhet och precision.
+  content: |-
+    **Termodynamik**. Energiformer, termodynamikens 1:a huvudsats (energiprincipen), homogena system samt faser och fasövergångar i sådana, begreppen entalpi och entropi, tillståndsdiagram och -tabeller. Allmänna gaslagen samt avvikelser från denna lag. Energibalansen för processer i slutna system, specifik värmekapacitet. Massflöde, volymflöde, kontiuitetsekvationen, energiprincipen för stationära flöden i öppna system som innehåller turbiner, kompressorer, munstycken, diffusorer, strypventiler, m.m. Termodynamikens 2:a huvudsats, Carnotprocessen, kretsprocesser för värmemotor, kylmaskin och värmepump, termisk verkningsgrad, köldfaktor och värmefaktor.
+
+    **Värmeöverföring**. Grundläggande begrepp inom värmeöverföring: värmeledning, konvektion och strålning, värmemotstånd, värmeöverföring genom plana, cylindriska och och sfäriska skikt sammansatta av olika material. Serie- och parallellkoppling av värmemotstånd, principerna för med- och motströmsvärmeväxlare.
+
+    **Fluidmekanik- strömningslära**. Grundläggande begrepp inom strömningsläran: laminär och turbulent strömning, Reynolds tal, viskositet, kavitation, Bernoullis ekvation, energibalansen för stationära flöden av en vätska i ett system som innehåller en pump och en turbin, rörelseenergikorrektionsfaktorn, rörfriktionskoefficienten, ytråhet och engångsmotstånd.
+  instruction: Föreläsningar, lektioner, seminarium, laborationer och studiebesök. Laborationer och studiebesök
+    är obligatoriska.
+  assessment: |-
+    Skriftlig tentamen (4 hp). Inlämningsuppgifter och aktivt deltagande i seminarium ger bonus vid sluttentamen och vid första ordinarie omtentamen. Laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39778
+  sha256: a8ab6a64cc8cdeaded6ebeaf6de19839f36a262d497e8ad7719b14670b6afbda
+  id: '39778'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.117
+      decision: review
+      reasons:
+      - score 0.117 < 0.85 (residual_ratio 0.556)

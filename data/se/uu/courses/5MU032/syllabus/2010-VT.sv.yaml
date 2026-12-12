@@ -1,0 +1,110 @@
+course: 5MU032
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Musikvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2010-01-25'
+learning_outcomes:
+- id: LO1
+  text: Kunna applicera musikvetenskapliga synsätt och metoder på såväl historiskt som samtida svenskt
+    och utländskt material
+- id: LO2
+  text: Kunna redogöra för utvalda delar av svensk musik och musikhistoria, och internationell populärmusik,
+    samt kunna relatera till musiketnologiska och populärmusikaliska perspektiv
+- id: LO3
+  text: Kunna söka och utvärdera information ur olika musikvetenskapliga källor och arkiv
+- id: LO4
+  text: Kunna självständigt författa en uppsats om ca 15 sidor
+prerequisites:
+  text: Musikvetenskap A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikvetenskap A
+          code: 5MU025
+sections:
+  entry_requirements: Musikvetenskap A
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten:
+
+    - Kunna applicera musikvetenskapliga synsätt och metoder på såväl historiskt som samtida svenskt och utländskt material.
+
+    - Kunna redogöra för utvalda delar av svensk musik och musikhistoria, och internationell populärmusik, samt kunna relatera till musiketnologiska och populärmusikaliska perspektiv.
+
+    - Kunna söka och utvärdera information ur olika musikvetenskapliga källor och arkiv.
+
+    - Kunna självständigt författa en uppsats om ca 15 sidor.
+  content: |-
+    Delkurs 1. Musikhistoria (7,5 högskolepoäng).
+
+    Kursen inriktas huvudsakligen på svensk musikhistoria, både konstmusik och andra traditioner, och behandlar olika perspektiv och problem inom den musikhistoriska forskningen.
+
+    Delkurs 2. Musiketnologi (7.5 högskolepoäng).
+
+    Kursen ger kunskap om elementära musiketnologiska teorier och metoder genom studier av utvalda musikkulturer, deras förutsättningar och villkor.
+
+    Delkurs 3. Populärmusikstudier (7.5 högskolepoäng).
+
+    Kursen studerar populärmusikaliska uttryck som delar av vidare kulturella, sociala och politiska processer.
+
+    Delkurs 4. Uppsats (7.5 högskolepoäng).
+
+    Den studerande ska framställa ett självständigt arbete om ca 15 sidor huvudtext.
+  instruction: Föreläsningar, seminarier, repertoarstudier och handledning. Läraren äger rätt att utdela
+    extrauppgifter vid studentens frånvaro från obligatoriska seminarier och när graden av närvaro inte
+    uppfyllts.
+  assessment: Muntliga och skriftliga redovisningar samt ventilering och opposition av uppsats.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20125
+  sha256: d9fb58538e9ceb574d76269b647a088d69bf89b6fb66d7c47557161eb268a393
+  id: '20125'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Musikhistoria'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

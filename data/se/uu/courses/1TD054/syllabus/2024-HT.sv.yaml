@@ -1,0 +1,119 @@
+course: 1TD054
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Acceleratorbaserad programmering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: skriva effektiv kod direkt anpassad för en specifik acceleratortyp för att lösa specifika problem
+- id: LO2
+  text: använda ramverk som erbjuder abstraktioner av acceleratorteknik
+- id: LO3
+  text: identifiera och motivera styrkor och svagheter hos olika acceleratorarkitekturer för givna problem
+- id: LO4
+  text: resonera kring datalokalitet i heterogena system
+- id: LO5
+  text: mäta och förbättra prestanda för egenskriven och ramverksbaserad acceleratorkod
+modules:
+- name: Laborationer och inlämningsuppgifter
+  credits: 3.0
+- name: Projekt
+  credits: 2.0
+prerequisites:
+  text: 120 hp. Högprestanda- och parallellberäkningar eller Högprestandaprogrammering. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Högprestandaprogrammering
+          code: 1TD062
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Högprestanda- och parallellberäkningar eller Högprestandaprogrammering.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - skriva effektiv kod direkt anpassad för en specifik acceleratortyp för att lösa specifika problem;
+    - använda ramverk som erbjuder abstraktioner av acceleratorteknik;
+    - identifiera och motivera styrkor och svagheter hos olika acceleratorarkitekturer för givna problem;
+    - resonera kring datalokalitet i heterogena system;
+    - mäta och förbättra prestanda för egenskriven och ramverksbaserad acceleratorkod;
+  content: Orientering om kännetecken för bland annat arkitekturtyperna CPU, GPU, breda vektorinstruktioner.
+    Minnesarkitekturer och relation mellan värd-CPU och övriga enheter. Parallella beräkningsmönster (reduktioner,
+    parallella for loops) och minnesåtkomstmönster för CPU, GPU och breda vektorinstruktioner. Programmering
+    med CUDA och explicita vektoroperationer. Lösningar i traditionellt kompilerade och tolkade språk
+    för att utnyttja acceleratorer. Profilering av de berörda lösningarna.
+  instruction: Föreläsningar, laborationer, inlämningsuppgifter och projektuppgifter.
+  assessment: |-
+    Muntlig redovisning av laborationer och projekt. Skriftliga inlämningsuppgifter och projektrapport. Laborationer och inlämningsuppgifter (3 hp) och projekt (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som 1TD055.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49520
+  sha256: ebe698dcda973d37f5f80f2947a923faf8994fcf096aae8acb360a0e208f09e5
+  id: '49520'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

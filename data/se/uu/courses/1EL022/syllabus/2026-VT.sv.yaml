@@ -1,0 +1,125 @@
+course: 1EL022
+institution: uu
+lang: sv
+valid_from: 2026-VT
+title: Grunderna för elektroniska halvledarkomponenter
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-05-13'
+learning_outcomes:
+- id: LO1
+  text: analysera fysikaliska fenomen och beräkna relevanta storheter inom halvledarfysik
+- id: LO2
+  text: värdera transportmekanismer i halvledare
+- id: LO3
+  text: modellera dioder och transistorer transistorer i nya och realistiska tillämpningar
+- id: LO4
+  text: analysera I-V och C-V karakteristik av halvledarkomponenter såsom dioder och transistorer
+- id: LO5
+  text: använda dioder och transistor i enkla kretsar
+- id: LO6
+  text: simulera och analysera konstruktion av elektroniska kretsar med hjälp av programvara
+modules:
+- name: Laboration
+  credits: 2.0
+- name: Skriftliga inlämningsuppgifter
+  credits: 2.0
+- name: Muntlig tentamen
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive 10 hp elektronik och 15 hp matematik. Engelska 6.
+    Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektronik
+          code: 1TM024
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive 10 hp elektronik och 15 hp matematik.
+    Engelska 6. Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera fysikaliska fenomen och beräkna relevanta storheter inom halvledarfysik,
+    - värdera transportmekanismer i halvledare,
+    - modellera dioder och transistorer transistorer i nya och realistiska tillämpningar,
+    - analysera I-V och C-V karakteristik av halvledarkomponenter såsom dioder och transistorer,
+    - använda dioder och transistor i enkla kretsar,
+    - simulera och analysera konstruktion av elektroniska kretsar med hjälp av programvara.
+  content: Ett paradigmskifte från elektrontransport i vakuum till ledning via energiband i fasta material;
+    utforskning av laddningsbärare och deras egenskaper i halvledare, inklusive kontroll av koncentration,
+    rörlighet och transportmekanismer; introduktion till enriktad strömledning - från vakuumrör till p-n-övergångar;
+    grundläggande byggstenar i modern elektronik, såsom MOS- och bipolära junctiontransistorer; användning
+    av datorsimulering för att analysera diod- och transistoregenskaper samt deras funktion i kretsar.
+  instruction: Föreläsningar, grupparbete, problemlösningar och laborationer. Föreläsningar och grupparbeten
+    kommer att använda sig av online-verktyg.
+  assessment: |-
+    Laboration (2 hp), skriftliga inlämningsuppgifter (2 hp) samt muntlig tentamen (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51711
+  sha256: 17379058005691a3bf9827c120c9d310366e0991e74e4db4bb0433c486a8acd6
+  id: '51711'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.634
+      decision: provisional
+      reasons:
+      - score 0.634 < 0.85 (residual_ratio 0.211)

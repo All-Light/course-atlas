@@ -1,0 +1,84 @@
+course: 2SC108
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Sociologi C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Sociologi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2015-05-20'
+prerequisites:
+  text: 60 hp sociologi
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: sociologi
+sections:
+  entry_requirements: 60 hp sociologi
+  content: |-
+    Syftet med kursen är att studenten tillägnar sig kunskap och övriga färdigheter för att sedan kunna genomföra ett självständigt examensarbete i form av en vetenskaplig uppsats. Stor vikt läggs vid att studenten - utifrån tidigare inhämtade kunskaper om sociologisk teori och begreppsbildning - utvecklar sin förmåga att identifiera en sociologisk frågeställning.
+
+    Kursen består av tre delmoment.
+  instruction: Undervisningen består av föreläsningar, gruppövningar och seminarier. Deltagandet i gruppövningar
+    och seminarier är obligatoriskt. Övrig närvaro framgår av studiehandledningen. Skriftlig komplettering
+    av frånvaro från ett seminarium kan endast ske för en mindre del av seminarierna. Innehållet i föreläsningarna
+    kan utgöra grund för examinationsfrågor även i de fall föreläsningarna inte är obligatoriska.
+  assessment: Examination sker genom skriftliga och muntliga prov. Uppsatssen examineras vid ett seminarium.
+    För slutbetyget VG på hela kursen krävs VG på uppsatsarbetet. Hemskrivning som lämnas in efter utsatt
+    tid kan inte ges betyget VG om inte särskilda skäl föreligger. Uppsatsen examineras vid ett seminarium
+  other_directives: En och samma examen kan inte, utöver kursen Sociologi och Socialspykologi A, innefatta
+    både Sociologi och Socialpsykologi. Inte heller kan nåot av ämnena ingå i samma examen som Sociologi
+    AOP.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31726
+  sha256: 23fb08b2c83948bb7c0662099c7570b938d049c757c59cac267155c4f4bb5478
+  id: '31726'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

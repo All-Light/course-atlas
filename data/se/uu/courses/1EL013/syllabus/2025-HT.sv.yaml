@@ -1,0 +1,120 @@
+course: 1EL013
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Analog CMOS IC-konstruktion
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för verktyg och konstruktionsflödet för en analog integrerad krets (IC, chip), tillverkningsprocesser
+    i CMOS, olika tekniknoder samt chiptillverkning hos en kiselsmedja (foundry)
+- id: LO2
+  text: simulera analoga IC med schemaverktyg, SPICE och kretsbibliotek (PDK)
+- id: LO3
+  text: använda verktyg för geometrisk konstruktion av IC-kretsar (layout)
+- id: LO4
+  text: använda verktyg för verifiering av schema, layout och parasitextraktion
+- id: LO5
+  text: använda verktyg för generering av maskdata för tillverkning hos en kiselsmedja
+- id: LO6
+  text: muntligt och skriftligt presentera en genomförd projektuppgift
+modules:
+- name: Muntlig och skriftlig redovisning av projektarbete
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive Elektronik I/Analog elektronik. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+        - kind: course
+          title: Analog elektronik
+          code: 1TE770
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive Elektronik I/Analog elektronik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för verktyg och konstruktionsflödet för en analog integrerad krets (IC, chip), tillverkningsprocesser i CMOS, olika tekniknoder samt chiptillverkning hos en kiselsmedja (foundry),
+    - simulera analoga IC med schemaverktyg, SPICE och kretsbibliotek (PDK),
+    - använda verktyg för geometrisk konstruktion av IC-kretsar (layout),
+    - använda verktyg för verifiering av schema, layout och parasitextraktion,
+    - använda verktyg för generering av maskdata för tillverkning hos en kiselsmedja,
+    - muntligt och skriftligt presentera en genomförd projektuppgift.
+  content: IC-kretsar historik, CMOS processer och noder, kiselsmedjor. Analog kretskonstruktion, verktygs
+    och konstruktionsflöde. PDK och komponenter hos en kiselsmedja. Kretsschemaverktyg, SPICE, layout-
+    och verifieringsverktyg. Generering av maskdata och verifiering för tillverkning.
+  instruction: Föreläsningar, seminarier, laborationer.
+  assessment: |-
+    Muntlig och skriftlig redovisning av projektarbete (4 hp). Laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50970
+  sha256: 75afe2097ee4a0e88100700534429410b0bef136b33d79a12914b07f72474d83
+  id: '50970'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

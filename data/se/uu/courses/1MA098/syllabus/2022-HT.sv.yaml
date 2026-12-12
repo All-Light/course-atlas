@@ -1,0 +1,103 @@
+course: 1MA098
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Algoritmik
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-04'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för grundläggande paradigm för algoritmer och data samt algoritmers sätt att manipulera
+    data
+- id: LO2
+  text: förstå hur man utifrån några få algoritmiska byggstenar kan bygga ett system för allt algoritmiskt
+- id: LO3
+  text: kunna lösa några enkla talteoretiska och kombinatoriska problem av algoritmisk karaktär
+- id: LO4
+  text: känna till att det finns problem som är omöjliga att lösa algoritmiskt
+prerequisites:
+  text: Grundläggande behörighet och Matematik 3b eller 3c/Matematik C
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          code: MATMAT03b
+          name: Matematik 3b
+        - kind: school_course
+          name: Matematik 3c
+          quote: 3c
+        - kind: school_course
+          name: Matematik C
+sections:
+  entry_requirements: Grundläggande behörighet och Matematik 3b eller 3c/Matematik C
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    - kunna redogöra för grundläggande paradigm för algoritmer och data samt algoritmers sätt att manipulera data,
+    - förstå hur man utifrån några få algoritmiska byggstenar kan bygga ett system för allt algoritmiskt,
+    - kunna lösa några enkla talteoretiska och kombinatoriska problem av algoritmisk karaktär ,
+    - känna till att det finns problem som är omöjliga att lösa algoritmiskt.
+  content: |-
+    - En modell för procedurell programmering
+    - En modell för funktionell programmering
+    - Rekursiv talteori: delbarhet, primtal, Gödeltal
+    - Tabeller, listor, träd samt algoritmer på dem
+    - Kardinalitet
+    - Stopp-problemet
+  instruction: Undervisningen består av föreläsningar och lektioner samt redovisningar – i seminarieform
+    – av uppgifter.
+  assessment: Skriftlig tentamen och inlämningsuppgifter under kursens gång
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45264
+  sha256: 10d375a2842e2c4605383b5fb9587d90cc03567ccfc203290f5b125b47b3d1ed
+  id: '45264'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

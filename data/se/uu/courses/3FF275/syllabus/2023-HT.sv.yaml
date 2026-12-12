@@ -1,0 +1,131 @@
+course: 3FF275
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Farmaceutisk bioinformatik
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A1N
+  - field: Läkemedelsutveckling
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2022-06-09'
+learning_outcomes:
+- id: LO1
+  text: beskriva hur bioinformatiska verktyg kan användas inom läkemedelsforskning
+- id: LO2
+  text: använda bio- och kemoinformatiska programvaror, t.ex. för sekvens-alignment, 3D-visualisering
+    och struktur-aktivitetsbaserade metoder såsom proteokemometri
+- id: LO3
+  text: utföra experimentell design baserat på biovetenskapliga data
+- id: LO4
+  text: söka relevant information i biologiska och kemiska databaser
+- id: LO5
+  text: beräkna potentiella läkemedels egenskaper (deskriptorer) och korrelera dessa till målproteinsinteraktioner
+    genom bioinformatisk modellering
+- id: LO6
+  text: tolka och validera resultat från ovannämnda metoder
+modules:
+- name: För godkänd kurs krävs, förutom godkänd tentamen
+  credits: 2.0
+- name: Godkänt resultat på obligatoriska moment
+  credits: 4.0
+- name: Inlämningsuppgift för experimentell design
+  credits: 1.5
+prerequisites:
+  text: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, kemi, läkemedelsutveckling, naturvetenskap
+    och/eller teknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicin
+      - any_of:
+        - kind: course
+          title: läkemedelsutveckling
+          code: 3FK229
+sections:
+  entry_requirements: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, kemi, läkemedelsutveckling,
+    naturvetenskap och/eller teknik.
+  learning_outcomes: |-
+    Studenten ska efter avslutad kurs kunna:
+
+    - beskriva hur bioinformatiska verktyg kan användas inom läkemedelsforskning
+    - använda bio- och kemoinformatiska programvaror, t.ex. för sekvens-alignment, 3D-visualisering och struktur-aktivitetsbaserade metoder såsom proteokemometri
+    - utföra experimentell design baserat på biovetenskapliga data
+    - söka relevant information i biologiska och kemiska databaser
+    - beräkna potentiella läkemedels egenskaper (deskriptorer) och korrelera dessa till målproteinsinteraktioner genom bioinformatisk modellering
+    - tolka och validera resultat från ovannämnda metoder
+  content: Kursen omfattar grunderna till hur bioinformatik kan användas inom farmaci, t.ex. vid utveckling
+    av nya läkemedel. Fokus ligger på förståelse och användande av programvaror snarare än de underliggande
+    matematiska teorierna. Kursen innehåller introduktion och historik till farmaceutisk bioinformatik,
+    biologiska och kemiska databaser, teori och metoder för analys av experimentella data, design av experiment,
+    beräkning av läkemedelskandidaters egenskaper, proteokemometri och virtuell läkemedelsscreening. Färdighetsträning
+    ingår i form av en uppgift med experimentell design.
+  instruction: Kursen är Internetbaserad och sker på halvfart. Undervisningen bedrivs i form av självstudier
+    främst via webbaserad undervisningsplattform, som också utnyttjas för gruppövningar, diskussioner
+    och inlämningsuppgifter. Kommunikation mellan deltagare och lärare sker via webbplatsen samt via e-post.
+    Obligatoriska moment är inlämningsuppgifter, vilket sker via webbplatsen.
+  assessment: Skriftlig tentamen sker i slutet av kursen. För godkänd kurs krävs, förutom godkänd tentamen
+    (2 hp), godkänt resultat på obligatoriska moment (4 hp) samt inlämningsuppgift för experimentell design
+    (1,5 hp). Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa
+    kurstillfälle och endast i mån av plats. Om särskilda skäl finns får examinator göra undantag från
+    det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan
+    t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: |-
+    Ersätter och motsvarar Farmaceutisk bioinformatik 3FF575.
+
+    Kursen kan inte ingå i examen tillsammans med Farmaceutisk bioinformatik med sekvensanalys 3FF276 då innehållet delvis överlappar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47356
+  sha256: afaa5513e75a652ca321dae564e0bb4fbb2a93c957ed19754923c17bca3b8fba
+  id: '47356'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.373
+      decision: review
+      reasons:
+      - score 0.373 < 0.85 (residual_ratio 0.385)

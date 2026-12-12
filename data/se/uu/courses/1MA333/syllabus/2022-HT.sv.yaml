@@ -1,0 +1,122 @@
+course: 1MA333
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Liegrupper
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: redogöra för begreppen deriverbar mångfald, vektorfält och Lieparentes
+- id: LO2
+  text: förklara begreppen topologisk grupp och Liegrupp och ge exempel på sådana grupper
+- id: LO3
+  text: använda Baker-Campbell-Hausdorffs formel
+- id: LO4
+  text: beskriva Liealgebran till en given Liegrupp
+- id: LO5
+  text: översätta egenskaper hos Liealgebran till egenskaper för den tillhörande Liegruppen
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Linjär algebra II. Algebraiska strukturer och Differentialtopologi
+    genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Algebraiska strukturer
+          code: 1MA007
+      - any_of:
+        - kind: course
+          title: Differentialtopologi
+          code: 1MA259
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Linjär algebra II. Algebraiska strukturer och
+    Differentialtopologi genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för begreppen deriverbar mångfald, vektorfält och Lieparentes,
+    - förklara begreppen topologisk grupp och Liegrupp och ge exempel på sådana grupper,
+    - använda Baker-Campbell-Hausdorffs formel,
+    - beskriva Liealgebran till en given Liegrupp,
+    - översätta egenskaper hos Liealgebran till egenskaper för den tillhörande Liegruppen.
+  content: Liegrupper, i synnerhet slutna undergrupper till reella och komplexa allmänna linjära grupper.
+    Klassiska familjer av enkelt sammanhängande kompakta grupper. Liealgebror. Vektorfält och Liealgebra
+    till en Liegrupp, exponentialfunktionen, Baker-Campbell-Hausdorffs formel. Samband mellan Liegrupper
+    och den tillhörande Liealgebran. Den universella övertäckningen av en Liegrupp. Homogena rum.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Inlämningsuppgifter och muntligt prov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som kurserna Liegrupper 1MA048 eller Liegrupper
+    1MA567.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45856
+  sha256: feeb78c0d429928dfa84a76735bff710c04b06375ab54021afac20dbb0eceb42
+  id: '45856'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

@@ -1,0 +1,81 @@
+course: 5KV713
+institution: uu
+lang: sv
+valid_from: 2021-VT
+title: Projektkurs i kulturvård II
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Kulturvård
+    progression: G2F
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2020-01-27'
+prerequisites:
+  text: 60 hp kulturvård med successiv fördjupning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kulturvård med successiv fördjupning
+sections:
+  entry_requirements: 60 hp kulturvård med successiv fördjupning.
+  learning_outcomes: Studenten ska efter genomgången kurs kunna reflektera kring kulturvården i ett yrkesmässigt
+    sammanhang. För varje projekt upprättas en projektplan med specifika mål.
+  content: Kursen omfattar ett projektarbete som skall vara problembaserat och väl avgränsat. Projektet
+    kan genomföras i samverkan med en uppdragsgivare. Studenten ges handledning av lärare och i förekommande
+    fall av person hos uppdragsgivaren.
+  instruction: Kursen genomförs i form av ett projektarbete med tillhörande praktiska arbetsuppgifter
+    och litteraturstudier.
+  assessment: |-
+    Som betyg på kursen används något av uttrycken Godkänd eller Underkänd. För betyget Godkänd krävs att projektarbetet utförts enligt den upprättade planen samt godkänd projektrapport.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Denna kurs kan ej ingå i en examen tillsammans med kursen 5KV753.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42882
+  sha256: 3bbf274862b066a9bb1f318e6855aebcc3f4fc21ae74a9c44390b40f2f036820
+  id: '42882'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

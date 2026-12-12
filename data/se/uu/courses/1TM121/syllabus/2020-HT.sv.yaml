@@ -1,0 +1,114 @@
+course: 1TM121
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Grundläggande programmering av inbyggda system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-25'
+learning_outcomes:
+- id: LO1
+  text: tillämpa och reflektera över metoder och arbetssätt för att skapa program
+- id: LO2
+  text: programmera en enkapseldator i C och Arduino Programming Language
+- id: LO3
+  text: beskriva och implementera avbrottshantering i C och Arduino Programming Language
+- id: LO4
+  text: redogöra för grundläggande delar i ett inbyggt system
+- id: LO5
+  text: konfigurera och använda analoga och digitala gränssnitt
+- id: LO6
+  text: använda seriella kommunikationsprotokoll i samband med externa sensorer och aktuatorer
+- id: LO7
+  text: felsöka en enkapseldatorapplikation med hjälp av olika hjälpmedel
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap, inklusive Elektronik och Programmeringsteknik I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektronik
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap, inklusive Elektronik och Programmeringsteknik
+    I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - tillämpa och reflektera över metoder och arbetssätt för att skapa program,
+    - programmera en enkapseldator i C och Arduino Programming Language,
+    - beskriva och implementera avbrottshantering i C och Arduino Programming Language,
+    - redogöra för grundläggande delar i ett inbyggt system,
+    - konfigurera och använda analoga och digitala gränssnitt,
+    - använda seriella kommunikationsprotokoll i samband med externa sensorer och aktuatorer,
+    - felsöka en enkapseldatorapplikation med hjälp av olika hjälpmedel.
+  content: Inbyggda system och Arduino. Enkapseldatorers uppbyggnad och interna enheter, minnestyper.
+    Anslutning av analoga och digitala signaler, inklusive signalkonditionering. Seriell kommunikation.
+    Externa sensorer och aktuatorer. Prototyputveckling med hjälp av kopplingsdäck och färdiga moduler.
+    Hårdvarunära programmering, drivrutiner, avbrottshantering. Utvecklingsverktyg och felsökning.
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen (2,5 hp), muntlig redovisning av gruppuppgift (1,5 hp) samt redovisning av laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE723 Programmering av enkapseldatorer
+    eller 1TE663 Programmering av enkapseldatorer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42649
+  sha256: 20d6f609842793b6215d23a180d6f623e6b2eb5204c49d334cdd8150565b6cbb
+  id: '42649'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

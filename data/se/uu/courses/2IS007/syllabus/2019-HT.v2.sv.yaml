@@ -1,0 +1,161 @@
+course: 2IS007
+institution: uu
+lang: sv
+valid_from: 2019-HT
+variant: 2
+title: 'Informationssystem A: Databaser'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för relationsmodellen
+- id: LO2
+  text: Redogöra för ER-diagram, relationsscheman och normaliseringens roll i datamodellering
+- id: LO3
+  text: Känna till relationsalgebra och dess relation till frågespråken SQL och QBE
+- id: LO4
+  text: Redogöra för principer för transaktionshantering och datasäkerhet
+- id: LO5
+  text: Med hjälp av ER-diagram identifiera och beskriva informationsbehovet hos en mindre organisation
+- id: LO6
+  text: Med normaliseringsförfarande analysera och transformera en datamodell
+- id: LO7
+  text: Definiera en relationsdatabas samt lägga in, ändra och hämta data ur denna med SQL och QBE
+- id: LO8
+  text: Diskutera olika perspektiv på relationen mellan databas och verksamhet
+- id: LO9
+  text: Värdera kvalitén hos datamodeller givet olika kriterier
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2 eller Engelska
+    B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: school_course
+          code: MATMAT03b
+          name: Matematik 3b
+        - kind: school_course
+          name: Matematik 3c
+          quote: 3c
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: school_course
+          name: Matematik C
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A4
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2
+    eller Engelska B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse ska studenten efter genomgången kurs kunna:
+
+    * Redogöra för relationsmodellen.
+
+    * Redogöra för ER-diagram, relationsscheman och normaliseringens roll i datamodellering.
+
+    * Känna till relationsalgebra och dess relation till frågespråken SQL och QBE.
+
+    * Redogöra för principer för transaktionshantering och datasäkerhet.
+
+    Vad gäller färdighet och förmåga ska studenten efter genomgången kurs kunna:
+
+    * Med hjälp av ER-diagram identifiera och beskriva informationsbehovet hos en mindre organisation.
+
+    * Med normaliseringsförfarande analysera och transformera en datamodell.
+
+    * Definiera en relationsdatabas samt lägga in, ändra och hämta data ur denna med SQL och QBE.
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgången kurs kunna:
+
+    * Diskutera olika perspektiv på relationen mellan databas och verksamhet.
+
+    * Värdera kvalitén hos datamodeller givet olika kriterier.
+  content: |-
+    Olika sätt att lagra datamängder i datorbaserade informationssystem
+
+    Relationen mellan databas och verksamhet
+
+    ER-diagram: grafisk modell av entiteter, dess egenskaper och deras inbördes sammanhang
+
+    Relationer och relationsalgebra: datalagring i tabeller och datahantering
+
+    QBE: grafiska frågespråk
+
+    SQL: standardiserade textbaserade frågespråk
+
+    Transaktionshantering, datasäkerhet, back-up och transaktionsloggar
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Tentamen och inlämningsuppgifter. Som betyg på kursen används något av uttrycken väl godkänd, godkänd och underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38662
+  sha256: 6f45f05aaf9a43ed2fc2713884a0ea5f185e263cd696128753d25d742dfa1291
+  id: '38662'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.801
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga ska studenten efter genomgången kurs kunna:'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgånge'
+      - score 0.801 < 0.85 (unexplained_ratio 0.186)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

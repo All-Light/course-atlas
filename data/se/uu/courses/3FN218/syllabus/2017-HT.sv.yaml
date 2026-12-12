@@ -1,0 +1,101 @@
+course: 3FN218
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Farmakognosi B
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2016-05-26'
+prerequisites:
+  text: 'Något av följande krävs: (1) receptarieexamen, (2) 60 hp kemi eller biologi, (3) fyra terminers
+    studier på läkarprogrammet, (4) annan utbildning enligt särskild prövning.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+sections:
+  entry_requirements: 'Något av följande krävs: (1) receptarieexamen, (2) 60 hp kemi eller biologi, (3)
+    fyra terminers studier på läkarprogrammet, (4) annan utbildning enligt särskild prövning.'
+  learning_outcomes: |-
+    Den studerande skall efter genomgången kurs:
+
+    • kunna redogöra för ämnet farmakognosi, dess innehåll och foci
+
+    • kunna förklara principerna för växters biosyntes
+
+    • kunna från biosyntes och kemisk struktur dela upp och karakterisera bioaktiva naturprodukter, särskilt från växter
+
+    • kunna värdera vetenskaplig farmakognostisk information från olika källor,
+
+    inklusive vetenskapliga publikationer, historiska källor, Internet och företagsinformation
+  content: |-
+    Kursen omfattar en serie läskursseminarier i farmakognosi integrerat med litteraturkursen, och ett självständigt litteraturarbete.
+
+    I denna kurs får vidare studenten särskilt träna på att:
+
+    • skriftligen sammanställa och presentera information i form av en uppsats
+
+    • från kurslitteraturen förbereda och skriftligen besvara seminariefrågor
+  instruction: |-
+    Kursen ges i form av en nätbaserad distanskurs på halvfart. Undervisningen förmedlas i form av seminarieuppgifter samt under litteraturarbetet genom enskild handledning av varje student.
+
+    Obligatoriska moment innefattar: Deltagande i läskursseminarier inklusive genomförande och skriftlig redovisning av instuderingsfrågor, samt litteraturarbete.
+  assessment: För godkänd examination fordras att den studerande har fullgjort obligatoriska kursmoment
+    (provkod). Komplettering av ej fullgjorda obligatoriska moment kan ske tidigast vid nästa kurstillfälle
+    och då i mån av plats.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33300
+  sha256: c12b6e36f80b9073f075a0c1abe2c8c2cfd908785a137f7be02d01d44d116dfd
+  id: '33300'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kunna värdera vetenskaplig farmakognostisk information från
+        olika källor inklusi'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.082
+      decision: review
+      reasons:
+      - score 0.082 < 0.85 (residual_ratio 0.579)

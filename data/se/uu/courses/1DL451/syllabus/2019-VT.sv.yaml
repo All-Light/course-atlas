@@ -1,0 +1,135 @@
+course: 1DL451
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Modellering för kombinatorisk optimering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: definiera begreppet kombinatoriskt (optimerings- eller satisfierbarhets-) problem
+- id: LO2
+  text: förklara begreppet villkor, såsom det används i ett villkorsbaserat modelleringsspråk
+- id: LO3
+  text: modellera ett kombinatoriskt problem i ett villkorsbaserat lösningsteknik-oberoende modelleringsspråk
+- id: LO4
+  text: jämföra (empiriskt) flera modeller, såsom att introducera redundans eller identifiera och ta bort
+    symmetrier
+- id: LO5
+  text: beskriva och jämföra lösningstekniker som kan användas av backends till ett villkorsbaserat modelleringsspråk,
+    t.ex. villkorsprogrammering, lokal sökning, Boolesk satisfierbarhet (modulo teorier) och heltalsprogrammering
+- id: LO6
+  text: välja lämpliga lösningstekniker för ett kombinatoriskt problem och motivera valet
+- id: LO7
+  text: presentera och diskutera material relaterat till kursens innehåll muntligt och skriftligt med
+    en för utbildningsnivån lämplig färdighet
+modules:
+- name: Muntlig och skriftlig redovisning av uppgifter
+  credits: 3.0
+- name: Muntliga och skriftliga projektredovisningar
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Baskurs i matematik, Algebra I samt en fortsättningskurs i programmering eller
+    annan kurskombination innehållande grundläggande koncept i algebra, kombinatorik, logik, graf- och
+    mängdteori samt implementering av enkla sökalgoritmer. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+        - kind: course
+          title: kombinatorik
+          code: 1MA020
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Baskurs i matematik, Algebra I samt en fortsättningskurs i programmering
+    eller annan kurskombination innehållande grundläggande koncept i algebra, kombinatorik, logik, graf-
+    och mängdteori samt implementering av enkla sökalgoritmer. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - definiera begreppet kombinatoriskt (optimerings- eller satisfierbarhets-) problem
+    - förklara begreppet villkor, såsom det används i ett villkorsbaserat modelleringsspråk
+    - modellera ett kombinatoriskt problem i ett villkorsbaserat lösningsteknik-oberoende modelleringsspråk
+    - jämföra (empiriskt) flera modeller, såsom att introducera redundans eller identifiera och ta bort symmetrier
+    - beskriva och jämföra lösningstekniker som kan användas av backends till ett villkorsbaserat modelleringsspråk, t.ex. villkorsprogrammering, lokal sökning, Boolesk satisfierbarhet (modulo teorier) och heltalsprogrammering
+    - välja lämpliga lösningstekniker för ett kombinatoriskt problem och motivera valet
+    - presentera och diskutera material relaterat till kursens innehåll muntligt och skriftligt med en för utbildningsnivån lämplig färdighet
+  content: Användningen av verktyg för att lösa ett kombinatorisk problem, genom att först modellera problemet
+    i ett lösningsteknik-oberoende villkorsbaserat modelleringsspråk och sedan köra modellen i en befintlig
+    lösare.
+  instruction: Föreläsningar, lektioner, handledning och projekt.
+  assessment: |-
+    Muntlig och skriftlig redovisning av uppgifter (3 hp).
+
+    Muntliga och skriftliga projektredovisningar (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej tillgodoräknas i examen tillsammans med 1DL448 Modellering för kombinatorisk
+    optimering eller 1DL449 Modellering för kombinatorisk optimering eller 1DL441 Kombinatorisk optimering
+    med villkorsprogrammering.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38753
+  sha256: 48b7d9ae691260526fcafc452cbc0be5c34bbf775439ea3b3d667b512520632b
+  id: '38753'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.181
+      decision: review
+      reasons:
+      - score 0.181 < 0.85 (residual_ratio 0.513)

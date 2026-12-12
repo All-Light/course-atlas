@@ -1,0 +1,115 @@
+course: 1GE043
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Geovetenskapliga fältmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+  - field: Vattenteknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara teorin bakom olika mätprinciper och datainsamlingssystem som används för miljömätningar
+- id: LO2
+  text: uppskatta representativitet för mätdata i tid och rum, samt kvantifiera osäkerheter och variabilitet
+    i mätresultat
+- id: LO3
+  text: förbereda, utföra och bearbeta geovetenskapliga fältmätningar
+- id: LO4
+  text: jämföra olika mätmetoder och beskriva deras svagheter, styrkor och användbarhet för olika tillämpningar
+modules:
+- name: Examinationen är uppdelad på övningar
+  credits: 1.0
+- name: Muntliga och skriftliga rapporter
+  credits: 4.0
+prerequisites:
+  text: Tillämpad geoinformatik för geovetenskaper (naturgeografiinriktning) eller Hydrologiska processer
+    (hydrologiinriktning). Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Tillämpad geoinformatik för geovetenskaper
+          code: 1GE039
+        - kind: course
+          title: Hydrologiska processer
+          code: 1HY039
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Tillämpad geoinformatik för geovetenskaper (naturgeografiinriktning) eller Hydrologiska
+    processer (hydrologiinriktning). Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - förklara teorin bakom olika mätprinciper och datainsamlingssystem som används för miljömätningar
+    - uppskatta representativitet för mätdata i tid och rum, samt kvantifiera osäkerheter och variabilitet i mätresultat
+    - förbereda, utföra och bearbeta geovetenskapliga fältmätningar
+    - jämföra olika mätmetoder och beskriva deras svagheter, styrkor och användbarhet för olika tillämpningar.
+  content: Under kursen behandlas vanliga fältmetoder inom naturgeografi och hydrologi såsom; geodetiska
+    metoder, miljöövervakning med hjälp av mätinstrument, markundersökningsmetoder, sedimentprovtagning
+    för miljöutvecklingsstudier, hydrologiska mätningar, hydrokemiska analyser. En stor del av kursen
+    fokuserar på självständigt projektarbete som utförs i grupp där bearbetning och tolkning av insamlat
+    data ingår. Kursen innehåller även planering och genomförande av fältmätningar och uppskattningar
+    av osäkerheter i mätdata samt säkerställning av kvalitet, reproducerbarhet och dokumentation av fältmätningar.
+  instruction: Föreläsningar, fält- och datorövningar.
+  assessment: |-
+    Examinationen är uppdelad på övningar (1 hp) och muntliga och skriftliga rapporter (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40116
+  sha256: ea4cb02da8e80af6d365a8b4838da4fd5c3e2ecbc95ff48303018f7106dcc006
+  id: '40116'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

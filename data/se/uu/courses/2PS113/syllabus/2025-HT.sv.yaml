@@ -1,0 +1,114 @@
+course: 2PS113
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Autism och relaterade funktionsvariationer
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psykologi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-01-31'
+prerequisites:
+  text: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik. Dessutom
+    krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp psykologi
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: metod
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik.
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska).
+  learning_outcomes: |-
+    kunna redovisa och kontrastera aktuella teoretiska perspektiv på autism och andra utvecklingsrelaterade funktionsvariationer, med fokus på teorier knutna till psykologisk funktion/utveckling.
+
+    kunna beskriva och problematisera aktuell psykologisk forskning inom området.
+
+    kunna redovisa vad forskningen säger om samband mellan olika NPF diagnoser.
+
+    kunna redogöra för aktuella perspektiv kring kön och genus i relation till utvecklingsrelaterade funktionsvariationer.
+
+    visa, beskriva och problematisera om olika perspektiv knutna till begreppet 'neurodiversitet'.
+
+    kunna redogöra översiktligt för interventioner för personer med NPF diagnoser.
+
+    visa förmåga att identifiera sitt behov av ytterligare kunskap inom området.
+  content: Kursen bygger vidare på tidigare kursmoment inom utvecklingspsykologi, och ger studenterna
+    en möjlighet att fördjupa sig i aktuella frågor, både inom grundforskning och tillämpade/samhällsfrågor
+    i relation till autism och andra neuropsykiatriska diagnoser.
+  instruction: Kursen bygger huvudsakligen på studentledd aktivitet men innehåller också lärarledda föreläsningar.
+    Grundmodellen för seminarierna är att studenterna, indelade i grupper, läser litteratur inom ett visst
+    delområde och söker kompletterande material för att sedan redovisa för och diskutera med övriga grupper.
+    Litteraturen består av teoretiska, empiriska och populärvetenskapliga artiklar, samt material från
+    föreläsningarna.
+  assessment: Aktivt deltagande i gruppredovisningar och diskussioner samt en skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51738
+  sha256: 1ef5eca3ad2cb0ab99c386f8ac605349263135a5f29a17ba455b1e8e12821ae8
+  id: '51738'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

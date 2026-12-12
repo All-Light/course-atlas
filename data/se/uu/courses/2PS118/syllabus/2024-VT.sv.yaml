@@ -1,0 +1,122 @@
+course: 2PS118
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: Individuell läskurs
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psykologi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-11-24'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den undersökta litteraturens innehåll och relevans för psykologiämnet
+- id: LO2
+  text: jämföra olika teorier och perspektiv inom ämnesområdet
+- id: LO3
+  text: analysera och problematisera olika teorier och perspektiv inom ämnesområdet
+- id: LO4
+  text: redogöra för olika forskningsdesign och metoder inom ämnesområdet
+- id: LO5
+  text: göra bedömningar av ämnesområdet med hänsyn till relevanta vetenskapliga, samhälleliga och etiska
+    aspekter
+prerequisites:
+  text: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik. Dessutom
+    krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp psykologi
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: metod
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik.
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande kunna:
+
+    - redogöra för den undersökta litteraturens innehåll och relevans för psykologiämnet;
+
+    - jämföra olika teorier och perspektiv inom ämnesområdet;
+
+    - analysera och problematisera olika teorier och perspektiv inom ämnesområdet;
+
+    - redogöra för olika forskningsdesign och metoder inom ämnesområdet;
+
+    - göra bedömningar av ämnesområdet med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter.
+  content: |-
+    Kursen behandlar ett avgränsat område inom psykologiämnets kunskaps- och forskningsfält. Ämnet måste vara av en sådan art att kursmålen kan uppfyllas genom arbetet.
+
+    De studerande, i samråd med utsedd handledare, tar fram en litteraturlista med ett omfång på ca. 1000 sidor (färre om det rör sig om forskningsartiklar), samt en kortfattad plan för studiets uppläggning. Listan och studieplanen ska godkännas av examinator innan arbetet påbörjas.
+  instruction: |-
+    Kursen består av självstudier, antigen individuellt eller i en mindre studentgrupp. Den lärarledda undervisningen består av ett inledande seminarium, minst ett handledningstillfälle och ett avslutande seminarium. Med utgångspunkt i kursmålen och den valda litteraturen skriver studenten ett PM.
+
+    Ytterligare undervisningstillfällen kan läggas till av examinator och ska då framgå av studieplanen.
+  assessment: Kursen examineras via seminarier och en individuell skrivuppgift.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50117
+  sha256: e36b9c3e6d8ab009f333e2e89a18be06365b03556452afd339a33588c8bd1af0
+  id: '50117'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

@@ -1,0 +1,120 @@
+course: 1MA259
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Differentialtopologi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-11'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala differentialtopologiska begrepp och definitioner
+- id: LO2
+  text: återge Sards sats och beskriva några av dess tillämpningar
+- id: LO3
+  text: definiera och beräkna avbildningsgrad och snittindex mellan två delmångfalder
+- id: LO4
+  text: definiera index av ett vektorfält och återge Poincaré-Hopfs sats
+- id: LO5
+  text: definiera Morse funktion och skissa ett bevis av existens
+- id: LO6
+  text: återge klassifikationen av en- och tvådimensionella mångfalder
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Reell analys genomgången. Grundläggande topologi rekommenderas.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+      - any_of:
+        - kind: course
+          title: Grundläggande topologi
+          code: 1MA358
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Reell analys genomgången. Grundläggande topologi
+    rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för centrala differentialtopologiska begrepp och definitioner;
+    - återge Sards sats och beskriva några av dess tillämpningar;
+    - definiera och beräkna avbildningsgrad och snittindex mellan två delmångfalder;
+    - definiera index av ett vektorfält och återge Poincaré-Hopfs sats;
+    - definiera Morse funktion och skissa ett bevis av existens;
+    - återge klassifikationen av en- och tvådimensionella mångfalder.
+  content: Mångfalder, delmångfalder, glatta avbildningar, tangentrum, tangentbuntar. Satsen om konstant
+    rang. Immersioner och inbäddningar. Submersioner. Transversalitet. Sards sats. Brouwers fixpunktssats.
+    Snitteori modulo 2. Jordan-Brouwers separationssats. Orientering. Orienterad snitteori. Lefschetz
+    fixpunktssats. Avbildningsgrad. Hopfs gradsats. Vektorfält på mångfalder och Poincaré-Hopfs sats.
+    Morsefunktioner. Klassifikation av en- och tvådimensionella mångfalder.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Inlämningsuppgifter. Muntlig tentamen kan förekomma.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45532
+  sha256: ac3845300332d65b8ae1b3ab329d7daa6f39cb3bf51872cccfb0dd1413906b78
+  id: '45532'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

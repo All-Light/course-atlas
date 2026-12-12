@@ -1,0 +1,114 @@
+course: 1FA225
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Teoretisk astrofysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-09-14'
+learning_outcomes:
+- id: LO1
+  text: förklara hur elektromagnetisk strålning skapas
+- id: LO2
+  text: förklara hur strålning transporterar energi genom olika astronomiska objekt
+- id: LO3
+  text: förklara utseendet av spektra från olika astronomiska objekt i olika våglängdsområden
+- id: LO4
+  text: redogöra för de metoder och tekniker som används för att detektera strålning från objekt i olika
+    våglängdsområden
+- id: LO5
+  text: utföra beräkningar relaterade till strålningens växelverka med materien
+modules:
+- name: Inlämningsuppgifter
+  credits: 4.0
+- name: Laborationer
+  credits: 3.0
+- name: Presentation av litteraturstudie
+  credits: 3.0
+prerequisites:
+  text: 120 hp varav matematik 30 hp och fysik 60 hp, Astrofysik I eller motsvarande förkunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Astrofysik I
+          code: 1FA204
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp varav matematik 30 hp och fysik 60 hp, Astrofysik I eller motsvarande förkunskaper.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - förklara hur elektromagnetisk strålning skapas
+    - förklara hur strålning transporterar energi genom olika astronomiska objekt
+    - förklara utseendet av spektra från olika astronomiska objekt i olika våglängdsområden
+    - redogöra för de metoder och tekniker som används för att detektera strålning från objekt i olika våglängdsområden
+    - utföra beräkningar relaterade till strålningens växelverka med materien
+  content: |-
+    Introduktion till strålningstransportteori: Skapande och transport av elektromagnetisk strålning. Växelverkan mellan strålning och materia (absorption och spridning mot atomer och stoftpartiklar). Introduktion till hydrodynamik (inkl. effekter av gravitation). Strålningstransport, gasdynamik, stjärndynamik som specialfall av Boltzmanns transport ekvation. Tillämpningar på modellering/tolkning av strålnings- dynamiska processer inom astrofysiken, speciellt stjärnor och det interstellära mediet.
+
+    Utvalda fördjupningsexempel, t.ex. spektrallinjebildning i stjärnatmosfärer, massutflöden från stjärnor och det interstellära mediets dynamik. Sambandet fundamental teori och astrofysikalisk modellering.
+  instruction: Föreläsningar, inlämningsuppgifter, datorlaboration samt individuella presentationer på
+    valda delar av kursen.
+  assessment: Inlämningsuppgifter (4 hp), laborationer (3 hp) och presentation av litteraturstudie (3
+    hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23846
+  sha256: c1e096d18603b04ee0e6993864988aa9611f77315b76203157b40d16190020cc
+  id: '23846'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

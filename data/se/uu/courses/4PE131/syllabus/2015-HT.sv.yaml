@@ -1,0 +1,117 @@
+course: 4PE131
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Bild och musik, grundlärare Fk-3
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2015-06-11'
+prerequisites:
+  text: 15 hp från termin 1 på programmet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: från termin 1 på programmet
+sections:
+  entry_requirements: 15 hp från termin 1 på programmet
+  learning_outcomes: |-
+    Kursen syftar till att ge praktisk och teoretisk kompetens för lärare samt insikter i ämnesdidaktik vad gäller bild och musik. Efter avslutad kurs ska studenten kunna undervisa i bild och musik i grundskolans tidigare år (Fk-3) utifrån nationella styrdokument.
+
+    MUSIK:
+
+    Efter genomgången kurs ska studenten kunna:
+
+    - musicera med hjälp av röst och instrument samt använda digitala verktyg i musikundervisningen
+    - ackompanjera på gitarr eller piano
+    - redogöra för och använda grundläggande begrepp inom musikteori
+    - skapa förutsättningar för barns medvetna musiklyssnande
+    - planera, genomföra och utvärdera pedagogisk musikverksamhet för och med elever.
+
+    BILD:
+
+    Efter genomgången kurs ska studenten kunna:
+
+    - visa grundläggande kunskaper och färdigheter i att skapa bilder och tredimensionella objekt i olika material med digitala och hantverksmässiga tekniker
+    - redogöra för grundläggande metoder för att tolka och analysera bilders uttryck, innehåll och funktion
+    - planera, genomföra och utvärdera pedagogisk bildverksamhet för och med elever
+
+    samt:
+
+    redogöra för hur estetiska uttryck kan användas i arbetet med hållbar utveckling.
+  content: |-
+    MUSIK 7,5 hp
+
+    - Sång, röstvård och repertoar
+
+    - Musikaliskt hantverk: teori och ackordspel
+
+    - Musikmetodik och musikdidaktik
+
+    BILD 7,5 hp
+
+    - Visuell gestaltning
+
+    - Bildpedagogik och bilddidaktik
+
+    - Mediekommunikation och bildanalys
+  instruction: Undervisningen består av föreläsningar, seminarier, laborationer och workshops.
+  assessment: Examinationer sker genom visuella, gestaltande, muntliga och ljudande redovisningar samt
+    genom inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31079
+  sha256: e06766cb478b67de4b444604ecebe1fbbec228742dac4dc63c9c4fd4183b2048
+  id: '31079'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.912
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''planera, genomföra och utvärdera pedagogisk bildverksamhet
+        för och med elever re'''
+      - 'unparsed line: BILD:'
+      - 'unparsed line: Efter genomgången kurs ska studenten kunna:'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''MUSIK'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,94 @@
+course: 1TE649
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: CAD med FEM
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-04-20'
+modules:
+- name: Skriftlig tentamen
+  credits: 2.0
+- name: Laborationer
+  credits: 3.0
+prerequisites:
+  text: 50 hp inom ingenjörsutbildning. Beräkningsvetenskap I ska vara genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: ingenjörsutbildning
+sections:
+  entry_requirements: 50 hp inom ingenjörsutbildning. Beräkningsvetenskap I ska vara genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för de grundläggande principerna bakom finita elementmetodslösare,
+    - göra konstruktioner i 2D och 3D i vanligt förekommande CAD-program,
+    - tillämpa FEM-lösare på CAD-konstruktioner med korrekt angivande av randvillkor och andra grundvillkor,
+
+    lösa mekaniska problem med hjälp av CAD med FEM- program,
+    - designa elektromagnetiska kretsar med hjälp av CAD med FEM-program,
+    - lösa elektromagnetiska fältproblem med hjälp av CAD med FEM-program,
+    - utföra jämförande studier mellan FEM-simuleringar och laborationer för att verifiera modellerna.
+  content: Användning av CAD med FEM-programvara i två och tre dimensioner. Bakgrund till finita elementmetoder.
+    Meshning. Definiering av randvillkor. Mekanikproblem och lösning av dessa med hjälp av CAD med FEM.
+    Design av elektromagnetiska kretsar. Elektromagnetiska fältproblem och lösning av dessa med hjälp
+    av CAD med FEM. Laborationer för verifiering av datamodeller.
+  instruction: Föreläsningar och laborationer.
+  assessment: Skriftlig tentamen (2 hp) samt laborationer (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25297
+  sha256: 7b8af3b89e6923f3064ca0adb0b65ced100baa861e88526fe857bb1f96ea579a
+  id: '25297'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''tillämpa FEM-lösare på CAD-konstruktioner med korrekt angivande
+        av randvillkor o'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

@@ -1,0 +1,143 @@
+course: 3FK229
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Läkemedelsutveckling
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A1N
+  - field: Läkemedelsutveckling
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2022-08-25'
+learning_outcomes:
+- id: LO1
+  text: beskriva och motivera olika discipliners betydelse och roll i olika faser av läkemedelsutvecklingen
+  category: knowledge
+- id: LO2
+  text: redogöra för beslutspunkter i läkemedelsutvecklingen
+  category: knowledge
+- id: LO3
+  text: förklara hur metoder för förutsägelser används för att ta tidiga beslut i läkemedelsutvecklingen
+  category: knowledge
+- id: LO4
+  text: utföra sökningar för att ta fram relevant information vid utvecklingen av ett nytt läkemedel
+  category: skills
+- id: LO5
+  text: konstruera, granska och värdera prekliniska och kliniska läkemedelsstudier med övergripande förståelse
+    för syfte, val av tillvägagångssätt, resultat, konklusioner och betydelse
+  category: skills
+- id: LO6
+  text: Värdera vetenskapliga, etiska, samhälleliga och marknadsmässiga hänsynstaganden av vikt i läkemedelsutvecklingen
+  category: judgement
+prerequisites:
+  text: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, naturvetenskap och/eller teknik.
+    Tidigare studier ska innehålla kemi 10 hp och farmakologi 7,5 hp. Dessutom krävs kunskaper i engelska
+    motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicin
+      - any_of:
+        - kind: course
+          title: Tidigare studier ska innehålla kemi
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: credits
+          min: 7.5
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, naturvetenskap och/eller
+    teknik. Tidigare studier ska innehålla kemi 10 hp och farmakologi 7,5 hp. Dessutom krävs kunskaper
+    i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter fullgjord kurs ska studenten kunna:
+
+    KUNSKAP OCH FÖRSTÅELSE
+
+    - beskriva och motivera olika discipliners betydelse och roll i olika faser av läkemedelsutvecklingen.
+    - redogöra för beslutspunkter i läkemedelsutvecklingen
+    - förklara hur metoder för förutsägelser används för att ta tidiga beslut i läkemedelsutvecklingen.
+
+    FÄRDIGHET OCH FÖRMÅGA
+
+    - utföra sökningar för att ta fram relevant information vid utvecklingen av ett nytt läkemedel.
+    - konstruera, granska och värdera prekliniska och kliniska läkemedelsstudier med övergripande förståelse för syfte, val av tillvägagångssätt, resultat, konklusioner och betydelse.
+
+    VÄRDERINGSFÖRMÅGA OCH FÖRHÅLLNINGSSÄTT
+
+    - Värdera vetenskapliga, etiska, samhälleliga och marknadsmässiga hänsynstaganden av vikt i läkemedelsutvecklingen.
+  content: 'Kursen behandlar de olika faserna i läkemedelsutveckling: Identifiering och optimering av
+    aktiv substans mot vald makromolekylär måltavla, ADME-Tox-profilering, in vivo och in vitro farmakologi,
+    farmaceutisk utveckling, biomarkörer och sjukdomsmodeller, kliniska prövningar, registreringsprocessen,
+    kommersialisering.'
+  instruction: |-
+    Undervisning sker i form av föreläsningar, muntliga och skriftliga redovisningar, workshops, diskussionsseminarier samt självstudier av litteratur. Undervisningen kan komma att ges på engelska.
+
+    Obligatoriska moment: workshops och litteraturarbete
+  assessment: |-
+    Prov sker i slutet av kursen. För godkänd kurs krävs, godkänt prov (provkod) och godkänt resultat på litteraturarbetet (provkod). Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen ersätter och motsvarar kursen 3FK029.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47329
+  sha256: 39fbd24c95ea0f84bbd016c60d67bc91d749b19cc734d100a131f71fb89c34aa
+  id: '47329'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.471
+      decision: review
+      reasons:
+      - score 0.471 < 0.85 (residual_ratio 0.286)

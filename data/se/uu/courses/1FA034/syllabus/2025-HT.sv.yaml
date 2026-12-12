@@ -1,0 +1,97 @@
+course: 1FA034
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Yrkesprojekt i fysik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: ge exempel på hur arbete med anknytning till fysikaliska frågeställningar organiseras och bedrivs
+- id: LO2
+  text: redovisa en fördjupad förståelse av tidigare genomgången utbildning inom fysik och hur denna kan
+    tillämpas inom yrkesliv
+- id: LO3
+  text: redogöra för olika perspektiv på fysikrelaterat arbete
+prerequisites:
+  text: 60 hp, varav 30 hp fysik. För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: fysik
+sections:
+  entry_requirements: 60 hp, varav 30 hp fysik. För antagning krävs av institutionen godkänd projektplan.
+  learning_outcomes: |-
+    Efter kursen ska studenten ha erfarenhet av för en fysiker relevant yrkesverksamhet.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - ge exempel på hur arbete med anknytning till fysikaliska frågeställningar organiseras och bedrivs,
+    - redovisa en fördjupad förståelse av tidigare genomgången utbildning inom fysik och hur denna kan tillämpas inom yrkesliv,
+    - redogöra för olika perspektiv på fysikrelaterat arbete.
+  content: |-
+    Studenten deltar i den ordinarie verksamheten inom ett företag, på en myndighet eller en organisation. Under handledning av en extern handledare ska studenten delta i arbete som är relevant för både företaget/myndigheten/organisationen och för utbildningen i fysik.
+
+    Projektet kan göras individuellt eller i grupp med max 3 studenter. Projektet kan vara av tvärvetenskaplig karaktär.
+
+    Innan arbetet påbörjas ska arbetsplatsen, den externa handledaren och projektplanen godkännas av examinatorn. En handledare vid universitetet kan behövas när beställaren inte har den nödvändiga fysikkompetensen. Studenten är själv ansvarig för att anskaffa lämplig arbetsplats.
+  instruction: Undervisning ges genom en introduktion följt av individuell handledning på arbetsplatsen.
+  assessment: Kontinuerlig skriftlig redovisning av arbetet i form av loggbok. Muntlig halvtidsutvärdering
+    av det genomförda arbetet. Skriftlig rapport och muntlig presentation vid kursens slut.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51026
+  sha256: 39088ca21b9aac3fa46c3bfc1fe16d3266a47c56efffcd6443bfeec2faa5231e
+  id: '51026'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

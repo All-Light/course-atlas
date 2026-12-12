@@ -1,0 +1,106 @@
+course: 2NE770
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: 'Nationalekonomi C: Examensarbete'
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Nationalekonomi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Nationalekonomiska institutionens styrelse
+  'on': '2009-09-30'
+prerequisites:
+  text: Genomgått Nationalekonomi A 30 hp och Nationalekonomi B 30 hp och godkänd på minst 52,5 hp. Statistik
+    15 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Genomgått Nationalekonomi A
+          unresolved: true
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Nationalekonomi B
+          unresolved: true
+          credits: 30.0
+      - any_of:
+        - kind: credits
+          min: 52.5
+      - any_of:
+        - kind: course
+          title: Statistik
+          unresolved: true
+          credits: 15.0
+sections:
+  entry_requirements: Genomgått Nationalekonomi A 30 hp och Nationalekonomi B 30 hp och godkänd på minst
+    52,5 hp. Statistik 15 hp.
+  learning_outcomes: Examensarbetet/uppsatsarbetet är avsett att ge övning i att självständigt och kritiskt
+    analysera olika ekonomiska problem med utnyttjande av tillgänglig vetenskaplig metodik och de kunskaper
+    som erhållits från övriga kurser, samt i att klart disponera och formulera en redovisning av analysresultaten.
+  instruction: |-
+    Undervisningen består av dels handledning med planeringsseminarium och mellanseminarium, dels en avslutande seminarieserie.
+
+    Deltagande i dessa seminarier är obligatoriskt.
+
+    Vidare ingår ett metodseminarium i inledningen till uppsatsarbetet och individuell handledning.
+  assessment: |-
+    Kursen examineras genom författande av en uppsats, som skall behandlas på ett seminarium med i förväg utsedda opponenter. Kursen förutsätter aktivt deltagande i ett antal obligatoriska seminarier med framläggande av uppsats, opposition etc.
+
+    Betygsgraderna är underkänd, godkänd eller väl godkänd.
+
+    För att slutbetyg skall erhållas krävs att en omarbetad version inlämnas till handledaren, där hänsyn tagits till de synpunkter som framförts vid slutseminariet.
+
+    Ytterligare ett krav för att slutbetyg skall erhållas är att varje student måste sända in sin uppsats via mail till granskningsföretaget Urkund. Detta för att undanröja alla misstankar om plagiat.
+  transitional: Kursen ges enligt högskoleförordning gällande före 1 juli 2007. Kursen ges för sista gången
+    läsåret 07/08.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20092
+  sha256: a05ef59daa7188f5c457a3828111b646521d68435f165c4d45e703970b73cfef
+  id: '20092'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85

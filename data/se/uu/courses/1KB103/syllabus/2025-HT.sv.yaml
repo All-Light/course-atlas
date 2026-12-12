@@ -1,0 +1,133 @@
+course: 1KB103
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Analytisk kemi med mätvärdesbehandling och kemometri
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kemi
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-18'
+modules:
+- name: Skriftlig tentamen under kursens gång
+  credits: 3.5
+- name: I slutet av kursen
+  credits: 2.5
+- name: För godkännande krävs även godkänd laboratoriekurs och godkända inlämningsuppgifter motsvarande
+  credits: 4.0
+prerequisites:
+  text: 15 hp kemi inklusive 5 hp från någon av kurserna Kemiska principer 10 hp, Grundläggande kemi 10
+    hp, Allmän kemi eller Kemins grunder och principer, samt genomgångna kemikurser om ytterligare 15
+    hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Kemiska principer 10 hp
+          unresolved: true
+        - kind: course
+          title: Grundläggande kemi 10 hp
+          unresolved: true
+        - kind: course
+          title: Allmän kemi
+          code: 1KB016
+        - kind: course
+          title: Kemins grunder och principer
+          code: 1KB013
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: kemi
+      - any_of:
+        - kind: credits
+          min: 15.0
+sections:
+  entry_requirements: 15 hp kemi inklusive 5 hp från någon av kurserna Kemiska principer 10 hp, Grundläggande
+    kemi 10 hp, Allmän kemi eller Kemins grunder och principer, samt genomgångna kemikurser om ytterligare
+    15 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera och beskriva de steg som ingår i ett fullständigt analysförfarande
+    - redogöra för vanliga provtagningsmetoder för oorganiska och organiska föreningar samt beräkna nödvändig provstorlek och provantal i samband med provtagning
+    - redogöra för och använda uppslutnings- och upparbetningsmetoder för oorganiska och organiska föreningar
+    - redogöra för och använda analysmetoder baserade på vätske- och gaskromatografiska
+
+    metoder, elektroanalytiska metoder, metoder baserade på atomär och
+
+    molekylär spektroskopi och masspektrometri samt känna till lämpliga användningsområden för respektive metod
+    - redogöra för mätkvalitet vid kemiska bestämningar (mätosäkerhet, kvalitetskontroll) samt tillämpa relevanta statistiska metoder på kemiska mätdata.
+    - plan a och utvärda försök med flera påverkande faktorer
+
+    samt utnyttja multivariata data för klassificering och kalibrering
+    - tillämpa ovanstående moment inom läkemedels- och tillverkningsindustrin
+  content: |-
+    Analytisk metodik inklusive beaktande av kvalitetssäkring. Provtagning och provberedning. Kromatografiska metoder såsom GC och LC. Elektroanalytiska metoder (potentiometriska och voltammetriska tekniker). Atomär spektroskopi (AAS, AES). Molekylär spektroskopi (UV/VIS, fluorescens, kemiluminiscens). Masspektrometri.
+
+    Tillämpningar av univariat statistik. Kvalitetssäkring vid analytiskt arbete. Orientering om försöksplanering för modellering och optimering. Orientering om multivariata metoder för kalibrering och klassificering.
+
+    *Laborationer:* Laborationer belysande spektroskopi, potentiometri, gaskromatografi och vätskekromatografi.
+
+    *Datorövningar: *Datorövningar med Excel för statistisk analys av mätdata. Kemometriska tillämpningar, robusthetstest, klassificering, multivariat kalibrering.
+  instruction: Föreläsningar, lektioner, laborationer och datorövningar.
+  assessment: |-
+    Skriftlig tentamen under kursens gång (3,5 hp) och i slutet av kursen (2,5 hp). För godkännande krävs även godkänd laboratoriekurs och godkända inlämningsuppgifter motsvarande 4 hp. Slutbetyget motsvarar en sammanvägning av resultaten på skriftliga prov och laborationerna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej tillgodoräknas i examen samtidigt som 1KB105 Analytisk kemi I
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51429
+  sha256: 0d6d916f8e577d38d5d7f9459aa943906746833eb24d1f481ec494dc175f0139
+  id: '51429'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''redogöra för och använda analysmetoder baserade på vätske-
+        och gaskromatografisk'''
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.739
+      decision: provisional
+      reasons:
+      - score 0.739 < 0.85 (residual_ratio 0.074)

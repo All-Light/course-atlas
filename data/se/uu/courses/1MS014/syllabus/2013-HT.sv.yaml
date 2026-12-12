@@ -1,0 +1,116 @@
+course: 1MS014
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Tidsserieanalys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-04-24'
+learning_outcomes:
+- id: LO1
+  text: redogöra för begreppen stationär tidsserie och autokorrelation och skatta autokorrelation utifrån
+    en observerad tidsserie
+- id: LO2
+  text: genomföra skattningar av trend och säsongsvariation i tidsserier
+- id: LO3
+  text: skatta parametrar i de vanligast förekommande tidsseriemodellerna t.ex. ARIMA-processer och bedöma
+    de anpassade modellernas giltighet
+- id: LO4
+  text: genomföra prediktioner, särskilt för ARIMA-processer
+- id: LO5
+  text: redogöra för grunderna i spektralteori samt skattning av spektraltäthet
+- id: LO6
+  text: utvärdera resultat från någon statistisk programvara (t.ex. R) vid anpassning av modeller till
+    tidsserier
+modules:
+- name: Skriftligt prov
+  credits: 8.0
+- name: Vid kursens slut samt inlämningsuppgifter och datorlaborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Inferensteori I eller Sannolikhet och statistik och Stokastisk modellering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Inferensteori I
+          code: 1MS035
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+sections:
+  entry_requirements: 120 hp inklusive Inferensteori I eller Sannolikhet och statistik och Stokastisk
+    modellering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för begreppen stationär tidsserie och autokorrelation och skatta autokorrelation utifrån en observerad tidsserie;
+    - genomföra skattningar av trend och säsongsvariation i tidsserier;
+    - skatta parametrar i de vanligast förekommande tidsseriemodellerna t.ex. ARIMA-processer och bedöma de anpassade modellernas giltighet;
+    - genomföra prediktioner, särskilt för ARIMA-processer;
+    - redogöra för grunderna i spektralteori samt skattning av spektraltäthet;;
+    - utvärdera resultat från någon statistisk programvara (t.ex. R) vid anpassning av modeller till tidsserier.
+  content: Stationäritet. ARIMA-processer. Modellanpassning, Box-Jenkins metod. Prediktion. Säsongsmodeller.
+    Spektralteori, skattning av spektrum. Mjukvara för analys av tidsserier. Orientering om multivariata
+    modeller, Kalman-filter och icke-linjära modeller såsom ARCH- och GARCH-modeller.
+  instruction: Föreläsningar, lektioner, räkneövningar och datorlaborationer.
+  assessment: Skriftligt prov (8 hp) vid kursens slut samt inlämningsuppgifter och datorlaborationer (2
+    hp) under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27065
+  sha256: 6bb8f0423d9e67e5a945a1a2df105b2c03add07c5c8546eef6e9c20dac310a9c
+  id: '27065'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

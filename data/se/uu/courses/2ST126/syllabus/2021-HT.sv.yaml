@@ -1,0 +1,113 @@
+course: 2ST126
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Statistisk inferens och maskininlärning
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistik
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-08-13'
+learning_outcomes:
+- id: LO1
+  text: ha fått fördjupad kunskap om den teori som ligger till grund för statistisk inferens
+- id: LO2
+  text: ha fått fördjupad kunskap om den teori som ligger till grund för maskininlärning
+- id: LO3
+  text: kunna tillämpa de metoder som tas upp i kursen
+- id: LO4
+  text: kunna förklara styrkor och svagheter hos olika metoder och välja lämpliga metoder för olika problem
+- id: LO5
+  text: kunna använda statistisk programvara för att analysera data
+- id: LO6
+  text: ha förmåga att i skriftlig form redovisa resultat av genomförda undersökningar
+prerequisites:
+  text: För behörighet krävs 30 hp Statistik A samt 30 hp Statistik B. Alternativt 30 hp Statistik A,
+    15 hp Statistik B samt registrering på resterande del av Statistik B (eller motsvarande).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Statistik A
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Statistik B
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Statistik A
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: Statistik B
+    equivalent_ok: true
+sections:
+  entry_requirements: För behörighet krävs 30 hp Statistik A samt 30 hp Statistik B. Alternativt 30 hp
+    Statistik A, 15 hp Statistik B samt registrering på resterande del av Statistik B (eller motsvarande).
+  learning_outcomes: |-
+    En student som gått kursen skall
+
+    - ha fått fördjupad kunskap om den teori som ligger till grund för statistisk inferens
+    - ha fått fördjupad kunskap om den teori som ligger till grund för maskininlärning
+    - kunna tillämpa de metoder som tas upp i kursen
+    - kunna förklara styrkor och svagheter hos olika metoder och välja lämpliga metoder för olika problem
+    - kunna använda statistisk programvara för att analysera data
+    - ha förmåga att i skriftlig form redovisa resultat av genomförda undersökningar
+  content: Metoder inom statistisk inferens och maskininlärning behandlas, exempelvis asymptotiska metoder,
+    simulering, bootstrap, bayesianska metoder, icke-parametriska metoder, val och utvärdering av modeller,
+    regulariseringsmetoder, icke-linjär regression och klassificering.
+  instruction: Undervisning ges i form av föreläsningar och räkneövningar.
+  assessment: Examinationen sker dels genom ett skriftligt prov i slutet av kursen och/eller genom redovisning
+    skriftligt och muntligt av obligatoriska inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45468
+  sha256: 599b083bd8b0c020fc212393c05ba57abd7ac6a0048dddadf941f8e0ebc9edf4
+  id: '45468'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.672
+      decision: provisional
+      reasons:
+      - score 0.672 < 0.85 (residual_ratio 0.185)

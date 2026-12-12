@@ -1,0 +1,73 @@
+course: 2ST127
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Introduktion till R
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2020-12-11'
+prerequisites:
+  text: 180 hp varav 5 hp statistik
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: statistik
+sections:
+  entry_requirements: 180 hp varav 5 hp statistik
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44324
+  sha256: 7d7ec448bd08fb10e0aa47ed04031afcde42c37b8730d3713019dec0f67fa850
+  id: '44324'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

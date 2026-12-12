@@ -1,0 +1,97 @@
+course: 5FP008
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Etik
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2012-10-17'
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1)
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha en överblick över centrala frågeställningar,
+    metodproblem och begreppsbildningar inom den praktiska filosofin, samt kunna på ett systematiskt sätt
+    behandla problem inom moralfilosofi.
+  content: Presentation av olika filosofiska teorier om etikens grundvalar samt diskussion av moraliska
+    problem kring frågor som abort, dödshjälp, självmord etc.
+  instruction: Undervisning sker i form av föreläsningar och seminarier.
+  assessment: Examination sker genom skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26554
+  sha256: 8956aa2f09979b930220d68fff4c61de8f9544d8a154127e789859a361106ced
+  id: '26554'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

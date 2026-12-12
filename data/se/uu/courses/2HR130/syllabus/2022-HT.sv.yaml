@@ -1,0 +1,108 @@
+course: 2HR130
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Handelsrätt C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Handelsrätt
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-02-09'
+modules:
+- name: Seminarier
+  credits: 15.0
+- name: Uppsats
+  credits: 15.0
+prerequisites:
+  text: Handelsrättsliga studier om 60 hp, varav högst 30 hp på grundläggande nivå/A-nivå
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Handelsrättsliga studier om
+          unresolved: true
+          credits: 60.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på grundläggande nivå/A-nivå
+sections:
+  entry_requirements: Handelsrättsliga studier om 60 hp, varav högst 30 hp på grundläggande nivå/A-nivå
+  learning_outcomes: |-
+    Efter genomgången kurs ska deltagarna ha tillägnat sig en god förmåga att självständigt analysera rättsliga frågeställningar.
+
+    Efter avklarad kurs ska deltagarna ha tillägnat sig en god förmåga att använda gängse rättskällor samt att på ett korrekt och praktiskt användbart sätt identifiera, analysera och lösa sådana rättsliga problem som näringsidkare kan komma att möta. Vidare ska deltagarna ha utvecklat en god förmåga att kunna analysera praktiska situationer, beakta olika handlingsalternativ och därigenom förutse alternativens rättsliga konsekvenser. Deltagarna ska även ha förvärvat goda kunskaper i att på olika sätt redovisa och praktiskt använda resultatet av rättsliga undersökningar. De skall också kunna författa en större uppsats om en aktuell rättslig frågeställning.
+  content: |-
+    Kursen innehåller två delkurser om vardera 15 högskolepoäng. Delkurserna löper parallellt under hela kursen. Den första delkursen består av två parallella seminarieserier. Den ena seminarieserien behandlar principiella problem i samband med vetenskapligt tänkande och handelsrättslig metod och hur denna metod förhåller sig till samhällsvetenskaplig forskning i allmänhet. Den andra seminarieserien är uppbyggd kring ett fiktivt företags praktiska verksamhet och de rättsliga frågor som då kan tänkas uppkomma. Dessa frågor kan handla om traditionella handelsrättsliga problem och komplikationer men också om frågor som traditionellt kopplas till rättsområden såsom allmän och speciell förvaltningsrätt och de regler som är aktuella i förhållandet mellan privat och offentlig verksamhet.
+
+    Den andra delkursen består av uppsats där något eller några av berörda ämnen blir föremål för en djupare undersökning och analys. Den färdiga uppsatsen blir föremål för bedömning under ett särskilt uppsatsseminarium.
+  instruction: Undervisningen består inledningsvis av seminarier där varje deltagare, enskilt eller i
+    grupp, har att utföra och skriftligt redovisa givna uppgifter. Under den efterföljande uppsatsskrivningen
+    ges kontinuerlig handledning. Uppsatsarbetet avslutas med ett seminarium där texten prövas och bedöms.
+  assessment: |-
+    Examination sker i två moduler:
+
+    1. Seminarier, 15 högskolepoäng
+    2. Uppsats, 15 högskolepoäng
+
+    Slutbetyg på kursen bestäms genom en sammanvägning av kursens examinationsmoduler. Betygskriterier redovisas i studiehandledningen som gäller för respektive kurstillfälle. Den betygsskala som används är Väl godkänd (VG), Godkänd (G) eller Underkänd (U).
+
+    Eventuella kompletteringsuppgifter ska vara inlämnande vid tidpunkt som anges i studiehandledningen. Om detta inte sker erhålls betyget Underkänd på modulen och hela modulen (inklusive alla examinationsmoment) måste då göras om vilket endast kan ske genom omregistrering vid kommande kurstillfällen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+
+    Uppsala universitet accepterar inte fusk och plagiat. Studenter som misstänks vara inblandade i någon form av fusk och/eller plagiat anmäls till rektor. De disciplinära åtgärderna är varning och avstängning från studier under en begränsad tid.
+
+    OBS Endast avslutad kurs kan ingå i examen.
+  other_directives: Samtliga seminarier är obligatoriska.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46611
+  sha256: 4e00c21c90ccd3e4336c7ebd99d356894273a1232f08d7a958a022bfef2fdf6b
+  id: '46611'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.775
+      decision: provisional
+      reasons:
+      - score 0.775 < 0.85 (residual_ratio 0.083)

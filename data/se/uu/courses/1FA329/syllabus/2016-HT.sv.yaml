@@ -1,0 +1,115 @@
+course: 1FA329
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Kretskortkonstruktion med ECAD-verktyg
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-04-12'
+learning_outcomes:
+- id: LO1
+  text: bedöma inverkan av elektriska och mekaniska begränsningar hos olika diskreta och aktiva kretsar
+    som används inom dagens elektronikindustri
+- id: LO2
+  text: göra schemaritning och layout av olika elektronikkonstruktioner i ett avancerat ECAD-system
+prerequisites:
+  text: Elektrisk mätteknik eller Mätteknik, Elektronik I, Vågor och optik. Elektromagnetism II rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Elektrisk mätteknik
+          code: 1TE720
+        - kind: course
+          title: Mätteknik
+          code: 1FA513
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Vågor och optik
+          code: 1FA522
+      - any_of:
+        - kind: course
+          title: Elektromagnetism II
+          code: 1TE626
+sections:
+  entry_requirements: Elektrisk mätteknik eller Mätteknik, Elektronik I, Vågor och optik. Elektromagnetism
+    II rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - bedöma inverkan av elektriska och mekaniska begränsningar hos olika diskreta och aktiva kretsar som används inom dagens elektronikindustri
+    - göra schemaritning och layout av olika elektronikkonstruktioner i ett avancerat ECAD-system
+  content: |-
+    Komponentkännedom:
+
+    Starka och svaga sidor vad gäller elektriska störningar (EMC) och värme.
+
+    EMC-teori:
+
+    Störningskällor och metoder för att begränsa störningar från eget och yttre genererat brus. Laboration med oscilloskop och nätverksanalysator.
+
+    Schemainmatning:
+
+    Bibliotek- och komponenthantering. Funktionsverifiering via regelverktyg (ej simulering). Datorlaborationer med avancerat ECAD-system.
+
+    Layout:
+
+    Bibliotek- och komponenthantering. Design-regler och praktisk hantering av EMC problem. Design-verifiering. 3D-modellering. Design till produktion. Datorlaborationer med avancerat ECAD- system.
+  instruction: Föreläsningar, demonstration och datorövningar.
+  assessment: Projekt med datorverktyg, med schema, layout och EMC-aspekter dokumenterat i en rapport.
+    Aktivt deltagande vid undervisningstillfällena. Frivillig kompletterande skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32878
+  sha256: 48a9c241129848f6ea051f3a4bb4349165a70066655f380809247a3e1ca6b853
+  id: '32878'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

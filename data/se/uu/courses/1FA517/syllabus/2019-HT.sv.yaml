@@ -1,0 +1,102 @@
+course: 1FA517
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Termodynamik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-13'
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Laborationer som examineras med muntlig presentation i seminarieform
+  credits: 2.0
+prerequisites:
+  text: Geometri och analys I, Mekanik KF eller Mekanik II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+        - kind: course
+          title: Mekanik II
+          code: 1FA102
+sections:
+  entry_requirements: Geometri och analys I, Mekanik KF eller Mekanik II.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - beskriva och tillämpa begreppen arbete, värme, inre energi, entropi, temperatur och termodynamiska observabler,
+    - beskriva termodynamiska system och tillstånd samt tillämpa termodynamikens huvudsatser,
+    - använda experimentella metoder för att undersöka termodynamiska samband samt
+
+    presentera sina resultat,
+    - genomföra beräkningar på fasövergångar,
+    - analysera kretsprocessers teoretiska funktion och bestämma deras verkningsgrader,
+    - beräkna värmeledning och värmestrålning i olika geometrier.
+  content: |-
+    Termodynamiska system och tillstånd. Grundbegrepp som värme, temperatur, inre energi, entalpi. Klassisk kinetisk gasteori, temperatur, hastighet och Maxwells hastighetsfördelning. Allmänna gaslagen och andra enkla tillståndsekvationer för gaser samt även tillståndsekvationer för andra fysikaliska system. Termodynamikens huvudsatser. Makroskopisk definition av och Boltzmanns ekvation för entropi. Termodynamiska potentialer. Maxwells och andra termodynamiska relationer. Fasövergångar.
+
+    Kretsprocesser med tekniska tillämpningar som värmemotorer och värmepumpar.
+
+    Värmeledning i olika geometrier. Värmestrålning inklusive Stefan-Boltzmanns och Wiens lagar.
+  instruction: Föreläsningar med räkneövningar. Laborationer i projektform.
+  assessment: |-
+    Skriftlig tentamen (3 hp) Laborationer som examineras med muntlig presentation i seminarieform (2 hp). Muntlig examination för högre betyg.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38957
+  sha256: 1a41efc6fe8ec737bf2b7f514fd8cfcb4f113650bb3e1dc7971dafcf5b1bc67e
+  id: '38957'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''använda experimentella metoder för att undersöka termodynamiska
+        samband presente'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

@@ -1,0 +1,127 @@
+course: 1DL002
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Data, etik och rätt
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1N
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-27'
+learning_outcomes:
+- id: LO1
+  text: tillämpa olika ramverk för kritiskt tänkande för att identifiera etiska dilemman relaterad till
+    dataanalys
+- id: LO2
+  text: analysera de sociala konsekvenserna av databehandling i specifika tillämpningar
+- id: LO3
+  text: bedöma ett tillämpnings-scenario med avseende på ett visst rättsligt ramverk
+- id: LO4
+  text: visa kunskap och färdigheter när det gäller att hantera och lösa etiska problem i samband med
+    utveckling och användning av digitala system
+- id: LO5
+  text: visa förmåga att medverka konstruktivt i en etisk dialog och tydligt förklara etiska ställningstagande,
+    val och beslut
+- id: LO6
+  text: såväl skriftligen som muntligen, presentera ett av de genomgångna etikbegreppen (värdeteori, utilitarism,
+    ...) på djupet
+prerequisites:
+  text: 140 hp med 75 hp datavetenskap och matematik varav minst 15 hp datavetenskap. Examensarbete på
+    kandidatnivå. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 140.0
+          field: med 75 hp datavetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Examensarbete
+          code: 2ST076
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 140 hp med 75 hp datavetenskap och matematik varav minst 15 hp datavetenskap. Examensarbete
+    på kandidatnivå. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa olika ramverk för kritiskt tänkande för att identifiera etiska dilemman relaterad till dataanalys;
+    - analysera de sociala konsekvenserna av databehandling i specifika tillämpningar;
+    - bedöma ett tillämpnings-scenario med avseende på ett visst rättsligt ramverk;
+    - visa kunskap och färdigheter när det gäller att hantera och lösa etiska problem i samband med utveckling och användning av digitala system;
+    - visa förmåga att medverka konstruktivt i en etisk dialog och tydligt förklara etiska ställningstagande, val och beslut;
+    - såväl skriftligen som muntligen, presentera ett av de genomgångna etikbegreppen (värdeteori, utilitarism, ...) på djupet.
+  content: Juridisk analys angående hur tekniska verktyg inom dataanalys efterlever lagstiftningen. Skydd
+    för personliga data och personlig integritet, skillnader och överlapp. Skydd för intellektuella tillgångar.
+    Dataanalysteknikens påverkan på lagstiftningens utveckling. Balansering av olika aktörers intressen
+    samt lösning av ansvarsfrågor. Kursen introducerar relevanta etiska teorier och ger en bakgrund i
+    juridiska aspekter.
+  instruction: Föreläsningar, seminarier och fallstudier.
+  assessment: |-
+    Aktivt deltagande i seminarier. Muntlig och skriftlig redovisning av uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41707
+  sha256: 41ffce0bc41d163c188c28457892705ec598cee9752d2007edc330c82398cbc1
+  id: '41707'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

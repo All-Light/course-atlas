@@ -1,0 +1,94 @@
+course: 5LN930
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: 'Lingvistik: självständigt arbete'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Lingvistik
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-09-16'
+prerequisites:
+  text: Kandidatexamen med lingvistik som huvudområde
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen med lingvistik som huvudområde
+  learning_outcomes: |-
+    Studenten ska genomföra en empirisk studie inom lingvistik, som
+
+    visar förmåga att kritisk, självständigt och kreativt identifiera och formulera en vetenskaplig frågeställning med relevans inom området,
+
+    visar fördjupad teori- och metodkunskap inom det specifika ämnet inom lingvistik som arbetet omfattar,
+
+    visar förmåga att planera och genomföra ett vetenskapligt forskningsarbete inom givna tidsramar,
+
+    visar förmåga att skriftligt klart redogöra för en vetenskaplig undersökning enligt givna mallar och med användande av fackterminologi,
+
+    visar förmåga att muntligt diskutera ett annat vetenskapligt arbete på motsvarande nivå, och
+
+    visar förmåga att muntligt presentera och försvara det egna arbetet enligt gängse normer.
+  content: |-
+    Kursen består av ett självständigt arbete i form av en uppsats, som redovisar ett studium av ett urval av vetenskaplig litteratur och en genomförd empirisk undersökning.
+
+    Det specifika ämnet för det självständiga arbetet bestäms i samråd med kursansvarig och handledare. Endast uppsatsämne för vilka handledning kan erbjudas godkännes.
+  instruction: Undervisning ges i form av handledning. Denna handledning kan genomföras såväl individuellt
+    som i grupp.
+  assessment: Examinationen på kursen utgörs i första hand av en uppsats om ca 30–60 sidor i enlighet
+    med given mall, som studenten vanligtvis försvarar vid ett slutseminarium. Dessutom examineras kursen
+    vanligtvis genom bedömning av en slutseminarieopposition på någon annans uppsats.
+  other_directives: Kursen kan inte medtagas i examen tillsammans med 5LN920.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24682
+  sha256: e21abc3d1e568ad6f0e8cbe154c7eb611291dada19c8a867f4009e36bac3ae70
+  id: '24682'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - score 0.05 < 0.85 (residual_ratio 0.6)

@@ -1,0 +1,92 @@
+course: 1MD004
+institution: uu
+lang: sv
+valid_from: 2009-VT
+variant: 2
+title: IT, etik och organisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-04-27'
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgift
+  credits: 2.0
+prerequisites:
+  text: 120 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 hp
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    Redogöra för vilka etiska teorier och arbetsorganisationsteorier som är relevanta att använda vid analys vid konstruktion och användning av IT-system;
+
+    Uppvisa kunskaper och färdigheter när det gäller att hantera och lösa etiska problem i samband med konstruktion och användning av IT-system;
+
+    Uppvisa färdighet i att använda enkäter, frågeformulär, intervjuer o.d. i samband med IT-systemutveckling och användning.
+  content: Föreläsningar, seminarier och gruppövningar med typiska problemfall, individuell inlämningsuppgift
+    om etiska frågor relaterade till informationsteknologisk verksamhet. Användning av speciella verktyg
+    för att identifiera verkliga IT-etiska problem och för att planera utveckling, införande och användning
+    av specifika system. Gruppövningar där deltagarna tränar sin etiska kompetens på verkliga etiska konflikter
+    och problem.
+  instruction: Undervisningen innehåller föreläsningar, handledning av inlämningsuppgiften samt obligatoriska
+    seminarier och gruppövningar.
+  assessment: Skriftlig tentamen 3 hp, inlämningsuppgift 2 hp samt deltagande i seminarier och gruppövningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18898
+  sha256: 622cb98e2b2fef2ae4deefa7c12cbb2ecc09584e1d9c4d2b14610cbe9550949b
+  id: '18898'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

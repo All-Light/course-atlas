@@ -1,0 +1,87 @@
+course: 5ES019
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Estetik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Estetik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Estetik B, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Estetik B
+          code: 5ES011
+          credits: 30.0
+sections:
+  entry_requirements: Estetik B, 30 hp
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha vidgade inblickar dels i grundläggande
+    vetenskapsteoretiska frågeställningar och metodproblem, dels i betydelsefulla nutida riktningar i
+    den estetiska forskningen samt ha uppövt färdigheten i författandet av vetenskaplig uppsats.
+  content: |-
+    Kursen består av tre delar:
+
+    Teorier, analysmodeller och metoder inom de estetiska vetenskaperna, 7,5 hp
+
+    Uppsats, 15 hp
+
+    Valbar specialisering, 7,5 hp.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och handledning.
+  assessment: Kunskapskontrollen sker skriftligt och/eller genom examinerande seminarier, vmed undantag
+    av momentet "Uppsats, 15 hp" där examinationen sker dels genom författandet av en vetenskaplig uppsats,
+    dels genom försvar på den egna och opposition på annans uppsats.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13162
+  sha256: 4607182588684a2cec230bd4a5098b6712199b499fa61aa2efb2e45ab657ed27
+  id: '13162'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

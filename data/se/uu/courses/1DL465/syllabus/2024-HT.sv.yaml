@@ -1,0 +1,147 @@
+course: 1DL465
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Utvinning av sociala data
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: samla data om sociala interaktioner och beteende från olika källor
+- id: LO2
+  text: överväga konsekvenserna av egenskaperna hos sociala data i analysprocessen
+- id: LO3
+  text: bedöma validiteten vid utvinning av sociala data
+- id: LO4
+  text: identifiera mönster i olika typer av sociala data
+- id: LO5
+  text: utvärdera och jämföra lämpligheten av olika metoder för utvinning av sociala data
+- id: LO6
+  text: bedöma analysen av sociala data med hänsyn till relevanta vetenskapliga, sociala och etiska kriterier
+- id: LO7
+  text: sammanfatta och förklara den vetenskapliga litteraturen om analys av sociala data
+- id: LO8
+  text: designa och genomföra en process för utvinning av sociala data
+modules:
+- name: Aktiv deltagande i seminarier
+  credits: 5.0
+- name: Laborationer
+  credits: 5.0
+prerequisites:
+  text: 120 hp varav minst 20 hp datavetenskap och minst 25 hp matematik eller statistik. En fortsättningskurs
+    i programmering. Introduktion till dataanalys alternativt både Informationsutvinning I och en introduktionskurs
+    i maskininlärning. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 25.0
+          field: matematik
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Introduktion till dataanalys
+          code: 1MS041
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Informationsutvinning I
+          code: 1DL360
+      - any_of:
+        - kind: course
+          title: maskininlärning
+          code: 2ST129
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav minst 20 hp datavetenskap och minst 25 hp matematik eller statistik.
+    En fortsättningskurs i programmering. Introduktion till dataanalys alternativt både Informationsutvinning
+    I och en introduktionskurs i maskininlärning. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - samla data om sociala interaktioner och beteende från olika källor,
+    - överväga konsekvenserna av egenskaperna hos sociala data i analysprocessen,
+    - bedöma validiteten vid utvinning av sociala data,
+    - identifiera mönster i olika typer av sociala data,
+    - utvärdera och jämföra lämpligheten av olika metoder för utvinning av sociala data,
+    - bedöma analysen av sociala data med hänsyn till relevanta vetenskapliga, sociala och etiska kriterier,
+    - sammanfatta och förklara den vetenskapliga litteraturen om analys av sociala data,
+    - designa och genomföra en process för utvinning av sociala data.
+  content: 'Källor, typer och egenskaper av sociala data. Processen för utvinning av sociala data: rollen
+    för beräkningsmetoder och validitet. Analys av sociala nätverk: sociala strukturer och processer.
+    Mångsidiga sociala nätverk. Beräkningsmässig textanalys: förbehandling av text, ordfrekvenser, ämnesmodellering
+    (klassisk och djupinlärningsbaserad). Analys av social visuell data (klassisk och djupinlärningsbaserad).'
+  instruction: Föreläsningar, seminarier, laborationer.
+  assessment: |-
+    Aktiv deltagande i seminarier (5 hp) och laborationer (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49244
+  sha256: 38761d9486b5de073888f126bf2c7b863b9909632e3002f04b90c82ec4c455ca
+  id: '49244'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

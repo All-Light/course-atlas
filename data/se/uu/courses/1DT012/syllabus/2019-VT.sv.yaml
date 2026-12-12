@@ -1,0 +1,123 @@
+course: 1DT012
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: IT i samhället
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: Samarbeta i ett stort projekt med en extern uppdragsgivare, samt inför denne presentera en professionell
+    lösning, både skriftligt och muntligt
+- id: LO2
+  text: Hantera, ta ställning till och analysera ett mycket komplext och mångfacetterat problem på ett
+    konstruktivt sätt i en projektgrupp
+- id: LO3
+  text: Värdera, kritisera och ta ställning till lösningar på IT-relaterade problem från perspektiv såsom
+    etik, hållbar utveckling, arbetsmiljö, ekonomi och nytta
+- id: LO4
+  text: Illustrera, visa och beskriva erfarenheter från arbete i mångkulturella distribuerade projekt
+- id: LO5
+  text: Värdera och analysera sina färdigheter och sin kompetens i att arbeta mångkulturella distribuerade
+    projekt, samt utarbeta strategier som stärker kompetensen livslång lärande
+modules:
+- name: Det gemensamma projektet omfattande
+  credits: 9.0
+- name: Den individuella delen examineras med uppgifter och omfattar
+  credits: 6.0
+prerequisites:
+  text: 120 hp inklusive 60 hp datavetenskap/teknik/systemvetenskap. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap/teknik/systemvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 60 hp datavetenskap/teknik/systemvetenskap. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursen ska ge en betydande teoretisk och praktisk kunskap om samspelet mellan teknik, användare och organisation baserat på relevanta kunskaper inom människa-datorinteraktion, psykologi och systemkonstruktion samt erfarenhet av hur systemutvecklingsprojekt bedrivs i praktiken i samhället.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - Samarbeta i ett stort projekt med en extern uppdragsgivare, samt inför denne presentera en professionell lösning, både skriftligt och muntligt.
+    - Hantera, ta ställning till och analysera ett mycket komplext och mångfacetterat problem på ett konstruktivt sätt i en projektgrupp.
+    - Värdera, kritisera och ta ställning till lösningar på IT-relaterade problem från perspektiv såsom etik, hållbar utveckling, arbetsmiljö, ekonomi och nytta.
+    - Illustrera, visa och beskriva erfarenheter från arbete i mångkulturella distribuerade projekt.
+    - Värdera och analysera sina färdigheter och sin kompetens i att arbeta mångkulturella distribuerade projekt, samt utarbeta strategier som stärker kompetensen livslång lärande.
+  content: |-
+    Kursen innehåller moment som kulturell kompetens, presentationsteknik, informationskompetens, intervjuer, kommunikation i projektgrupp, med användare och relevanta experter, samt resonemang om moraliska och etiska frågor.
+
+    Ett konkret projekt med verkliga användare kommer att löpa som en röd tråd i kursen där ett aktuellt problem kommer att belysas med tanke på de olika kursmålen. I detta kommer även rapportskrivning och muntlig presentation att ingå.
+  instruction: Föreläsningar, seminarier, inlämningsuppgifter och projektarbete.
+  assessment: |-
+    Det gemensamma projektet omfattande 9 hp examineras med deltagande och rapport. Den individuella delen examineras med uppgifter och omfattar 6 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38723
+  sha256: 7612ce57a9a4aba12f8a79c9fa5019f4aaec38da446995bd96b525302a0978b6
+  id: '38723'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

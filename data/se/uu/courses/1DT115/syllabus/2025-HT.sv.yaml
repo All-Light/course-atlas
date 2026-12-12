@@ -1,0 +1,120 @@
+course: 1DT115
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Informationsteknik och energilagring
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-31'
+learning_outcomes:
+- id: LO1
+  text: redogöra för energiprofilen för Internet of Things (IoT) applikationer, trådlösa system och annan
+    ny teknik
+- id: LO2
+  text: förklara och motivera användningsfall där verktyg för artificiell intelligens kan användas inom
+    lagring av kemisk energi
+- id: LO3
+  text: förklara och jämföra grundläggande metoder för maskininlärning i samband med modellering av energilager
+- id: LO4
+  text: använda maskininlärningsteknik och programvara för att modellera energilagring
+modules:
+- name: Skriftlig tentamen
+  credits: 2.0
+- name: Muntliga seminarium
+  credits: 1.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive 90 hp datavetenskap/teknik/matematik/kemi/fysik/materialvetenskap. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: datavetenskap/teknik/matematik/kemi/fysik/materialvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp datavetenskap/teknik/matematik/kemi/fysik/materialvetenskap.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för energiprofilen för Internet of Things (IoT) applikationer, trådlösa system och annan ny teknik.
+    - förklara och motivera användningsfall där verktyg för artificiell intelligens kan användas inom lagring av kemisk energi.
+    - förklara och jämföra grundläggande metoder för maskininlärning i samband med modellering av energilager.
+    - använda maskininlärningsteknik och programvara för att modellera energilagring.
+  content: 'Introduktion till de senaste digitaliseringskoncept av teknisk betydelse: Internet of Things,
+    trådlösa kommunikationssystem och dess samband med energilagring. Introduktion till maskininlärning
+    och artificiell intelligens: dess terminologi, en översikt över grundläggande algoritmer och litteraturstudier
+    om dess användning vid modellering av energilagring. Användning av etablerade verktyg och algoritmer
+    för maskininlärning vid modellering av energilagring.'
+  instruction: Föreläsningar, seminarier och laborationer
+  assessment: |-
+    Skriftlig tentamen (2 hp) samt muntliga seminarium (1 hp) och laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskildstudent examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetetssamordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte räknas in i examen med Informationsteknik och energilagring (1DT107)
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50642
+  sha256: a2e7382dea0ca18fc40c4c27c657a5d540faaf8a562ca3dffd4defbacf11a646
+  id: '50642'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

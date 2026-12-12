@@ -1,0 +1,73 @@
+course: 5FP008
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Etik
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Sv B/Sv2 B, Hi A, Sh A
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B, Hi A, Sh A
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha en överblick över centrala frågeställningar,
+    metodproblem och begreppsbildningar inom den praktiska filosofin, samt kunna på ett systematiskt sätt
+    behandla problem inom moralfilosofi.
+  content: Presentation av olika filosofiska teorier om etikens grundvalar samt diskussion av moraliska
+    problem kring frågor som abort, dödshjälp, självmord etc.
+  instruction: Undervisning sker i form av föreläsningar och seminarier.
+  assessment: Examination sker genom skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13172
+  sha256: 451a442423f79c31246f53dad961836bf4cc176de1655d7987550162296f6c74
+  id: '13172'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

@@ -1,0 +1,135 @@
+course: 1RT730
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Stora språkmodeller och sociala konsekvenser av artificiell intelligens
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1F
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för grunderna, möjligheterna och begränsningarna hos stora språkmodeller
+- id: LO2
+  text: Redogöra för viktiga principer bakom hur stora språkmodeller fungerar; modellarkitekturer och
+    träningsalgoritmer
+- id: LO3
+  text: Dokumentera dataanvändning och beskriva vilken roll data spelar för modellens prestanda
+- id: LO4
+  text: Bygga en stor språkmodellbaserad chatbot-applikation, förklara dess användning och relaterade
+    etiska överväganden
+- id: LO5
+  text: Beskriva och analysera social bias och faror/risker relaterade till stora språkmodeller
+- id: LO6
+  text: Kritiskt analysera de potentiella samhälleliga konsekvenserna av artificiell intelligens med avseende
+    på etik och hållbarhet
+prerequisites:
+  text: 120 hp inklusive Sannolikhet och statistik, Linjär algebra, Envariabelanalys och en kurs i grundläggande
+    programmering. Statistisk maskininlärning. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Statistisk maskininlärning
+          code: 1RT700
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Sannolikhet och statistik, Linjär algebra, Envariabelanalys och
+    en kurs i grundläggande programmering. Statistisk maskininlärning. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Redogöra för grunderna, möjligheterna och begränsningarna hos stora språkmodeller.
+    - Redogöra för viktiga principer bakom hur stora språkmodeller fungerar; modellarkitekturer och träningsalgoritmer.
+    - Dokumentera dataanvändning och beskriva vilken roll data spelar för modellens prestanda.
+    - Bygga en stor språkmodellbaserad chatbot-applikation, förklara dess användning och relaterade etiska överväganden.
+    - Beskriva och analysera social bias och faror/risker relaterade till stora språkmodeller.
+    - Kritiskt analysera de potentiella samhälleliga konsekvenserna av artificiell intelligens med avseende på etik och hållbarhet.
+  content: 'Denna kurs ger en översikt över stora språkmodeller, de möjligheter och risker som är förknippade
+    med dem, och de samhälleliga konsekvenserna av artificiell intelligens. Fokus ligger på grunderna
+    för stora språkmodeller: modellarkitekturer, typer av språkmodeller, träningsalgoritmer, dataanvändning;
+    nyckelbegrepp för tokenisering, inbäddningar, uppmärksamhetsmekanism, transformatorer, promptning,
+    finjustering; konstruktion av en stor språkmodellbaserad chatbot-applikation; etiska frågeställningar;
+    och fallstudier om: social bias och stereotyper, toxicitet, desinformation, bruk och missbruk av AI
+    inom utbildning, och miljöpåverkan.'
+  instruction: Föreläsningar, seminarier, datorlaborationer, inlämningsuppgifter och grupparbeten.
+  assessment: |-
+    Inlämningsuppgifter, kortare övningar i datorlaboratorationer, samt grupparbeten med muntlig presentation och skriftlig rapport.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49439
+  sha256: f3847546f346ac3972a80921f6b792a64e86f22559fbfc982a92b8a11f59c7f9
+  id: '49439'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.47
+      decision: review
+      reasons:
+      - score 0.47 < 0.85 (residual_ratio 0.32)

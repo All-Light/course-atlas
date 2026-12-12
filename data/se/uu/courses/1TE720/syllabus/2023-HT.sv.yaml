@@ -1,0 +1,130 @@
+course: 1TE720
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Elektrisk mätteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: välja elektroniska mätsystem och givare samt utföra fysikaliska experiment för att ge svar på
+    en problemställning
+- id: LO2
+  text: hantera de vanligaste elektroniska mätinstrumenten
+- id: LO3
+  text: koppla upp och analysera grundläggande elektronikkretsar utifrån ett givet schema
+- id: LO4
+  text: utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformningar av mätningar
+- id: LO5
+  text: analysera mätdata med Python eller annat programmerings- eller beräkningsverktyg
+- id: LO6
+  text: grunderna i skriftlig presentationsteknik
+- id: LO7
+  text: redovisa och försvara sina experimentella observationer
+modules:
+- name: Skriftligt tentamen
+  credits: 3.0
+- name: Praktisk examination av laborationer
+  credits: 1.0
+- name: Skriftlig rapport baserad på en laboration
+  credits: 1.0
+prerequisites:
+  text: Envariabelanalys. Beräkningsvetenskap I alternativt Programmeringsteknik I. Linjär algebra och
+    geometri I alternativt Algebra och geometri ska vara genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+sections:
+  entry_requirements: Envariabelanalys. Beräkningsvetenskap I alternativt Programmeringsteknik I. Linjär
+    algebra och geometri I alternativt Algebra och geometri ska vara genomgången.
+  learning_outcomes: |-
+    Syftet med kursen är att förbereda för fortsatta laborativa studier i tekniska och fysikaliska ämnen.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - välja elektroniska mätsystem och givare samt utföra fysikaliska experiment för att ge svar på en problemställning,
+    - hantera de vanligaste elektroniska mätinstrumenten,
+    - koppla upp och analysera grundläggande elektronikkretsar utifrån ett givet schema,
+    - utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformningar av mätningar,
+    - analysera mätdata med Python eller annat programmerings- eller beräkningsverktyg,
+    - grunderna i skriftlig presentationsteknik,
+    - redovisa och försvara sina experimentella observationer.
+  content: |-
+    Grunden till fysikaliska mätningar, fysikaliska storheter och SI-enheter. Historisk utveckling av fysikalisk-tekniska mätningar fram till dagens elektroniska mätmetoder. Elektriska mätinstrument (digitalmultimeter, oscilloskop) samt övrigt laborativ utrustning.
+
+    Elektroniska/elektrotekniska grundbegrepp och deras tillämpning: spänning, ström, resistans/impedans, frekvens.
+
+    Passiva linjära elektroniska komponenter: motstånd, kondensator, spole.
+
+    Grundläggande kretsanalys med Ohms och Kirchhoffs lagar. Enkla filterkretsar, jω-metoden för beräkning av den komplexa, frekvensberoende impedansen.
+
+    Tillämpning av elektroniska mätmetoder inom industri, vetenskap och teknik, inbyggda och trådlösa system.
+
+    Olika typer av givare, deras fysikaliska funktionsprinciper och tillämpningar.
+
+    Analys av insamlad mätdata: kurvanpassning efter fysikaliska modeller, mätosäkerhet, felkällor.
+  instruction: Föreläsningar och lektioner med räkneexempel. Obligatoriska laborationer och datorlaborationer.
+  assessment: |-
+    Skriftligt tentamen (3 hp). Praktisk examination av laborationer (1 hp). Skriftlig rapport baserad på en laboration (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48090
+  sha256: aae91ca90c514e3b2e6a99e741fc266201bec50e7c8f63dbb54b6595c8a6bb99
+  id: '48090'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

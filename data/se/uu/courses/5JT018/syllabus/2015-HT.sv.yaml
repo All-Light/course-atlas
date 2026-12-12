@@ -1,0 +1,103 @@
+course: 5JT018
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Praktik i italienska
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Italienska
+    progression: G2F
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2015-06-03'
+prerequisites:
+  text: Minst 75 hp italienska
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: italienska
+sections:
+  entry_requirements: Minst 75 hp italienska
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    - ha genomgått ett ansökningsförfarande, något som förutsätter utarbetande av ansökningshandlingar, CV m.m.
+    - ha tillämpat förvärvade kunskaper och färdigheter i sitt huvudområde i arbetslivet
+    - ha fått tillfälle att formulera ett ämne för det avslutande självständiga arbetet
+    - ha genomfört ett meningsfullt projektarbete
+    - ha utvecklat förmågan att arbeta såväl självständigt som i samverkan med andra
+    - kunna bilda sig en uppfattning om vad utbildningen kan leda till
+    - få möjligheter att bygga upp ett personligt kontaktnät.
+
+    och vid praktik utomlands dessutom
+
+    - ha utvecklat förmågan att kommunicera på det aktuella språket i både skrift och tal
+    - ha förvärvat erfarenheter av att leva i en främmande miljö.
+  content: För att syftet med praktiken skall uppnås är det viktigt att praktikanten får möjlighet att
+    arbeta med en mer omfattande arbetsuppgift (utredning eller projektarbete) som löper över en längre
+    tidsperiod. I den teoretiska utbildningen utgör problemformulering, insamling av data, analys och
+    presentation av resultat viktiga inslag. Praktiken ska leda till ökad anställningsbarhet.
+  instruction: |-
+    Praktikplats
+
+    Praktik kan genomföras vid myndighet, organisation eller företag i Sverige eller utomlands som erbjuder arbetsuppgifter av värde för praktikantens studieinriktning och framtida yrkesverksamhet. Praktik kan ske endast på en av institutionen i förväg godkänd praktikplats. Det är den enskilde studenten som ansvarar för att han/hon får en praktikplats.
+
+    Omfattning
+
+    Praktiken omfattar en termin (ca 20 veckor) och fullgörs normalt under terminstid.
+  assessment: |-
+    För att bli godkänd på kursen fordras att praktikanten tillfredsställande utfört tilldelade arbetsuppgifter på arbetsplatsen. Efter avslutad praktik visar studenterna resultatet av sitt lärande genom dels en skriftlig utvärdering, dels en muntlig presentation vid ett seminarium. Examinator är praktiksamordnaren.
+
+    Praktiken bedöms med något av betygen Godkänd eller Underkänd.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31703
+  sha256: 1275811154a6922813361fe6b67d012d591f66c4f0681e4566a59596b72555fa
+  id: '31703'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''få möjligheter att bygga upp ett personligt kontaktnät och
+        vid praktik utomlands'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

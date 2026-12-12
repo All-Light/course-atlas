@@ -1,0 +1,134 @@
+course: 5FP006
+institution: uu
+lang: sv
+valid_from: 2020-VT
+variant: 2
+title: Praktisk filosofi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-11-04'
+learning_outcomes:
+- id: LO1
+  text: kunna använda de begrepp och distinktioner som är nödvändiga för att kritiskt granska och ta ställning
+    till argument
+- id: LO2
+  text: kunna läsa och förstå text som innehåller någon grad av formalisering av argument
+- id: LO3
+  text: kunna redogöra för några centrala praktisk-filosofiska problem
+- id: LO4
+  text: kunna analysera och kritiskt granska centrala normativa och värdemässiga frågor
+- id: LO5
+  text: kunna ge en systematisk behandling av vissa problem inom moralfilosofi
+- id: LO6
+  text: ha grundläggande kunskaper om värdeteori, normativa system och deras tillämpningar
+- id: LO7
+  text: kunna antingen redogöra för huvuddragen i modern politisk filosofi och dithörande centrala frågor
+    kring rättvisa, gällande rätt och rättigheter eller kunna redogöra för de centrala metafysiska frågeställningarna
+    inom praktisk filosofi
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1)
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten:
+
+    - kunna använda de begrepp och distinktioner som är nödvändiga för att kritiskt granska och ta ställning till argument
+    - kunna läsa och förstå text som innehåller någon grad av formalisering av argument
+    - kunna redogöra för några centrala praktisk-filosofiska problem
+    - kunna analysera och kritiskt granska centrala normativa och värdemässiga frågor
+    - kunna ge en systematisk behandling av vissa problem inom moralfilosofi
+    - ha grundläggande kunskaper om värdeteori, normativa system och deras tillämpningar
+    - kunna antingen redogöra för huvuddragen i modern politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter eller kunna redogöra för de centrala metafysiska frågeställningarna inom praktisk filosofi
+  content: |-
+    Kursen består av följande delar: Kritiskt tänkande 7,5 hp, Etik 7,5 hp, Värdeteori 7,5 hp samt en av kurserna Politisk filosofi 7,5 hp eller Metafysik 7,5 hp.
+
+    Programstudenter (Kandidatprogram i kultur- och samhällsanalys) läser Tillämpad etik i stället för Värdeteori.
+  instruction: Undervisning sker i form av föreläsningar och obligatoriska seminarier.
+  assessment: |-
+    Varje del av kursen examineras separat. Examinationen på delarna Kritiskt tänkande, Etik och Värdeteori består i skriftlig salstentamen och examinationen på Metafysik och Tillämpad etik i skriftlig hemtentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan. t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Studenter som tidigare läst delkursen Kritiskt tänkande (eller motsvarande) inom Teoretisk
+    filosofi A ska istället för delkursen Kritiskt tänkande läsa delkursen Uppsatskurs 7,5 hp som ges
+    i form av en läskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42943
+  sha256: 138147718ba75ac6904758432dc70a99fec5fa10d89ddaa4ca05dbb2ff53f16c
+  id: '42943'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av följande delar: Kritiskt tänkande'''
+      - 'modules_sum_to_credits: 37.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,145 @@
+course: 4UK045
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Utbildningssociologi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Utbildningssociologi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-05-20'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur centrala begrepp och frågeställningar inom utbildningssociologin och hur utbildningssociologin
+    förhåller sig till de samhällsvetenskapliga och humanistiska forskningstraditioner som ligger till
+    grund för den
+- id: LO2
+  text: tillämpa utbildningssociologiska traditioner i analysen av utbildningens sociala funktioner idag
+- id: LO3
+  text: beskriva såväl olika utbildningsformers historiska utveckling som utbildningssystemets aktuella
+    struktur i Sverige
+- id: LO4
+  text: redogöra för sociala gruppers utbildningsstrategier
+- id: LO5
+  text: utifrån ett internationellt perspektiv diskutera det svenska utbildningssystemets framväxt i relation
+    till samhällets utveckling
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1)
+  learning_outcomes: |-
+    Efter genomgången ska studenten kunna
+
+    - redogöra för hur centrala begrepp och frågeställningar inom utbildningssociologin och hur utbildningssociologin förhåller sig till de samhällsvetenskapliga och humanistiska forskningstraditioner som ligger till grund för den
+    - tillämpa utbildningssociologiska traditioner i analysen av utbildningens sociala funktioner idag
+    - beskriva såväl olika utbildningsformers historiska utveckling som utbildningssystemets aktuella struktur i Sverige
+    - redogöra för sociala gruppers utbildningsstrategier
+    - utifrån ett internationellt perspektiv diskutera det svenska utbildningssystemets framväxt i relation till samhällets utveckling
+  content: |-
+    Kursen består av fyra delkurser:
+
+    **Utbildningssociologins grunder 7,5 hp**
+
+    - Utbildningssociologiska traditioner
+    - Centrala begrepp och frågor inom utbildningssociologin
+    - De samhällsvetenskapliga och humanistiska forskningstraditioner som ligger till grund för utbildningssociologin
+    - Några aktuella utbildningsrelaterade frågor sedda i ljuset av utbildningssociologiska traditioner
+
+    **Utbildningssystemets framväxt och struktur, 7,5 hp**
+
+    - De olika utbildningsformernas historiska utveckling
+    - Det svenska utbildningssystemet idag
+    - Betydelsen av klass, kön och etnicitet i relation till utbildning
+    - Utbildningssystemets utveckling i ett internationellt perspektiv
+
+    **Sociala gruppers utbildningsstrategier, 7,5 hp**
+
+    - Det svenska utbildningssystemets sociala struktur
+    - Sociala gruppers utbildningsstrategier
+    - Förhållandet mellan sociala gruppers utbildningsstrategier och utbildningssystemets struktur
+
+    **Utbildning och samhällsförändring, 7,5 hp**
+
+    - Utbildning och regionalisering, nationalisering och globalisering
+    - Utbildning och politik
+    - Utbildning och yrkesliv
+  instruction: Undervisning sker i form av föreläsningar, seminarier och workshops.
+  assessment: Kursen examineras genom skriftliga tentamina i slutet av varje delkurs. För att bli godkänd
+    på kursen krävs att alla delkurser är avklarade med godkänt resultat. Kursbetyget utgör en sammanvägning
+    av betygen på de fyra ingående delkurserna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28977
+  sha256: cfdb2062edac4dfba928ae257d2a852e6584877ba47e274b0740cfde6904faf9
+  id: '28977'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''**Utbildningssociologins grunder'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

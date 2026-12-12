@@ -1,0 +1,140 @@
+course: 1GE035
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Jordens potentialfält
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-19'
+learning_outcomes:
+- id: LO1
+  text: Beskriva tyngdfältet och magnetfältet med hjälp av potentialer, Gauss lag och Laplaces ekvation
+- id: LO2
+  text: Utveckla tyngdfältet och magnetfältet med hjälp av Greens identiteter och Helmholtz teorem
+- id: LO3
+  text: Ge en detaljerad beskrivning av hur jordens gravitationsfält och magnetfält kan uppmätas och undersökas
+- id: LO4
+  text: Jämföra mätningar av tyngdfältet och magnetfältet med hjälp av Poissons samband
+- id: LO5
+  text: Analysera potentialfälten med hjälp av harmoniska funktioner (Fourierkomponenter och klotytefunktioner)
+- id: LO6
+  text: Använda och evaluera filtreringsmetoder såsom utåt och inåt extrapolering för att förstärka fälten
+    från geologiska målstrukturer
+- id: LO7
+  text: Designa mätkampanjer för kartläggning av strukturer och processer i jordens inre som är relaterade
+    till gravitationsfältet och magnetfältet
+- id: LO8
+  text: Beskriva grunderna inom 3D-modellering av jordens potentialfält
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Muntlig presentation
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive (1) 75 hp fysik och matematik eller (2) 60 hp geovetenskap och 45 hp fysik och
+    matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: geovetenskap
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive (1) 75 hp fysik och matematik eller (2) 60 hp geovetenskap och
+    45 hp fysik och matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Beskriva tyngdfältet och magnetfältet med hjälp av potentialer, Gauss lag och Laplaces ekvation.
+    - Utveckla tyngdfältet och magnetfältet med hjälp av Greens identiteter och Helmholtz teorem.
+    - Ge en detaljerad beskrivning av hur jordens gravitationsfält och magnetfält kan uppmätas och undersökas.
+    - Jämföra mätningar av tyngdfältet och magnetfältet med hjälp av Poissons samband.
+    - Analysera potentialfälten med hjälp av harmoniska funktioner (Fourierkomponenter och klotytefunktioner).
+    - Använda och evaluera filtreringsmetoder såsom utåt och inåt extrapolering för att förstärka fälten från geologiska målstrukturer.
+    - Designa mätkampanjer för kartläggning av strukturer och processer i jordens inre som är relaterade till gravitationsfältet och magnetfältet.
+    - Beskriva grunderna inom 3D-modellering av jordens potentialfält.
+  content: Energi, arbete och potential. Greens identiteter för skalära potentialer och Helmholtz teorem
+    för vektorfunktioner. Kraft och potential tillhörande gravitations- och magnetfält. Gauss lag och
+    Laplaces ekvation för gravitationskraft och magnetisk kraft. Magnetisering, magnetisk permeabilitet
+    och susceptibilitet. Poissons samband mellan den magnetiska potentialen och gravitationskraften. Klotytefunktionsanalys
+    och Fouriermetoder. Filtrering i Fourierrummet. Tyngdfältet, geoiden och jordens form. Regionala tyngdfält
+    och tyngdfältsanomalier. Jordmagnetiska fältets ursprung och variation i tid och rum. Mätmetoder för
+    tyngdfältet och geomagnetiska fältet. Direkta metoder för modellering ("forward modelling") av gravitationen
+    och magnetfältet.
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning och datorövningar.
+  assessment: |-
+    Skriftlig tentamen (3 hp), inlämningsuppgifter (1 hp) och muntlig presentation (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49350
+  sha256: b89c060f1b0d5e518b2350cb403d125178edc4dbb689b8eb523b2e61a1f465c7
+  id: '49350'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

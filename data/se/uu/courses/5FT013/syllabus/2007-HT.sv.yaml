@@ -1,0 +1,98 @@
+course: 5FT013
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Teoretisk filosofi C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+learning_outcomes:
+- id: LO1
+  text: en första kontakt med egen forskning, redovisad i form av en uppsats
+- id: LO2
+  text: fördjupad kännedom av ett modernt filosofiskt område
+- id: LO3
+  text: fördjupad kunskap om en filosofisk klassiker
+prerequisites:
+  text: Teoretisk filosofi B, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi B
+          code: 5FT012
+          credits: 30.0
+sections:
+  entry_requirements: Teoretisk filosofi B, 30 hp
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha fått
+
+    1) en första kontakt med egen forskning, redovisad i form av en uppsats
+
+    2) fördjupad kännedom av ett modernt filosofiskt område
+
+    3) fördjupad kunskap om en filosofisk klassiker
+  content: |-
+    Kursen består av tre delar
+
+    1. Uppsats, 15 hp
+
+    2. Valt ämne inom modern filosofi C, 7,5 p
+
+    3. Filosofisk klassiker C, 7,5 hp
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: Undervisningen sker genom inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13158
+  sha256: bedbe24f5743a3bd02370253c13ac008e410bad64ead9a68241f0c0036fda5c1
+  id: '13158'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Uppsats'''
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

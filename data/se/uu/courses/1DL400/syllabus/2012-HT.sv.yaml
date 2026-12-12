@@ -1,0 +1,114 @@
+course: 1DL400
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Databasteknik II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-15'
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Uppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 15 hp matematik och 40 hp datavetenskap eller systemvetenskap, inklusive en fortsättningskurs
+    i programmering, en grundkurs i algoritmer och datastrukturer samt en grundkurs i databasteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 15 hp matematik
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: datavetenskap
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: algoritmer och datastrukturer
+          code: 2IS206
+sections:
+  entry_requirements: 120 hp med 15 hp matematik och 40 hp datavetenskap eller systemvetenskap, inklusive
+    en fortsättningskurs i programmering, en grundkurs i algoritmer och datastrukturer samt en grundkurs
+    i databasteknik.
+  learning_outcomes: För godkänt betyg ska studenten kunna använda design, tekniker och representationsmetoder
+    som används i moderna databashanteringssystem för avancerade tillämpningar.
+  content: |-
+    Kursen innehåller en fördjupad behandling av databasområdet som omfattar
+
+    - introduktion till säkerhets- och accesskontroll,
+    - mekanismer för dataintegritet,
+    - en genomgång av avancerad design av databassystem med procedurell SQL och applikationsgränssnitt,
+    - funktion hos aktiva databaser med databasregler eller triggers,
+    - en genomgång av funktionen hos objekt-orienterade och objekt-relationella databaser,
+    - frågeprocessning av databasfrågor inkluderande relationsalgebra, relationskalkyl och frågeoptimering,
+    - uppbyggnaden och funktionen hos datalager,
+    - hantering av icke-konventionella data inom multimedia och spatiala databaser,
+    - uppbyggnaden och funktionen hos distribuerade databassystem,
+    - hantering av distribuerade databaser,
+    - trimning av databasparametrar, samt
+    - en genomgång av krav från, och design av, avancerade databas-applikationer.
+  instruction: Föreläsningar, lektioner, laborationer och inlämningsuppgifter. Även seminarier och gästföreläsningar
+    kan förekomma.
+  assessment: Skriftlig tentamen (3 hp) och uppgifter (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25109
+  sha256: 8aecacfef6ed14c999fa570b116e1454157c152ad460119db59d8a3a5592709f
+  id: '25109'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

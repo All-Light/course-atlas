@@ -1,0 +1,107 @@
+course: 1MB515
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Fylogenianalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-03-05'
+learning_outcomes:
+- id: LO1
+  text: förklara och värdera olika fylogenetiska optimalitetskriterier samt välja lämpligt kriterium för
+    att lösa ett givet problem
+- id: LO2
+  text: planera, utföra och utvärdera en fylogenianalys samt förklara de olika delmomenten
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Aktivt deltagande i datorlaborationer och seminarier
+  credits: 2.0
+prerequisites:
+  text: 120 hp samt Molekylär evolution. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Molekylär evolution
+          code: 1MB461
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp samt Molekylär evolution. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara och värdera olika fylogenetiska optimalitetskriterier samt välja lämpligt kriterium för att lösa ett givet problem
+    - planera, utföra och utvärdera en fylogenianalys samt förklara de olika delmomenten.
+  content: Fylogenetiska träd och andra modeller för evolutionära släktskap. Optimalitetskriterier för
+    val av hypotes. Substitutionsmodeller för DNA och andra datatyper. Superträd, konsensusträd, kompatibilitet
+    mellan träd. Algoritmer för evaluering av trädrummet; Markov Chain Monte Carlo, genetiska algoritmer.
+    Evaluering av resultat från fylogenianalyser, datering av fylogenier.
+  instruction: Föreläsningar, seminarier och datorlaborationer.
+  assessment: |-
+    Skriftlig tentamen (3 hp), aktivt deltagande i datorlaborationer och seminarier (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50133
+  sha256: c365c3a35a1a207c3f78459c0f5960427de2787cd3ee65972599b50c27a7a75d
+  id: '50133'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

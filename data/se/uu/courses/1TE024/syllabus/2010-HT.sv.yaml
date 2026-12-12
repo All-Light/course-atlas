@@ -1,0 +1,100 @@
+course: 1TE024
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Material i energisystem I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-16'
+learning_outcomes:
+- id: LO1
+  text: analysera och göra materialval utifrån ett systemtänkande
+- id: LO2
+  text: redogöra för specifika förutsättningar för materialval inom olika grenar av energisektorn
+- id: LO3
+  text: redogöra för kända materialproblemområden och deras lösningar inom olika branscher av energisektorn
+- id: LO4
+  text: utföra materialval i aspekter av underhåll, miljö, hälsa och slutförvar
+modules:
+- name: Godkända seminarier
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 4.0
+prerequisites:
+  text: 120 hp inklusive Material i tekniska system I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 hp inklusive Material i tekniska system I
+  learning_outcomes: |-
+    Efter genomgången kurs skall kursdeltagarna kunna:
+
+    - analysera och göra materialval utifrån ett systemtänkande
+    - redogöra för specifika förutsättningar för materialval inom olika grenar av energisektorn
+    - redogöra för kända materialproblemområden och deras lösningar inom olika branscher av energisektorn
+    - utföra materialval i aspekter av underhåll, miljö, hälsa och slutförvar.
+  content: Materiallösningar inom olika energirelaterade industrisegment, t.ex. vattenkraft, kärnkraft,
+    vindkraft, förbränningssystem, bränsleceller, batterier, energieffektivisering och energiöverföringar.
+    Underhållsaspekter, miljö- och hälsoeffekter och slutförvar diskuteras.
+  instruction: Undervisningen ges i form av föreläsningar och seminarier.
+  assessment: Godkända seminarier (1 hp) och skriftlig tentamen (4 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20934
+  sha256: ebdace28a8579b7bacad24b35c0c416aa78fab7be44a8f9c9a055b56430e9d0e
+  id: '20934'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

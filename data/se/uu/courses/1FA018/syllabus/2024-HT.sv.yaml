@@ -1,0 +1,119 @@
+course: 1FA018
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Statistiska metoder i fysik och teknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: redogöra för skillnaden mellan Bayesisk och frekventistisk statistik
+- id: LO2
+  text: jämföra olika datamängder och bedöma deras kompatibilitet och behandla mätosäkerheter korrekt
+- id: LO3
+  text: utföra funktionsminimering analytiskt och numeriskt
+- id: LO4
+  text: bestämma konfidensintervall
+- id: LO5
+  text: bestämma parametrar med etablerade metoder
+- id: LO6
+  text: utföra hypotestester och redogöra för sannolikheten i resultatet
+- id: LO7
+  text: använda vanliga mjukvaruverktyg, inklusive Monte Carlo-generatorer, för statistisk analys
+- id: LO8
+  text: genomföra en funktionsutveckling från data
+prerequisites:
+  text: 120 hp med grundläggande statistik och 60 hp fysik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med grundläggande statistik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med grundläggande statistik och 60 hp fysik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för skillnaden mellan Bayesisk och frekventistisk statistik,
+    - jämföra olika datamängder och bedöma deras kompatibilitet och behandla mätosäkerheter korrekt,
+    - utföra funktionsminimering analytiskt och numeriskt,
+    - bestämma konfidensintervall,
+    - bestämma parametrar med etablerade metoder,
+    - utföra hypotestester och redogöra för sannolikheten i resultatet,
+    - använda vanliga mjukvaruverktyg, inklusive Monte Carlo-generatorer, för statistisk analys,
+    - genomföra en funktionsutveckling från data.
+  content: 'Statistiska metoder inom fysiken och praktisk användning av dessa. Bayesisk vs. frekventistisk
+    statistik. Osäkerheter, sannolikhetsfördelningar, väntevärden och varianser. Parameterbestämningsmetoder:
+    method of moments, maximum-likelihood, minsta kvadratmetoden. Hypotestester: Chi2 och Kolmogorov-Smirnov
+    test. Signal vs. bakgrund, funktionsminimering med bivillkor. Orientering om numeriska minimeringsmetoder,
+    Monte Carlo-generatorer och funktionsutveckling från data.'
+  instruction: Nätbaserade föreläsningar, salsundervisning med fokus på problemlösning samt seminarier.
+  assessment: |-
+    Inlämningsuppgifter med muntlig presentation av lösningsförslag vid seminarier.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49618
+  sha256: 94f74cc0d8275ee1424296d351796bf4192b2c58777828ccf652f19faa6381e0
+  id: '49618'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

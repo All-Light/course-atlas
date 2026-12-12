@@ -1,0 +1,117 @@
+course: 1MA338
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Ickelinjära partiella differentialekvationer
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: definiera viskositetslösningar och redogöra för grundläggande egenskaper och de tekniker som används
+    för att studera viskositetslösningar
+- id: LO2
+  text: redogöra för Perrons metod
+- id: LO3
+  text: beskriva jämförelseprinciper och tillämpa metoden "dubblering av variabler" för att visa sådana
+- id: LO4
+  text: ge en översikt av kontrollteori och härleda optimalitetsvillkor i termer av en Hamilton-Jacobi-Bellman-ekvation
+- id: LO5
+  text: återge huvudingredienserna i beviset av Harnacks olikhet och tillämpa Harnacks olikhet för att
+    visa Hölderregularitet
+modules:
+- name: Inlämningsuppgifter under kursens gång med muntligt uppföljande prov vid kursens slut
+  credits: 10.0
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Partiella differentialekvationer genomgången. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Partiella differentialekvationer
+          code: 1MA216
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Partiella differentialekvationer genomgången.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - definiera viskositetslösningar och redogöra för grundläggande egenskaper och de tekniker som används för att studera viskositetslösningar,
+    - redogöra för Perrons metod,
+    - beskriva jämförelseprinciper och tillämpa metoden "dubblering av variabler" för att visa sådana,
+    - ge en översikt av kontrollteori och härleda optimalitetsvillkor i termer av en Hamilton-Jacobi-Bellman-ekvation,
+    - återge huvudingredienserna i beviset av Harnacks olikhet och tillämpa Harnacks olikhet för att visa Hölderregularitet.
+  content: Variationskalkyl, Newtonpotentialer, skattningar för Poissons ekvation, Schauderestimat, icke-variationella
+    tekniker, Hamilton-Jacobi-Bellman-ekvationer, viskositetslösningar, Perrons metod, maximum- och jämförelseprinciper,
+    existens och entydighet, Hopfs lemma, Harnacks olikhet, elliptiska estimat, ABP-estimat, konserveringslagar,
+    Ishiis lemma, Alexandrovs sats för konvexa funktioner.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Inlämningsuppgifter under kursens gång med muntligt uppföljande prov vid kursens slut (10 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45911
+  sha256: 9faa65baf65892ed59aa7eeabf80d14e075f258ed69817657ab7d79f9e10a1ef
+  id: '45911'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

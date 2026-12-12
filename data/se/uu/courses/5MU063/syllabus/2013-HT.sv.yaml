@@ -1,0 +1,70 @@
+course: 5MU063
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Musiketnologiska perspektiv
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Musikvetenskap
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-09-10'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  instruction: Föreläsningar och seminarier.
+  assessment: Löpande kursuppgifter och aktivt deltagande i seminarier.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28448
+  sha256: 06f40c77b87554f81f5a0562e9d8b642492a4810601d92ffb9221076ca622573
+  id: '28448'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

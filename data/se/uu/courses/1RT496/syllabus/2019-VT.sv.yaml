@@ -1,0 +1,112 @@
+course: 1RT496
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Reglerteknik III
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beräkna poler och nollställen för flervariabla dynamiska modeller givna på tillståndsform och
+    som överföringsfunktioner
+- id: LO2
+  text: analysera olinjära reglersystem
+- id: LO3
+  text: analysera givna specifikationer för ett reglersystem och avgöra om dessa kan uppfyllas, och om
+    designproblemet är lätt eller svårt
+- id: LO4
+  text: designa regulatorer för linjära flervariabla system baserat på interna modeller (internal model
+    control), optimering av H-2 och H-oändlighetskriterier, samt robust reglering
+- id: LO5
+  text: beräkna optimala styrlagar
+modules:
+- name: Inlämningsuppgifter med muntlig och skriftlig redovisning
+  credits: 5.0
+prerequisites:
+  text: 120 hp och Reglerteknik II. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Reglerteknik II
+          code: 1RT495
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp och Reglerteknik II. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beräkna poler och nollställen för flervariabla dynamiska modeller givna på tillståndsform och som överföringsfunktioner
+    - analysera olinjära reglersystem
+    - analysera givna specifikationer för ett reglersystem och avgöra om dessa kan uppfyllas, och om designproblemet är lätt eller svårt
+    - designa regulatorer för linjära flervariabla system baserat på interna modeller (internal model control), optimering av H-2 och H-oändlighetskriterier, samt robust reglering
+    - beräkna optimala styrlagar
+  content: Fördjupad matematisk beskrivning av linjära flervariabla system. Syntes av regulatorer. Känslighet
+    och robusthet för flervariabla system. Teoretiska begränsningar för prestanda. Robust kretsformning.
+    Analys av reglersystem som har enkla olinjäriteter. Optimal styrning.
+  instruction: Föreläsningar, lektioner och inlämningsuppgifter.
+  assessment: |-
+    Inlämningsuppgifter med muntlig och skriftlig redovisning (5 hp). Kompletterande skriftligt prov kan också förekomma.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38781
+  sha256: 4be49fb6441988f8f44802231fc2e2e8ede552b36c62c16329d1e484c2ae10bd
+  id: '38781'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

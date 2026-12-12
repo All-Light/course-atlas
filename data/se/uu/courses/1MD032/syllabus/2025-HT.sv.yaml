@@ -1,0 +1,127 @@
+course: 1MD032
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Intelligenta interaktiva system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-07'
+learning_outcomes:
+- id: LO1
+  text: välja lämpliga beräkningstekniker och maskininlärningsmetoder och skriva program som använder
+    dessa för automatisk detektering och analys av mänskliga beteenden och tillstånd
+- id: LO2
+  text: välja lämpliga konstruktionsmetoder för att skapa sociala perceptionsförmågor som att analysera
+    och känna igen mänskliga beteenden och högre ordningars sociala tillstånd och variabler (t.ex. känslor)
+    baserat på beteendekännetecken
+- id: LO3
+  text: tillämpa grundläggande principer för socialt adaptivt beteende i förkroppsligade interaktiva system
+- id: LO4
+  text: tillämpa grundläggande principer för design och utvärdering av interaktionen mellan människa och
+    maskin
+- id: LO5
+  text: utvärdera den påverkan som känslotolkning, beteendeigenkänning och liknande teknologier kan ha
+    på etiska värden såsom integritet och autonomi samt föreslå strategier för att uppfylla värden som
+    är viktiga för användare och samhälle, inklusive minimering av negativa konsekvenser
+prerequisites:
+  text: 120 hp inklusive 15 hp matematik och 60 hp datavetenskap/systemvetenskap, varav minst 20 hp programmering/algoritmer/datastrukturer.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap/systemvetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 15 hp matematik och 60 hp datavetenskap/systemvetenskap, varav
+    minst 20 hp programmering/algoritmer/datastrukturer. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - välja lämpliga beräkningstekniker och maskininlärningsmetoder och skriva program som använder dessa för automatisk detektering och analys av mänskliga beteenden och tillstånd
+    - välja lämpliga konstruktionsmetoder för att skapa sociala perceptionsförmågor som att analysera och känna igen mänskliga beteenden och högre ordningars sociala tillstånd och variabler (t.ex. känslor) baserat på beteendekännetecken
+    - tillämpa grundläggande principer för socialt adaptivt beteende i förkroppsligade interaktiva system
+    - tillämpa grundläggande principer för design och utvärdering av interaktionen mellan människa och maskin
+    - utvärdera den påverkan som känslotolkning, beteendeigenkänning och liknande teknologier kan ha på etiska värden såsom integritet och autonomi samt föreslå strategier för att uppfylla värden som är viktiga för användare och samhälle, inklusive minimering av negativa konsekvenser.
+  content: Innehållet inkluderar igenkänning och spårning av kroppar och ansikten, ansiktsdrag, ansiktsuttryck
+    och gester, automatisk analys av multimodalt beteende, automatisk slutledning av känslotillstånd och
+    sociala signaler, förkroppsligande av maskiner och beteendegenerering, människa-agent- och människa-robotinteraktion,
+    etik i intelligenta interaktiva system.
+  instruction: Föreläsningar och handledning.
+  assessment: |-
+    Skriftliga inlämningsuppgifter, muntlig och skriftlig redovisning av projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1MD039 Intelligenta interaktiva system.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50922
+  sha256: f22074257353a9ce71d129c3b8f7b6ad8090158239974659d71db29f05b937c9
+  id: '50922'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

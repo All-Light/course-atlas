@@ -1,0 +1,126 @@
+course: 1KB302
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Fysik för kemister
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Kemi
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-02-03'
+learning_outcomes:
+- id: LO1
+  text: använda teorier inom mekanik, elektrostatik och vågrörelselära, enskilt och tillsammans, för att
+    resonera kring ett kemiskt systems egenskaper
+- id: LO2
+  text: lösa problem med hjälp av fysikaliska modeller samt reflektera kring deras användbarhet
+- id: LO3
+  text: diskutera samband mellan makroskopiskt observerbara och molekylära egenskaper i kemiska system
+    samt grundläggande principer bakom relevanta kemiska analysmetoder
+- id: LO4
+  text: planera, genomföra och utvärdera ett experimentellt projekt som prövar grundläggande teorier inom
+    klassisk fysik
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen
+  credits: 4.0
+- name: Laborationerna
+  credits: 1.0
+prerequisites:
+  text: 15 hp kemi inklusive minst 5 hp från Kemiska principer I/Grundläggande kemi 10 hp eller Kemins
+    grunder och principer. Genomgångna ytterligare 15 hp kurser i kemi och Linjär algebra och geometri
+    I 5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: kemi
+        - kind: course
+          title: Grundläggande kemi
+          unresolved: true
+        - kind: course
+          title: Kemins grunder och principer
+          code: 1KB013
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: kurser i kemi
+      - any_of:
+        - kind: course
+          title: Linjär algebra och geometri I
+          unresolved: true
+          credits: 5.0
+sections:
+  entry_requirements: 15 hp kemi inklusive minst 5 hp från Kemiska principer I/Grundläggande kemi 10 hp
+    eller Kemins grunder och principer. Genomgångna ytterligare 15 hp kurser i kemi och Linjär algebra
+    och geometri I 5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - använda teorier inom mekanik, elektrostatik och vågrörelselära, enskilt och tillsammans, för att resonera kring ett kemiskt systems egenskaper
+    - lösa problem med hjälp av fysikaliska modeller samt reflektera kring deras användbarhet
+    - diskutera samband mellan makroskopiskt observerbara och molekylära egenskaper i kemiska system samt grundläggande principer bakom relevanta kemiska analysmetoder
+    - planera, genomföra och utvärdera ett experimentellt projekt som prövar grundläggande teorier inom klassisk fysik
+  content: |-
+    Mekanik: Newtons ekvationer, arbete, energi, jämviktsstrukturer, reaktionsdiagram, rörelsemängd, rotationsrörelse, rörelsemängdsmoment. Elektrostatik: Coulombs lag, elektriskt fält och potential, elektrisk dipol, polarisation, dielektriska effekter, elektrostatisk energi. Periodisk rörelse: Vibrationer, grundläggande vågrörelselära, diffraktion, interferens.
+
+    Gammal version (gult ovan är nytt tillagt innehåll, Kondensatorer har tagits bort ovan):
+
+    Mekanik: Newtons ekvationer, rörelsemängd, rörelsemängdsmoment, arbete, energi, rotationsrörelse. Elektrostatik: Coulombs lag, elektrisk fältstyrka och potential, elektrisk dipol. Elektrostatisk energi. Periodisk rörelse, vibrationer. Grundläggande vågrörelselära, diffraktion, interferens.
+  instruction: Föreläsningar, lektioner, seminarier och laborationer med muntliga studentpresentationer.
+  assessment: |-
+    Skriftliga prov anordnas vid slutet av kursen (4 hp). Laborationerna (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46809
+  sha256: cb432656cd0b3de9ef71585d66f4b326776bc2e6ea810887474c46710c32707d
+  id: '46809'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.1)

@@ -1,0 +1,138 @@
+course: 1TV445
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Ingenjörsgeologi och geoteknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de lösa jordlagrens uppkomst och bildningssätt samt för huvuddragen av Sveriges berggrund
+- id: LO2
+  text: beskriva grundläggande begrepp i jordmaterialläran samt uppbyggnaden av grovkornig och finkornig
+    jord
+- id: LO3
+  text: bestämma spänningstillstånd i jordprofil samt beskriva samband mellan töjning och spänning i jordmaterial
+    i fallet av normalspänningar respektive skjuvspänningar
+- id: LO4
+  text: utföra sättningsberäkningar för given överlast samt redogöra för begreppet konsolidering och utföra
+    enklare konsolideringsberäkningar
+- id: LO5
+  text: beräkna brottstillstånd i friktions- och kohesionsjord utgående från Mohr-Coulombs brotteori,
+    beräkna aktivt och passivt jordtryck mot stödkonstruktioner samt analysera enklare slänters stabilitet
+- id: LO6
+  text: utföra bergmekaniska beräkningar
+- id: LO7
+  text: redogöra för olika förundersöknings- och bergklassificeringsmetoder
+modules:
+- name: Godkända rapporter och övningsuppgifter
+  credits: 2.0
+- name: Skriftlig tentamen
+  credits: 3.0
+prerequisites:
+  text: 120 hp, varav 90 hp inom teknik/naturvetenskap inklusive Fluidmekanik, 5 hp. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Fluidmekanik
+          candidates:
+          - 1FA253
+          - 1TV024
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp, varav 90 hp inom teknik/naturvetenskap inklusive Fluidmekanik, 5 hp. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de lösa jordlagrens uppkomst och bildningssätt samt för huvuddragen av Sveriges berggrund,
+    - beskriva grundläggande begrepp i jordmaterialläran samt uppbyggnaden av grovkornig och finkornig jord
+    - bestämma spänningstillstånd i jordprofil samt beskriva samband mellan töjning och spänning i jordmaterial i fallet av normalspänningar respektive skjuvspänningar
+    - utföra sättningsberäkningar för given överlast samt redogöra för begreppet konsolidering och utföra enklare konsolideringsberäkningar.
+    - beräkna brottstillstånd i friktions- och kohesionsjord utgående från Mohr-Coulombs brotteori, beräkna aktivt och passivt jordtryck mot stödkonstruktioner samt analysera enklare slänters stabilitet.
+    - utföra bergmekaniska beräkningar
+    - redogöra för olika förundersöknings- och bergklassificeringsmetoder
+  content: |-
+    Ingenjörsgeologi: Landisens rörelser och geologiska inverkan. De kvartära jordlagrens bildningssätt. Glaciala och postglaciala jordarter. Den svenska berggrunden.
+
+    Jordmateriallära: Jords beståndsdelar och klassificering. Jords strukturella uppbyggnad.
+
+    Hållfasthetslära: Spänning och töjning vid dragning, tryck och skjuvning. Elastiska, plastiska och tidsberoende material. Fleraxligt spänningstillstånd. Brottvillkor.
+
+    Jordmekanik: Spännings- och deformationstillstånd i jord. Spänningstillstånd i systemet jord-vatten: Totaltryck, portryck och effektivtryck. Kompression av jord. Skjuvning och brott i jord.
+
+    Geoteknik: Sättning i jord. Konsolideringsprocessen. Jords bärförmåga. Jordtryck. Jordslänters stabilitet.
+
+    Bergmekanik: Bergmassans hållfasthets- och deformationsegenskaper. Bergmekaniska beräkningar. Bergklassificering.
+  instruction: Föreläsningar, övningar och exkursion.
+  assessment: |-
+    Godkända rapporter och övningsuppgifter (2 hp ), skriftlig tentamen (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45104
+  sha256: ce9bb57d242ec628b316c5cee38c1a9be4434af9d742a180ce3288b07660347f
+  id: '45104'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.567
+      decision: review
+      reasons:
+      - score 0.567 < 0.85 (residual_ratio 0.222)

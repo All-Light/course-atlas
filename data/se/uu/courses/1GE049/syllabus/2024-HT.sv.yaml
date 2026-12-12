@@ -1,0 +1,125 @@
+course: 1GE049
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Tidsserieanalys av geofysiska data
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-08'
+learning_outcomes:
+- id: LO1
+  text: uttrycka tidsserier med hjälp av linjära funktioner, polynom eller splines
+- id: LO2
+  text: analysera tidsserier med avseende på deterministiska eller statistiska egenskaper
+- id: LO3
+  text: transformera tidsserier till spektra via Fourier transformen
+- id: LO4
+  text: redogöra för de processer som leder till vikning och frekvensläckage samt designa filter för att
+    undvika dessa fenomen
+- id: LO5
+  text: jämföra effekten av olika filter i både tids- och frekvensrummet
+modules:
+- name: Hemtentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive (1) 75 hp fysik och matematik eller (2) 60 hp geovetenskap och 40 hp fysik och
+    matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: geovetenskap
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive (1) 75 hp fysik och matematik eller (2) 60 hp geovetenskap och
+    40 hp fysik och matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - uttrycka tidsserier med hjälp av linjära funktioner, polynom eller splines,
+    - analysera tidsserier med avseende på deterministiska eller statistiska egenskaper,
+    - transformera tidsserier till spektra via Fourier transformen,
+    - redogöra för de processer som leder till vikning och frekvensläckage samt designa filter för att undvika dessa fenomen,
+    - jämföra effekten av olika filter i både tids- och frekvensrummet.
+  content: 'Minsta kvadratapproximationer: linjära funktioner, polynom, splines. Deterministiska och statistiska
+    tidsserier. Fourierutveckling: samplingsteoremet; finita tidsserier, läckage och fönsterfunktioner.
+    Uppskattning av spektra: diskreta och snabba Fouriertransformen; faltning, kovarians och korrelation;
+    kovarians för uppskattning av effektspektrum. Tids- och frekvensfiltrering: faltning och dekonvolution;
+    filtertyper. Z- transformen, wavelets och appliceringen av dessa som filter.'
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning och datorberäkningar.
+  assessment: |-
+    Hemtentamen (3 hp) och inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49356
+  sha256: 5c4f33b9cdbf29a1ccca85131a312522a80dc8dd3f90d390d99a33d792c7f314
+  id: '49356'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

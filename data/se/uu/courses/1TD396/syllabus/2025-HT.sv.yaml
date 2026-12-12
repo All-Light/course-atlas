@@ -1,0 +1,133 @@
+course: 1TD396
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Datoriserad bildanalys I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-04'
+learning_outcomes:
+- id: LO1
+  text: förklara grundläggande begrepp inom datoriserad bildanalys, som digitalisering, bildförbättring,
+    segmentering och klassificering av bildegenskaper
+- id: LO2
+  text: jämföra metoder för bildkomprimering, avståndsberäkning, frekvensanalys mm
+- id: LO3
+  text: Implementera algoritmer som löser enklare bildanalysproblem
+- id: LO4
+  text: analysera och göra en skiss av alla steg som behövs för att lösa ett realistiskt bildanalysproblem
+- id: LO5
+  text: ge exempel på tillämpningar inom forskning och industri där bildanalys används
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp varav 30 hp matematik och 10 hp datavetenskap, inklusive Beräkningsvetenskap I/Introduktion
+    till beräkningsvetenskap och Programmeringsteknik I. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: datavetenskap
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 30 hp matematik och 10 hp datavetenskap, inklusive Beräkningsvetenskap
+    I/Introduktion till beräkningsvetenskap och Programmeringsteknik I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara grundläggande begrepp inom datoriserad bildanalys, som digitalisering, bildförbättring, segmentering och klassificering av bildegenskaper;
+
+    - jämföra metoder för bildkomprimering, avståndsberäkning, frekvensanalys mm;
+
+    - Implementera algoritmer som löser enklare bildanalysproblem;
+
+    - analysera och göra en skiss av alla steg som behövs för att lösa ett realistiskt bildanalysproblem;
+
+    - ge exempel på tillämpningar inom forskning och industri där bildanalys används;
+  content: Representation av bilder i en dator. Bildtyper. Färgteori. Sampling. Bildkodning och komprimering.
+    Bildförbättring och bildrestaurering. Punktvisa operationer. Grundläggande frekvensanalys. Histogramoperationer.
+    Omgivningsoperatorer. Matematisk morfologi. Segmentering. Formanalys och egenskapsberäkning. Klassificerings-
+    och beslutsteori. Exempel på tillämpningar inom forskning och industri.
+  instruction: Föreläsningar, laborationer, obligatoriska inlämningsuppgifter.
+  assessment: |-
+    Skriftligt prov (3 hp) samt inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50896
+  sha256: 7f5b0fb6edf8d2f5b647e7abcfca33ee52d42fd650ef08e917c4ab881b2aa247
+  id: '50896'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

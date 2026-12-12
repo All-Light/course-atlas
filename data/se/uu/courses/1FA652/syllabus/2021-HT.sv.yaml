@@ -1,0 +1,111 @@
+course: 1FA652
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Tvärvetenskaplig projektkurs i materialvetenskap I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialvetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-04'
+learning_outcomes:
+- id: LO1
+  text: självständigt söka, värdera och sammanställa relevant information som krävs för arbete i ett tvärvetenskapligt
+    projektet samt planera för praktiskt utförande av projektet och utföra det under handledning
+- id: LO2
+  text: tillämpa och redogöra för vikten av försöksplanering
+- id: LO3
+  text: i tal och skrift redovisa det egna arbetet med ett tvärvetenskapligt perspektiv
+- id: LO4
+  text: bedöma andras förslag och arbeten i form av diskussion vid seminarier och redovisningar
+prerequisites:
+  text: 120 hp med 75 hp fysik eller 75 hp kemi. Introduktion till materialvetenskap och Materialsyntes
+    och karaktärisering ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 75 hp fysik
+        - kind: credits
+          min: 75.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Materialsyntes
+          code: 1KB286
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 75 hp fysik eller 75 hp kemi. Introduktion till materialvetenskap och
+    Materialsyntes och karaktärisering ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - självständigt söka, värdera och sammanställa relevant information som krävs för arbete i ett tvärvetenskapligt projektet samt planera för praktiskt utförande av projektet och utföra det under handledning
+    - tillämpa och redogöra för vikten av försöksplanering
+    - i tal och skrift redovisa det egna arbetet med ett tvärvetenskapligt perspektiv
+    - bedöma andras förslag och arbeten i form av diskussion vid seminarier och redovisningar
+  content: Materialsyntes och karaktärisering samt materialteori, praktiskt arbete i fokus. En grupp av
+    två studenter kommer att arbeta tillsammans i ett projekt där de utbyter kunskaper för att lösa ett
+    problem. Projektet kan vara antingen laborativt eller beräkningsorienterat, eller både och.
+  instruction: Handledning i grupp. Seminarier.
+  assessment: |-
+    Skriftlig rapport. Muntlig presentation vid ett seminarium.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43818
+  sha256: 3b79e979762c122fc64de5f01c2d4999c685c8bcf7e9d7ee3561971a44bc51bc
+  id: '43818'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

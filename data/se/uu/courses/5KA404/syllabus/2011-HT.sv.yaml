@@ -1,0 +1,73 @@
+course: 5KA404
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Politisk ekologi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Kulturantropologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2010-10-25'
+prerequisites:
+  text: Behörig att antas till kursen är den som har antagits till någon av historisk-filosofiska fakultetens
+    magisterkurser eller masterprogram eller har kandidatexamen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Behörig att antas till kursen är den som har antagits till någon av historisk-filosofiska
+    fakultetens magisterkurser eller masterprogram eller har kandidatexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22198
+  sha256: 38ce01aa3775103eeb518e7080c3ac5687b2c0bc6abc02a61deb67862986dd4e
+  id: '22198'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.636)

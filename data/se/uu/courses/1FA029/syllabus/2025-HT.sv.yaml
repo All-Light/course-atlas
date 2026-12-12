@@ -1,0 +1,108 @@
+course: 1FA029
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Projekt i matematisk fysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: tillämpa verktyg och analysera problem inom en självvald del av matematisk fysik
+- id: LO2
+  text: söka, tolka och sammanställa relevant vetenskaplig litteratur
+- id: LO3
+  text: avgränsa ett vetenskapligt problem, planera en vetenskaplig undersökning av problemet, välja lämpliga
+    metoder, utföra undersökningen, tolka och värdera resultaten, samt i förekommande fall kunna generera
+    testbara hypoteser för att förklara gjorda observationer
+- id: LO4
+  text: redovisa sina resultat på ett korrekt och vetenskapligt språk
+prerequisites:
+  text: 120 hp fysik och/eller matematik. För antagning krävs projektplan som godkänts av institutionen
+    för fysik och astronomi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp fysik och/eller matematik. För antagning krävs projektplan som godkänts av
+    institutionen för fysik och astronomi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - tillämpa verktyg och analysera problem inom en självvald del av matematisk fysik.
+    - söka, tolka och sammanställa relevant vetenskaplig litteratur.
+    - avgränsa ett vetenskapligt problem, planera en vetenskaplig undersökning av problemet, välja lämpliga metoder, utföra undersökningen, tolka och värdera resultaten, samt i förekommande fall kunna generera testbara hypoteser för att förklara gjorda observationer.
+    - redovisa sina resultat på ett korrekt och vetenskapligt språk.
+  content: Ett självständigt arbete genomförs, där kunskaper från tidigare genomgångna kurser tillämpas.
+    Arbetet genomförs under ledning av handledare i nära anslutning till pågående forsknings- eller utvecklingsprojekt.
+    Kursinnehåll specificeras i samråd med programsamordnare och studievägledare för att studierna skall
+    fördjupa en specifik specialisering inom ämnet.
+  instruction: Undervisningen utformas individuellt beroende på projektets inriktning. Handledning ges
+    individuellt eller i grupp.
+  assessment: |-
+    Muntlig och skriftlig presentation av projektarbetet vid ett seminarium. Projektets svårighetsgrad och utförande, i relation till kursens omfattning, är tillsammans med den skriftliga och muntliga presentationen betygsgrundande.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51021
+  sha256: 3b48d9de39d4f4330326b854b8bd299f88d2be4d326822eed450a095ceacef50
+  id: '51021'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.142
+      decision: review
+      reasons:
+      - score 0.142 < 0.85 (residual_ratio 0.538)

@@ -1,0 +1,116 @@
+course: 5ES019
+institution: uu
+lang: sv
+valid_from: 2024-HT
+variant: 2
+title: Estetik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Estetik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-02-29'
+prerequisites:
+  text: 52,5 hp från Estetik A eller Praktisk filosofi A eller Teoretisk filosofi A, och Estetik B, inklusive
+    delkursen B-uppsats i estetik
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Estetik A
+          code: 5ES065
+        - kind: course
+          title: Praktisk filosofi A
+          code: 5FP006
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+      - any_of:
+        - kind: course
+          title: Estetik B
+          code: 5ES011
+sections:
+  entry_requirements: 52,5 hp från Estetik A eller Praktisk filosofi A eller Teoretisk filosofi A, och
+    Estetik B, inklusive delkursen B-uppsats i estetik
+  learning_outcomes: Efter avslutad kurs förväntas studenten ha erhållit en fördjupning och breddning
+    av de genom tidigare studier förvärvade kunskaperna i estetik.
+  content: |-
+    Kursen består av tre delar:
+
+    - Delkurs 1: Konstens ursprung: natur eller kultur? (7,5 hp)
+    - Delkurs 2 (7,5 hp)
+    - Delkurs 3: C-uppsats (15 hp) (examensarbete för kandidatexamen)
+
+    **Delkurs 1: Konstens ursprung: natur eller kultur?** (7,5 hp)
+
+    Kursens huvudsyfte är att undersöka i vilken grad konsten skall ses som en sociokulturell produkt och i vilken grad den skall ses som ett instinktivt uttryck för vår mänskliga natur. Vi angriper de centrala frågeställningarna tvärvetenskapligt, d.v.s. inte bara från ett filosofiskt perspektiv utan även med hjälp av antropologin, evolutionsläran, psykologin och neurologin. Vi undersöker bland annat följande frågor: hur, om alls, kan empirisk data bidra till vår förståelse av varför konsten finns och spelar en viktig roll i våra liv? Har konsten en särskild kognitiv funktion eller är den endast en s.k. biprodukt? Vad kan grottkonsten lära oss om utvecklingen av vår förmåga att tänka symboliskt?
+
+    **Delkurs 2 **(7,5 hp)
+
+    Innehållet i detta moment varierar. Exempel på tidigare delkurser: Kant's Aesthetic Theory, Art and Representation, Art and Intention och Art and the Mind.
+
+    **Delkurs 3: C-uppsats** (15,0 hp) (examensarbete för kandidatexamen)
+
+    Momentet avser att ge fördjupade kunskaper i författandet av akademiska uppsatser. Stor vikt fästs vid att den studerande ger prov på självständigt, metodologiskt och kritiskt tänkande, samt att den studerande behärskar uppsatsskrivandets tekniska och formella aspekter. Efter samråd med läraren och under lärarens handledning författar den studerande en uppsats som ventileras vid ett seminarium.
+  instruction: Undervisningen sker i form av föreläsningar och seminarier på delkurs 1 och 2. Undervisningsspråk
+    är engelska. Undervisning på uppsatsmomentet sker i form av handledning och seminarier.
+  assessment: |-
+    Kunskapskontrollen sker skriftligt genom inlämning av hemuppgifter och muntligt i seminarieform. Uppsatsmomentet (15 hp) examineras genom författande och försvar av en vetenskaplig uppsats, och genom opposition på en annan students uppsats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan. t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: |-
+    Konstens ursprung: natur eller kultur? och de varierande delkurserna finns som egna kurser med egna kursplaner. Se dessa kursplaner för bestämmelser om delkurserna.
+
+    Utbytesstudenter vilkas hemuniversitet inte tillåter uppsatser på denna nivå kan byta ut uppsatsdelkursen mot ytterligare två valbara delkurser i praktisk filosofi eller teoretisk filosofi. Observera att utbytesstudenten med detta alternativ inte kommer att uppfylla kraven för en kandidatexamen med estetik som huvudområde.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50407
+  sha256: 15bf9b09f0aa2ef268888622f1ef2d506daa5ffd6529020f5769c5f72deef2bf
+  id: '50407'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

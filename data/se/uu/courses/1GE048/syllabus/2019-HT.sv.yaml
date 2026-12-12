@@ -1,0 +1,114 @@
+course: 1GE048
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Kontinuummekanik inom geofysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: Skriva ner och tillämpa ekvationerna för massans, rörelsemängdens och energins bevarande i kontinuumform
+- id: LO2
+  text: Beskriva både konceptuellt och med hjälp av ekvationer de fundamentalt olika typerna av materiens
+    deformations- och flytegenskaper (reologier)
+- id: LO3
+  text: Formulera och lösa ekvationer för ett dynamiskt system
+- id: LO4
+  text: Finna principalriktiningarna och principalvärden för spännings- och töjningstensorfälten
+- id: LO5
+  text: Härleda Navier-Stokes ekvation från ekvationerna för massans, rörelsemängdens och energins bevarande
+    samt ekvationen för en viskös reologi och tillämpa den på fluidmekaniska problem
+- id: LO6
+  text: Härleda de seismiska vågekvationerna och lösa ekvationerna för enkla system
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive 75 hp fysik och matematik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: fysik
+sections:
+  entry_requirements: 120 hp inklusive 75 hp fysik och matematik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Skriva ner och tillämpa ekvationerna för massans, rörelsemängdens och energins bevarande i kontinuumform.
+    - Beskriva både konceptuellt och med hjälp av ekvationer de fundamentalt olika typerna av materiens deformations- och flytegenskaper (reologier).
+    - Formulera och lösa ekvationer för ett dynamiskt system.
+    - Finna principalriktiningarna och principalvärden för spännings- och töjningstensorfälten.
+    - Härleda Navier-Stokes ekvation från ekvationerna för massans, rörelsemängdens och energins bevarande samt ekvationen för en viskös reologi och tillämpa den på fluidmekaniska problem.
+    - Härleda de seismiska vågekvationerna och lösa ekvationerna för enkla system.
+  content: Kontinuumhypotesen. Spänningstensor, tryck och deviatoriska spänningar. Egenvektorer och egenvärden.
+    Rörelsemängdens bevarande och spänningstensorns symmetri. Töjningstensorn och förskjutningsgradienttensorn.
+    Spännings- och töjningsinvarianter. Isotropisk elasticitet. Airys spänningsfunktion (Airy stress function).
+    Värmeledning och energins bevarande. Kompressibilitet och manteladiabaten. Newtonska vätskor, Navier-Stokes
+    ekvation. Eulersk vs. Lagrangian beskrivning och advektion. Massans bevarande. Skalning, dynamisk
+    likhet, Reynolds- och Rayleightal. Strömfunktioner. Icke Newtonsk viskositet, plasticitet, och visco-elasticitet.
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning.
+  assessment: |-
+    Skriftlig tentamen (4 hp) och inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40025
+  sha256: 86b0340bd245cf436cacb2a75dc059300ce7421b47951cdd153642575472c5b6
+  id: '40025'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

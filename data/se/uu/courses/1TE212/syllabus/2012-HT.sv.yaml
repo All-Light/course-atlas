@@ -1,0 +1,108 @@
+course: 1TE212
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Tillämpad plasma
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-15'
+learning_outcomes:
+- id: LO1
+  text: ge användbara kriterier för plasmaassisterade processer
+- id: LO2
+  text: fastställa relationer mellan en process och egenskaper hos den behandlade ytan och/eller materialet
+- id: LO3
+  text: göra uppskattningar av processparametrar och plasmaegenskaper
+- id: LO4
+  text: välja lämplig reaktordesign och passande sätt för generering av plasma
+- id: LO5
+  text: fastställa lämplighet av enskilda typer av plasma för tillämpning i material- och ytskiktsteknik,
+    bioteknik, i nanobiotillämpningar och i miljöteknik
+- id: LO6
+  text: utvärdera utrustning vad gäller olika plasmaassisterade tekniker
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap, inklusive grundkurs i elektromagnetism eller fasta tillståndets
+    fysik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektromagnetism
+          code: 1FA603
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap, inklusive grundkurs i elektromagnetism eller fasta
+    tillståndets fysik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - ge användbara kriterier för plasmaassisterade processer,
+    - fastställa relationer mellan en process och egenskaper hos den behandlade ytan och/eller materialet,
+    - göra uppskattningar av processparametrar och plasmaegenskaper,
+    - välja lämplig reaktordesign och passande sätt för generering av plasma,
+    - fastställa lämplighet av enskilda typer av plasma för tillämpning i material- och ytskiktsteknik, bioteknik, i nanobiotillämpningar och i miljöteknik,
+    - utvärdera utrustning vad gäller olika plasmaassisterade tekniker.
+  content: Plasmaassisterade tekniker, grundläggande kännetecken. Generering av gasurladdningsplasma.
+    Grundläggande plasmadiagnostik. Generering av förångade ämnen i plasma, deras transport och växelverkan
+    med ytor. Kriterier för processval. Principer och design av konventionella och nya plasmakällor. Mikrovågsplasma.
+    Afterglow-reaktorer. Pulsat plasma. Grunder för radikal- och jonassisterad plasmakemi. Hybridplasma
+    och hybridprocesser. Kallt plasma vid atmosfärs- och subatmosfärstryck och dess tillämpningar. Nya
+    trender inom plasmateknik.
+  instruction: Föreläsningar, demonstrationer, seminarier och projektarbete.
+  assessment: Ett antal korta skriftliga och muntliga prov under kursens gång samt skriftlig och muntlig
+    redovisning av projektarbete vid kursens slut.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TG180, Tillämpad plasma.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25303
+  sha256: 8daa08bdbb4917c2eeec039d057128d68089f43fe294916fdab4a27dd4e45af5
+  id: '25303'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

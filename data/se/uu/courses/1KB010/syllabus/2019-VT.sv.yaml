@@ -1,0 +1,99 @@
+course: 1KB010
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Examensarbete C i kemi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kemi
+    progression: G2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: söka, värdera, sammanställa och kritiskt tolka relevant vetenskaplig litteratur för en given problemställning
+- id: LO2
+  text: självständigt formulera och lösa ett begränsat problem inom det valda fördjupningsområdet inom
+    en given tidsram
+- id: LO3
+  text: muntligt och skriftligt redogöra för problem och lösningar av det valda problemet för olika målgrupper
+    och kunna ge konstruktiv återkoppling på andras texter inom kemi på motsvarande nivå
+prerequisites:
+  text: 75 hp i kemi, varav 15 hp inom relevant fördjupning. För antagning krävs av institutionen godkänd
+    projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: kemi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: relevant fördjupning
+sections:
+  entry_requirements: 75 hp i kemi, varav 15 hp inom relevant fördjupning. För antagning krävs av institutionen
+    godkänd projektplan.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - söka, värdera, sammanställa och kritiskt tolka relevant vetenskaplig litteratur för en given problemställning.
+    - självständigt formulera och lösa ett begränsat problem inom det valda fördjupningsområdet inom en given tidsram.
+    - muntligt och skriftligt redogöra för problem och lösningar av det valda problemet för olika målgrupper och kunna ge konstruktiv återkoppling på andras texter inom kemi på motsvarande nivå.
+  content: 'Inom kursen genomför studenten ett självständigt arbete i kemi. I detta arbete används och
+    tränas flera av de moment som är relevanta för ett framtida arbete inom kemi: informationssökning,
+    kritisk granskning av hypoteser, självständigt arbete samt muntlig och skriftlig framställning. Projektet
+    är av forsknings- eller utvecklingskaraktär.'
+  instruction: Undervisningen utformas individuellt beroende på inriktning.
+  assessment: |-
+    Kursen examineras utifrån det genomförda arbetet samt den skriftliga och muntliga redovisningen av detta. För godkänt betyg krävs också att studenten medverkat i en opposition på annat examensarbete eller motsvarande.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38436
+  sha256: 4ed03b8b1e1d33dd1a815bf25d6d16e624a2885c75b5a8b6e0170d8ee91616a6
+  id: '38436'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

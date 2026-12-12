@@ -1,0 +1,124 @@
+course: 1TS358
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Projekt med utökad verklighet
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: beskriva projektledningsmodeller och teorier såsom agila och extrema för mjukvaruutveckling
+- id: LO2
+  text: beskriva nyckelprinciper för teknologier för utökad verklighet (XR) och diskutera fördelar, begränsningar
+    och systemkrav för olika XR-verktyg i industriella miljöer
+- id: LO3
+  text: använda lämpliga datapipelines och lösningsarkitekturer för XR-program
+- id: LO4
+  text: utveckla grundläggande XR-applikationer med hjälp av tillgängliga verktyg lämpliga för industriella
+    ändamål
+- id: LO5
+  text: inom givna ramar och utifrån en allmänt given problemställning definiera, planera och genomföra
+    ett strukturerat projektarbete tillsammans med andra studenter samt reflektera över och utveckla gruppens
+    samarbete genom projektets livscykel
+- id: LO6
+  text: presentera projektet och ge feedback på andra studenters arbete
+modules:
+- name: Skriftlig och muntlig redovisning av projektarbete samt skriftligt och muntlig opponering på en
+    annan grupps projektarbete
+  credits: 4.0
+- name: Aktivt deltagande i seminarier och workshops
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom högskole- eller civilingenjörsprogram. 15 hp matematik. Programmeringsteknik I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: högskole-
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+sections:
+  entry_requirements: 60 hp inom högskole- eller civilingenjörsprogram. 15 hp matematik. Programmeringsteknik
+    I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beskriva projektledningsmodeller och teorier såsom agila och extrema för mjukvaruutveckling,
+    - beskriva nyckelprinciper för teknologier för utökad verklighet (XR) och diskutera fördelar, begränsningar och systemkrav för olika XR-verktyg i industriella miljöer,
+    - använda lämpliga datapipelines och lösningsarkitekturer för XR-program,
+    - utveckla grundläggande XR-applikationer med hjälp av tillgängliga verktyg lämpliga för industriella ändamål,
+    - inom givna ramar och utifrån en allmänt given problemställning definiera, planera och genomföra ett strukturerat projektarbete tillsammans med andra studenter samt reflektera över och utveckla gruppens samarbete genom projektets livscykel,
+    - presentera projektet och ge feedback på andra studenters arbete.
+  content: |-
+    *Introduktion till XR-tekniker*: Översikt över XR-tekniker som Virtual Reality (VR), Augmented Reality (AR), Mixed Reality (MR) och applikationer. Introduktion till verktyg för XR-utveckling.
+
+    *Projektimplementering och implementering: *Grunderna i realtidsdatainsamling från industriella system. Datapipelineanvändning och implementering för XR-applikationer.
+
+    *Tillämpningar av XR i industrin*: Fjärrsamarbete och underhåll i industriella miljöer. Datavisualisering och analys för industriell drift.
+  instruction: Föreläsningar, seminarier, workshops och handledning av projektarbete.
+  assessment: |-
+    Skriftlig och muntlig redovisning av projektarbete samt skriftligt och muntlig opponering på en annan grupps projektarbete (4 hp) samt aktivt deltagande i seminarier och workshops (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TS334 Industriellt projekt
+    med utökad verklighet eller 1TS361 Industriell projekt med utökad verklighet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50993
+  sha256: 694e0de7149f7a7cdd994c115435d366ff797acc50134f273ca420ef5c1b8cf5
+  id: '50993'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

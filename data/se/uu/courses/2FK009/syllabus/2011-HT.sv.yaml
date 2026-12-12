@@ -1,0 +1,68 @@
+course: 2FK009
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Freds- och konfliktkunskap A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Freds- och konfliktkunskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2011-05-30'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23740
+  sha256: 59269582f11230cbd8ab5ca83e8c6f6a31b79b8525b536aeb04af6d43ac35bad
+  id: '23740'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

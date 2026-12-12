@@ -1,0 +1,126 @@
+course: 1FA104
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Mekanik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-03'
+learning_outcomes:
+- id: LO1
+  text: beskriva och förklara fundamentala storheter inom kinematik och dynamik för partiklar, partikelsystem
+    och stela kroppar på en grundläggande nivå
+- id: LO2
+  text: visa förståelse för teorin i den klassiska mekaniken, bestående av relationer mellan de fundamentala
+    storheterna utgående från Newtons lagar, genom att förklara och använda teorin i enkla givna exempel
+- id: LO3
+  text: tillämpa de fundamentala storheterna och den klassiska mekanikens teori på en grundläggande nivå
+    genom att analysera fysikaliska förlopp och ställa upp matematiska modeller för olika föremåls rörelse
+- id: LO4
+  text: relatera Newtons och Eulers mekanik till tekniken i det vardagliga livet
+- id: LO5
+  text: översätta en problemtext beskriven med ord till relevanta ekvationer och figurer
+- id: LO6
+  text: visa analytisk problemlösningsförmåga vid mekaniska och tekniska tillämpningar, samt bedöma resultatens
+    rimlighet
+- id: LO7
+  text: genomföra fysikaliska experiment samt redovisa, förklara och försvara resultaten
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: För godkänd kurs fordras även godkända laborationer
+  credits: 1.0
+prerequisites:
+  text: Linjär algebra och geometri I, Envariabelanalys. Eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+    equivalent_ok: true
+sections:
+  entry_requirements: Linjär algebra och geometri I, Envariabelanalys. Eller motsvarande.
+  learning_outcomes: |-
+    Mekaniken utgör en grundläggande del av den klassiska fysiken med mycket stora tekniska tillämpningar.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva och förklara fundamentala storheter inom kinematik och dynamik för partiklar, partikelsystem och stela kroppar på en grundläggande nivå.
+    - visa förståelse för teorin i den klassiska mekaniken, bestående av relationer mellan de fundamentala storheterna utgående från Newtons lagar, genom att förklara och använda teorin i enkla givna exempel.
+    - tillämpa de fundamentala storheterna och den klassiska mekanikens teori på en grundläggande nivå genom att analysera fysikaliska förlopp och ställa upp matematiska modeller för olika föremåls rörelse.
+    - relatera Newtons och Eulers mekanik till tekniken i det vardagliga livet.
+    - översätta en problemtext beskriven med ord till relevanta ekvationer och figurer.
+    - visa analytisk problemlösningsförmåga vid mekaniska och tekniska tillämpningar, samt bedöma resultatens rimlighet.
+    - genomföra fysikaliska experiment samt redovisa, förklara och försvara resultaten.
+  content: |-
+    Partiklars kinematik, beskriven med hjälp av kartesiska koordinater.
+
+    Partiklars dynamik: kraft, rörelsemängd, Newtons lagar, arbete och energi. Impuls.
+
+    Partikelsystem, masscentrum. Kraftmoment, rörelsemängdsmoment.
+
+    Stel kropps rörelse: Tröghetsmoment, Eulers lagar för translation och för rotation kring fix punkt.
+
+    Modeller för föremåls rörelse med tillämpningar
+
+    Experimentellt arbete inklusive mätvärdesbehandling, laborationer, muntliga och skriftliga redogörelser
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Skriftlig tentamen vid kursens slut (4 hp). Under kursen ges en dugga som ger bonus vid
+    sluttentamen och vid ordinarie omtentamina. För godkänd kurs fordras även godkända laborationer (1
+    hp).
+  other_directives: 1FA104 Mekanik kan ej ingå i examen tillsammans med 1FA101 Mekanik I. 1FA104 Mekanik
+    ger inte de nödvändiga förkunskaperna för att läsa 1FA102 Mekanik II.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27497
+  sha256: e448aea6aa84bc6dd525ed1b0a3e50553a6483becc4b24e44fa946d6eacaa127
+  id: '27497'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

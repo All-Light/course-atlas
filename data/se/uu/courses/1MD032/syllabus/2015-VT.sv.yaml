@@ -1,0 +1,125 @@
+course: 1MD032
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Intelligenta interaktiva system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-03-12'
+learning_outcomes:
+- id: LO1
+  text: implementera beräkningsmetoder för att känna igen och spåra kännetecken för mänskligt beteende
+    genom olika former av perception
+- id: LO2
+  text: använda maskininlärningsmetoder för automatisk detektering av mänskliga beteenden och tillstånd
+- id: LO3
+  text: välja lämpliga konstruktionsmetoder för att skapa sociala perceptionsförmågor som att känna igen
+    människor, beteenden och högre ordningars sociala tillstånd och variabler (t.ex. känslor) baserat
+    på lågnivåfunktioner från olika modaliteter av perception
+- id: LO4
+  text: beskriva grundläggande principer för socialt adaptivt beteende i robotar och förkroppsligade interaktiva
+    system
+- id: LO5
+  text: tillämpa grundläggande principer för design och utvärdering av interaktionen mellan människa och
+    maskin
+- id: LO6
+  text: utvärdera den påverkan som känslotolkning, beteendeigenkänning och liknande teknologier kan ha
+    på etiska värden såsom integritet och autonomi samt föreslå strategier för att uppfylla värden som
+    är viktiga för användare och samhälle, inklusive minimering av negativa konsekvenser
+modules:
+- name: Skriftliga inlämningsuppgifter
+  credits: 2.0
+- name: Muntlig och skriftlig redovisning av projekt
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive 15 hp matematik och 60 hp datavetenskap/systemvetenskap, varav minst 20 hp programmering/algoritmer/datastrukturer.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap/systemvetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive 15 hp matematik och 60 hp datavetenskap/systemvetenskap, varav
+    minst 20 hp programmering/algoritmer/datastrukturer.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - implementera beräkningsmetoder för att känna igen och spåra kännetecken för mänskligt beteende genom olika former av perception
+    - använda maskininlärningsmetoder för automatisk detektering av mänskliga beteenden och tillstånd
+    - välja lämpliga konstruktionsmetoder för att skapa sociala perceptionsförmågor som att känna igen människor, beteenden och högre ordningars sociala tillstånd och variabler (t.ex. känslor) baserat på lågnivåfunktioner från olika modaliteter av perception
+    - beskriva grundläggande principer för socialt adaptivt beteende i robotar och förkroppsligade interaktiva system
+    - tillämpa grundläggande principer för design och utvärdering av interaktionen mellan människa och maskin
+    - utvärdera den påverkan som känslotolkning, beteendeigenkänning och liknande teknologier kan ha på etiska värden såsom integritet och autonomi samt föreslå strategier för att uppfylla värden som är viktiga för användare och samhälle, inklusive minimering av negativa konsekvenser
+  content: Innehållet inkluderar igenkänning och spårning av ansikten, ansiktsdrag, ansiktsuttryck och
+    gester, automatisk analys av multimodalt beteende, automatisk slutledning av känslotillstånd och sociala
+    signaler, kritikerledd inlärning för adaptiva maskiner, förkroppsligande av maskiner och beteendegenerering,
+    kontroll och planering, människa-agent- och människa-robotinteraktion.
+  instruction: Föreläsningar och inlämningsuppgifter.
+  assessment: Skriftliga inlämningsuppgifter (2 hp), muntlig och skriftlig redovisning av projekt (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30676
+  sha256: aed63a92b131a022d2d042124522f7804419de80837fdad689f97b6d2963b588
+  id: '30676'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

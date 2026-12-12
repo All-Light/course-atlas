@@ -1,0 +1,124 @@
+course: 1MS012
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Markovprocesser
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-15'
+learning_outcomes:
+- id: LO1
+  text: redogöra teorin för stokastiska processer, särskilt Markovproceser, och en grund att använda Markovprocesser
+    inom en rad tillämpningsområden
+- id: LO2
+  text: redogöra för Markovkedjor i diskret och kontinuerlig tid avseende tillståndsdiagram, rekurrens
+    och transiens, klassificering av tillstånd, periodicitet, irreducibilitet, mm, och kunna utföra beräkningar
+    med övergångssannolikheter och övergångsintensiteter
+- id: LO3
+  text: redogöra för existens och entydighet av stationära och asymptotiska fördelningar för Markovkedjor
+    och i förekommande fall beräkna sådana som lösningar till en balansekvation
+- id: LO4
+  text: beräkna absorptionssannolikheter och förväntad tid till absorption för Markovkedjor genom att
+    använda principen om att betinga på första hoppet
+- id: LO5
+  text: ansätta en lämplig Markovmodell och göra lämpliga beräkningar, speciellt modellering med födelse-dödsprocesser
+- id: LO6
+  text: redogöra för Markovprocesser med kontinuerligt tillståndsrum, speciellt inledande kunskaper om
+    Brownsk rörelse och diffusionsprocesser, samt ha viss förståelse för kopplingen mellan teorin för
+    Markovprocesser och differentialekvationer
+- id: LO7
+  text: redogöra för någon generell Markovmetod, exempelvis Markov Chain Monte Carlo
+prerequisites:
+  text: 120 hp. Sannolikhetsteori I eller Sannolikhet och statistik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhetsteori I
+          code: 1MS034
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Sannolikhetsteori I eller Sannolikhet och statistik. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra teorin för stokastiska processer, särskilt Markovproceser, och en grund att använda Markovprocesser inom en rad tillämpningsområden;
+    - redogöra för Markovkedjor i diskret och kontinuerlig tid avseende tillståndsdiagram, rekurrens och transiens, klassificering av tillstånd, periodicitet, irreducibilitet, mm, och kunna utföra beräkningar med övergångssannolikheter och övergångsintensiteter;
+    - redogöra för existens och entydighet av stationära och asymptotiska fördelningar för Markovkedjor och i förekommande fall beräkna sådana som lösningar till en balansekvation;
+    - beräkna absorptionssannolikheter och förväntad tid till absorption för Markovkedjor genom att använda principen om att betinga på första hoppet;
+    - ansätta en lämplig Markovmodell och göra lämpliga beräkningar, speciellt modellering med födelse-dödsprocesser;
+    - redogöra för Markovprocesser med kontinuerligt tillståndsrum, speciellt inledande kunskaper om Brownsk rörelse och diffusionsprocesser, samt ha viss förståelse för kopplingen mellan teorin för Markovprocesser och differentialekvationer;
+    - redogöra för någon generell Markovmetod, exempelvis Markov Chain Monte Carlo.
+  content: Markovegenskapen, Chapman-Kolmogorovs relation, klassificering av Markovprocesser, övergångssannolikheter.
+    Övergångsintensiteter, framåt- och bakåtekvationer. Stationär och asymptotisk fördelning. Konvergens
+    av Markovkedjor. Födelse-dödsprocesser. Absorptionssannolikhet, absorptionstid. Brownsk rörelse och
+    diffusion, geometrisk Brownsk rörelse. Generella Markovmodeller. Tillämpningar av Markovkedjor.
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: |-
+    Skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45548
+  sha256: 79c972ba5fa9a834055e7c11c87820ead507d519330ab43ba96a226a7315315e
+  id: '45548'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

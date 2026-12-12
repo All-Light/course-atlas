@@ -1,0 +1,132 @@
+course: 2IS229
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: IT-säkerhet
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: Beskriva standarder och policys för informationssäkerhet
+- id: LO2
+  text: Beskriva modeller och riktlinjer för utveckling av säkra webbapplikationer
+- id: LO3
+  text: Genomföra riskanalys och hotmodellering
+- id: LO4
+  text: Tillämpa modeller och riktlinjer för utveckling av säkra webbapplikationer
+- id: LO5
+  text: Använda verktyg för att identifiera och karaktärisera svagheter hos applikationer
+- id: LO6
+  text: Identifiera och tillämpa API:er för kryptering och autentisering för webbapplikationer
+- id: LO7
+  text: Analysera och värdera säkerhetslösningar utifrån konflikterande krav såsom produktivitet kontra
+    säkerhet
+prerequisites:
+  text: 30 hp informationssystem eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: informationssystem
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp informationssystem eller motsvarande
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    * Beskriva standarder och policys för informationssäkerhet
+
+    * Beskriva modeller och riktlinjer för utveckling av säkra webbapplikationer
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    * Genomföra riskanalys och hotmodellering
+
+    * Tillämpa modeller och riktlinjer för utveckling av säkra webbapplikationer
+
+    * Använda verktyg för att identifiera och karaktärisera svagheter hos applikationer
+
+    * Identifiera och tillämpa API:er för kryptering och autentisering för webbapplikationer
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    * Analysera och värdera säkerhetslösningar utifrån konflikterande krav såsom produktivitet kontra säkerhet
+  content: |-
+    Informations- och IT-säkerhet är en central del i modern systemutveckling. Många hot kan skada företag och privatpersoner idag. Kursen behandlar hur säkerhetsfrågor kan hanteras i verksamhets- och systemutveckling. Kursen omfattar mänskliga faktorer i säkerhetsarbete, hotmodellering, kryptering och säkerhetsaspekter i programvarukonstruktion.
+
+    Moment 1: Informationssäkerhet, 3 hp
+
+    Momentet behandlar informationssäkerhet kring materiella och immateriella tillgångar, etik och regelverk och standarder kring informationssäkerhet.
+
+    Moment 2: Säker programmering 3 hp
+
+    Momentet behandlar grundläggande regler för utveckling av säker programvara, hotmodellering och kryptering av webbapplikationer.
+
+    Moment 3: Säkerhetstestning, 1,5 hp
+
+    Momentet behandlar kodgranskning, analys och olika typer av tester för att hitta sårbarheter i webbapplikationer.
+  instruction: Undervisning sker i form av föreläsningar och övningar.
+  assessment: |-
+    Kursen examineras genom skriftlig tentamen, inlämningsuppgifter och muntliga redovisningar.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd krävs dessutom väl godkänt på minst två moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+  other_directives: Kursen ges på Campus Gotland samt som distanskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38597
+  sha256: 8a330bc821f11a0b2de8cdeb324dc2fb4e875a860feba10c4c83eb6eb058ab7a
+  id: '38597'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.767
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.767 < 0.85 (unexplained_ratio 0.229)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Informationssäkerhet'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

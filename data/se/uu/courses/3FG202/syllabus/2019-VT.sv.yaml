@@ -1,0 +1,146 @@
+course: 3FG202
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Galenisk farmaci
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G2F
+  - field: Kemi
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2017-11-16'
+learning_outcomes:
+- id: LO1
+  text: redogöra för generella kvalitetskrav för läkemedelsformer och vara insatt i begreppet läkemedelsform
+- id: LO2
+  text: redogöra för kvalitetssäkring och GMP (Good Manufacturing Practice) i samband med läkemedelstillverkning
+- id: LO3
+  text: tillämpa kunskaper om preformulering, biofarmaceutisk funktion, farmaceutiska hjälpämnen, formulering
+    och enhetsoperationer för utformning och framställning av flytande, halvfasta, fasta och sterila läkemedelsformer
+- id: LO4
+  text: redogöra för metoder och utrustning i samband med analytisk karakterisering och kvalitetsprovning
+    av läkemedelsberedningar
+- id: LO5
+  text: redogöra för funktion och konstruktion av förpackningar för läkemedel
+- id: LO6
+  text: söka, sammanställa, presentera och kritiskt granska kunskap utifrån en given problemställning
+modules:
+- name: För godkänt betyg fodras dels godkänt genomförande av obligatoriska kursmoment
+  credits: 2.5
+- name: Dels godkänd tentamen
+  credits: 5.0
+prerequisites:
+  text: |-
+    För studenter inom civilingenjörsprogrammet i kemiteknik:
+
+    - minst 60 hp varav minst 45 hp kemi från naturvetenskaplig eller teknisk utbildning (inklusive fysikalisk och organisk kemi) samt grundläggande kurser i cellbiologi, fysiologi eller motsvarande vilka prövas individuellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: kemi från naturvetenskaplig
+      - any_of:
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    För studenter inom civilingenjörsprogrammet i kemiteknik:
+
+    - minst 60 hp varav minst 45 hp kemi från naturvetenskaplig eller teknisk utbildning (inklusive fysikalisk och organisk kemi) samt grundläggande kurser i cellbiologi, fysiologi eller motsvarande vilka prövas individuellt.
+  learning_outcomes: |-
+    De studerande skall efter godkänd kurs kunna:
+
+    - redogöra för generella kvalitetskrav för läkemedelsformer och vara insatt i begreppet läkemedelsform
+    - redogöra för kvalitetssäkring och GMP (Good Manufacturing Practice) i samband med läkemedelstillverkning.
+    - tillämpa kunskaper om preformulering, biofarmaceutisk funktion, farmaceutiska hjälpämnen, formulering och enhetsoperationer för utformning och framställning av flytande, halvfasta, fasta och sterila läkemedelsformer
+    - redogöra för metoder och utrustning i samband med analytisk karakterisering och kvalitetsprovning av läkemedelsberedningar
+    - redogöra för funktion och konstruktion av förpackningar för läkemedel
+    - söka, sammanställa, presentera och kritiskt granska kunskap utifrån en given problemställning
+  content: |-
+    Läkemedelsadministrering och administreringsvägarna, deras fysiologiska förutsättningar och begränsningar.
+
+    Läkemedelsformer och för läkemedelsformer relevanta fysikaliska system, deras egenskaper och karakterisering.
+
+    Biofarmaceutisk karakterisering av läkemedelssubstanser genom utvärdering av fysikalisk-kemiska egenskaper och transportmekanismer över cellmembran.
+
+    Farmaceutiska framställningsmetoder, processer, förpackningar/administreringshjälpmedel samt steriliseringstekniker.
+
+    Produktionssystem och kvalitetssäkring vid läkemedelstillverkning.
+
+    Utformning och karakterisering av läkemedelsberedningar, speciellt vad gäller teknologiska, biofarmaceutiska och stabilitetsaspekter.
+
+    Kvalitetskrav på och kvalitetskontroll av läkemedelsberedningar.
+  instruction: |-
+    Undervisningen sker i form av föreläsningar, seminarier, laborationer och gruppundervisningar.
+
+    Obligatoriska moment under kursen är laborationer, gruppundervisningar samt vissa seminarier
+  assessment: |-
+    Prov sker i slutet av kursen. För godkänt betyg fodras dels godkänt genomförande av obligatoriska kursmoment (2,5 hp) dels godkänd tentamen (5 hp)
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37280
+  sha256: 35d5525b9806b7b3e4b497f34ad581b4599279c4862b942c98e5580a0a681f70
+  id: '37280'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.259
+      decision: review
+      reasons:
+      - score 0.259 < 0.85 (residual_ratio 0.394)

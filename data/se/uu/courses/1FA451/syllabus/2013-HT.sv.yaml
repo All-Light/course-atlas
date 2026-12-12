@@ -1,0 +1,124 @@
+course: 1FA451
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Modellering och simuleringsmetoder för partikeltransport
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-06-18'
+learning_outcomes:
+- id: LO1
+  text: modellera och simulera försöksuppställningar, experiment och system med några olika partikeltransportverktyg
+- id: LO2
+  text: välja för problemställning rätt verktyg, motivera valet och identifiera verktygets styrkor och
+    svagheter
+- id: LO3
+  text: utvärdera resultatet från simuleringen och beskriva metoder för verifiering av verktyg
+prerequisites:
+  text: 120 hp. Grundläggande kunskap om joniserande strålning motsvarande Modern fysik (1TE078) eller
+    Kärnfysik (1FA346) och Partikelfysik (1FA347).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Modern fysik
+          code: 1TE078
+      - any_of:
+        - kind: course
+          code: 1TE078
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: course
+          code: 1FA346
+      - any_of:
+        - kind: course
+          title: Partikelfysik
+          code: 1FA347
+      - any_of:
+        - kind: course
+          code: 1FA347
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp. Grundläggande kunskap om joniserande strålning motsvarande Modern fysik
+    (1TE078) eller Kärnfysik (1FA346) och Partikelfysik (1FA347).
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - modellera och simulera försöksuppställningar, experiment och system med några olika partikeltransportverktyg
+    - välja för problemställning rätt verktyg, motivera valet och identifiera verktygets styrkor och svagheter
+    - utvärdera resultatet från simuleringen och beskriva metoder för verifiering av verktyg.
+  content: |-
+    Kursen behandlar modellerings- och simuleringsmetoder för joniserande och icke joniserande strålning. . Exempel på verktyg som studenterna kommer att använda och som används bl.a. inom forskning, medicin och
+
+    kärnteknik är:
+
+    PENELOPE - Monte Carlo-simuleringspaket för foton- och elektrontransport (www.nea.fr)
+
+    MNCP - Monte Carlo-paket för neutron- och fotonsimulering (www.lanl.gov)
+
+    GEANT - Simuleringsverktyg av partikeltransport genom materia (geant4.cern.ch)
+
+    FLUKA - Beräkning av partikeltransport och växelverkan med materia (www.fluka.org)
+
+    Skillnader mellan deterministiska och Monte Carlo-metoder och varians-reduktion introduceras.
+  instruction: Kursen består av en föreläsningsserie där studenten introduceras till vilka olika verktyg
+    som finns, vilka principer de arbetar efter samt dess styrkor och svagheter. Även introduktionsförläsningar
+    till hur man använder några utvalda verktyg ges. Studenterna arbetar med verktygen med hjälp av "tutorials",
+    "demos", läsmaterial och handledning.
+  assessment: Inlämningsuppgifter
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27227
+  sha256: 531cfbb8b5aa8cef1cb659e0a1036b8ca8e7d6ea0671009ac43e756e61d9f1bc
+  id: '27227'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

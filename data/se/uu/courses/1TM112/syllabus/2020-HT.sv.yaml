@@ -1,0 +1,123 @@
+course: 1TM112
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Datorbaserad materialmekanik I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-25'
+learning_outcomes:
+- id: LO1
+  text: tillämpa konceptet elastisk lagrad energi för att analysera deformationer och krafter i elastiska
+    kroppar
+- id: LO2
+  text: identifiera frihetsgrader och randvillkor i ett diskret elastiskt system och lösa det med matrismetoder
+- id: LO3
+  text: formulera FE-ekvationerna med svag form/virtuella arbetets princip for olika problem som kan beskrivas
+    med partiella differentialekvationer och ge en fysikalisk tolkning av de olika ingående termerna
+- id: LO4
+  text: tillämpa FE för att lösa 1D- eller 2D-problem inom linjär materialmekanik, stationär värmeledning
+    och andra enklare fysikaliska fenomen
+- id: LO5
+  text: implementera enklare FE-lösare i Matlab
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Hållfasthetslära, Flervariabelanalys och Linjär algebra.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Hållfasthetslära
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Hållfasthetslära, Flervariabelanalys
+    och Linjär algebra. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens mål är att ge ett systematiskt tillvägagångssätt för att numeriskt lösa enklare problem inom materialmekanik, stationär värmeledning och andra enklare fysikaliska fenomen.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa konceptet elastisk lagrad energi för att analysera deformationer och krafter i elastiska kroppar,
+    - identifiera frihetsgrader och randvillkor i ett diskret elastiskt system och lösa det med matrismetoder,
+    - formulera FE-ekvationerna med svag form/virtuella arbetets princip for olika problem som kan beskrivas med partiella differentialekvationer och ge en fysikalisk tolkning av de olika ingående termerna,
+    - tillämpa FE för att lösa 1D- eller 2D-problem inom linjär materialmekanik, stationär värmeledning och andra enklare fysikaliska fenomen,
+    - implementera enklare FE-lösare i Matlab.
+  content: Introduktion av energimetoder, stark och svag formulering for analys av fysikaliska fältproblem.
+    Approximativa ansatser for finita elementmetoden (FE) och residualmetod. En- och tvådimensionella
+    isoparametriska element. Formulering av FE-ekvationer och implementering av dessa i Matlab. Lösning
+    av enklare materialmekaniska problem med de implementerade FE-algorithmerna i Matlab.
+  instruction: Föreläsningar, lektioner/räkneövningar.
+  assessment: |-
+    Inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41849
+  sha256: 772caac350c0dd23ead2ca58756c771e0a0b71a86cf19984ea66770fb081086c
+  id: '41849'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.426
+      decision: review
+      reasons:
+      - score 0.426 < 0.85 (residual_ratio 0.316)

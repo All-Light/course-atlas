@@ -1,0 +1,101 @@
+course: 4PE211
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Ämnesdidaktik, ämneslärare
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2019-02-12'
+learning_outcomes:
+- id: LO1
+  text: använda grundläggande didaktiska begrepp och teorier
+- id: LO2
+  text: kritiskt reﬂektera över och bedöma möjliga val av innehåll och metoder inom berört ämne med hänsyn
+    till normer, värden och traditioner
+- id: LO3
+  text: planera, genomföra, utvärdera och utveckla undervisningsmoment på ämnesdidaktisk grund med utgångspunkt
+    i styrdokumenten
+- id: LO4
+  text: visa god språklig förmåga att omsätta ämnesteoretiska kunskaper i tillämpad didaktisk planering
+prerequisites:
+  text: Ämnesstudier om 90 hp i ett för grundskolans årskurs 7-9 och/eller gymnasieskolan relevant undervisningsämne.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: ett för grundskolans årskurs 7-9
+sections:
+  entry_requirements: Ämnesstudier om 90 hp i ett för grundskolans årskurs 7-9 och/eller gymnasieskolan
+    relevant undervisningsämne.
+  learning_outcomes: |-
+    Efter genomgången kurs ska den studerande kunna tillämpa ämnesdidaktisk kunskap. Den studerande förväntas på ett fördjupat sätt kunna reﬂektera över och kritiskt granska undervisning inom berört ämne samt ha utvecklat förmåga till medvetna didaktiska val.
+
+    Efter avslutad kurs ska den studerande kunna
+
+    - använda grundläggande didaktiska begrepp och teorier
+    - kritiskt reﬂektera över och bedöma möjliga val av innehåll och metoder inom berört ämne med hänsyn till normer, värden och traditioner
+    - planera, genomföra, utvärdera och utveckla undervisningsmoment på ämnesdidaktisk grund med utgångspunkt i styrdokumenten
+    - visa god språklig förmåga att omsätta ämnesteoretiska kunskaper i tillämpad didaktisk planering.
+  content: |-
+    - Allmändidaktik och ämnesdidaktik
+    - Normer, värden och traditioner i undervisning
+    - Styrdokumentens betydelse för didaktisk planering och bedömning
+    - Akademiskt skrivande och professionell kommunikation
+  instruction: Undervisningen bedrivs i form av föreläsningar, seminarier, grupparbeten och självständiga
+    uppgifter.
+  assessment: |-
+    Examinationen sker i muntligt och skriftligt, exempelvis genom skriftligt PM och muntliga presentationer.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att studenten får examineras på andra sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39139
+  sha256: 65b6889de484b6757cdbdc4f925dde2c20ecb5374e2cbc11697db0cd55775dfb
+  id: '39139'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

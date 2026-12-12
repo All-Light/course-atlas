@@ -1,0 +1,136 @@
+course: 1TE074
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Avancerad materialanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+  - field: Materialteknik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-20'
+learning_outcomes:
+- id: LO1
+  text: planera och realisera en god analysstrategi för prov
+- id: LO2
+  text: kritiskt utvärdera resultatet av utförd analys
+- id: LO3
+  text: jämföra och ranka olika teknikers användbarhet för ett givet problem
+- id: LO4
+  text: söka och bedöma relevanta artiklar för att förfina analysstrategin
+- id: LO5
+  text: föra djupgående diskussioner om, och planera analysstrategi för, mikroskopi-, spektroskopi- och
+    diffraktionstekniker
+- id: LO6
+  text: förklara principen bakom viktiga analysinstrument som behandlas i kursen (TEM, SEM och spektrometrar
+    för bl.a. elektronspektroskopi)
+modules:
+- name: Muntlig tentamen
+  credits: 3.0
+- name: Skriftlig och muntlig redovisning av projektuppgifter
+  credits: 2.0
+prerequisites:
+  text: '120 hp inom teknik/naturvetenskap. Antingen: Fasta tillståndets fysik I, Ytavbildning, samt Yt-
+    och materialanalys; eller: Introduktion till materialteknik och Ytkarakterisering samt genomgången
+    Materialanalys. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+      - any_of:
+        - kind: course
+          title: Ytavbildning
+          code: 1TM144
+      - any_of:
+        - kind: course
+          title: Yt- och materialanalys
+          code: 1TM146
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: '120 hp inom teknik/naturvetenskap. Antingen: Fasta tillståndets fysik I, Ytavbildning,
+    samt Yt- och materialanalys; eller: Introduktion till materialteknik och Ytkarakterisering samt genomgången
+    Materialanalys. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - planera och realisera en god analysstrategi för prov,
+    - kritiskt utvärdera resultatet av utförd analys,
+    - jämföra och ranka olika teknikers användbarhet för ett givet problem,
+    - söka och bedöma relevanta artiklar för att förfina analysstrategin,
+    - föra djupgående diskussioner om, och planera analysstrategi för, mikroskopi-, spektroskopi- och diffraktionstekniker,
+    - förklara principen bakom viktiga analysinstrument som behandlas i kursen (TEM, SEM och spektrometrar för bl.a. elektronspektroskopi).
+  content: Kursen syftar till att studenten skall kunna bidra till förbättring av material, med avseende
+    på egenskaper, syntesmetoder och tillämpbarhet, med hjälp av avancerade analysmetoder. Fördjupning
+    i mikroskopiska och spektroskopiska tekniker för materialanalys. Diffraktionstekniker. Röntgen- och
+    elektronspektroskopiska tekniker, avbildande metoder som högupplösande transmissionselektronmikroskopi,
+    och elektrondiffraktion.
+  instruction: Föreläsningar samt projektarbete i grupp med laborativa inslag.
+  assessment: |-
+    Muntlig tentamen (3 hp). Skriftlig och muntlig redovisning av projektuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47638
+  sha256: c8976461c4831e61edb048ef39c6f9330ea8896bae9bde6fec640904e40a7db6
+  id: '47638'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

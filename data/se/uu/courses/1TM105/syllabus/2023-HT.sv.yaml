@@ -1,0 +1,122 @@
+course: 1TM105
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Additiv tillverkning i polymera material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och utföra de normala arbetsflödena inom AM av polymerer
+- id: LO2
+  text: förklara och förstå de viktigaste fördelarna respektive begränsningarna med de olika AM metoderna
+    extrusion, fotopolymerisering, powder bed fusion, material jetting samt binder jetting
+- id: LO3
+  text: redogöra för och tillämpa det "design space" som de olika AM teknikerna tillåter
+- id: LO4
+  text: Med hjälp av extrusion och powder bed fusion kunna framställa funktionella prototyper utifrån
+    angivna specifikationer
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Projektarbete
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive antingen (1) Polymerteknologi, (2) Polymera material
+    eller (3) Polymerkemi och Tekniska material. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Polymera material
+          code: 1KB207
+        - kind: course
+          title: Polymerkemi
+          code: 1KB203
+      - any_of:
+        - kind: course
+          title: Tekniska material
+          code: 1TM143
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive antingen (1) Polymerteknologi, (2)
+    Polymera material eller (3) Polymerkemi och Tekniska material. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och utföra de normala arbetsflödena inom AM av polymerer,
+    - förklara och förstå de viktigaste fördelarna respektive begränsningarna med de olika AM metoderna extrusion, fotopolymerisering, powder bed fusion, material jetting samt binder jetting,
+    - redogöra för och tillämpa det "design space" som de olika AM teknikerna tillåter,
+    - Med hjälp av extrusion och powder bed fusion kunna framställa funktionella prototyper utifrån angivna specifikationer.
+  content: |-
+    Kursen syftar till att ge studenten en överblick av teknologier och arbetsflöden för additiv tillverkning (AM) av polymerer och grundläggande förståelse för de möjligheter och begränsningar dessa tekniker medför.
+
+    Olika tekniker för AM av polymerer innefattande extrusion, fotopolymerisering, powder bed fusion, material jetting samt binder jetting och deras användningsområden och begränsningar. Normala arbetsflöden för användning av AM-teknikerna demonstreras och praktiseras. Metoder för karakterisering av tillverkade komponenter. Skillnader mellan aktuella AM-tekniker och konventionell formsprutning och gjutning diskuteras.
+  instruction: Föreläsningar och gruppvist projektarbete med praktiska moment.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Projektarbete (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47633
+  sha256: f0a7a14a623d625f0760055c071e8cd5367f9ca911fac36d3fccacdcc9777e97
+  id: '47633'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

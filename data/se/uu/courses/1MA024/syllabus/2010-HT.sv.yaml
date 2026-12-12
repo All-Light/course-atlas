@@ -1,0 +1,113 @@
+course: 1MA024
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Linjär algebra II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och använda sig av grundläggande begrepp inom linjär algebra, såsom linjärt rum,
+    linjärt beroende, bas, dimension, linjär avbildning
+- id: LO2
+  text: redogöra för och använda sig av grundläggande begrepp inom teorin för ändligtdimensionella euklidiska
+    rum
+- id: LO3
+  text: beräkna determinanter av godtycklig ordning
+- id: LO4
+  text: definiera begreppen egenvärde, egenrum och egenvektor, samt beräkna sådana i konkreta fall
+- id: LO5
+  text: formulera spektralsatsen för symmetriska operatorer samt tillämpa spektralsatsen för att diagonalisera
+    kvadratiska former
+- id: LO6
+  text: lösa system av linjära differentialekvationer med konstanta koefficienter
+- id: LO7
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO8
+  text: använda kursens teori, metoder och tekniker för att lösa matematiska problem
+- id: LO9
+  text: presentera matematiska resonemang för andra
+prerequisites:
+  text: Linjär algebra och geometri I, Envariabelanalys
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Linjär algebra och geometri I, Envariabelanalys
+  learning_outcomes: |-
+    För godkänt betyg på kursen ska studenten kunna
+
+    - redogöra för och använda sig av grundläggande begrepp inom linjär algebra, såsom linjärt rum, linjärt beroende, bas, dimension, linjär avbildning;
+    - redogöra för och använda sig av grundläggande begrepp inom teorin för ändligtdimensionella euklidiska rum;
+    - beräkna determinanter av godtycklig ordning;
+    - definiera begreppen egenvärde, egenrum och egenvektor, samt beräkna sådana i konkreta fall;
+    - formulera spektralsatsen för symmetriska operatorer samt tillämpa spektralsatsen för att diagonalisera kvadratiska former;
+    - lösa system av linjära differentialekvationer med konstanta koefficienter;
+    - formulera viktigare resultat och satser inom kursens område;
+    - använda kursens teori, metoder och tekniker för att lösa matematiska problem;
+    - presentera matematiska resonemang för andra.
+  content: 'Linjära rum: delrum, linjärt hölje, linjärt beroende, bas, dimension, basbyte. Matriser: rang,
+    kolonnrum, radrum. Determinanter av allmän ordning. Linjära avbildningar: dess matris, matrisens beroende
+    av baserna, sammansättning och invers, värderum och nollrum, dimensionssatsen. Euklidiska rum: skalärprodukt,
+    Cauchy-Schwarz olikhet, ortogonalitet, ON-bas, ortogonalisering, ortogonal projektion, isometrier.
+    Kvadratiska former: diagonalisering och tröghetssatsen. Spektralteori: egenvärden, egenvektorer, egenrum,
+    karakteristiskt polynom, diagonaliserbarhet, spektralsatsen, andragradsytor. System av linjära ordinära
+    differentialekvationer.'
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: Skriftligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter under kursen
+    enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21339
+  sha256: 434a37e7d43147e839cd6e0dfe4cde3ca81d63b85b6b6acf8fa4c82741ee0b52
+  id: '21339'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

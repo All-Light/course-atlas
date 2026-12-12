@@ -1,0 +1,131 @@
+course: 5LA405
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Latin D
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Latin
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2011-01-10'
+prerequisites:
+  text: Latin B och minst 20 hp från Latin C, vari skall ingå delkursen Latinsk syntax och stilistik med
+    översättningsövningar.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Latin B
+          code: 5LA205
+      - any_of:
+        - kind: course
+          title: Latin C
+          code: 5LA305
+      - any_of:
+        - kind: course
+          title: stilistik
+          code: 5EN478
+sections:
+  entry_requirements: Latin B och minst 20 hp från Latin C, vari skall ingå delkursen Latinsk syntax och
+    stilistik med översättningsövningar.
+  learning_outcomes: Utbildningen syftar till att ge fördjupade och utvidgade kunskaper om latinsk prosa
+    och poesi, och säkrare behärskning av det klassiska latinets syntax och stilistik. En del av kursen
+    är utformad som examensarbete om 15 hp för filosofie kandidatexamen, och syftar till att ge grundläggande
+    färdigheter i uppsatsskrivning på akademisk nivå, samt fördjupning inom ett specialområde.
+  content: |-
+    Kursen består av följande tre delkurser:
+
+    Delkurs 1. Syntax och stilistik med översättningsövningar, 6 hp.
+
+    Systematisk och fördjupad genomgång av det klassiska latinets syntax. Kortare texter översättes från svenska till latin.
+
+    Delkurs 2. Textkurs, 9 hp.
+
+    Läses c:a 100 sidor prosa och c:a 1000 vers poesi. Texterna kan vara hämtade från valfri period i den antika och efterantika litteraturen. Alla texter skall läsas med passande kommentarer och väljas i samråd med examinator. Texterna kan väljas utifrån litterära, historiska, idéhistoriska eller språkhistoriska synpunkter och därmed anpassas till den enskilde individens önskemål.
+
+    Delkurs 3. Examensarbete, 15 hp.
+
+    Examensarbetet utgörs av en uppsats av begränsat omfång (c:a 15-30 sidor). Uppsatsen skall behandla en frågeställning av filologisk, språklig, litterär eller historisk art. Vid behandling av litterära och historiska frågeställningar skall arbetet basera sig på självständig tolkning av latinsk text.
+  instruction: |-
+    Delkurs 1. Syntax och stilistik med översättningsövningar, 6 hp.
+
+    Undervisningen har formen av lektioner. Inför varje lektion förväntas studenterna översätta en kortare text till latin.
+
+    Delkurs 2. Textkurs, 9 hp.
+
+    Undervisning ges i mån av resurser, ofta tillsammans med avancerad nivå. I övrigt läses litteraturen på egen hand med hjälp av kommentarer.
+
+    Delkurs 3. Examensarbete, 15 hp.
+
+    Undervisningen sker i form av individuell handledning.
+
+    Studentens självständiga lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: |-
+    Delkurs 1. Syntax och stilistik med översättningsövningar, 6 hp.
+
+    Kunskapskontroll sker genom skriftligt prov vid delkursens slut.
+
+    Delkurs 2. Textkurs, 9 hp.
+
+    Kunskapskontroll sker genom muntligt prov vid delkursens slut.
+
+    Delkurs 3. Examensarbete, 15 hp.
+
+    Examensarbetet behandlas vid ett seminarium.
+
+    Som betyg används något av uttrycken Väl Godkänd, Godkänd eller Underkänd. För att betyget Väl godkänd skall åsättas hela kursen krävs att detta betyg erhållits på minst 20 hp inom densamma.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första. Student som underkänts i visst prov tre gånger har rätt att få antingen annan examinator eller annan examinationsform.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21943
+  sha256: ec17cb9443d14d835c97d0e44da30a9f43d162e6c653f16dcb672376835da3a5
+  id: '21943'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 50.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

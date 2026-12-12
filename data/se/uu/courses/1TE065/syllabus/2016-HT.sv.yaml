@@ -1,0 +1,151 @@
+course: 1TE065
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Generatordesign
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-04-19'
+learning_outcomes:
+- id: LO1
+  text: dimensionera en synkronmaskin med hjälp av datorbaserade hjälpmedel
+- id: LO2
+  text: föreslå förändringar i den magnetiska, elektriska, mekaniska eller termiska designen av en generator
+    och redogöra för följderna därav
+- id: LO3
+  text: förklara kopplingen mellan den magnetiska, elektriska, mekaniska och termiska designen i en generator
+- id: LO4
+  text: härleda generatorformeln utifrån Maxwell's ekvationer
+- id: LO5
+  text: optimera designen av den magnetiska kretsen i en generator
+- id: LO6
+  text: beräkna effektfaktor och lastvinkel utifrån fasdiagram
+- id: LO7
+  text: redogöra för begränsningar hos olika material utifrån elektriska och magnetiska materialparametrar
+- id: LO8
+  text: föreslå designförändringar för att minimera förluster
+modules:
+- name: Skriftlig examination vid kursens slut
+  credits: 5.0
+- name: Laborationer med muntlig delexamination
+  credits: 2.0
+- name: Rapport från individuell konstruktionsuppgift
+  credits: 3.0
+prerequisites:
+  text: 180 hp inom teknik/naturvetenskap, varav 20 hp på avancerad nivå, inkl. Elektromagnetism II, Mekanik
+    I/Mekanik baskurs och Elkraftteknik. Någon kurs inom elkraftområdet på avancerad nivå ska vara genomgången.
+    Exempel på kurs inom elkraftområdet på avancerad nivå är Vindkraft - teknik och system och Vattenkraft
+    - teknik och system.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Elektromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Vindkraft - teknik och system
+          code: 1TE038
+      - any_of:
+        - kind: course
+          title: Vattenkraft - teknik och system
+          code: 1TE029
+sections:
+  entry_requirements: 180 hp inom teknik/naturvetenskap, varav 20 hp på avancerad nivå, inkl. Elektromagnetism
+    II, Mekanik I/Mekanik baskurs och Elkraftteknik. Någon kurs inom elkraftområdet på avancerad nivå
+    ska vara genomgången. Exempel på kurs inom elkraftområdet på avancerad nivå är Vindkraft - teknik
+    och system och Vattenkraft - teknik och system.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - dimensionera en synkronmaskin med hjälp av datorbaserade hjälpmedel,
+    - föreslå förändringar i den magnetiska, elektriska, mekaniska eller termiska designen av en generator och redogöra för följderna därav,
+    - förklara kopplingen mellan den magnetiska, elektriska, mekaniska och termiska designen i en generator,
+    - härleda generatorformeln utifrån Maxwell's ekvationer,
+    - optimera designen av den magnetiska kretsen i en generator,
+    - beräkna effektfaktor och lastvinkel utifrån fasdiagram,
+    - redogöra för begränsningar hos olika material utifrån elektriska och magnetiska materialparametrar,
+    - föreslå designförändringar för att minimera förluster
+  content: Magnetiska och magnetiskt kopplade kretsar. Principer för elektromekanisk energiomvandling.
+    Konstruktion av synkronmaskiner. Olika typer av synkronmaskiner. Elektriska och magnetiska materialparametrar.
+    Konventionella generatorlindningar och högspänningslindningar. Fasdiagram för synkronmaskiner, effektfaktor,
+    lastvinkel och reaktiv effektreglering.. Förluster, normaldrift och transienter i synkrongeneratorer.
+    Excitationssystem, kylsystem, reaktiv effektreglering. Generatordesign med FEM verktyg. Produktionsteknik
+    inklusive robotstyrning.
+  instruction: Föreläsningar, laborationer och konstruktionsuppgift med handledning.
+  assessment: Skriftlig examination vid kursens slut (5 hp). Laborationer med muntlig delexamination (2
+    hp) samt rapport från individuell konstruktionsuppgift (3 hp).
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE120, Generatordesign eller
+    1TE209, Generatordesign.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32699
+  sha256: 8507a73814902766baf3f661d7f3e92e9d1cf8337edffcc1aeaebca92c5d32a5
+  id: '32699'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.657
+      decision: provisional
+      reasons:
+      - score 0.657 < 0.85 (residual_ratio 0.196)

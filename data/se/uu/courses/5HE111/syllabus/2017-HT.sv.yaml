@@ -1,0 +1,105 @@
+course: 5HE111
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Hebreiska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitiska språk
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-10-31'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  learning_outcomes: |-
+    Kursen syftar till att ge en introduktion till den klassiska hebreiskans grammatik, samt ge en orientering om kulturerna i Främre Orienten.
+
+    För att erhålla betyg G ska studenten efter avslutad kurs minst kunna:
+
+    Avseende delkurs 1: Se kursplan för 5HE104 Bibelhebreiska I, 7,5 hp
+
+    Avseende delkurs 2: Se kursplan för 5AS103 Främre orientens äldre kulturer: Introduktion, 7,5 hp
+
+    Avseende delkurs 3: Se kursplan för 5HE106 Bibelhebreiska II, 7,5 hp
+
+    Avseende delkurs 4: Se kursplan för 5HE107 Bibelhebreiska III, 7,5 hp
+  content: |-
+    Kursen består av fyra delkurser:
+
+    5HE104 Bibelhebreiska I (7,5 hp)
+
+    5HE106 Bibelhebreiska II (7,5 hp)
+
+    5AS103 Främre orientens äldre kulturer: Introduktion (7,5 hp)
+
+    5HE107 Bibelhebreiska III (7,5 hp).
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: Se kursplaner för respektive delkurs. För att erhålla betyget VG krävs VG på minst tre av
+    de ingående delkurserna.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35362
+  sha256: f1a1d4d107a7eeb4835cb419b5a29cc6c0f9dd0383c7368b444f74abc529a835
+  id: '35362'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''5HE104 Bibelhebreiska I'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

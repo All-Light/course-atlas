@@ -1,0 +1,93 @@
+course: 1DT061
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Datavetenskapens didaktik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-12'
+modules:
+- name: Projekt
+  credits: 5.0
+- name: Diskussioner och uppgifter
+  credits: 5.0
+prerequisites:
+  text: 120 hp inklusive 45 hp datavetenskap eller 45 hp högskolepedagogik/utbildningsvetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: datavetenskap
+        - kind: credits
+          min: 45.0
+          field: högskolepedagogik/utbildningsvetenskap
+sections:
+  entry_requirements: 120 hp inklusive 45 hp datavetenskap eller 45 hp högskolepedagogik/utbildningsvetenskap.
+  learning_outcomes: Efter kursen ska studenterna kunna beskriva grundläggande begrepp om hur studenter
+    lär sig datavetenskap samt om undervisning av ämnet. De ska kunna redogöra för olika teorier kring
+    lärande samt om forskning i datavetenskapens didaktik, samt tillämpa detta inom något delområde av
+    ämnet.
+  content: |-
+    Introduktion till datavetenskapens didaktik: Lärandeteorier. Lärande inom datavetenskap. Forskning om lärande inom datavetenskap.
+
+    Aktuella forskningsämnen: Grundläggande programmering. Genusfrågor inom datavetenskap. Kritisk teori. Kvantitativ och kvalitativ forskning.
+
+    Individuellt upplagt projekt.
+  instruction: Föreläsningar, seminarier och projektarbete. Gästföreläsningar.
+  assessment: Kursen examineras med projekt (5 hp), diskussioner och uppgifter (5 hp).
+  other_directives: Kursen förutsätter inga förkunskaper i pedagogik eller utbildningsvetenskap.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18234
+  sha256: df57da52e2e4d51c434eb542b0d5adf4c9a6da0efe5d396243bb505f0afe3ef0
+  id: '18234'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

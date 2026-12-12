@@ -1,0 +1,99 @@
+course: 5TY007
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Introduktionskurs I i tyska
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Tyska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-05-30'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Utbildningen syftar till att ge grundläggande kunskaper och färdigheter i tyska samt insikter i de tyskspråkiga ländernas realia och kultur.
+
+    Efter avslutad kurs ska studenten:
+
+    • ha tillägnat sig de första grunderna i tyskans uttal, grammatik och
+
+    ordförråd
+
+    • kunna förstå enklare talad tyska i vardagliga situationer
+
+    • kunna läsa enklare texter
+
+    • ha viss förmåga att använda tyska i tal och skrift
+
+    • på grundval av de texter som behandlats i undervisningen ha tillägnat
+
+    sig vissa insikter i de tyskspråkiga ländernas realia och kultur
+  content: |-
+    I gruppövningar och seminarier ges en introduktion i tyska utifrån ett allsidigt perspektiv på språk och språkinlärning. Grunderna i tyskans grammatiska struktur och ett visst basordförråd instuderas med hjälp av läromedel, där texterna är speciellt valda för att integrera språkinlärningen med kunskaper om de tyskspråkiga ländernas kultur och realia.
+
+    Den praktiska språkfärdigheten tränas systematiskt genom enklare skrivövningar och övningar i muntlig kommunikation, samt genom hörförståelse- och uttalsövningar.
+  instruction: Se ovan under Innehåll.
+  assessment: |-
+    Introduktionskurs I examineras dels genom löpande muntlig examination inom undervisningen (1,5 hp), dels i två skriftliga prov om 6 respektive 7,5 hp. Det första provet äger rum efter halva kursen och omfattar det stoff som har behandlats fram till denna tidpunkt; det andra provet i slutet av terminen omfattar framför allt kursens senare del.
+
+    Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd. För erhållande av slutbetyget Väl godkänd på hel kurs gäller att den studerande ska ha uppnått betyget Väl godkänd på 7,5 högskolepoäng.
+  other_directives: På delkurser och delmoment om 1-2,5 hp tillämpas den tvågradiga betygsskalan Godkänd
+    och Underkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37188
+  sha256: 34e15561bfa2da9643a7304f7d1deb4a80727fc2f3cafcc83e46fa6596208d68
+  id: '37188'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''ha tillägnat sig de första grunderna i tyskans uttal, grammatik
+        ordförråd'''
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 16.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

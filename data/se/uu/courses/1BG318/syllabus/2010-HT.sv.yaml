@@ -1,0 +1,153 @@
+course: 1BG318
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Bevarandebiologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-15'
+learning_outcomes:
+- id: LO1
+  text: analysera orsakerna bakom små och stora populationers sårbarhet och utdöenderisker
+- id: LO2
+  text: 'behärska modeller gällande ostrukturerade och strukturerade populationer samt metapopulationer
+    och med och utan följande faktorer: Täthetsberoende (positivt och negativt), miljömässig och demografisk
+    osäkerhet samt autokorrelation'
+- id: LO3
+  text: redogöra för modeller för genetisk variation inom och mellan populationer
+- id: LO4
+  text: förklara kulturlandskapets historia och uppkomst, den boreala och nemorala skogens historia och
+    våtmarkernas ekologi
+- id: LO5
+  text: planera och genomföra en demografisk studie samt analysera med hjälp av demografiska modeller
+- id: LO6
+  text: självständigt utvärdera naturvårdsbedömningar
+- id: LO7
+  text: kritiskt granska vetenskaplig litteratur
+- id: LO8
+  text: muntligt och skriftligt presentera eget och andras material
+modules:
+- name: 'Delkurser: Teori'
+  credits: 11.0
+- name: Projekt
+  credits: 4.0
+prerequisites:
+  text: |-
+    120 hp, inklusive alt. 1) 40 p/60 hp biologi samt 20 p/30 hp kemi eller 20 p/30 hp geovetenskap.
+
+    alt 2) 60 p/90 hp biologi. I båda fallen dessutom Ekologi MN1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biologi
+sections:
+  entry_requirements: |-
+    120 hp, inklusive alt. 1) 40 p/60 hp biologi samt 20 p/30 hp kemi eller 20 p/30 hp geovetenskap.
+
+    alt 2) 60 p/90 hp biologi. I båda fallen dessutom Ekologi MN1.
+  learning_outcomes: |-
+    Det övergripande målet är att studenten efter kursen ska ha fördjupade kunskaper inom ekologi och i stor utsträckning kunna använda dem i naturvårdstillämpningar.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - analysera orsakerna bakom små och stora populationers sårbarhet och utdöenderisker
+    - behärska modeller gällande ostrukturerade och strukturerade populationer samt metapopulationer och med och utan följande faktorer: Täthetsberoende (positivt och negativt), miljömässig och demografisk osäkerhet samt autokorrelation.
+    - redogöra för modeller för genetisk variation inom och mellan populationer
+    - förklara kulturlandskapets historia och uppkomst, den boreala och nemorala skogens historia och våtmarkernas ekologi
+    - planera och genomföra en demografisk studie samt analysera med hjälp av demografiska modeller
+    - självständigt utvärdera naturvårdsbedömningar
+    - kritiskt granska vetenskaplig litteratur
+    - muntligt och skriftligt presentera eget och andras material.
+  content: |-
+    Kursen omfattar teorier och begrepp av stor betydelse för att kunna skatta hotbilden för växter och djur, exempelvis hur genetisk drift , inavel och inavelsdepression kan påverka hotade arters överlevnadschanser. Kursen fokuserar även på populationsmodeller av relevans för bevarandebiologisk problematik. Under ett projektarbete kommer studenterna att analysera exempelvis åtgärdsprogram för hotade arter eller miljöer.
+
+    Kursen bygger på studenternas tidigare kunskaper i ekologi och progressionen och yrkeslivsanknytningen säkerställs genom ökat djup och självständighet samt vid övningar där studenterna tillämpar kunskaperna i arbete med naturvård och hållbar utveckling.
+  instruction: Undervisningen ges i form av föreläsningar, diskussionsseminarier, datorlaborationer, räkneövningar,
+    exkursioner, studiebesök, kontakter med företag och myndigheter samt kortare och längre projektarbete.
+    Deltagande i seminarier, datorlaborationer, räkneövningar, exkursioner, studiebesök och projektarbete
+    är obligatoriskt.
+  assessment: |-
+    Delkurser: Teori 11 hp; Projekt 4 hp
+
+    Teoridelen omfattas av ett skriftligt prov. Delkursen projekt innefattar aktivt deltagande i projektarbete, exkursioner, seminarier, datalaborationer, räkneövningar samt studiebesök och examineras genom muntliga och/eller skriftliga redovisningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21109
+  sha256: 19dc0a0bc1ddc24ba10990fa893d68e8b48fbb5ff8b0bb1cd528a7a448852303
+  id: '21109'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.775
+      decision: provisional
+      reasons:
+      - score 0.775 < 0.85 (residual_ratio 0.083)

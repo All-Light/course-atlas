@@ -1,0 +1,99 @@
+course: 1MS052
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Överlevnadsanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: avgöra vilken typ av censurering och trunkering som ligger bakom givna livslängdsdata
+- id: LO2
+  text: skatta överlevnadsfunktioner med parametriska och icke-parametriska metoder
+- id: LO3
+  text: jämföra överlevnadsfunktioner för flera populationer
+- id: LO4
+  text: använda statistisk programvara som hjälpmedel vid överlevnadsanalys
+prerequisites:
+  text: 120 hp i teknik/naturvetenskap varav 90 hp matematik. Regressionsanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Regressionsanalys
+          code: 1MS555
+sections:
+  entry_requirements: 120 hp i teknik/naturvetenskap varav 90 hp matematik. Regressionsanalys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - avgöra vilken typ av censurering och trunkering som ligger bakom givna livslängdsdata;
+    - skatta överlevnadsfunktioner med parametriska och icke-parametriska metoder;
+    - jämföra överlevnadsfunktioner för flera populationer;
+    - använda statistisk programvara som hjälpmedel vid överlevnadsanalys.
+  content: Censurering, trunkering, risk- och överlevnadsfunktion. Nelson-Aalen metoder, Kaplan-Meier
+    metoder. Jämförelsemetoder för överlevnadskurvor. Proportionell risk, Cox-regression, icke-parametriska
+    och parametriska regressionsmetoder för överlevnadsanalys.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer
+  assessment: |-
+    Skriftligt prov vid kursens slut. Obligatoriska inlämningsuppgifter och datorlaborationer under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50974
+  sha256: d25361a2b2d9901fc2fe67fabfbb11162608bfa3c95f91e80bfd5cbf69bc6ced
+  id: '50974'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

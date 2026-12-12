@@ -1,0 +1,97 @@
+course: 5SP031
+institution: uu
+lang: sv
+valid_from: 2018-VT
+title: Spanska D, specialinriktad läskurs II
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Romanska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-11-01'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för de inhämtade kunskaperna i en skriftlig PM på spanska
+- id: LO2
+  text: med handledaren på spanska kunna diskutera relevanta frågor och aspekter rörande det studerade
+    specialområdet
+prerequisites:
+  text: Uppfyllda krav för kandidatexamen med spanska som huvudområde alternativt 120 hp vari ska ingå
+    90 hp spanska inklusive självständigt arbete.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: vari ska ingå 90 hp spanska
+sections:
+  entry_requirements: Uppfyllda krav för kandidatexamen med spanska som huvudområde alternativt 120 hp
+    vari ska ingå 90 hp spanska inklusive självständigt arbete.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    • kunna redogöra för de inhämtade kunskaperna i en skriftlig PM på spanska
+
+    • med handledaren på spanska kunna diskutera relevanta frågor och aspekter rörande det studerade
+
+    specialområdet
+  content: |-
+    Studium av ett antal vetenskapliga texter som valts i samråd med examinator och som belyser något
+
+    specialområde inom exempelvis språkhistoria, spanska i samtal, litteraturhistoria eller översättningsstudier.
+  instruction: Självständig läsning av litteratur vald efter samråd med examinator.
+  assessment: Skriftlig eller muntlig examination.
+  other_directives: Kursen kan inte medtas i examen om motsvarande delkurs lästs inom Spanska D1 eller
+    D2.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36646
+  sha256: 04aabb2af6d3392960d07291d42506919048d4a34e583f29ad312ec97807acd5
+  id: '36646'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

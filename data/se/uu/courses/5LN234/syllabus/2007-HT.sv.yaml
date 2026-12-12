@@ -1,0 +1,93 @@
+course: 5LN234
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Tvåspråkighet
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Lingvistik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-02-15'
+prerequisites:
+  text: 30 hp i ett språkvetenskapligt ämne.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: ett språkvetenskapligt ämne
+sections:
+  entry_requirements: 30 hp i ett språkvetenskapligt ämne.
+  learning_outcomes: |-
+    Utbildningen syftar till att ge grundläggande teoretisk och metodologisk kunskap inom området tvåspråkighet.
+
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    redogöra för grundläggande begrepp och teorier inom tvåspråkighetsforskningen
+
+    beskriva några typiska drag vid utvecklandet av samtidig respektive successiv tvåspråkighet med angivande av hur utvecklingen kan skilja sig åt
+
+    beskriva karakteristiska drag vid kommunikation på två språk med fokus på kodväxling och interferens
+
+    kritiskt reflektera över begrepp i den aktuella samhällsdebatten kring tvåspråkighet och språkinlärning
+
+    förklara samband mellan tvåspråkig utveckling och olika språkmiljöer
+  content: 'Flerspråkighet i samhället. Utvecklandet av tvåspråkighet i olika åldrar: Samtidig och successiv
+    tvåspråkighet. Tvåspråkighet i förskolan och skolan. Språkförlust och språklig tillbakagång. Halvspråkighetsdebatten.
+    Kommunikation på två språk, kodväxling och interferens.'
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: Studenterna visar resultaten av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga. Obligatorisk närvaro vid gruppövningstillfällen,
+    hemuppgift samt skriftlig tentamen.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10574
+  sha256: 2f0980ea3361c59ce6e7b6b73e08a1c7549397239d8c37d9229471aa3b59a8d0
+  id: '10574'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

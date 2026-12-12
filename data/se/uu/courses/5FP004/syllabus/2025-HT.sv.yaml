@@ -1,0 +1,111 @@
+course: 5FP004
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Praktisk filosofi C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-02-24'
+learning_outcomes:
+- id: LO1
+  text: en första erfarenhet av att bedriva egen forskning, redovisad i form av en självständigt författad
+    uppsats
+- id: LO2
+  text: fördjupad kännedom om två olika områden inom filosofin
+prerequisites:
+  text: 52,5 hp från Praktisk filosofi A, inkl. delkursen Kritiskt tänkande, och Praktisk filosofi B,
+    inklusive delkursen B-uppsats
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Praktisk filosofi A
+          code: 5FP006
+      - any_of:
+        - kind: course
+          title: Kritiskt tänkande
+          code: 5FP018
+      - any_of:
+        - kind: course
+          title: Praktisk filosofi B
+          code: 5FP003
+sections:
+  entry_requirements: 52,5 hp från Praktisk filosofi A, inkl. delkursen Kritiskt tänkande, och Praktisk
+    filosofi B, inklusive delkursen B-uppsats
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha fått:
+
+    - en första erfarenhet av att bedriva egen forskning, redovisad i form av en självständigt författad uppsats
+    - fördjupad kännedom om två olika områden inom filosofin.
+  content: |-
+    Kursen består av tre delar:
+
+    - Valbar delkurs 1 (7,5 hp)
+    - Valbar delkurs 2 (7,5 hp)
+    - Delkurs 3: C-uppsats (15 hp)
+
+    De valbara delkurserna varierar från termin till termin.
+  instruction: Undervisningen sker i form av föreläsningar och seminarier på de valbara delkurserna och
+    i form av handledning och seminarier på uppsatskursen.
+  assessment: För examinationen på de valbara delkurserna, se under Övriga föreskrifter. Uppsatsmomentet
+    (15 hp) examineras genom deltagande i handledning, författande och försvar av en vetenskaplig uppsats
+    och genom opposition på en annan students uppsats.
+  other_directives: |-
+    De valbara delkurserna finns som egna kurser med egna kursplaner. Se dessa kursplaner för bestämmelser om delkurserna.
+
+    Utbytesstudenter vilkas hemuniversitet inte tillåter uppsatser på denna nivå kan byta ut uppsatsdelkursen mot ytterligare två valbara delkurser i praktisk filosofi eller teoretisk filosofi. Observera att utbytesstudenten med detta alternativ inte kommer att uppfylla kraven för en kandidatexamen med praktisk filosofi som huvudområde.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51208
+  sha256: 576bf0215f1732a462eba34853c33cb483e8fe56620c4e0548c643a06502db17
+  id: '51208'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

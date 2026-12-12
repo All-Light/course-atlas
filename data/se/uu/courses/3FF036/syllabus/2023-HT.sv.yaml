@@ -1,0 +1,129 @@
+course: 3FF036
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Artificiell intelligens inom läkemedelsutveckling
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2022-08-25'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för grunderna inom maskininlärning och artificiell intelligens
+- id: LO2
+  text: Beskriva olika AI-metoder, deras för och nackdelar, samt hur de kan användas inom läkemedelsutvecklingsprocessen
+- id: LO3
+  text: Reflektera över och kritiskt bedöma validering och dokumentation av AI-modeller
+- id: LO4
+  text: Använda AI-modeller praktiskt samt analysera, tolka och skriftligt sammanfatta resultaten på god
+    engelska
+- id: LO5
+  text: Utföra grundläggande träning och validering av AI-modeller med relevans för läkemedelsutveckling
+    och utvärdera resultaten
+modules:
+- name: För godkänd kurs krävs, förutom godkänd tentamen
+  credits: 5.0
+- name: Godkänt resultat på inlämningsuppgifter
+  credits: 2.5
+prerequisites:
+  text: 150 hp inklusive kunskaper motsvarande minst 60 hp inom ämnena kemi, biologi, biokemi, farmaceutisk
+    vetenskap eller medicin. Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: ämnena kemi
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 hp inklusive kunskaper motsvarande minst 60 hp inom ämnena kemi, biologi, biokemi,
+    farmaceutisk vetenskap eller medicin. Dessutom krävs kunskaper i engelska motsvarande Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Studenten ska efter avslutad kurs kunna:
+
+    - Redogöra för grunderna inom maskininlärning och artificiell intelligens
+    - Beskriva olika AI-metoder, deras för och nackdelar, samt hur de kan användas inom läkemedelsutvecklingsprocessen
+    - Reflektera över och kritiskt bedöma validering och dokumentation av AI-modeller
+    - Använda AI-modeller praktiskt samt analysera, tolka och skriftligt sammanfatta resultaten på god engelska
+    - Utföra grundläggande träning och validering av AI-modeller med relevans för läkemedelsutveckling och utvärdera resultaten
+  content: Introduktion till användning av artificiell intelligens (AI) och maskininlärning (ML) vid upptäckt
+    av läkemedel. Grundläggande begrepp för AI/ML, vanligt använda metoder för tabulära data samt olika
+    typer av djupa neurala nätverk. Betydelsen av data för modellering. Olika applikationsområden inom
+    läkemedelsutveckling där AI kan användas, såsom ligandbaserade metoder för virtuell screening och
+    prediktion av egenskaper baserat på kemisk struktur, strukturbaserade metoder, bildbaserade metoder,
+    de novo-läkemedelsdesign och nätverks-/grafbaserade metoder. Primärt fokus ligger på att göra prediktioner
+    och tolka resultat av dessa, men kursen omfattar också de olika stegen för träning och validering
+    av AI/ML -modeller.
+  instruction: Kursen ges i sin helhet på distans via Internet och tillgång till dator med Internetuppkoppling
+    är obligatoriskt. Undervisningen sker genom lärarstödda självstudier och genom interaktion med lärare
+    och andra studenter via den webbaserade läroplattformen samt videokonferens. Teoretiska moment blandas
+    med datorövningar och inlämningsuppgifter. Kursen förutsätter inte tidigare erfarenhet i programmering.
+    Kursen ges på engelska på halvtid (50%).
+  assessment: Skriftlig tentamen sker i slutet av kursen. För godkänd kurs krävs, förutom godkänd tentamen
+    (5 hp), godkänt resultat på inlämningsuppgifter. (2,5 hp). Om särskilda skäl finns får examinator
+    göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt.
+    Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47347
+  sha256: 161dec80433e9cb8d9fa8fae16dfc8a7278279818eb385ad0bb68dacc1930c78
+  id: '47347'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

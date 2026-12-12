@@ -1,0 +1,118 @@
+course: 1FA361
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Fysik och finans
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: använda fysikaliska koncept och metoder för att lösa problem inom finans
+- id: LO2
+  text: lösa optimeringsproblem med randvillkor
+- id: LO3
+  text: finna optimala kontrollfunktioner för enkla dynamiska system och målfunktionaler
+- id: LO4
+  text: formulera stokastiska differential ekvationer och lösa dem med olika metoder
+- id: LO5
+  text: bedöma validitetsgränser i modeller som använder Gaussiskt vitt brus
+- id: LO6
+  text: analysera tidsserier och ta fram statistiska förutsägelser
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Mekanik III och Kvantfysik. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Mekanik III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Mekanik III och Kvantfysik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - använda fysikaliska koncept och metoder för att lösa problem inom finans,
+    - lösa optimeringsproblem med randvillkor,
+    - finna optimala kontrollfunktioner för enkla dynamiska system och målfunktionaler,
+    - formulera stokastiska differential ekvationer och lösa dem med olika metoder,
+    - bedöma validitetsgränser i modeller som använder Gaussiskt vitt brus,
+    - analysera tidsserier och ta fram statistiska förutsägelser.
+  content: Portföljteori och optimeringsproblem med randvillkor. Relation mellan stokastiska differentialekvationer,
+    Fokker-Plancks och Black-Scholes ekvationer. Regressionsmodeller, tidsserier och statistiska förutsägelser.
+    Bubblor, krascher, "fat tails" och Levy-stabila funktioner. Vägintegraler inom fysiken och finansvärlden.
+    Introdukton till optimal kontrollteori.
+  instruction: Föreläsningar.
+  assessment: |-
+    Inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44970
+  sha256: 3909e727d30f89ddb48666765ccd250163dc32c81dff5450c04a361690ebff8a
+  id: '44970'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

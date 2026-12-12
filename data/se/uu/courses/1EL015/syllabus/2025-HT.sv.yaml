@@ -1,0 +1,128 @@
+course: 1EL015
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Elektromagnetism och kretsteori
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: förklara begreppen och räkna på ström, spänning, induktion, elektriska fält och magnetiska fält
+- id: LO2
+  text: beskriva egenskaper hos resistor, kapacitans och induktans, och hur de skiljer sig åt, samverkar
+    och beror av ström, spänning och frekvens
+- id: LO3
+  text: beräkna spänningar, strömmar, impedanser och aktiva och reaktiva effekter med hjälp av relevanta
+    lagar och beräkningsmetoder, samt kunna förklara och motivera sina lösningar
+- id: LO4
+  text: beskriva hur elektricitet kan orsaka skador på personer och utrustning, och hur man kan skydda
+    sig mot dessa skador
+- id: LO5
+  text: använda vanliga elektriska mätinstrument
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Laborationer samt skriftliga och muntliga redovisningar av inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap inklusive Flervariabelanalys allmän kurs, Introduktion till beräkningsvetenskap
+    och Mekanik. Genomgången Transformmetoder.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap inklusive Flervariabelanalys allmän kurs, Introduktion
+    till beräkningsvetenskap och Mekanik. Genomgången Transformmetoder.
+  learning_outcomes: |-
+    Efter godkänd del ska studenten kunna:
+
+    - förklara begreppen och räkna på ström, spänning, induktion, elektriska fält och magnetiska fält,
+    - beskriva egenskaper hos resistor, kapacitans och induktans, och hur de skiljer sig åt, samverkar och beror av ström, spänning och frekvens,
+    - beräkna spänningar, strömmar, impedanser och aktiva och reaktiva effekter med hjälp av relevanta lagar och beräkningsmetoder, samt kunna förklara och motivera sina lösningar,
+    - beskriva hur elektricitet kan orsaka skador på personer och utrustning, och hur man kan skydda sig mot dessa skador,
+    - använda vanliga elektriska mätinstrument.
+  content: 'Orientering om elsäkerhet. Grundläggande ellära. Elektrostatik. Gauss lag för det elektriska
+    fältet i integralform. Elektrostatisk energi, kapacitans. Ohms lag, resistivitet och konduktivitet.
+    Elektrisk kretslära: Kirchhoffs lagar, serie/parallell koppling, D-Y transformering, spännings/strömdelning,
+    superposition/ekvivalenta tvåpoler, jω-metoden. Resonanskretsar, överföringsfunktioner, komplex effekt,
+    frekvenskarakteristik. Stationär elektromagnetism: magnetiska fält och - flödestäthet samt magnetisk
+    kraftverkan. Amperes lag för B-fältet i integralform samt något om magnetiska material. Elektromagnetisk
+    induktion: Faradays och Lenz lagar. Induktans.'
+  instruction: Föreläsningar, räkneövningar, laborationer och inlämningsuppgifter.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Laborationer samt skriftliga och muntliga redovisningar av inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50994
+  sha256: 6e6c5d818adaeec4c947f2951d49a9a1467a1fede9a5f5aee233c795c0da33f4
+  id: '50994'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.133)

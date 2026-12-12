@@ -1,0 +1,98 @@
+course: 5KS202
+institution: uu
+lang: sv
+valid_from: 2007-HT
+variant: 2
+title: Introduktion till keltisk litteratur
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: Ha grundläggande kunskap om medeltida iriska och kymriska litterära genrer
+- id: LO2
+  text: Ha grundläggande kunskap om medeltida irisk och kymrisk litteraturhistoria
+- id: LO3
+  text: Ha grundläggande kunskap om det medeltida irländska och walesiska samhället
+prerequisites:
+  text: Kunskaper i engelska motsvarande Engelska B i programgymnasiet/nya vuxenutbildningen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Engelska B
+    equivalent_ok: true
+sections:
+  entry_requirements: Kunskaper i engelska motsvarande Engelska B i programgymnasiet/nya vuxenutbildningen.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    - Ha grundläggande kunskap om medeltida iriska och kymriska litterära genrer
+
+    - Ha grundläggande kunskap om medeltida irisk och kymrisk litteraturhistoria
+
+    - Ha grundläggande kunskap om det medeltida irländska och walesiska samhället
+  content: Delkursen fokuserar på centrala litterära genrer i medeltida irisk och kymrisk litteratur.
+    Dessa illustreras genom studier av primärtexter i engelsk översättning och sekundärlitteratur.
+  instruction: Gruppundervisning.
+  assessment: |-
+    Examination sker både muntligt och skriftligt samt genom fortlöpande bedömning. Som betyg används något av uttrycken underkänd, godkänd eller väl godkänd.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första provtillfället.
+
+    En student som underkänts i visst prov två gånger har på egen begäran efter hänvändelse till prefekten rätt att få en annan examinator utsedd.
+  other_directives: |-
+    För tillträde till kursen Keltiska språk B krävs ytterligare 22,7 högskolepoäng från Keltiska språk A.
+
+    Om planen eller kurslitteraturen för en delkurs ändras äger studenten rätt att prövas enligt den ursprungliga planen och kurslitteraturen vid två provtillfällen följande termin. Därefter upphör denna rätt normalt. I övrigt gäller inga begränsningar för antalet provtillfällen.
+  transitional: För övergångsbestämmelser vid ändringar i kursplaner var god kontakta studievägledaren.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15859
+  sha256: 320a24eda36cd238e9511c22eda6daeb1ef1c65877f64b14ecfa0cb0585d4dd8
+  id: '15859'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

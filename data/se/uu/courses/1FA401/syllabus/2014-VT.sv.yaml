@@ -1,0 +1,128 @@
+course: 1FA401
+institution: uu
+lang: sv
+valid_from: 2014-VT
+title: Energisystemfysik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-04-29'
+learning_outcomes:
+- id: LO1
+  text: beskriva och förklara för kursen relevanta fysikaliska begrepp och storheter
+- id: LO2
+  text: utföra beräkningar på energiomvandlingsprocesser
+- id: LO3
+  text: utföra beräkningar på fysikaliska processer relevanta för energiproduktion och energidistribution
+- id: LO4
+  text: diskutera fysikaliska principer och tekniska lösningar för olika energiomvandlingsprocesser samt
+    deras påverkan på samhället, ekonomin och miljön utifrån ett helhetsperspektiv
+- id: LO5
+  text: självständigt identifiera en frågeställning, inhämta information från relevanta områden och utifrån
+    denna analysera problemet samt utvärdera resultatet
+modules:
+- name: Muntlig och skriftlig löpande examination och skriftlig tentamen
+  credits: 7.0
+- name: Muntlig redovisning av grupparbete och närvaro vid andras redovisningar
+  credits: 2.0
+- name: Laborationer och inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  learning_outcomes: |-
+    Kursen syftar till att ge de fysikkunskaper som krävs för att förstå olika energiomvandlingsprocesser samt kunna tillämpa dessa på systemnivå.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva och förklara för kursen relevanta fysikaliska begrepp och storheter.
+    - utföra beräkningar på energiomvandlingsprocesser
+    - utföra beräkningar på fysikaliska processer relevanta för energiproduktion och energidistribution.
+    - diskutera fysikaliska principer och tekniska lösningar för olika energiomvandlingsprocesser samt deras påverkan på samhället, ekonomin och miljön utifrån ett helhetsperspektiv.
+    - självständigt identifiera en frågeställning, inhämta information från relevanta områden och utifrån denna analysera problemet samt utvärdera resultatet.
+  content: |-
+    Termodynamik och teknisk värmelära; termodynamikens lagar, tillståndsekvationen, ideala processer, kretsprocesser och ånganläggningar.
+
+    Kärnfysik; joniserande strålning, sönderfall, bindningsenergi, kritisk energi, isotoper, fission, neutronspektrum och tvärsnitt.
+
+    Mekanisk energiomvandling; kinetisk energi, potentiell energi, tryckenergi, Bernoullis ekvation och svängningar.
+
+    Växthuseffekten och dess fysikaliska mekanismer.
+
+    Energiproduktion; kondenskraft, kraftvärme, gasturbiner och gaskombi, vattenkraft, kärnkraft, solkraft, vindkraft, geotermisk energi och energilagring.
+
+    Energisystemet; primära och sekundära energikällor, spontana och kontrollerbara, uttömliga och förnybara, tillgänglighet, energiinnehåll och utvinningsbarhet.
+
+    Energisystem för transportsektorn.
+
+    Kursens grupparbete ämnar till att träna studenternas modelleringsförmåga och att fördjupa studentens kunskap inom eget valt område. Studenterna väntas själva identifiera en frågeställning, inhämta information från relevanta områden och utifrån denna analysera problemet samt utvärdera resultatet.
+  instruction: Föreläsningar, lektionsövningar, problemlösningsseminarier, laborationer, grupparbete,
+    studiebesök, gästföreläsningar.
+  assessment: Muntlig och skriftlig löpande examination och skriftlig tentamen (7 hp). Muntlig redovisning
+    av grupparbete och närvaro vid andras redovisningar (2 hp)Laborationer och inlämningsuppgifter (1
+    hp). Frivillig muntlig tentamen för högre betyg.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29763
+  sha256: 0991232ef1d5528f213397f56fa9814b86d02cebc215e3125bf79fa98faee352
+  id: '29763'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,125 @@
+course: 1DL073
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Naturliga beräkningsmetoder för maskininlärning
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-03-08'
+learning_outcomes:
+- id: LO1
+  text: beskriva hur, och varför, naturinspirerade beräkningsmetoder fungerar, förklara principer och
+    visa exempel
+- id: LO2
+  text: ställa upp och lösa typiska problem, genom egen implementation eller med hjälp av befintliga simuleringsverktyg,
+    avgöra olika inlärningsmetoders tillämplighet för olika typer av inlärningsproblem, dvs. känna till
+    metodernas styrkor och svagheter
+- id: LO3
+  text: känna igen typiska effekter av dåliga val (problemuppställning och parameterval, till exempel)
+    och utifrån detta avgöra hur resultaten kan förbättras
+- id: LO4
+  text: planera ett öppet projekt så att det kan genomföras inom givna ramar
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Skriftlig och muntlig redovisning av uppgifter
+  credits: 6.0
+prerequisites:
+  text: 120 hp inklusive 15 hp matematik och 60 hp datavetenskap/systemvetenskap, varav minst 20 hp programmering/algoritmer/datastrukturer.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap/systemvetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive 15 hp matematik och 60 hp datavetenskap/systemvetenskap, varav
+    minst 20 hp programmering/algoritmer/datastrukturer.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva hur, och varför, naturinspirerade beräkningsmetoder fungerar, förklara principer och visa exempel.
+    - ställa upp och lösa typiska problem, genom egen implementation eller med hjälp av befintliga simuleringsverktyg, avgöra olika inlärningsmetoders tillämplighet för olika typer av inlärningsproblem, dvs. känna till metodernas styrkor och svagheter,
+    - känna igen typiska effekter av dåliga val (problemuppställning och parameterval, till exempel) och utifrån detta avgöra hur resultaten kan förbättras,
+    - planera ett öppet projekt så att det kan genomföras inom givna ramar.
+  content: |-
+    Kursen introducerar olika naturinspirerade beräkningsmetoder. Kursen är uppdelad i en teoretisk del och en praktisk del.
+
+    Den teoretiska delen består av föreläsningar och litteratur om olika ämnen, inklusive (men inte begränsat till):
+
+    - inlärningsparadigm (övervakad, oövervakad och kritikerledd inlärning),
+    - artificiella neuronnät för klassificering, funktionsanpassning och klustring,
+    - deep learning,
+    - kritikerledd inlärning och tidsdifferensmetoder,
+    - evolutionära metoder (genetiska algoritmer och genetisk programmering), och
+    - svärmmetoder (myrkolonioptimering, partikelsvärmmetoder).
+
+    Den praktiska delen består av labbuppgifter och en självvald projektuppgift. Innehållet i projektuppgiften definieras av studenterna själva, men måste godkännas av kursläraren innan arbetet påbörjas. shapp
+  instruction: Föreläsningar, laborationer och projekt.
+  assessment: Skriftlig tentamen (4hp), skriftlig och muntlig redovisning av uppgifter (6hp).
+  other_directives: Kursen kan ej ingå i examen tillsammans med 1DT071 Maskininlärning eller 1DT022 Maskininlärning
+    eller 1DT646 Artificiella neuronnät.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35198
+  sha256: f90927d9a41e808bedcc91fe2059032f03de4f586ecc9db638b83b2b9d35a1d8
+  id: '35198'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

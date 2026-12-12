@@ -1,0 +1,119 @@
+course: 1MS003
+institution: uu
+lang: sv
+valid_from: 2010-HT
+variant: 3
+title: Multivariata metoder
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-19'
+learning_outcomes:
+- id: LO1
+  text: redogöra för några tekniker för visualisering av multivariata datamaterial
+- id: LO2
+  text: redogöra för och använda multivariat normalfördelning
+- id: LO3
+  text: genomföra statistiska test kring medelvärdesvektorn hos en multivariat normalfördelning
+- id: LO4
+  text: genomföra statistiska test kring två eller flera populationer hos en multivariat normalfördelning
+- id: LO5
+  text: redogöra för metoder och tekniker för validering av multivariat normalfördelning
+- id: LO6
+  text: använda principalkomponent- och faktoranalys i typiska problem
+- id: LO7
+  text: använda kanonisk korrelationsanalys
+- id: LO8
+  text: använda klassificeringstekniker
+- id: LO9
+  text: redogöra för och använda klusteranalysmetoder för multivariata data
+- id: LO10
+  text: presentera matematisk-statistiska resonemang för andra
+modules:
+- name: Ett skriftligt prov
+  credits: 7.0
+- name: Vid kursens slut samt genom inlämningsuppgifter, datorlaborationer och eventuellt muntlig presentation
+    under kursen
+  credits: 3.0
+prerequisites:
+  text: 60 hp matematik inklusive Regressions- och variansanalys
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+sections:
+  entry_requirements: 60 hp matematik inklusive Regressions- och variansanalys
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten kunna
+
+    - redogöra för några tekniker för visualisering av multivariata datamaterial;
+    - redogöra för och använda multivariat normalfördelning;
+    - genomföra statistiska test kring medelvärdesvektorn hos en multivariat normalfördelning;
+    - genomföra statistiska test kring två eller flera populationer hos en multivariat normalfördelning;
+    - redogöra för metoder och tekniker för validering av multivariat normalfördelning;
+    - använda principalkomponent- och faktoranalys i typiska problem;
+    - använda kanonisk korrelationsanalys;
+    - använda klassificeringstekniker;
+    - redogöra för och använda klusteranalysmetoder för multivariata data;
+    - presentera matematisk-statistiska resonemang för andra.
+  content: Visualiseringsmetoder. Multivariat normalfördelning, test av medelvärdsvektor, test av en eller
+    flera populationer. Valideringstekniker. Principalkomponentanalys. Faktoranalys. Kanonisk korrelationsanalys.
+    Klassificering. Multivariat klusteranalys.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: Kursen examineras genom ett skriftligt prov (7 hp) vid kursens slut samt genom inlämningsuppgifter,
+    datorlaborationer och eventuellt muntlig presentation under kursen (3 hp) enligt anvisningar som lämnas
+    vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21622
+  sha256: 628644e2f834db71fc69643eaf44ecca1918ad0efd05b708db8e382300c82cca
+  id: '21622'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

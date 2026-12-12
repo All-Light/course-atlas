@@ -1,0 +1,102 @@
+course: 3NR202
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Hjärnan - funktioner, sjukdomar och mysterier II
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Medicinska fakultetens grundutbildningskommitté/ordförandebeslut
+  'on': '2009-02-27'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: Efter genomgången kurs skall studenten kunna redogöra för begreppen hjärntrauma,
+    neurodegeneration, ätstörningar, neurogenetik och attention.
+  content: |-
+    Kursen avser att belysa nervsystemets utveckling och funktion i såväl friskt som sjukt eller skadat tillstånd samt tar upp aktuell forskning inom området.
+
+    A. Funktion
+
+    B. Sjukdomar
+
+    C. Nya rön och metoder för att studera nervsystemet
+
+    Under denna kurs kommer vi att fortsätta med andra halvan av B-delen och hela C-delen, som består av följande block:
+
+    B:3 Hjärntrauma
+
+    B:4 Neurodegeneration
+
+    C:1 Ätstörningar
+
+    C:2 Neurogenetik
+
+    C:3 Mysterier
+
+    C:4 Hur hjärnan hanterar psykiskt trauma
+  instruction: Undervisningen sker i form av föreläsningar, demonstrationer, seminarier och miniprojekt.
+  assessment: |-
+    Varje block (ex. B:3) består av två på varandra följande undervisningstillfällen med samma lärare. Vi kommer att dela ut provfrågor vid det första undervisningstillfället, vilka ska besvaras under veckan. Vid det andra tillfället kommer vi att rätta och gå igenom svaren på frågorna.
+
+    Under kursens gång kommer studenterna att få sig tilldelat ett ämne inom kursens ram. Utifrån ämnet ska studenterna utföra ett miniprojekt som utifrån litteraturstudier behandlar en aktuell frågeställning inom ämnet neurovetenskap. Rapporten över miniprojektet ska vara 1-2 sidor och innehålla sammanfattning, bakgrund, frågeställning, slutsatser, referenser och ev. bilder. Rapporten kan skrivas på engelska eller svenska.
+
+    Nästa steg i examinationen går ut på att kursdeltagarna i grupp ska presentera samma ämne som behandlats i miniprojektet för de övriga kursdeltagarna.
+
+    Presentationerna kommer att hållas vid de två sista undervisningstillfällena.
+
+    Alla frågor ska ha besvarats under kursens gång och kursdeltagaren ska ha lämnat in en rapport samt medverkat vid gruppens presentation för att kunna få godkänt på kursen.
+  other_directives: 'Examinator för kursen: Klas Kullander'
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12494
+  sha256: f0eaf264cfb5b27130b83bf4fc48480138f4501d95d3e027b95884e9d3a0e75b
+  id: '12494'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

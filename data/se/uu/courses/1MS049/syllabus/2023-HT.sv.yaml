@@ -1,0 +1,137 @@
+course: 1MS049
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Datorintensiv statistik och tillämpningar
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för principerna för slumptalsgeneratorer
+- id: LO2
+  text: redogöra för principen för simulering med hjälp av Monte Carlo metoder
+- id: LO3
+  text: tillämpa metoder för datorintensiva skattningsmetoder, såsom bootstrap
+- id: LO4
+  text: använda Expectation Maximization (EM)-metoder
+- id: LO5
+  text: tillämpa Monte Carlo metodiken för att lösa verkliga problem
+modules:
+- name: Inlämningsuppgifter
+  credits: 5.0
+- name: Projekt som redovisas muntligt
+  credits: 5.0
+prerequisites:
+  text: 120 hp varav 90 hp matematik, En av kurserna Regressionsanalys, Introduktion till dataanalys eller
+    Finansiella derivat ska vara genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Regressionsanalys
+          code: 1MS555
+        - kind: course
+          title: Introduktion till dataanalys
+          code: 1MS041
+        - kind: course
+          title: Finansiella derivat
+          code: 1MA209
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp matematik, En av kurserna Regressionsanalys, Introduktion till
+    dataanalys eller Finansiella derivat ska vara genomgången. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med kursen är att studenterna ska få en god överblick och kunskap om ett flertal statistiska tekniker som utvecklats de senaste åren i takt med att datorernas kapacitet ökat.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för principerna för slumptalsgeneratorer;
+    - redogöra för principen för simulering med hjälp av Monte Carlo metoder;
+    - tillämpa metoder för datorintensiva skattningsmetoder, såsom bootstrap;
+    - använda Expectation Maximization (EM)-metoder;
+    - tillämpa Monte Carlo metodiken för att lösa verkliga problem.
+  content: 'Slumptalsgeneratorer och simulering av slumpmässiga objekt. Monte Carlo metoder, inklusive
+    Markov Chain Monte Carlo och quasi-Monte Carlo metoder. Skattningstekniker såsom exempelvis Kernelskattningar.
+    Expectation Maximization-algoritmer. Tillämpningar inom dataanalys/finans/statistik. Kursen innehåller
+    en tillämpad projektdel med specialisering inom ett avgränsat område i ett av följande områden: finansiell
+    matematik, dataanalys eller statistik.'
+  instruction: Föreläsningar och datorlaborationer.
+  assessment: |-
+    Inlämningsuppgifter (5 hp) och projekt som redovisas muntligt (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som kurserna Datorintensiv statistik och informationsutvinning
+    DS (1MS043), Datorintensiv statistik och informationsutvinning (1MS009) eller Monte Carlo-metoder
+    med finansiella tillämpningar (1MA214).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47823
+  sha256: 60ae7f0d829681d7262930b9dcc9c3334a3130c650f9d4e3d3389ef69d1cca4f
+  id: '47823'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.719
+      decision: provisional
+      reasons:
+      - score 0.719 < 0.85 (residual_ratio 0.154)

@@ -1,0 +1,123 @@
+course: 1TV024
+institution: uu
+lang: sv
+valid_from: 2021-VT
+title: Fluidmekanik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Geovetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-23'
+learning_outcomes:
+- id: LO1
+  text: beräkna tryck på ytor i en vätska/gas
+- id: LO2
+  text: visualisera strömningsmönster med Eulersk beskrivning
+- id: LO3
+  text: använda kontrollvolymsbegreppet för att härleda förenklade endimensionella former av ekvationer
+    som beskriver bevarandet av massa, rörelsemängd och energi
+- id: LO4
+  text: beräkna konvektiv och lokal acceleration samt tillämpa Bernoullis ekvation för att lösa tryck-
+    och hastighetsfördelning i ett strömningsfält
+- id: LO5
+  text: använda impuls- och impulsmomentekvationer för att bestämma kraftkomponenter som verkar på strålar,
+    munstycken, skovlar och rör
+- id: LO6
+  text: använda energiekvationen för att bestämma viskösa förluster, den kraft en pump behöver för att
+    lyfta en vätska till en given höjd eller den kraft som en turbin levererar vid en viss fallhöjd
+- id: LO7
+  text: använda begreppen laminärt och turbulent flöde, beräkna hastighetsfördelning och flöde i rör med
+    förgreningar och i naturliga respektive byggda öppna kanaler vid stationär strömning
+- id: LO8
+  text: lösa problem med varierad strömning i öppna kanaler med hjälp av begreppet specifik energi
+modules:
+- name: Examinationen består av en skriftlig tentamen
+  credits: 4.0
+- name: Skriftliga laborationsrapporter
+  credits: 1.0
+prerequisites:
+  text: Mekanik baskurs och Beräkningsvetenskap I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: Mekanik baskurs och Beräkningsvetenskap I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beräkna tryck på ytor i en vätska/gas
+    - visualisera strömningsmönster med Eulersk beskrivning
+    - använda kontrollvolymsbegreppet för att härleda förenklade endimensionella former av ekvationer som beskriver bevarandet av massa, rörelsemängd och energi
+    - beräkna konvektiv och lokal acceleration samt tillämpa Bernoullis ekvation för att lösa tryck- och hastighetsfördelning i ett strömningsfält
+    - använda impuls- och impulsmomentekvationer för att bestämma kraftkomponenter som verkar på strålar, munstycken, skovlar och rör
+    - använda energiekvationen för att bestämma viskösa förluster, den kraft en pump behöver för att lyfta en vätska till en given höjd eller den kraft som en turbin levererar vid en viss fallhöjd
+    - använda begreppen laminärt och turbulent flöde, beräkna hastighetsfördelning och flöde i rör med förgreningar och i naturliga respektive byggda öppna kanaler vid stationär strömning
+    - lösa problem med varierad strömning i öppna kanaler med hjälp av begreppet specifik energi.
+  content: 'Väskor och gasers fysikaliska egenskaper, vätskor i jämvikt (hydrostatik), bevarandeprinciper
+    i kontinuum mekanik, kontrollvolymkoncept, Euler- och Lagrangemetoder, energi, impuls- och kontinuitetsekvationerna,
+    Eulers och Bernoullis ekvationer, förhållandet mellan spänning och töjningshastighet, differentiell
+    analys av vätskors rörelse, likhetsanalys, laminär och turbulent strömning, gränsskikt, likformig
+    och olikformig strömning i öppna och slutna system (rörströmning), stationär och icke stationär strömning.
+    Demonstration: 1.Energifördelning och förluster i slutna hydrauliska system. 2.Strömmande och stråkande
+    strömning i öppna vattendrag.'
+  instruction: Föreläsningar, lektioner, laborationer och laborationsrapporter.
+  assessment: |-
+    Examinationen består av en skriftlig tentamen (4 hp) och skriftliga laborationsrapporter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43853
+  sha256: bc9c3ffe2970498e61d79c45c5f91112dd24f6fe75f0f5d7bda4605beeef11e2
+  id: '43853'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

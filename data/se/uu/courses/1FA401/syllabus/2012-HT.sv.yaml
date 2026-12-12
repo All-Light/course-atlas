@@ -1,0 +1,124 @@
+course: 1FA401
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Energisystemfysik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-04-24'
+learning_outcomes:
+- id: LO1
+  text: Använda kursens grundläggande begrepp inom termodynamik och kärnfysik för att göra beräkningar
+    inom området
+- id: LO2
+  text: diskutera fysikaliska principer och tekniska/industriella lösningar för olika energiomvandlingsprocesser
+    samt deras påverkan på samhället och/eller miljön utifrån ett helhetsperspektiv
+- id: LO3
+  text: identifiera, tillämpa och bedöma modeller för energisystem utifrån termodynamiska och andra fysikaliska
+    samband
+- id: LO4
+  text: förklara och kritiskt värdera ekonomiska, sociala, etiska och tekniska konsekvenser av olika energiomvandlingssystem
+    samt deras användbarhet i olika komplexa sammanhang
+- id: LO5
+  text: självständigt identifiera en frågeställning, inhämta information från relevanta områden och utifrån
+    denna analysera problemet samt utvärdera resultatet
+modules:
+- name: Skriftlig tentamen
+  credits: 7.0
+- name: Muntlig och skriftlig redovisning av mindre projekt och närvaro och opponering vid andras projektredovisning
+  credits: 2.0
+- name: Seminarier
+  credits: 1.0
+prerequisites:
+  text: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    • Använda kursens grundläggande begrepp inom termodynamik och kärnfysik för att göra beräkningar inom området.
+
+    • diskutera fysikaliska principer och tekniska/industriella lösningar för olika energiomvandlingsprocesser samt deras påverkan på samhället och/eller miljön utifrån ett helhetsperspektiv.
+
+    • identifiera, tillämpa och bedöma modeller för energisystem utifrån termodynamiska och andra fysikaliska samband
+
+    • förklara och kritiskt värdera ekonomiska, sociala, etiska och tekniska konsekvenser av olika energiomvandlingssystem samt deras användbarhet i olika komplexa sammanhang
+
+    • självständigt identifiera en frågeställning, inhämta information från relevanta områden och utifrån denna analysera problemet samt utvärdera resultatet.
+  content: |-
+    Olika energikällor; spontana och kontrollerbara; uttömliga och förnybara. Källors tillgänglighet, deras globala energiinnehåll och utvinningsbarhet. Växthuseffekten och dess fysikaliska mekanismer. Översikt över grundläggande komponenter i energisystem; kondenskraft, kraftvärme, gasturbiner och gaskombi, vattenkraft, kärnkraft, sol- och vindkraft, energilagring. Grundläggande termodynamik (teknisk värmelära), kretsprocesser, Carnotcykeln, ångcykler, gasturbinen. Grundläggande kärnfysik (inklusive begreppen joniserande strålning, sönderfall, bindningsenergi, kritisk energi, vätskedroppsmodellen, starka krafter, isotoper, fission, neutronspektrum och tvärsnitt), reaktordynamikoch reaktorsäkerhet. Energisystem för transportsektorn. Livscykelanalys och ekonomiska styrmedel i energisektorn. Studiebesök vid olika kraftverk.
+
+    För området relevant forsknings och utvecklingsarbete diskuteras i seminarieform utifrån ekonomiska, sociala, etiska och tekniska aspekter och studenterna tillhandahålls aktuellt instuderingsmaterial i form av vetenskapligt grundade rapporter.
+
+    Kursens projektarbete bedrivs i grupp och ämnar både till att träna studenternas modelleringsförmåga såväl som att ge tillfälle att fördjupa studentens kunskap inom eget valt teknikområde. Studenterna väntas själva identifiera en frågeställning, inhämta information från relevanta områden och utifrån denna analysera problemet samt utvärdera resultatet.
+  instruction: Föreläsningar, lektionsövningar, gruppseminarier, projektarbeten, studiebesök, gästföreläsningar,
+    skriftliga inlämningsuppgifter.
+  assessment: Skriftlig tentamen (7 hp) fokuserad på problemlösning. Muntlig och skriftlig redovisning
+    av mindre projekt och närvaro och opponering vid andras projektredovisning (2 hp). Seminarier (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25174
+  sha256: df2e5cee75b4b1f1a1f362329c372e2c5f169c0430c7fde30bb3901f92dc7635
+  id: '25174'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

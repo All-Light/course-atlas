@@ -1,0 +1,130 @@
+course: 1MB462
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Genomanalys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: sätta samman råsekvensdata till genomsekvenser och/eller inpassa dem till existerande referensgenomsekvenser
+- id: LO2
+  text: analysera genomsekvensdata med avseende på t.ex. genuttryck, genomfunktion, genomevolution och
+    variation inom populationer
+- id: LO3
+  text: välja samt tillämpa metoder inom jämförande genomik för att analysera och dra slutsatser om organismers
+    biologi och evolution
+- id: LO4
+  text: välja sekvensteknologi och tillämpa existerande programvaror för givna biologiska problem inom
+    området
+- id: LO5
+  text: kritiskt analysera, värdera och sammanställa erhållna resultat från genomanalyser
+- id: LO6
+  text: diskutera och presentera samhälleliga, etiska och vetenskapliga aspekter av genomik
+modules:
+- name: Skriftligt prov
+  credits: 5.0
+- name: Deltagande i minst 80% av seminarierna och redovisning av datorövningar
+  credits: 5.0
+prerequisites:
+  text: 120 hp. Molekylär evolution, och en av kurserna Programmeringsteknik II, Programmering i Python
+    eller Skriptprogrammering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Molekylär evolution
+          code: 1MB461
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+        - kind: course
+          title: Programmering i Python
+          code: 2IS244
+        - kind: course
+          title: Skriptprogrammering
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Molekylär evolution, och en av kurserna Programmeringsteknik II, Programmering
+    i Python eller Skriptprogrammering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - sätta samman råsekvensdata till genomsekvenser och/eller inpassa dem till existerande referensgenomsekvenser
+    - analysera genomsekvensdata med avseende på t.ex. genuttryck, genomfunktion, genomevolution och variation inom populationer
+    - välja samt tillämpa metoder inom jämförande genomik för att analysera och dra slutsatser om organismers biologi och evolution
+    - välja sekvensteknologi och tillämpa existerande programvaror för givna biologiska problem inom området
+    - kritiskt analysera, värdera och sammanställa erhållna resultat från genomanalyser
+    - diskutera och presentera samhälleliga, etiska och vetenskapliga aspekter av genomik.
+  content: |-
+    Kursen behandlar bioinformatik med inriktning på analys av genomsekvensdataset och innehåller följande moment och aspekter:
+
+    Metoder för storskalig sekvensering och dess olika appliceringar. Sammanställning av råsekvensdata till sammansatta genom. Inpassning av råsekvensdata till existerande referensgenom. Principer för annotering av gener och annan biologisk information, annoteringssystem, problematiken kring automatisering av annoteringsprocessen. Bioinformatiska aspekter på olika angreppssätt för att studera genomets funktion, variation och evolution med storskalig sekvensering. Bioinformatiska aspekter på metagenomik.
+  instruction: Föreläsningar, seminarier och datorlaborationer.
+  assessment: |-
+    Skriftligt prov (5 hp). Deltagande i minst 80% av seminarierna och redovisning av datorövningar (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45046
+  sha256: f6e7fcba97e6c8210e071d23ebc4772355c39e897102fb9caef23dd66770b9c7
+  id: '45046'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.639
+      decision: provisional
+      reasons:
+      - score 0.639 < 0.85 (residual_ratio 0.174)

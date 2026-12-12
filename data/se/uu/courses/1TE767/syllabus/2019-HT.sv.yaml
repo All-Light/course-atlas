@@ -1,0 +1,112 @@
+course: 1TE767
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Reglerteknik EI
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur PID-regulatorer och lead-lagkompensering fungerar, samt kunna utföra teoretiska
+    beräkningar på reglersystem där dessa ingår
+- id: LO2
+  text: utvärdera reglersystem med avseende på stabilitet och snabbhet samt välja lämpliga reglerparametrar
+    för ett givet system
+- id: LO3
+  text: redogöra för hur enkla regulatorer kan diskretiseras och hur valet av samplingsfrekvens påverkar
+    reglersystemets stabilitet
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp, inklusive Elektronik, Transformmetoder, Beräkningsvetenskap I och Statistik för ingenjörer.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Elektronik
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Statistik för ingenjörer
+          code: 1MS008
+sections:
+  entry_requirements: 60 hp, inklusive Elektronik, Transformmetoder, Beräkningsvetenskap I och Statistik
+    för ingenjörer.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för hur PID-regulatorer och lead-lagkompensering fungerar, samt kunna utföra teoretiska beräkningar på reglersystem där dessa ingår,
+    - utvärdera reglersystem med avseende på stabilitet och snabbhet samt välja lämpliga reglerparametrar för ett givet system,
+    - redogöra för hur enkla regulatorer kan diskretiseras och hur valet av samplingsfrekvens påverkar reglersystemets stabilitet.
+  content: Grundläggande reglertekniska begrepp som tex återkoppling. Tidskontinuerliga och tidsdiskreta
+    regulatorer av PID-typ och lead-lagkompensering. Stegsvar och frekvenssvar, Bode- och Nyquistdiagram.
+    Metoder för stabilitetsanalys. Identifiering av enkla processmodeller.
+  instruction: Föreläsningar, lektioner, och laborationer.
+  assessment: |-
+    Skriftlig tentamen (4 hp) och laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  transitional: Kursen ersätter reglerteknikdelen av den tidigare kursen 1TE672 mät- och styrsystem och
+    kan inte medräknas i en examen samtidigt med denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40470
+  sha256: c3ebdcc91ef1bd08872ca6c04f58b623cce94caa59090683f6f74ce0fd738ebd
+  id: '40470'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

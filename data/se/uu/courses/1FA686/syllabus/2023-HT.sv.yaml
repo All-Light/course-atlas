@@ -1,0 +1,106 @@
+course: 1FA686
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kvantfältteori för material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: lösa problem med hjälp av Greens-funktioner och Feynmandiagram för mångkropparssystem
+- id: LO2
+  text: använda några vanligen förekommande approximationer för växelverkande elektrongas
+- id: LO3
+  text: använda linjärresponsteori och beskriva Kuboformalismen
+- id: LO4
+  text: beskriva BCS teorin för supraledning
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Introduktion till kvantfältteori med tillämpningar, genomgången
+    kurs. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: kvantfältteori med tillämpningar
+          code: 1FA011
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Introduktion till kvantfältteori med tillämpningar,
+    genomgången kurs. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - lösa problem med hjälp av Greens-funktioner och Feynmandiagram för mångkropparssystem
+    - använda några vanligen förekommande approximationer för växelverkande elektrongas
+    - använda linjärresponsteori och beskriva Kuboformalismen
+    - beskriva BCS teorin för supraledning
+  content: |-
+    Kursen introducerar studenten till kvantfältteoretiska och statistiska metoder för att studera material på den mikroskopiska nivån samtidigt som man beskriver kollektiva makroskopiska beteenden.
+
+    Fermi-gas och Fermivätska. Greensfunktioner. Feynmandiagram. Hartree-Fock och random phase approximationerna. Linjärresponsteori. Susceptibiliteter. Kuboformalism. Bardeen-Cooper-Schrieffer (BCS) teori för supraledning.
+  instruction: Föreläsningar och muntliga redovisningar av studenter.
+  assessment: |-
+    Inlämningsuppgifter med muntlig och skriftlig redovisning.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48083
+  sha256: f3b270af0a8bddbf3a420d5ba6ba118b68e2eee95a05602982688eae4d5e6af0
+  id: '48083'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

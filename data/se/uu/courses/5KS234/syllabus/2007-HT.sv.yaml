@@ -1,0 +1,102 @@
+course: 5KS234
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Nyiriska II
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: Ha fördjupade kunskaper i nyirisk grammatik och utökat ordförråd
+- id: LO2
+  text: Ha utvecklat förmågan att förstå talad och skriven iriska
+- id: LO3
+  text: Ha förmåga att tala och skriva om något mer komplexa fenomen på iriska
+- id: LO4
+  text: Ha fått fördjupade insikter i modern irisk litteratur
+prerequisites:
+  text: Avklarad kurs Nyiriska I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Nyiriska I
+          code: 5KS204
+sections:
+  entry_requirements: Avklarad kurs Nyiriska I.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    - Ha fördjupade kunskaper i nyirisk grammatik och utökat ordförråd
+
+    - Ha utvecklat förmågan att förstå talad och skriven iriska
+
+    - Ha förmåga att tala och skriva om något mer komplexa fenomen på iriska
+
+    - Ha fått fördjupade insikter i modern irisk litteratur
+  content: Delkursen bygger vidare på A-nivåns kurs i nyiriska. Delkursen fokuserar på mer avancerade
+    aspekter av irisk grammatik. Studenternas färdigheter i att läsa och skriva iriska tränas genom studium
+    av valda litterära texter. Färdigheter i tal och hörförståelse tränas genom gruppdiskussioner.
+  instruction: Gruppundervisning.
+  assessment: |-
+    Examination sker både muntligt och skriftligt samt genom fortlöpande bedömning. Som betyg används något av uttrycken underkänd, godkänd eller väl godkänd.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första provtillfället.
+
+    En student som underkänts i visst prov två gånger har på egen begäran efter hänvändelse till prefekten rätt att få en annan examinator utsedd.
+  other_directives: |-
+    För tillträde till kursen Keltiska språk C krävs 30 högskolepoäng från Keltiska språk A samt 30 högskolepoäng inom Keltiska språk B.
+
+    Om planen eller kurslitteraturen för en delkurs ändras äger studenten rätt att prövas enligt den ursprungliga planen och kurslitteraturen vid två provtillfällen följande termin. Därefter upphör denna rätt normalt. I övrigt gäller inga begränsningar för antalet provtillfällen.
+  transitional: För övergångsbestämmelser vid ändringar i kursplaner var god kontakta studievägledaren.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15636
+  sha256: a9c3674010fbe64a40ad67e1e7cfbe87a9621cf6dea5e66385efe06457b8ce9b
+  id: '15636'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

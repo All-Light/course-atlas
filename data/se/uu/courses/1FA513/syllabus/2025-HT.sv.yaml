@@ -1,0 +1,124 @@
+course: 1FA513
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Mätteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-01-29'
+learning_outcomes:
+- id: LO1
+  text: utforma och utföra fysikaliska experiment för att ge svar på en problemställning
+- id: LO2
+  text: hantera de vanligaste mekaniska och elektriska mätinstrumenten
+- id: LO3
+  text: koppla upp grundläggande elektronikkretsar utifrån ett givet schema
+- id: LO4
+  text: planera och utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformning av
+    mätningar
+- id: LO5
+  text: programmera grundläggande datoriserade mätningar och analysera data med Python, MATLAB, Excel
+    eller motsvarande programmerings- och beräkningsverktyg
+- id: LO6
+  text: grunderna i skriftlig presentationsteknik och kunna argumentera för sina experimentella observationer
+modules:
+- name: Examination med mät- och datoruppgifter
+  credits: 4.0
+- name: Obligatoriska inlämningsuppgifter och laborationer
+  credits: 1.0
+prerequisites:
+  text: Linjär algebra och geometri I alternativt Algebra och Geometri. Envariabelanalys. Introduktion
+    till beräkningsvetenskap eller Programmeringsteknik I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+sections:
+  entry_requirements: Linjär algebra och geometri I alternativt Algebra och Geometri. Envariabelanalys.
+    Introduktion till beräkningsvetenskap eller Programmeringsteknik I.
+  learning_outcomes: |-
+    Kursen skall förbereda för fortsatta laborativa studier i fysikämnen.
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - utforma och utföra fysikaliska experiment för att ge svar på en problemställning
+    - hantera de vanligaste mekaniska och elektriska mätinstrumenten
+    - koppla upp grundläggande elektronikkretsar utifrån ett givet schema
+    - planera och utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformning av mätningar
+    - programmera grundläggande datoriserade mätningar och analysera data med Python, MATLAB, Excel eller motsvarande programmerings- och beräkningsverktyg
+    - grunderna i skriftlig presentationsteknik och kunna argumentera för sina experimentella observationer.
+  content: |-
+    - Utformning av fysikaliska experiment från design till rapportering.
+    - Mätosäkerhetsbegreppet och mätvärdesbehandling (medelvärde, mätosäkerhetsberäkningar, minsta kvadratanpassningar, diagramritning) med dator (Python, MATLAB, Excel).
+    - Elektriska mätinstrument (digitalmultimeter, oscilloskop, funktionsgenerator) och grundbegrepp (ström, spänning, resistans/impedans, frekvens, pulser, filter).
+    - Elektriska givare och grundläggande elektronikkomponenter med kopplingsövningar utifrån ett givet schema.
+    - Instrumentstyrning och mätdatainsamling med dator (Python, MATLAB).
+
+    Kursens inriktning och innehåll är huvudsakligen laborativt med många praktiska övningar. Kursen använder moment från Beräkningsvetenskap II (icke linjära ekv-sys, optimering) och Sannolikhet och statistik (normalfördelning) men ur ett användarperspektiv. För bakomliggande teori hänvisas till senare kurser.
+  instruction: Föreläsningar, lektionsövningar i kurslaboratoriet och laborationer.
+  assessment: |-
+    Examination med mät- och datoruppgifter (4hp). Obligatoriska inlämningsuppgifter och laborationer (1hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51791
+  sha256: 3ce63b6f488439785d5653352ac7d8438d0823180c74959396136c3dc8860663
+  id: '51791'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

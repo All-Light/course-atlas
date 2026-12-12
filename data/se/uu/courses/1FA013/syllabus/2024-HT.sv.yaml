@@ -1,0 +1,116 @@
+course: 1FA013
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Kärnavfall och avveckling
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur radioaktivt avfall från kärnteknikindustrin och andra verksamheter klassificeras
+    och vad det innebär för avfallshanteringen
+- id: LO2
+  text: förklara hur olika mätmetoder används för att karaktärisera radioaktivt avfall
+- id: LO3
+  text: tolka och tillämpa relevanta regelverk för olika avfalls- och avvecklingsscenarier (transporter,
+    friklassning, rivning, slutförvar, mm)
+- id: LO4
+  text: beskriva den svenska metoden för lagring av radioaktivt avfall samt jämföra med andra metoder
+    som används internationellt
+- id: LO5
+  text: analysera resultat från livscykelanalyser av energisystem utifrån hållbarhets- och etiska aspekter
+modules:
+- name: Seminarieövningar
+  credits: 2.0
+- name: Skriftlig tentamen
+  credits: 3.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap. Reaktorfysik, Nukleär termohydraulik och ångturbinteknik samt
+    Kärnkraftsäkerhet ska vara genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kärnkraftsäkerhet
+          code: 1FA426
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap. Reaktorfysik, Nukleär termohydraulik och ångturbinteknik
+    samt Kärnkraftsäkerhet ska vara genomgångna.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för hur radioaktivt avfall från kärnteknikindustrin och andra verksamheter klassificeras och vad det innebär för avfallshanteringen.
+    - förklara hur olika mätmetoder används för att karaktärisera radioaktivt avfall.
+    - tolka och tillämpa relevanta regelverk för olika avfalls- och avvecklingsscenarier (transporter, friklassning, rivning, slutförvar, mm).
+    - beskriva den svenska metoden för lagring av radioaktivt avfall samt jämföra med andra metoder som används internationellt.
+    - analysera resultat från livscykelanalyser av energisystem utifrån hållbarhets- och etiska aspekter.
+  content: Klassificering av radioaktivt avfall, från olika branscher och över hela kärnbränslecykel,
+    med särskilt fokus på använt kärnbränsle. Olika sätt att omhänderta radioaktivt avfall. Mätmetoder
+    för karaktärisering av olika avfallsströmmar och för äldre avfall. Friklassning av anläggningar, avveckling
+    och rivning. Lagar, regelverk och tillsyn. Orientering om olika länders val i slutförvarsfrågan. Särskild
+    vikt läggs vid den svenska metoden för lagring av använt kärnbränsle. Etik och hållbarhet i relation
+    till radioaktivt avfall och jämförelse med andra energiproduktionsmetoder med hjälp av livscykelanalyser.
+  instruction: Föreläsningar, lektionsövningar, obligatoriska gästföreläsningar, obligatoriska gruppseminarier
+    (rollspel), obligatoriskt studiebesök
+  assessment: |-
+    Seminarieövningar (2 hp) och skriftlig tentamen (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49626
+  sha256: 3efbeaccac57aec3be6073a9130106893fed605ec33501a9fa5d1b11e7f8c057
+  id: '49626'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

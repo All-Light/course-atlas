@@ -1,0 +1,79 @@
+course: 2SC017
+institution: uu
+lang: sv
+valid_from: 2013-HT
+variant: 2
+title: Sociologi med inriktning mot arbetsliv, organisation och personal A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Sociologi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-05-29'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: Kursens syfte är att studenten tillägnar sig såväl sociologisk allmänbildning som
+    grundläggande insikter för en självständig tillämpning av arbetssociologiska begrepp och sociologiska
+    metoder på aktuella frågor inom arbetsliv och organisationer. Kursen delas upp i två delkurser.
+  instruction: Undervisningen består av föreläsningar, gruppövningar och seminarier. Deltagandet i gruppövningar
+    och seminarier är obligatoriskt. Övrig obligatorisk närvaro framgår av studiehandledningen. Skriftlig
+    komplettering av frånvaro från ett seminarium kan endast ske för en mindre del av seminarierna. Innehållet
+    i föreläsningarna kan utgöra grund för examinationsfrågor även i de fall föreläsningarna inte är obligatoriska.
+  assessment: Delkurserna examineras genom skriftliga och muntliga prov. För slutbetyget VG på hela kursen
+    krävs VG på samtliga delkurser. Hemskrivningar som lämnas in efter utsatt tid kan inte ges betyget
+    VG om inte särskilda skäl föreligger.
+  other_directives: Sociologi AOP kan inte ingå i examen som även innefattar Sociologi eller Socialpsykologi.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28085
+  sha256: 184a0fcb7f554e276664273b6693822ae26d20e716c5245987cfbbab6a640daf
+  id: '28085'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

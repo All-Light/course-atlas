@@ -1,0 +1,120 @@
+course: 1MA255
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Partiella differentialekvationer med finansiella tillämpningar
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-01-31'
+learning_outcomes:
+- id: LO1
+  text: redogöra för Ito-integralen, stokastisk differentialkalkyl och diffusionsprocesser och kunna använda
+    stokastisk differentialkalkyl i relaterade tillämpningar
+- id: LO2
+  text: redogöra för värmeledningsekvationen, sambandet mellan stokastiska differentialekvationer och
+    partiella differentialekvationer, och använda Feynman - Kacs representationsformel, Dynkins formel,
+    och Kolmogorovs ekvationer i relaterade problem
+- id: LO3
+  text: redogöra för teorin för stokastisk kontroll, optimala stopptidsproblem och fria randproblem, och
+    använda dessa för att lösa enkla optimeringsproblem
+- id: LO4
+  text: tillämpa teorin på finansiella problem
+prerequisites:
+  text: 120 hp med 90 hp matematik. Finansiella derivat, Sannolikhetsteori II eller Integrationsteori
+    genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp matematik
+      - any_of:
+        - kind: course
+          title: Finansiella derivat
+          code: 1MA209
+      - any_of:
+        - kind: course
+          title: Sannolikhetsteori II
+          code: 1MS036
+        - kind: course
+          title: Integrationsteori
+          code: 1MA215
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 90 hp matematik. Finansiella derivat, Sannolikhetsteori II eller Integrationsteori
+    genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens mål är att ge grundläggande kunskaper om paraboliska partiella differentialekvationer och sambandet med stokastiska differentialekvationer och relaterade tillämpningar.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för Ito-integralen, stokastisk differentialkalkyl och diffusionsprocesser och kunna använda stokastisk differentialkalkyl i relaterade tillämpningar;
+    - redogöra för värmeledningsekvationen, sambandet mellan stokastiska differentialekvationer och partiella differentialekvationer, och använda Feynman - Kacs representationsformel, Dynkins formel, och Kolmogorovs ekvationer i relaterade problem;
+    - redogöra för teorin för stokastisk kontroll, optimala stopptidsproblem och fria randproblem, och använda dessa för att lösa enkla optimeringsproblem;
+    - tillämpa teorin på finansiella problem;
+  content: Stokastisk kalkyl och diffusionsprocesser. Värmeledningsekvationen, Feynman - Kacs representationsformel
+    och Dynkins formel. Kolmogorovs ekvationer. Stokastisk kontrollteori, optimala stopptidsproblem och
+    fria randproblem.Tillämpningar på finansiella och andra relaterade problem.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50195
+  sha256: f5bc18876717c521a9cfb9a0a7674df6e6d8cebc1928cf62d229ea54e84a8b16
+  id: '50195'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

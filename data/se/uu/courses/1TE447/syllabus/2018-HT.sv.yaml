@@ -1,0 +1,101 @@
+course: 1TE447
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Strukturoptimering
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-03-06'
+learning_outcomes:
+- id: LO1
+  text: förklara innebörden av målfunktioner
+- id: LO2
+  text: förklara optimeringsalgoritmer som ligger till grund för strukturoptimering
+- id: LO3
+  text: formulera ingenjörsmässiga designproblem för enkla lastbärande strukturer som matematiska optimeringsproblem
+- id: LO4
+  text: numeriskt lösa enklare storleksoptimeringsproblem
+- id: LO5
+  text: implementera optimeringsalgoritmer i MATLAB
+prerequisites:
+  text: 90 hp inom Högskoleingenjörsprogrammet i byggteknik inklusive Byggkonstruktion, Byggnadsmekanik,
+    Algebra och vektorgeometri.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: Högskoleingenjörsprogrammet i byggteknik
+      - any_of:
+        - kind: course
+          title: Byggkonstruktion
+          code: 1TE403
+      - any_of:
+        - kind: course
+          title: Byggnadsmekanik
+          code: 1TE601
+sections:
+  entry_requirements: 90 hp inom Högskoleingenjörsprogrammet i byggteknik inklusive Byggkonstruktion,
+    Byggnadsmekanik, Algebra och vektorgeometri.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - förklara innebörden av målfunktioner,
+    - förklara optimeringsalgoritmer som ligger till grund för strukturoptimering,
+    - formulera ingenjörsmässiga designproblem för enkla lastbärande strukturer som matematiska optimeringsproblem,
+    - numeriskt lösa enklare storleksoptimeringsproblem,
+    - implementera optimeringsalgoritmer i MATLAB.
+  content: Målfunktioner, bivillkor, olika optimeringsalgoritmer. Numerisk implementering och problemlösning.
+  instruction: Föreläsningar, laborationer, projektarbete.
+  assessment: Skriftlig redovisning av projektarbete.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35504
+  sha256: 2892fb4450e8bc33754623edfd679eb98f78d9854d05d59584a7ff52ff3616de
+  id: '35504'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

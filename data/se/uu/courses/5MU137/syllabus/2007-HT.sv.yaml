@@ -1,0 +1,114 @@
+course: 5MU137
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Musikteori 2
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-02-27'
+learning_outcomes:
+- id: LO1
+  text: på en elementär nivå kunna instrumentera för orkester
+- id: LO2
+  text: på en elementär nivå kunna skriva kontrapunktisk sats
+- id: LO3
+  text: behärska stegbeteckningar och generalbasbeteckningar
+- id: LO4
+  text: kunna genomföra elementära Schenkeranalyser
+- id: LO5
+  text: kunna göra stilanalyser och i egna kompositionsförsök visa sig behärska vissa stilnormer
+- id: LO6
+  text: ha utvecklat sitt gehör vad gäller rytmläsning, partiturspel och fritonal melodiläsning
+prerequisites:
+  text: Minst 30 högskolepoäng i något akademiskt ämne. Musikteori A från vt 2006 eller tidigare alternativt
+    Musikteori 1 eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: något akademiskt ämne
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikteori 1
+          code: 5MU026
+    equivalent_ok: true
+sections:
+  entry_requirements: Minst 30 högskolepoäng i något akademiskt ämne. Musikteori A från vt 2006 eller
+    tidigare alternativt Musikteori 1 eller motsvarande kunskaper.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten
+
+    - på en elementär nivå kunna instrumentera för orkester,
+
+    - på en elementär nivå kunna skriva kontrapunktisk sats,
+
+    - behärska stegbeteckningar och generalbasbeteckningar,
+
+    - kunna genomföra elementära Schenkeranalyser,
+
+    - kunna göra stilanalyser och i egna kompositionsförsök visa sig behärska vissa stilnormer,
+
+    - ha utvecklat sitt gehör vad gäller rytmläsning, partiturspel och fritonal melodiläsning.
+  content: |-
+    Moment 1: Instrumentation och kontrapunkt 6 högskolepoäng.
+
+    Moment 2: Gehörsträning 3 högskolepoäng.
+
+    Moment 3: Stil- och verkstudier 6 högskolepoäng.
+  instruction: Lektioner, grupparbeten, handledning alternativt webbaserad undervisning.
+  assessment: Aktivt deltagande i undervisningen samt fullgjorda hemuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11012
+  sha256: b1b8b9e3fab24acf5ffaaadc26b934ea22729ec793948e854775f7e7ae745033
+  id: '11012'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Instrumentation och kontrapunkt'''
+    prerequisites:
+      method: rule
+      score: 0.774
+      decision: provisional
+      reasons:
+      - score 0.774 < 0.85 (residual_ratio 0.118)

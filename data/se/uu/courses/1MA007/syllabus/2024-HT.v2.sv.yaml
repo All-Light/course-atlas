@@ -1,0 +1,113 @@
+course: 1MA007
+institution: uu
+lang: sv
+valid_from: 2024-HT
+variant: 2
+title: Algebraiska strukturer
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-01-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala begrepp och definitioner för grupper och kroppar
+- id: LO2
+  text: exemplifiera och tolka viktiga begrepp i konkreta situationer
+- id: LO3
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO4
+  text: beskriva huvuddragen i viktigare satsers bevis
+- id: LO5
+  text: översätta problem från relevanta tillämpningsområden till för matematisk behandling lämplig form
+- id: LO6
+  text: använda kursens teori, metoder och tekniker för att lösa problem om grupperoch kroppar
+- id: LO7
+  text: presentera matematiska resonemang för andra
+modules:
+- name: Skriftligt prov
+  credits: 9.0
+- name: Muntligt prov
+  credits: 1.0
+prerequisites:
+  text: 60 hp matematik. Algebra I. Linjär algebra II. Algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+sections:
+  entry_requirements: 60 hp matematik. Algebra I. Linjär algebra II. Algebra II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för centrala begrepp och definitioner för grupper och kroppar;
+    - exemplifiera och tolka viktiga begrepp i konkreta situationer;
+    - formulera viktigare resultat och satser inom kursens område;
+    - beskriva huvuddragen i viktigare satsers bevis;
+    - översätta problem från relevanta tillämpningsområden till för matematisk behandling lämplig form;
+    - använda kursens teori, metoder och tekniker för att lösa problem om grupperoch kroppar;
+    - presentera matematiska resonemang för andra.
+  content: |-
+    Begreppet grupp. Isomorfi och homomorfi. Delgrupper och restklasser. Ordning av ett gruppelement, cykliska grupper. Normala undergrupper, kvotgrupper. Gruppverkan på en mängd, bana, stabilisator, konjugation. Burnsides lemma. Lösbara grupper. Sylowsatser. Abelska grupper. Klassifikation av ändligt genererade abelska grupper. Fria grupper och presentationer av grupper.
+
+    Begreppet kropp. Automorfigruppen. Ändliga kroppar. Kroppsutvidgningar. Algebraiska och transcendenta utvidgningar. Separabla och normala utvidgningar. Galoisgruppen. Galoisteorins fundamentalsats. Lösbarhet av algebraiska ekvationer. Geometriska konstruktionsproblem.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov (9 hp). Muntligt prov (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50199
+  sha256: 3274e0530b200a95f211ff2e153b43c61cc61101c2194e2f0be6f08eaaa08921
+  id: '50199'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

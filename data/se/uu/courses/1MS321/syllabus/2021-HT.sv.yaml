@@ -1,0 +1,105 @@
+course: 1MS321
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Sannolikhet och statistik DV
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-20'
+learning_outcomes:
+- id: LO1
+  text: genomföra enkla beräkningar av sannolikheter och betingade sannolikheter och därvid kunna använda
+    metoder för oberoende händelser
+- id: LO2
+  text: redogöra för grundläggande egenskaper hos stokastiska variabler och de vanligaste sannolikhetsfördelningarna,
+    samt beräkna väntevärden och varians för dessa
+- id: LO3
+  text: förklara innebörden av stora talens lag och centrala gränsvärdessatsen samt genomföra approximativa
+    beräkningar av sannolikheter utgående från dessa, speciellt med metodik för normalfördelningen
+- id: LO4
+  text: använda probabilistiska metoder inom området datavetenskap eller informationsteknologi
+- id: LO5
+  text: konstruera punkt- och intervallskattningar för några statistiska typproblem
+- id: LO6
+  text: genomföra beräkningar på enklare stokastiska processer
+- id: LO7
+  text: skapa slumptal utifrån en godtycklig fördelning
+prerequisites:
+  text: Envariabelanalys eller Beräkningsvetenskap och analys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Envariabelanalys eller Beräkningsvetenskap och analys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - genomföra enkla beräkningar av sannolikheter och betingade sannolikheter och därvid kunna använda metoder för oberoende händelser;
+    - redogöra för grundläggande egenskaper hos stokastiska variabler och de vanligaste sannolikhetsfördelningarna, samt beräkna väntevärden och varians för dessa;
+    - förklara innebörden av stora talens lag och centrala gränsvärdessatsen samt genomföra approximativa beräkningar av sannolikheter utgående från dessa, speciellt med metodik för normalfördelningen;
+    - använda probabilistiska metoder inom området datavetenskap eller informationsteknologi;
+    - konstruera punkt- och intervallskattningar för några statistiska typproblem;
+    - genomföra beräkningar på enklare stokastiska processer;
+    - skapa slumptal utifrån en godtycklig fördelning.
+  content: Sannolikhetsbegreppet. Oberoende och betingad sannolikhet. Stokastiska variabler. Vanliga sannolikhetsfördelningar.
+    Väntevärde och varians. Stora talens lag. Centrala gränsvärdessatsen. Tillämpade sannolikhetsproblem.
+    Punkt- och intervallskattningar. Stokastiska processer. Markovkedjor. Slumptal.
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43827
+  sha256: 23fd7b6befc700719409b76fbdeab23781c1bd6a1a877991a9ff6614ecddf57e
+  id: '43827'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

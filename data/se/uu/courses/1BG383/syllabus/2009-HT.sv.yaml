@@ -1,0 +1,121 @@
+course: 1BG383
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Modellering i biologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för principerna bakom modellering - varför man använder matematiska modeller
+- id: LO2
+  text: redogöra för hur man konstruerar och använder en modell - matematisk formulering av problem, utveckling
+    av ekvationer, modellcykeln och resultattolkning
+- id: LO3
+  text: redogöra för egenskaper hos några basmodeller - diskreta och kontinuerliga tidsmodeller, differentialekvationer,
+    och logistisk tillväxt, modeller för artinteraktioner, modeller för genetiska system, stokastiska
+    modeller och modeller inom epidemiologi, rumsliga modeller och klasstrukturerade modeller
+- id: LO4
+  text: kunna analysera ekvationer - analys av jämvikt och stabilitet, grundläggande numeriska metoder
+- id: LO5
+  text: kunna kritiskt tolka vetenskapliga artiklar som baseras på modeller
+prerequisites:
+  text: |-
+    120 hp inklusive Biologi 50 p/75 hp, motsvarande basblocket i biologi och
+
+    kemi 20 p/30 hp samt Matematik och statistik för biologer 10 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Biologi 50
+        - kind: credits
+          min: 75.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Matematik och statistik för biologer
+          code: 1MA071
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    120 hp inklusive Biologi 50 p/75 hp, motsvarande basblocket i biologi och
+
+    kemi 20 p/30 hp samt Matematik och statistik för biologer 10 hp.
+  learning_outcomes: |-
+    Kursens huvudsyfte är att ge studenter med biologisk bakgrund en förståelse för, och erfarenhet av användningen av matematiska modeller för biologiska system. Efter godkänd kurs ska studenten
+
+    - kunna redogöra för principerna bakom modellering - varför man använder matematiska modeller
+    - redogöra för hur man konstruerar och använder en modell - matematisk formulering av problem, utveckling av ekvationer, modellcykeln och resultattolkning
+    - redogöra för egenskaper hos några basmodeller - diskreta och kontinuerliga tidsmodeller, differentialekvationer, och logistisk tillväxt, modeller för artinteraktioner, modeller för genetiska system, stokastiska modeller och modeller inom epidemiologi, rumsliga modeller och klasstrukturerade modeller
+    - kunna analysera ekvationer - analys av jämvikt och stabilitet, grundläggande numeriska metoder
+    - kunna kritiskt tolka vetenskapliga artiklar som baseras på modeller
+  content: |-
+    - Hur man konstruerar en modell: Att formulera en fråga; kvantitativa kontra kvalitativa modeller, modellcykeln.
+    - Klassiska modeller i biologin: Populationstillväxtmodeller; modeller för naturlig selektion; modeller för interaktioner mellan arter.
+    - Stabilitetsanalys: Jämvikt och stabilitet i endimensionella modeller; linjära och icke-linjära modeller; repetition av linjär algebra; jämvikt och stabilitet i tvådimensionella modeller; analys av fasdiagram.
+    - Stokastiska modeller i biologi: Grundläggande sannolikhetsteori, Wright-Fishers och Morans modeller för allelfrekvenser.
+    - Klasstrukturerade populationer: Matrisalgebra och Leslie-matriser. Rumsliga modeller: Drifts- och diffusionsekvationer, Fishers ekvation för genspridning.
+  instruction: Föreläsningar, problemlösning och datorövningar.
+  assessment: Inlämningsuppgifter som kombinerar analys och numeriska lösningar (25% av examinationens
+    totala poängsumma). Examination vid kursens slut (75%).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18403
+  sha256: f63076d9906825c93123d34fbd6b317f852495f1235950bd848cefb1a0ad681a
+  id: '18403'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.725
+      decision: provisional
+      reasons:
+      - score 0.725 < 0.85 (residual_ratio 0.15)

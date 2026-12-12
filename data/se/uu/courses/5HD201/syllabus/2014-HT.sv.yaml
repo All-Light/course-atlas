@@ -1,0 +1,128 @@
+course: 5HD201
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Hindi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indologi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-11-25'
+prerequisites:
+  text: Minst 22,5 hp i Hindi A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Hindi A
+          code: 5HD101
+sections:
+  entry_requirements: Minst 22,5 hp i Hindi A
+  learning_outcomes: |-
+    Utbildningen syftar till att ge dels grundläggande språkliga färdigheter genom mångsidig träning med användning av Internetresurser och multimedia samt i lärostudio, dels inblick i språkets användning i olika sammanhang. Utbildningen ger också grundläggande introduktioner till indisk och särskilt hindilitteratur, samt grundläggande redskap för litteraturvetenskaplig analys av dessa.
+
+    Efter avslutad kurs ska studenten minst kunna:
+
+    delkurs 1, Hindigrammatik och texter 7,5 hp:
+
+    * översätta skönlitterär prosa och lyrik på modern standardhindi med hjälp av lexikon
+
+    * grammatiskt kunna analysera syntax och morfologi på modern standardhindi
+
+    delkurs 2, Muntlig och skriftlig språkfärdighet i hindi II 7,5 hp:
+
+    föra en konversation på hindi
+
+    * läsa och på svenska kunna redogöra för innehållet i lätt och medelsvår tidningstext på hindi
+
+    * läsa och på svenska kunna redogöra för huvuddragen av innehållet i vetenskapliga texter på hindi
+
+    * skriva ett enklare formellt brev på hindi
+
+    delkurs 3, Hindilitteratur 7,5 hp:
+
+    * kunna redogöra för de viktigaste verken och författare på braj bhasha, awadhi, maithili och sadhu bhasha
+
+    * kunna beskriva de sociala, politiska, och religiösa faktorer som främjade modern standardhindis uppkomst och utveckling som litteraturspråk under 1800-talet
+
+    * kunna redogöra för de viktigaste prosaförfattare som skrivit på hindi och deras viktigaste verk
+
+    * kunna beskriva huvudströmmarna i hindilyrik från 1920-talet tills idag
+
+    delkurs 4, se kursplanen för 5AA021 Kulturbärande religioner
+  content: |-
+    Kursen består av 4 ingående kurser:
+
+    Delkurs 1: Hindigrammatik och texter 7,5 hp.
+
+    Hindi Grammar and Texts
+
+    Delkurs 2: Muntlig och skriftlig språkfärdighet i hindi II 7,5 hp
+
+    Oral and literary proficiency in Hindi II
+
+    Delkurs 3: Hindilitteratur 7,5 hp.
+
+    Delkurs 4: 5AA021 Kulturbärande religioner
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen. Vid lektionsundervisning med språkliga
+    moment krävs en god förberedelse till och aktiv medverkan vid varje lektionstillfälle.
+  assessment: Examination sker genom fortlöpande muntliga eller skriftliga prov inom ramen för undervisningen
+    samt genom muntliga och/eller skriftliga prov efter varje moments avslutning.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30795
+  sha256: 390eb1ad49f7f5bcc9f20f812db6d22a18cdf8290729b13b0a45263b56683518
+  id: '30795'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.896
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''grammatiskt kunna analysera syntax och morfologi på modern
+        standardhindi föra en'''
+      - 'unparsed line: delkurs 2, Muntlig och skriftlig språkfärdighet i hindi II 7,5 hp:'
+      - 'unparsed line: delkurs 3, Hindilitteratur 7,5 hp:'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1: Hindigrammatik och texter'''
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

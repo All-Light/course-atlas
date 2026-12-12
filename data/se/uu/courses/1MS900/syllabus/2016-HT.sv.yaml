@@ -1,0 +1,105 @@
+course: 1MS900
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Bayesiansk statistik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för filosofin bakom Bayesianska modeller och därtill hörande modellantaganden
+- id: LO2
+  text: välja lämpliga informativa och ickeinformativa priorfördelningar
+- id: LO3
+  text: härleda posteriorfördelningar
+- id: LO4
+  text: tillämpa datorintensiva metoder med R för att approximera posteriorfördelningen
+- id: LO5
+  text: genomföra inferens från teoretiska och approximativa posteriorfördelningar
+- id: LO6
+  text: tolka resultaten från analys genomföra med Bayesianska metoder
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik med Regressionsanalys och Inferensteori II
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Regressionsanalys
+          code: 1MS555
+      - any_of:
+        - kind: course
+          title: Inferensteori II
+          code: 1MS037
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik med Regressionsanalys och Inferensteori II
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för filosofin bakom Bayesianska modeller och därtill hörande modellantaganden;
+    - välja lämpliga informativa och ickeinformativa priorfördelningar;
+    - härleda posteriorfördelningar;
+    - tillämpa datorintensiva metoder med R för att approximera posteriorfördelningen;
+    - genomföra inferens från teoretiska och approximativa posteriorfördelningar;
+    - tolka resultaten från analys genomföra med Bayesianska metoder.
+  content: Beslutsteoretiska grunder. Minimaxprincipen. Val av priorfördelningar. Konjugerade familjer.
+    Bayesiansk punktskattning. Bayesianska test. MCMC. Gibbs sampler. Bayesiansk modellval. Empirisk Bayes.
+  instruction: Föreläsningar och datorövningar.
+  assessment: Skriftligt prov vid kursens slut kombinerat med obligatoriska inlämningsuppgifter under
+    kursens gång.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31971
+  sha256: dd393f225bc79d2ea277e2d33ffec74fd101e878ebb5a42ad753367c8e895515
+  id: '31971'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

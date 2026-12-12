@@ -1,0 +1,89 @@
+course: 1ME426
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Projekt i meteorologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-13'
+learning_outcomes:
+- id: LO1
+  text: självständigt planera, genomföra och redovisa ett forsknings- eller utvecklingsarbete inom meteorologi
+prerequisites:
+  text: 120 hp inklusive 30 hp meteorologi på avancerad nivå. För antagning krävs av institutionen godkänd
+    projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: meteorologi på avancerad nivå
+sections:
+  entry_requirements: 120 hp inklusive 30 hp meteorologi på avancerad nivå. För antagning krävs av institutionen
+    godkänd projektplan.
+  learning_outcomes: |-
+    Efter genomgånget projektarbete ska studenten kunna:
+
+    - självständigt planera, genomföra och redovisa ett forsknings- eller utvecklingsarbete inom meteorologi.
+  content: Genomförande av ett självständigt arbete i vilket kunskaper från tidigare studier i meteorologi
+    tillämpas och fördjupas. Ämnet väljs i samråd med handledare och examinator. Arbetet utförs under
+    ledning av handledare i nära anslutning till pågående forsknings- eller utvecklingsprojekt vid en
+    universitetsinstitution, ett företag eller en myndighet.
+  instruction: Individuell handledning.
+  assessment: Projektarbetet skall redovisas muntligt och skriftligt enligt anvisningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28782
+  sha256: cc68f138f856ccb4060e8c528a75c78c5a021f627e4265b53152f54a3d9528dc
+  id: '28782'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

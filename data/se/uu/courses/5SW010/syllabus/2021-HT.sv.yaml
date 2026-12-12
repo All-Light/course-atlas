@@ -1,0 +1,91 @@
+course: 5SW010
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Swahilitexter
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-03-05'
+learning_outcomes:
+- id: LO1
+  text: läsa enkla swahilitexter högt med ett begripligt uttal
+- id: LO2
+  text: översätta utvalda swahilitexter till svenska
+- id: LO3
+  text: använda ett utökat ordförråd om ca 300 ord och fraser
+- id: LO4
+  text: ta ut satsdelar och analysera ordformer i givna swahilitexter
+- id: LO5
+  text: översiktligt diskutera och identifiera sitt behov av ytterligare kunskap för textförståelse
+prerequisites:
+  text: Swahili, introduktionskurs
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Swahili, introduktionskurs
+  learning_outcomes: |-
+    För betyget godkänd ska studenten efter avslutad kurs kunna
+
+    - läsa enkla swahilitexter högt med ett begripligt uttal
+    - översätta utvalda swahilitexter till svenska
+    - använda ett utökat ordförråd om ca 300 ord och fraser
+    - ta ut satsdelar och analysera ordformer i givna swahilitexter
+    - översiktligt diskutera och identifiera sitt behov av ytterligare kunskap för textförståelse.
+  content: Kursen syftar till att ge färdigheter i att läsa, översätta och analysera texter på swahili.
+    Detta innefattar både skönlitterär text (drama och prosa) och journalistisk och/eller facklitteratur.
+  instruction: Undervisningen består av lektioner och övningar. Studentens egna lärandeaktiviteter är
+    av avgörande vikt för arbetet på kursen.
+  assessment: |-
+    Examination består av ett ordkunskapsprov, en muntlig examination och en skriftlig hemtentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får inte tas med i examen tillsammans med Swahili A (5SW000).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43743
+  sha256: 36c9f8544a3a106192e7df3b92f25d9c6d62e447d98b6d96eb6778f6092ec4ca
+  id: '43743'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 1)

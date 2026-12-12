@@ -1,0 +1,116 @@
+course: 1HY039
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Hydrologiska processer
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: tillämpa grundläggande principer i energibalansen vid jordens yta för att förklara det hydrologiska
+    kretsloppet
+- id: LO2
+  text: förklara uppkomsten av variabiliteten i nederbörd och avdustning från lokal- till globalskala
+- id: LO3
+  text: beskriva huvudprinciperna bakom avrinningsbildning, inklusive flodvågs- och hydrografspridning
+- id: LO4
+  text: tillämpa teoretiska begrepp om flödet i poröst material i beräkningen av markvatten- och grundvattenflöde
+    på lokalskala
+- id: LO5
+  text: utvärdera en akvifers lagringskapacitet med hjälp av hydrauliska tester
+prerequisites:
+  text: Statistik och dataanalysmetoder, 5 hp. 15 hp matematik rekommenderas. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Statistik och dataanalysmetoder
+          code: 1HY013
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik rekommenderas
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Statistik och dataanalysmetoder, 5 hp. 15 hp matematik rekommenderas. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa grundläggande principer i energibalansen vid jordens yta för att förklara det hydrologiska kretsloppet
+    - förklara uppkomsten av variabiliteten i nederbörd och avdustning från lokal- till globalskala
+    - beskriva huvudprinciperna bakom avrinningsbildning, inklusive flodvågs- och hydrografspridning
+    - tillämpa teoretiska begrepp om flödet i poröst material i beräkningen av markvatten- och grundvattenflöde på lokalskala
+    - utvärdera en akvifers lagringskapacitet med hjälp av hydrauliska tester
+  content: 'Mikrometeorologisk teori, energi- och vattenflöden mellan jordytan och atmosfären. Energibalans,
+    avdunstning och nederbörd. Hydrologiska processer i olika klimatzoner. Matematisk beskrivning av grundläggande
+    processer: nederbörd, avdustning, snösmältning, avrinning, markvattendynamik och grundvattenbildning.
+    Vattenföring, avrinningsbildning och flodvågsspridning. Markvatten och grundvatten. Akviferer, marksättning,
+    grundvattenresursanalys och vanliga ekvationer för grundvattenflöde. Uppskattning av transmissivitet
+    och magasinering med hjälp av Theis- och Jacobmetoder.'
+  instruction: Föreläsningar, övningar, projektarbete.
+  assessment: |-
+    Examinationen är uppdelad på skriftlig tentamen (5 hp), övningar (3 hp) samt skriftlig och muntlig redovisning av ett projektarbete (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40031
+  sha256: 0871b11747e17a28a714fc8dd451ec79fba06c75c134baa1016a8d76c0ef2b92
+  id: '40031'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

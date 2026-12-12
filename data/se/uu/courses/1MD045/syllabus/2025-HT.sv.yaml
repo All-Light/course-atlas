@@ -1,0 +1,133 @@
+course: 1MD045
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Människa-robotinteraktion med forskningsprojekt
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för principer för och teorier bakom människa-robotinteraktion
+- id: LO2
+  text: genomföra behovsanalyser för användare och designa människa-robotinteraktion i verkliga scenarier
+- id: LO3
+  text: designa och utveckla sociala robotbeteenden för människa-robotinteraktion
+- id: LO4
+  text: med kvantitativa och kvalitativa angreppssätt utvärdera och analysera data från människa-robotinteraktion
+- id: LO5
+  text: utvärdera den inverkan som sociala robotar kan ha på etiska värden, såsom integritet, privatliv
+    och självständighet, som är viktiga för användare och samhället i stort
+- id: LO6
+  text: designa och genomföra ett forskningsprojekt inom människa-robotinteraktion i samverkan med användare
+modules:
+- name: Skriftliga uppgifter
+  credits: 2.0
+- name: Muntlig och skriftlig presentation av projektarbete
+  credits: 13.0
+prerequisites:
+  text: 120 hp varav 30 hp i huvudområdena datavetenskap, dataanalys, informationssystem eller tillämpad
+    beräkningsvetenskap. Människa-datorinteraktion eller Systemdesign med ett användarperspektiv. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: huvudområdena datavetenskap
+        - kind: course
+          title: Människa-datorinteraktion
+          code: 1MD016
+        - kind: course
+          title: Systemdesign med ett användarperspektiv
+          code: 1MD034
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 30 hp i huvudområdena datavetenskap, dataanalys, informationssystem
+    eller tillämpad beräkningsvetenskap. Människa-datorinteraktion eller Systemdesign med ett användarperspektiv.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för principer för och teorier bakom människa-robotinteraktion
+    - genomföra behovsanalyser för användare och designa människa-robotinteraktion i verkliga scenarier
+    - designa och utveckla sociala robotbeteenden för människa-robotinteraktion
+    - med kvantitativa och kvalitativa angreppssätt utvärdera och analysera data från människa-robotinteraktion
+    - utvärdera den inverkan som sociala robotar kan ha på etiska värden, såsom integritet, privatliv och självständighet, som är viktiga för användare och samhället i stort
+    - designa och genomföra ett forskningsprojekt inom människa-robotinteraktion i samverkan med användare.
+  content: Teorier, metoder och paradigmer för människa-robotinteraktion. Interaktionstekniker och interaktionsdesign
+    för människa-robotinteraktion. Programmera robotbeteenden för människa-robotinteraktion. Analys av
+    användares behov samt att skapa prototyper för sociala robotar. Utvärdering av människa-robotinteraktion.
+    Tillämpningar av människarobotinteraktion. Robotar och etik.
+  instruction: Föreläsningar och uppgifter.
+  assessment: |-
+    Skriftliga uppgifter (2 hp) samt muntlig och skriftlig presentation av projektarbete (13 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med 1MD043 Människa-robotinteraktion, 1MD044 Människa-robotinteraktion
+    med forskningsprojekt, eller 1MD300 Social robotik och människa-robotinteraktion.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51063
+  sha256: 2be3dc6e6c736b2e898eeca9820c1457241da7c6e3b62d896829dfbe5d09228a
+  id: '51063'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.506
+      decision: review
+      reasons:
+      - score 0.506 < 0.85 (residual_ratio 0.296)

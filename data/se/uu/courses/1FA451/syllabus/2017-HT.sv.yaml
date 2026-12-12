@@ -1,0 +1,120 @@
+course: 1FA451
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Modellering och simuleringsmetoder för partikeltransport
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-05-04'
+learning_outcomes:
+- id: LO1
+  text: modellera och simulera försöksuppställningar, experiment och system med några olika partikeltransportverktyg
+- id: LO2
+  text: välja för problemställning rätt verktyg, motivera valet och identifiera verktygets styrkor och
+    svagheter
+- id: LO3
+  text: utvärdera resultatet från simuleringen och beskriva metoder för verifiering av verktyg
+prerequisites:
+  text: 120 hp matematik, teknik och naturvetenskap. Grundläggande kunskap om joniserande strålning motsvarande
+    Modern fysik eller Kärnfysik och Partikelfysik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Modern fysik
+          code: 1TE078
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: course
+          title: Partikelfysik
+          code: 1FA347
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp matematik, teknik och naturvetenskap. Grundläggande kunskap om joniserande
+    strålning motsvarande Modern fysik eller Kärnfysik och Partikelfysik.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - modellera och simulera försöksuppställningar, experiment och system med några olika partikeltransportverktyg
+    - välja för problemställning rätt verktyg, motivera valet och identifiera verktygets styrkor och svagheter
+    - utvärdera resultatet från simuleringen och beskriva metoder för verifiering av verktyg.
+  content: |-
+    Kursen behandlar modellerings- och simuleringsmetoder för joniserande och icke joniserande strålning. Exempel på verktyg som studenterna kan komma att använda och som vanligen används bl.a. inom forskning, medicin och
+
+    kärnteknik är:
+
+    PENELOPE - Monte Carlo-simuleringspaket för foton- och elektrontransport (www.nea.fr)
+
+    MNCP - Monte Carlo-paket för neutron- och fotonsimulering (www.lanl.gov)
+
+    SERPENT (montecarlo.vtt.fi)
+
+    GEANT - Simuleringsverktyg av partikeltransport genom materia (geant4.cern.ch)
+
+    FLUKA - Beräkning av partikeltransport och växelverkan med materia (www.fluka.org)
+
+    I normalfallet introduceras studenterna till fyra olika verktyg. I kursen kommer man att lära sig att från grunden konstruera solider (geometrier), val av parametrar för simuleringen och optimering av dessa.
+
+    Övrigt: Varians-reduktion. Skillnader mellan deterministiska och Monte Carlo-metoder. Experimentell validering.
+  instruction: Kursen består av en föreläsningsserie där studenten introduceras till vilka olika verktyg
+    som finns, vilka principer de arbetar efter samt deras styrkor och svagheter. Även introduktionsförläsningar
+    till hur man använder några utvalda verktyg ges. Studenterna arbetar med verktygen med hjälp av "tutorials",
+    "demos", läsmaterial och handledning.
+  assessment: Inlämningsuppgifter
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33695
+  sha256: 162ad2663f33fef0e2a3bf5ae02e5251849ff48fac0611504c0d14829c94dc62
+  id: '33695'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

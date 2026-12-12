@@ -1,0 +1,115 @@
+course: 1MA255
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Partiella differentialekvationer med finansiella tillämpningar
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-11'
+learning_outcomes:
+- id: LO1
+  text: redogöra för Ito-integralen och kunna använda stokastisk differentialkalkyl
+- id: LO2
+  text: använda Feynman - Kacs representationsformel och Kolmogorovs ekvationer
+- id: LO3
+  text: redogöra för teorin för stokastisk kontroll, optimala stopptidsproblem och fria randproblem
+- id: LO4
+  text: tillämpa teorin på finansiella problem
+prerequisites:
+  text: 120 hp med 90 hp matematik. Finansiella derivat, Sannolikhetsteori II eller Integrationsteori
+    genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp matematik
+      - any_of:
+        - kind: course
+          title: Finansiella derivat
+          code: 1MA209
+      - any_of:
+        - kind: course
+          title: Sannolikhetsteori II
+          code: 1MS036
+        - kind: course
+          title: Integrationsteori
+          code: 1MA215
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 90 hp matematik. Finansiella derivat, Sannolikhetsteori II eller Integrationsteori
+    genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens mål är att ge grundläggande kunskaper om paraboliska partiella differentialekvationer och sambandet med stokastiska differentialekvationer och relaterade tillämpningar.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för Ito-integralen och kunna använda stokastisk differentialkalkyl;
+    - använda Feynman - Kacs representationsformel och Kolmogorovs ekvationer;
+    - redogöra för teorin för stokastisk kontroll, optimala stopptidsproblem och fria randproblem;
+    - tillämpa teorin på finansiella problem;
+  content: Stokastisk kalkyl och diffusionsprocesser. Kolmogorovs ekvationer. Stokastisk kontrollteori,
+    optimala stopptidsproblem och fria randproblem. Integro-differentialekvationer.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45895
+  sha256: e23cd93b3dfc32649a215bac7ee97552a5547ffc78b07b5465feab1b19e56ef7
+  id: '45895'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

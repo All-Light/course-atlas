@@ -1,0 +1,97 @@
+course: 5KV822
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Dräkt- och interiörhistoria
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-08-22'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: Efter avslutad kurs ska studenten ha kunskap om de olika ideal som präglat synen
+    på människokroppen, klädedräkten och inredningskonsten under olika historiska epoker. Genom studier
+    av sambandet mellan skönhetsideal, dräktskick, konst- och interiörhistoria ska studenten ha kunskap
+    om de sociala och kulturella normer som präglat olika kulturhistoriska miljöer under perioden 1500-1900.
+    Studenten ska självständigt och kritiskt kunna genomföra och kommunicera analyser och tolkningar av
+    kulturhistoriskt material från ovanstående period, samt ha förståelse för hur val av perspektiv utifrån
+    klass och genus påverkar vår förståelse av historiska epoker. De kunskaper och färdigheter kursen
+    ger kan användas för verksamhet inom skolor, muséer och media samt som grund för vidare utbildning
+    på avancerad nivå och forskarutbildning.
+  content: |-
+    Kursen är kronologiskt och tematiskt upplagd. Varje tidsepok studeras ur såväl ett konst- som dräkthistoriskt perspektiv. Förhållandet mellan kropp, kläder och interiörer analyseras utifrån olika teman som diskrepansen mellan offentligt och privat, sociala hierarkier och maktstrukturer, aspekter på genus, självbild och identitet. Svenska miljöer studeras här utifrån en internationell bakgrund.
+
+    Moment 1. 1500-talets hovkultur, 4,5 hp
+
+    Moment 2. Yppighet och prakt under 1600-talet, 9 hp
+
+    Moment 3. 1700-talets mode och miljöer, 9 hp
+
+    Moment 4. Borgerlig kultur, industrialism och nationalromantik under 1800-talet, 7,5 hp
+  instruction: Undervisningen är helt nätbaserad och bygger på en problem- och dialogorienterad pedagogik
+    som sätter den enskilde studentens interaktion med lärare och med andra studenter i fokus. Till detta
+    kommer metodövningar i form av chattseminarier samt skriftliga inlämningsuppgifter.
+  assessment: |-
+    Examination sker genom aktivt deltagande i diskussionsfora och genom skriftlig tentamina. Som betyg på kursen används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i examen med annan kurs, vars innehåll helt eller delvis överensstämmer
+    med innehållet i denna kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47584
+  sha256: d17e1df52d761beab0275e45787279996eae3faced2e9f814360e7f80cf0ddd3
+  id: '47584'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''1500-talets hovkultur'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

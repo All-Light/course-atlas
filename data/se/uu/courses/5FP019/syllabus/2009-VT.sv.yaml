@@ -1,0 +1,74 @@
+course: 5FP019
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Politisk filosofi
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2009-02-11'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: Efter genomgången kurs förväntas studenten kunna redogöra för huvuddragen i modern
+    politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter.
+  content: En översikt av några centrala rättsfilosofiska och politisk-filosofiska frågor grupperade kring
+    begreppen rättvisa, gällande rätt och rättigheter. Diskussion av frågor om den rättvisa fördelningens
+    natur, rättvisans förhållande till marknadsekonomin, jämlikheten och välfärden.
+  instruction: Undervisningen sker i form av föreläsningar.
+  assessment: Examination sker genom skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18133
+  sha256: 06775c40799cab67aeb18f8caedd38c77fa358176911a5d768484263f73ea2b0
+  id: '18133'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

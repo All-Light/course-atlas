@@ -1,0 +1,121 @@
+course: 1MS050
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Specialisering i dataanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: uppvisa fördjupade kunskaper inom ett avgränsat område av matematik för dataanalys
+- id: LO2
+  text: självständigt orientera sig avseende litteratur och problemställningar inom området
+- id: LO3
+  text: förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde av
+    matematik för dataanalys
+modules:
+- name: Inlämningsuppgifter med muntligt uppföljande prov
+  credits: 5.0
+prerequisites:
+  text: 120 hp. Dataanalysens grundvalar ska vara genomgången eller läses parallellt. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Dataanalysens grundvalar
+          code: 1MS048
+          concurrent_ok: true
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Dataanalysens grundvalar ska vara genomgången eller läses parallellt. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - uppvisa fördjupade kunskaper inom ett avgränsat område av matematik för dataanalys,
+    - självständigt orientera sig avseende litteratur och problemställningar inom området,
+    - förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde av matematik för dataanalys.
+  content: |-
+    Kursens innehåll varierar från ett tillfälle till ett annat.
+
+    Exempel på kurstema:
+
+    - Nätverks- och köteori
+    - Asymptotisk statistik
+    - Inlärningsteori, beslutsteori och spelteori
+    - Approximationsteori- och optimeringsteori
+    - Överlevnadsanalys med tillämpningar
+    - Lösning av partiella differentialekvationer eller inversa problem med maskininlärning
+    - Analys av algoritmer
+    - Matematisk logik för artificiell intelligens
+    - Dynamiska system
+    - Topologisk dataanalys
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Inlämningsuppgifter med muntligt uppföljande prov (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Matematisk fördjupning i dataanalys
+    1MS046
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49470
+  sha256: 8bd931583514f22724b6a2bbf68325aa1ce9f69df009e923ceb5e90a6734ff40
+  id: '49470'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

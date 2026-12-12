@@ -1,0 +1,130 @@
+course: 1MA011
+institution: uu
+lang: sv
+valid_from: 2013-HT
+variant: 2
+title: Differentialgeometri
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-04-24'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala differentialgeometriska begrepp och definitioner
+- id: LO2
+  text: exemplifiera och tolka viktiga begrepp i konkreta situationer
+- id: LO3
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO4
+  text: beskriva huvuddragen i viktigare satsers bevis
+- id: LO5
+  text: översätta problem från relevanta tillämpningsområden till för matematisk behandling lämplig form
+- id: LO6
+  text: använda kursens teori, metoder och tekniker för att lösa matematiska problem
+- id: LO7
+  text: presentera matematiska resonemang för andra
+prerequisites:
+  text: 60 hp matematik (alternativt 40 hp matematik och 40 hp fysik) inklusive Flervariabelanalys M och
+    Linjär algebra II. Flervariabelanalys M får bytas ut mot Geometri och analys III eller Flervariabelanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Geometri och analys III
+          code: 1MA212
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+sections:
+  entry_requirements: 60 hp matematik (alternativt 40 hp matematik och 40 hp fysik) inklusive Flervariabelanalys
+    M och Linjär algebra II. Flervariabelanalys M får bytas ut mot Geometri och analys III eller Flervariabelanalys.
+  learning_outcomes: |-
+    För godkänd kurs ska studenten kunna
+
+    - redogöra för centrala differentialgeometriska begrepp och definitioner;
+    - exemplifiera och tolka viktiga begrepp i konkreta situationer;
+    - formulera viktigare resultat och satser inom kursens område;
+    - beskriva huvuddragen i viktigare satsers bevis;
+    - översätta problem från relevanta tillämpningsområden till för matematisk behandling lämplig form;
+    - använda kursens teori, metoder och tekniker för att lösa matematiska problem;
+    - presentera matematiska resonemang för andra.
+  content: Tangentvektor. Tangentbunt. Kurvor. Krökning och torsion. Frenets ekvationer. Ytor. Fundamentalformerna.
+    Krökning. Theorema Egregium. Vektorfält och kovariant derivata. Geodetiska kurvor. Tvådimensionell
+    Riemanngeometri. Något om den globala teorin för ytor. Orientering om n-dimensionell Riemanngeometri.
+    Orientering om rum-tiden och Einsteins ekvationer.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Inlämningsuppgifter kombinerat med muntligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27366
+  sha256: 0d66e4edbdba03bbc8939b7de84d046f5dd0d1118cd338e325fa04a200f6d8c5
+  id: '27366'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

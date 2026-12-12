@@ -1,0 +1,80 @@
+course: 5KA404
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Politisk ekologi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Kulturantropologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Högskolestudier 120 p/180 hp, varav minst 60 p/90 hp i huvudämne (inkl. 10 p/15 hp uppsats), eller
+    antagen till masterprogrammet i humaniora eller till masterprogrammet vid sociologiska institutionen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+        - kind: credits
+          min: 90.0
+          field: huvudämne
+        - kind: credits
+          min: 15.0
+          field: uppsats
+sections:
+  entry_requirements: Högskolestudier 120 p/180 hp, varav minst 60 p/90 hp i huvudämne (inkl. 10 p/15
+    hp uppsats), eller antagen till masterprogrammet i humaniora eller till masterprogrammet vid sociologiska
+    institutionen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12625
+  sha256: 8bfab2dda726137dd7b2b29c0791933e98aaca8f4e59be084cc744b01f6c8542
+  id: '12625'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.29
+      decision: review
+      reasons:
+      - score 0.29 < 0.85 (residual_ratio 0.44)

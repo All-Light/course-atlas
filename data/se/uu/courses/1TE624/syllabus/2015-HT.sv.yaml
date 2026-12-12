@@ -1,0 +1,119 @@
+course: 1TE624
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Elektronik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-04-29'
+learning_outcomes:
+- id: LO1
+  text: analysera frekvensgång och fasgång för passiva och aktiva filter och använda Bodediagram
+- id: LO2
+  text: konstruera förstärkare med hjälp av OP-förstärkare
+- id: LO3
+  text: använda dioder och transistorer i enkla kopplingar
+- id: LO4
+  text: konstruera kombinatoriska nät och sekvensnät med vippor
+- id: LO5
+  text: använda ett simuleringsprogram för analys och konstruktion av elektroniska kretsar
+modules:
+- name: Skriftliga tentamina vid kursens slut i analog elektronik
+  credits: 2.0
+- name: Digital elektronik
+  credits: 2.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 30 hp inom teknik/naturvetenskap, inklusive Elektrisk mätteknik. Elektromagnetism I ska vara genomgången.
+    Transformmetoder förutsätts läsas samtidigt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektrisk mätteknik
+          code: 1TE720
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+          concurrent_ok: true
+sections:
+  entry_requirements: 30 hp inom teknik/naturvetenskap, inklusive Elektrisk mätteknik. Elektromagnetism
+    I ska vara genomgången. Transformmetoder förutsätts läsas samtidigt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - analysera frekvensgång och fasgång för passiva och aktiva filter och använda Bodediagram,
+    - konstruera förstärkare med hjälp av OP-förstärkare,
+    - använda dioder och transistorer i enkla kopplingar,
+    - konstruera kombinatoriska nät och sekvensnät med vippor,
+    - använda ett simuleringsprogram för analys och konstruktion av elektroniska kretsar.
+  content: Tvåpoler och tvåpolssatsen. Metoder för kretsanalys. Överföringsfunktioner, gränsfrekvens,
+    Bodediagram. Operationsförstärkaren, återkoppling . Dioden, fälteffekt- och bipolära transistorn.
+    Transistorförstärkare. Digitala grundkretsar, Boolesk algebra, Karnaughdiagram. Analys och syntes
+    av kombinatoriska kretsar och synkrona sekvenskretsar. Datorsimulering av analoga och digitala kretsar.
+  instruction: Föreläsningar, gästföreläsning, lektioner och laborationer.
+  assessment: Skriftliga tentamina vid kursens slut i analog elektronik (2 hp) och digital elektronik
+    (2 hp), laborationer (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31488
+  sha256: 3d1ec45ba3cd3450f4351aa7213510554627ae5fff092f3098fe4d8936c117a7
+  id: '31488'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

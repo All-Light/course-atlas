@@ -1,0 +1,102 @@
+course: 1DL400
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Databasteknik II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Uppgifter
+  credits: 2.0
+prerequisites:
+  text: Databasteknik I. Programmeringsteknik II eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: Databasteknik I. Programmeringsteknik II eller motsvarande.
+  learning_outcomes: För godkänt betyg ska studenten kunna använda design, tekniker och representationsmetoder
+    som används i moderna databashanteringssystem för avancerade tillämpningar.
+  content: Kursen innehåller en fördjupad behandling av databasområdet och databasterminologi som omfattar
+    introduktion till säkerhets- och accesskontroll, mekanismer för dataintegritet, genomgång av avancerad
+    design av databassystem med procedurell SQL och applikationsgränssnitt, funktion hos aktiva databaser
+    med databasregler eller triggers, genomgång av funktionen hos objekt-orienterade och objekt-relationella
+    databaser, frågeprocessning av databasfrågor inkludernade relationsalgebra, relationskalkyl och frågeoptimering,
+    uppbyggnaden och funktionen hos datalager (eng. data warehouse), hantering av icke-konventionella
+    data inom multimedia och spatiala databaser, uppbyggnaden och funktionen hos distribuerade databassystem,
+    hantering av XML-baserad data, trimning av databasparametrar (eng. database tuning), samt genomgång
+    av krav från, och design av, avancerade databas-applikationer.
+  instruction: Föreläsningar, lektioner, laborationer och inlämningsuppgifter. Även seminarier och gästföreläsningar
+    kan förekomma.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och uppgifter (2 hp).
+
+    När kursen ges i kurspaket med Databasteknik I examineras båda kurser tillsammans.
+  other_directives: Kurstillfällen kan förekomma där Databasteknik I och Databasteknik II ges integrerat
+    i ett kurspaket.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12141
+  sha256: d6e71644a721af17ee16aea8d934ff5018ea5b4d8cc4b1c6063b997b0e819cfd
+  id: '12141'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

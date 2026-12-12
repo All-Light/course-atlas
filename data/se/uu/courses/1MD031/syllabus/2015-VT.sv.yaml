@@ -1,0 +1,120 @@
+course: 1MD031
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Gränssnittsprogrammering med ett användarperspektiv
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-03-10'
+learning_outcomes:
+- id: LO1
+  text: använda grundläggande teorier och designprinciper inom området människa-datorinteraktion i konstruktionen
+    av effektiva, ändamålsenliga och tillfredsställande interaktiva användargränssnitt
+- id: LO2
+  text: använda befintliga komponenter från ett gränssnittsbibliotek för att bygga upp ett interaktivt
+    användargränssnitt
+- id: LO3
+  text: separera ett användargränssnitts beteende från dess utseende och innehåll genom att implementera
+    flerspråksstöd och en visuell presentation som är oberoende av den underliggande datamängdens struktur.
+    Den visuella presentationen ska också i hög grad vara oberoende av klientdatorers skärmstorlekar och
+    tillgängliga inmatningsenheter
+- id: LO4
+  text: strukturera programkod på ett sätt så att lagring, bearbetning och presentation i hög utsträckning
+    är oberoende av varandra
+- id: LO5
+  text: koppla ett gränssnitt till en databas
+- id: LO6
+  text: genomföra en enkel utvärdering av ett grafiskt gränssnitt
+prerequisites:
+  text: 60 hp varav minst 15 hp matematik och 15 hp datavetenskap inkl. grundläggande programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: datavetenskap inkl
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 60 hp varav minst 15 hp matematik och 15 hp datavetenskap inkl. grundläggande programmering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda grundläggande teorier och designprinciper inom området människa-datorinteraktion i konstruktionen av effektiva, ändamålsenliga och tillfredsställande interaktiva användargränssnitt;
+    - använda befintliga komponenter från ett gränssnittsbibliotek för att bygga upp ett interaktivt användargränssnitt;
+    - separera ett användargränssnitts beteende från dess utseende och innehåll genom att implementera flerspråksstöd och en visuell presentation som är oberoende av den underliggande datamängdens struktur. Den visuella presentationen ska också i hög grad vara oberoende av klientdatorers skärmstorlekar och tillgängliga inmatningsenheter;
+    - strukturera programkod på ett sätt så att lagring, bearbetning och presentation i hög utsträckning är oberoende av varandra;
+    - koppla ett gränssnitt till en databas;
+    - genomföra en enkel utvärdering av ett grafiskt gränssnitt.
+  content: |-
+    Implementering av grafiska användargränssnitt till datorsystem. Strategier och tekniker för hur man praktiskt konstruerar användargränssnitt till nya eller existerande system, inklusive databaskopplingar. Fokus ligger på den strukturella utvecklingen av gränssnitten. Även verktyg för att skapa gränssnitt, liksom metoder för att koppla databaser till ett grafiskt gränssnitt. Olika sätt att konstruera gränssnitt gås igenom via praktiska övningar.
+
+    Nyckelbegrepp: modell-vy-kontroll, trådade gränssnitt, avbrottsstyrning, klient-server, språkoberoende applikationer, designmönster, kortkommandon, actions, renderers, API.
+  instruction: Kursen är praktiskt inriktad vilket medför att stor del av kunskapen inhämtas via enskild
+    och gruppvis programmering.
+  assessment: Muntlig och skriftlig redovisning av programmeringsuppgifter. Muntlig redovisning av och
+    diskussion kring projektuppgift. Skriftliga inlämningsuppgifter samt aktivt deltagande i seminarier.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30668
+  sha256: c3e2796bf01f15057d04f18704b556bb1d03df5617c7c6bd00f7782bd9fe9cc2
+  id: '30668'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

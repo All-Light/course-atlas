@@ -1,0 +1,114 @@
+course: 1MA256
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Modellering av komplexa system
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-02-18'
+learning_outcomes:
+- id: LO1
+  text: implementera simuleringsmetoder, till exempel tillståndsbaserade, individbaserade och/eller cellulära
+    automata-modeller
+- id: LO2
+  text: tillämpa approximationer för att öka den analytiska förståelsen av simuleringsresultaten
+- id: LO3
+  text: redogöra för metoder som används för att mäta och kvantifiera komplexa system
+- id: LO4
+  text: redogöra för betydelsen av komplexa system inom modern vetenskap
+- id: LO5
+  text: redogöra för hur datorsimuleringar bidrar till förståelsen av komplexa system samt för simuleringars
+    begränsningar
+prerequisites:
+  text: 120 hp med Beräkningsvetenskap I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med Beräkningsvetenskap I
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med Beräkningsvetenskap I. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med kursen är att studenten skall kunna använda verktyg från matematik, fysik och datavetenskap för att förstå komplexa system.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - implementera simuleringsmetoder, till exempel tillståndsbaserade, individbaserade och/eller cellulära automata-modeller;
+    - tillämpa approximationer för att öka den analytiska förståelsen av simuleringsresultaten;
+    - redogöra för metoder som används för att mäta och kvantifiera komplexa system;
+    - redogöra för betydelsen av komplexa system inom modern vetenskap;
+    - redogöra för hur datorsimuleringar bidrar till förståelsen av komplexa system samt för simuleringars begränsningar.
+  content: Kursen behandlar metoder för mätning och kvantifiering av komplexa system inom modern vetenskap,
+    speciellt numeriska metoder och mjukvara för simuleringar. Projektarbeten och laborationer kan beröra
+    ämnen som individ- och tillståndsbaserade simuleringar, slumpprocesser, medelfältsapproximationer,
+    slumpvandringar och diffusionsapproximationer, kaotisk rörelse hos dynamiska system, kvantifiering
+    av kaos, självorganiserad kritikalitet, cellulära automata, Sandpile-modellen och epidemiska modeller,
+    modeller av framväxande fenomen i nätverk och interagerande partikelsystem.
+  instruction: I första hand datalaborationer och projektarbeten, men även föreläsningar och seminarier.
+    Kursen består av en serie om fyra projekt och i dessa handleds studenterna individuellt eller gruppvis.
+  assessment: |-
+    Datorlaborationer och projektarbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44365
+  sha256: b44e0df6baffb7f53468940443f332a8d8b3cf047ec59f80231d3d29e9c0143d
+  id: '44365'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

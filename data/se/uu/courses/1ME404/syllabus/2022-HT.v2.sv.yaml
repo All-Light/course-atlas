@@ -1,0 +1,111 @@
+course: 1ME404
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Klimatvariationer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-02-01'
+learning_outcomes:
+- id: LO1
+  text: redovisa klimatets variationer på olika tidsskalor från enstaka år till hundratals miljoner år
+    (paleoklimatologi)
+- id: LO2
+  text: tillämpa grundläggande kunskaper i meteorologi för att förstå klimatvariationer och klimatförändring
+- id: LO3
+  text: redogöra för paleoklimatologiska arbetsmetoder
+- id: LO4
+  text: redovisa metoder som kan användas för att studera/prediktera framtida klimat
+modules:
+- name: Skriftlig examination
+  credits: 4.0
+- name: Projektarbete
+  credits: 1.0
+prerequisites:
+  text: 120 hp med 90 hp fysik, geovetenskap eller biologi. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp fysik
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 90 hp fysik, geovetenskap eller biologi. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa klimatets variationer på olika tidsskalor från enstaka år till hundratals miljoner år (paleoklimatologi),
+    - tillämpa grundläggande kunskaper i meteorologi för att förstå klimatvariationer och klimatförändring,
+    - redogöra för paleoklimatologiska arbetsmetoder,
+    - redovisa metoder som kan användas för att studera/prediktera framtida klimat.
+  content: Introduktion till den storskaliga termodynamiken och dynamiken av klimatsystemet. Metoder som
+    används inom paleoklimatologin såsom analys av isborrkärnor, sediment och trädringar. Faktorer som
+    driver klimatets variabilitet på flera skalor såsom förändringar i jordens banelement, platttektonik,
+    vulkanism, växthusgaser, återkommande klimatmönster, återkopplingsmekanismer. Klimatmodelleringen
+    och det förutsägelser om det framtida klimatet.
+  instruction: Föreläsningar, seminarier samt projektarbete.
+  assessment: |-
+    Skriftlig examination (4 hp). Projektarbete (1hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46641
+  sha256: 3316ca5c8d819ce200d63be5dd75a27ac2fc66771628a797a3ca663843d5850d
+  id: '46641'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

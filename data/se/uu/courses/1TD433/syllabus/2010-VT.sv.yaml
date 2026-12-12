@@ -1,0 +1,121 @@
+course: 1TD433
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Programmeringsteknik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1N
+  - field: Teknik
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp inom objektorienterad analys och design
+- id: LO2
+  text: använda dessa begrepp för att analysera enklare problem och designa lösningar
+- id: LO3
+  text: använda ett objektorienterat språk, t.ex. Java
+- id: LO4
+  text: skriva enklare program med flera samverkande klasser
+- id: LO5
+  text: förklara vad ett givet program utför
+- id: LO6
+  text: använda ett programmeringssystem för att utveckla program
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: |-
+    Ma D (områdesbehörighet 8)
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '8'
+sections:
+  entry_requirements: |-
+    Ma D (områdesbehörighet 8)
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande begrepp inom objektorienterad analys och design;
+    - använda dessa begrepp för att analysera enklare problem och designa lösningar;
+    - använda ett objektorienterat språk, t.ex. Java;
+    - skriva enklare program med flera samverkande klasser;
+    - förklara vad ett givet program utför;
+    - använda ett programmeringssystem för att utveckla program.
+  content: |-
+    Introduktion till programmering: syftet med programmering, programmeringsprocessens faser, programmering satt i sitt sammanhang genom exempel på tillämpningar, datorsystemet ur programmerarens synvinkel, programmeringsmiljöer.
+
+    Algoritmer: vad en algoritm är, programmet som algoritm, skillnaden i preciseringsgrad mellan vardagslivets algoritmer och datorprogram.
+
+    Grundläggande objektorienterad problemlösning: introduktion till objektorienterad analys och design, begreppen modell, klass, objekt, inkapsling, instansvariabel, konstruktor och metod.
+
+    Grundläggande datastrukturer, exemplifierade med Java: enkla datatyper och arrayer.
+
+    Grundläggande algoritmelement, exemplifierade med Java: tilldelning, villkor, repetitioner, aritmetiska och logiska uttryck, terminalbaserad in- och utmatning.
+
+    Grundläggande objektorienterad implementering, exemplifierade med Java: användning av färdiga klasser, definition av egna klasser och objekt.
+
+    Grundläggande programmeringsteknik: systematisk arbetsgång för problemanalys, programdesign, implementering, testning, felsökning samt dokumentation.
+
+    Användning av grafik och gränssnitt.
+  instruction: Undervisningen sker i form av föreläsningar, lektioner/laborationer och inlämningsuppgifter.
+  assessment: Skriftligt prov (2 hp) samt inlämningsuppgifter (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21117
+  sha256: 254e324ce4f114da0911ca48f24f98aa34e1803963d04e3fcfd853541596dd3b
+  id: '21117'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

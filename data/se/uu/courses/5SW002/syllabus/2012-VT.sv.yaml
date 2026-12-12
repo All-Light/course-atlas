@@ -1,0 +1,114 @@
+course: 5SW002
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Swahili 1
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2011-09-23'
+learning_outcomes:
+- id: LO1
+  text: redogöra för huvuddragen i swahilispråkets ortografi (skriftsystem), fonologi (ljudstruktur),
+    morfologi (ordbildningslära) och syntax (satslära) utifrån grundläggande språkvetenskaplig terminologi
+- id: LO2
+  text: redogöra för de viktigaste principiella skillnaderna mellan swahili och svenska vad gäller ortografi,
+    fonologi, morfologi och syntax
+- id: LO3
+  text: beskriva och praktiskt använda de grundläggande tempus- och aspektformerna hos verb, i jakande
+    och nekande konstruktioner
+- id: LO4
+  text: beskriva och praktiskt använda de vanligaste subjekts- och objektsformer hos verb, i jakande och
+    nekande konstruktioner
+- id: LO5
+  text: beskriva och praktiskt använda substantiv i de vanligaste substantivklasserna, samt kongruenssystemen
+    hos grundläggande adjektiv och pronomen
+- id: LO6
+  text: läsa upp elementära texter på swahili med ett begripligt uttal
+- id: LO7
+  text: översätta enkla meningar till och från swahili med hjälp av ett lexikon
+prerequisites:
+  text: |-
+    En B (områdesbehörighet 2).
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '2'
+sections:
+  entry_requirements: |-
+    En B (områdesbehörighet 2).
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    - redogöra för huvuddragen i swahilispråkets ortografi (skriftsystem), fonologi (ljudstruktur), morfologi (ordbildningslära) och syntax (satslära) utifrån grundläggande språkvetenskaplig terminologi,
+    - redogöra för de viktigaste principiella skillnaderna mellan swahili och svenska vad gäller ortografi, fonologi, morfologi och syntax,
+    - beskriva och praktiskt använda de grundläggande tempus- och aspektformerna hos verb, i jakande och nekande konstruktioner,
+    - beskriva och praktiskt använda de vanligaste subjekts- och objektsformer hos verb, i jakande och nekande konstruktioner,
+    - beskriva och praktiskt använda substantiv i de vanligaste substantivklasserna, samt kongruenssystemen hos grundläggande adjektiv och pronomen,
+    - läsa upp elementära texter på swahili med ett begripligt uttal,
+    - översätta enkla meningar till och från swahili med hjälp av ett lexikon.
+  content: Nybörjarkurs i modern swahili, i första hand det moderna tal- och litteraturspråket. Den allmänna
+    fonetikens och grammatikens grundbegrepp och terminologi genomgås med tillämpning på swahilisspråkets
+    fonetiska system. Övningar i talspråk och intonation. Den moderna swahilins morfologi, ordbildningslära
+    och det väsentligaste av syntaxen. Läsning av elementära prosatexter och dialoger. Översättningsövningar
+    till och från swahili. Genomgång av en enklare handbok.
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: Studenterna visar resultaten av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga. De kan äga rum vid schemalagd tid och plats (t.ex.
+    inom ramen för ordinarie undervisning), eller vara sådana som studenten utför på egen hand. Föreskrifter
+    om detta föreligger vid kurstillfällets början.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24379
+  sha256: dfd823b201d7f90a8856bab712694bfb8b264343a884d9a5709989d27a491c79
+  id: '24379'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

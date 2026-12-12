@@ -1,0 +1,120 @@
+course: 1RT720
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Djupinlärning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1F
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: beskriva och tillämpa bakåtpropagering tillsammans med gradientmetoden och stokastiska gradientmetoder
+    för att optimera en modell
+- id: LO2
+  text: implementera från grunden ett fullt sammankopplat flerlagers neuronnät
+- id: LO3
+  text: förklara under- och överanpassning och vad som kan göras för att undvika dessa
+- id: LO4
+  text: jämföra och analysera olika slags regulariseringtekniker för djupa neuronnät
+- id: LO5
+  text: använda moderna miljöer för djupinlärning för att lösa praktiska databehandlings- och analysproblem
+- id: LO6
+  text: konstruera och analysera djupa neuronnät för bilddata, tidsseriedata och grafdata
+prerequisites:
+  text: 120 hp. Statistisk maskininlärning och fortsättningskurs i programmering genomgångna. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Statistisk maskininlärning
+          code: 1RT700
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Statistisk maskininlärning och fortsättningskurs i programmering genomgångna.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna;
+
+    - beskriva och tillämpa bakåtpropagering tillsammans med gradientmetoden och stokastiska gradientmetoder för att optimera en modell,
+    - implementera från grunden ett fullt sammankopplat flerlagers neuronnät,
+    - förklara under- och överanpassning och vad som kan göras för att undvika dessa,
+    - jämföra och analysera olika slags regulariseringtekniker för djupa neuronnät,
+    - använda moderna miljöer för djupinlärning för att lösa praktiska databehandlings- och analysproblem,
+    - konstruera och analysera djupa neuronnät för bilddata, tidsseriedata och grafdata.
+  content: Datadriven regression och klassificering, linjär klassificering, aktiveringsfunktioner, olika
+    kostnadsfunktioner, gradientbaserad optimering med bakåtpropagering. Faltningsneuronnät (CNN). Transformers.
+    Grafneuronnät (GNN). Storskaliga optimerings- och regulariseringstekniker för att träna djupa modeller.
+    Olika arkitekturer och tillämpningar. Möjligheter och begränsningar med djupinlärning.
+  instruction: Föreläsningar, laborationer, skriftliga uppgifter.
+  assessment: Skriftlig tentamen, muntlig och skriftlig redovisning av uppgifter.
+  other_directives: Kan inte ingå i en examen tillsammans med 1MD120 Djup maskininlärning för bildanalys.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49438
+  sha256: 95fe41d01fa42443b4c2eee7865aa1ea2f526db4ac239fb591d1bd47ec92f32d
+  id: '49438'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.509
+      decision: review
+      reasons:
+      - score 0.509 < 0.85 (residual_ratio 0.294)

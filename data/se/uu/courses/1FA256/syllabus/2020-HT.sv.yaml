@@ -1,0 +1,101 @@
+course: 1FA256
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Rymdprojekt
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-10'
+learning_outcomes:
+- id: LO1
+  text: lösa ett komplext vetenskapligt och tekniskt problem i projektform tillsammans med flera andra
+    personer
+- id: LO2
+  text: presentera lösningen m.h.a. adekvat vetenskaplig och teknisk terminologi både muntligt och skriftligt
+- id: LO3
+  text: redogöra för rymdverksamheten och dess speciella villkor
+prerequisites:
+  text: 180 hp inom fysik, matematik och teknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: fysik
+sections:
+  entry_requirements: 180 hp inom fysik, matematik och teknik.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - lösa ett komplext vetenskapligt och tekniskt problem i projektform tillsammans med flera andra personer
+    - presentera lösningen m.h.a. adekvat vetenskaplig och teknisk terminologi både muntligt och skriftligt
+    - redogöra för rymdverksamheten och dess speciella villkor
+  content: Kursen inleds med en kort introduktion till det vetenskapliga målet för en tänkt rymdexpedition.
+    Ekonomiska och tidsmässiga begränsningar för projektet preciseras samtidigt och kursdeltagarna ska
+    sedan, inom dessa givna ramar, utreda förutsättningarna för den tänkta rymdexpeditionen. Den fiktiva
+    expeditionen bygger på verkliga planer och liknar existerande, verkliga projekt inom internationella
+    rymdorganisationer. Större delen av kursen består av projektmöten med förberedda muntliga och skriftliga
+    inlägg av kursdeltagarna, men några genomgångar om rymdverksamhetens villkor, problem och metoder
+    ges även som stöd för arbetet. En stor del av arbetet sker genom gruppvisa diskussioner. Deltagarna
+    förväntas själva söka den information som behövs för att genomföra projektet. Slutredovisningen av
+    projektet utgörs av en skriftlig rapport där varje kursdeltagare skriver en egen del. Rapporten ska
+    vid kursens slut också presenteras för delar av det svenska rymdnäringslivet.
+  instruction: Undervisningen består av lektionsundervisning, projektmöten och redovisningar av kursdeltagarna.
+    Muntliga redovisningar och projektmöten är moment med obligatorisk närvaro.
+  assessment: |-
+    Betygsättning sker genom bedömning av muntliga och skriftliga presentationer. Förmåga att slutföra uppgifter inom angiven tid har betydelse för betyget.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39729
+  sha256: 8b5b751624cdea95c95ee6b04e03b9ef12acafa41bd0fce9fce230a3ab62f72d
+  id: '39729'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

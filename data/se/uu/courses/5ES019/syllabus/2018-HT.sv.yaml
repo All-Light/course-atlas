@@ -1,0 +1,86 @@
+course: 5ES019
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Estetik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Estetik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-11-10'
+prerequisites:
+  text: Estetik B, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Estetik B
+          code: 5ES011
+          credits: 30.0
+sections:
+  entry_requirements: Estetik B, 30 hp
+  learning_outcomes: Efter avslutad kurs förväntas studenten erhållit en fördjupning av de genom tidigare
+    studiekurser förvärvade kunskaperna i estetik.
+  content: |-
+    Kursen består av tre delar:
+
+    Konstens ursprung: natur eller kultur? (7,5 hp)
+
+    Uppsats (15 hp)
+
+    Valbar specialisering (7,5 hp)
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och handledning.
+  assessment: Kunskapskontrollen sker skriftligt och/eller genom examinerande seminarier, vmed undantag
+    av momentet "Uppsats, 15 hp" där examinationen sker dels genom författandet av en vetenskaplig uppsats,
+    dels genom försvar på den egna och opposition på annans uppsats.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35385
+  sha256: c64f2a842cdd75c630f3e3af2e099bee672efb1255f50c49b9c2137c90ab2fb6
+  id: '35385'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

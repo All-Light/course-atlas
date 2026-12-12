@@ -1,0 +1,140 @@
+course: 1TE748
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Konstruktion av trådlösa gränssnitt för inbyggda system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-20'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de ingående delarna i det trådlösa gränssnittet utgående från ett blockschema
+- id: LO2
+  text: dimensionera anpassningsnät för aktiva och passiva komponenter i RF-delen av inbyggda system med
+    hjälp av kretsmodeller och Smith-diagram
+- id: LO3
+  text: redogöra för olika typer av enskilda antenner och gruppantenner
+- id: LO4
+  text: beräkna brustemperatur och brusfaktor för passiva komponenter och förklara hur dessa begrepp kommer
+    in i ett blockschema eller för en diskret komponent i radiodelen i ett gränssnitt
+- id: LO5
+  text: beskriva konstruktionen av några olika typer av förstärkare och avancerade blandare
+- id: LO6
+  text: konstruera, realisera och utvärdera ett trådlöst gränssnitt bestående av antenn, förstärkare och
+    blandare
+modules:
+- name: Skriftlig och muntlig examination vid kursens slut
+  credits: 4.0
+- name: Laborationer
+  credits: 0.5
+- name: Redovisning av konstruktionsuppgifter
+  credits: 0.5
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Elektronik I, Elektromagnetism II och en av kurserna
+    Tillämpad analog elektronik och Analog elektronik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+        - kind: course
+          title: Elektromagnetism II
+          code: 1TE626
+        - kind: course
+          title: Tillämpad analog elektronik
+          code: 1TM012
+        - kind: course
+          title: Analog elektronik
+          code: 1TE770
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Elektronik I, Elektromagnetism II och
+    en av kurserna Tillämpad analog elektronik och Analog elektronik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de ingående delarna i det trådlösa gränssnittet utgående från ett blockschema,
+    - dimensionera anpassningsnät för aktiva och passiva komponenter i RF-delen av inbyggda system med hjälp av kretsmodeller och Smith-diagram,
+    - redogöra för olika typer av enskilda antenner och gruppantenner,
+    - beräkna brustemperatur och brusfaktor för passiva komponenter och förklara hur dessa begrepp kommer in i ett blockschema eller för en diskret komponent i radiodelen i ett gränssnitt,
+    - beskriva konstruktionen av några olika typer av förstärkare och avancerade blandare,
+    - konstruera, realisera och utvärdera ett trådlöst gränssnitt bestående av antenn, förstärkare och blandare.
+  content: Historien bakom inbyggda system och Internet of Things. Transmissionsledningsteori. Smith-diagrammet.
+    Olika typer av planara ledningar som Stripline och Microstripline. Förluster och dämpning i transmissionsledningar.
+    Impedans och Spridningsmatriserna. Metoder för impedansanpassning. Resonatorer. Olika typer av passiva
+    mikrovågskomponenter inklusive hybrider. Brus i mikrovågskomponenter och brusfaktor. Antennteori.
+    Friis transmissionsekvation. Design av antennarrayer. Planara antenner och trådantenner. Konstruktion
+    av medeleffekts- och lågbrusförstärkare. Konstruktion av några olika typer av avancerade blandare.
+    Tillverkning av integrerade kretsar (MIC och MMIC) för mikrovågsområdet
+  instruction: Föreläsningar, laborationer och konstruktionsuppgifter.
+  assessment: |-
+    Skriftlig och muntlig examination vid kursens slut (4 hp), laborationer (0.5 hp) och redovisning av konstruktionsuppgifter (0.5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: |-
+    Kursen kan ej tillgodoräknas i examen tillsammans med 1TE719, Trådlösa gränssnitt för inbyggda system och andra tillämpningar.
+
+    Kursen kan ej heller ingå i samma examen som 1FA359, Kretskortskonstruktion med ECAD-verktyg II.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47690
+  sha256: e35263e771d43d8da46275adb06ee6a2fbde1fa7196ae9b9fff7a98989b13ffa
+  id: '47690'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

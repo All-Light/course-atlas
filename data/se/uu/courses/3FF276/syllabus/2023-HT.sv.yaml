@@ -1,0 +1,143 @@
+course: 3FF276
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Farmaceutisk bioinformatik med sekvensanalys
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A1N
+  - field: Läkemedelsutveckling
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2022-08-25'
+learning_outcomes:
+- id: LO1
+  text: beskriva bioinformatiska verktyg och metoder och förklara hur de kan användas inom läkemedelsforskning
+- id: LO2
+  text: använda bio- och kemoinformatiska programvaror, t.ex. för sekvensanalys, expressionsanalys, och
+    struktur-aktivitetsbaserade metoder
+- id: LO3
+  text: konfigurera, populera och extrahera information med hjälp av relationsdatabaser och Structured
+    Query Language (SQL)
+- id: LO4
+  text: lokalisera relevant information i biologiska och kemiska databaser
+- id: LO5
+  text: träna, validera och använda prediktiva modeller baserade på biokemiska data
+- id: LO6
+  text: träna, validera och använda Deep Learning modeller med Convolutional Neural Networks baserat på
+    mikroskopibilder
+- id: LO7
+  text: beskriva och utföra enklare sekvensanalys
+- id: LO8
+  text: beskriva systembiologiska frågeställningar och konstruera biologiska nätverk
+modules:
+- name: För godkänd kurs krävs, förutom godkänd tentamen
+  credits: 4.5
+- name: Obligatoriska moment
+  credits: 3.0
+prerequisites:
+  text: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, kemi, läkemedelsutveckling, naturvetenskap
+    och/eller teknik. Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicin
+      - any_of:
+        - kind: course
+          title: läkemedelsutveckling
+          code: 3FK229
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, kemi, läkemedelsutveckling,
+    naturvetenskap och/eller teknik. Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter fullgjord kurs ska studenten kunna:
+
+    - beskriva bioinformatiska verktyg och metoder och förklara hur de kan användas inom läkemedelsforskning
+    - använda bio- och kemoinformatiska programvaror, t.ex. för sekvensanalys, expressionsanalys, och struktur-aktivitetsbaserade metoder
+    - konfigurera, populera och extrahera information med hjälp av relationsdatabaser och Structured Query Language (SQL)
+    - lokalisera relevant information i biologiska och kemiska databaser
+    - träna, validera och använda prediktiva modeller baserade på biokemiska data
+    - träna, validera och använda Deep Learning modeller med Convolutional Neural Networks baserat på mikroskopibilder
+    - beskriva och utföra enklare sekvensanalys
+    - beskriva systembiologiska frågeställningar och konstruera biologiska nätverk
+  content: Kursen innehåller teori och metoder för bioinformatisk analys samt grunderna för hur bioinformatiska
+    verktyg kan användas för att lösa problem inom farmaceutiskt område. Kursen innehåller introduktion
+    och historik till farmaceutisk bioinformatik, representation av biologiska och kemiska data i datorer,
+    biologiska och kemiska databaser. Kursen börjar med en kort och intensiv introduktion till Linux,
+    programmering i Python, samt arbete med datorkluster. Kursen innehåller därutöver teori och metoder
+    för analys av experimentella biologiska data, sekvensanalys, expressionsanalys, prediktiv modellering,
+    validering av modeller, struktur-aktivitetsanalyser, Deep Learning och applikationer inom farmaceutisk
+    bioinformatik. För storskaliga analyser kommer högpresterande datorresurser att användas.
+  instruction: 'Undervisningen sker i form av föreläsningar och datorövningar. Obligatoriska moment: datorlaborationer
+    och inlämningsuppgifter. Kursen kan komma att ges på engelska.'
+  assessment: |-
+    Skriftlig tentamen sker i slutet av kursen. För godkänd kurs krävs, förutom godkänd tentamen (4,5 hp), godkänt resultat på
+
+    obligatoriska moment (3 hp). Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats. Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: |-
+    Kursen kan inte ingå i examen tillsammans med kurserna Farmaceutisk bioinformatik 3FF575 eller 8FF575 då innehållet delvis är detsamma.
+
+    Ersätter och motsvarar kurs 3FF576 Farmaceutisk bioinformatik med sekvensanalys, 7.5 högskolepoäng.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47357
+  sha256: c96047653a34543864f30ecd731172b353be0a7da0a50686107167ad00f284ab
+  id: '47357'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

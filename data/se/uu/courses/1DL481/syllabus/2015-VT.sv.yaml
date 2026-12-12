@@ -1,0 +1,106 @@
+course: 1DL481
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Algoritmer och datastrukturer III
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-03-12'
+learning_outcomes:
+- id: LO1
+  text: använda avancerade standardmetoder inom algoritmteori, såsom perfect hashing och heltalsprogrammering
+- id: LO2
+  text: analysera NP-fullständighet
+- id: LO3
+  text: använda sig av analysmetoder inom områden som amorterad analys, randomiserade algoritmer
+modules:
+- name: Muntlig och skriftlig redovisning av uppgifter
+  credits: 2.0
+- name: Skriftlig tentamen
+  credits: 3.0
+prerequisites:
+  text: 120 hp, varav matematik 30 hp och datavetenskap 45 hp, inklusive Algoritmer och datastrukturer
+    II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 45.0
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer II
+          code: 1DL231
+sections:
+  entry_requirements: 120 hp, varav matematik 30 hp och datavetenskap 45 hp, inklusive Algoritmer och
+    datastrukturer II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - använda avancerade standardmetoder inom algoritmteori, såsom perfect hashing och heltalsprogrammering;
+    - analysera NP-fullständighet;
+    - använda sig av analysmetoder inom områden som amorterad analys, randomiserade algoritmer.
+  content: Avancerade och moderna algoritmiska tekniker och analysmetoder. Avancerade standardmetoder
+    inom algoritmteori, såsom perfect hashing och heltalsprogrammering, NP-fullständighet, analysmetoder
+    inom områden som amorterad analys, randomiserade algoritmer. Anknytning till modern forskning inom
+    området.
+  instruction: Föreläsningar, laborationer, lektioner.
+  assessment: Muntlig och skriftlig redovisning av uppgifter, 2 hp, samt skriftlig tentamen, 3 hp.
+  transitional: Kursen kan ej tillgodoräknas i examen tillsammans med kurserna Algoritmer och datastrukturer
+    (DV)3/III (1DL104, 1DL113, 1DL030) och Avancerad algoritmik (1DL480).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30715
+  sha256: 0df24fc2187da11f7c4f5cfba953af794d42964f5889ce3c734b8973179051bc
+  id: '30715'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

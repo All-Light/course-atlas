@@ -1,0 +1,115 @@
+course: 1FA599
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Examensarbete C i fysik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-08-30'
+learning_outcomes:
+- id: LO1
+  text: visa förmåga att söka, samla, värdera och kritiskt tolka relevant information i en problemställning
+    samt att kritiskt diskutera företeelser, frågeställningar och situationer
+- id: LO2
+  text: visa förmåga att självständigt identifiera, formulera och lösa problem samt att genomföra uppgifter
+    inom givna tidsramar
+- id: LO3
+  text: visa förmåga att muntligt och skriftligt redogöra för och diskutera information, problem och lösningar
+    i dialog med olika grupper
+- id: LO4
+  text: visa sådan färdighet som fordras för att självständigt arbeta inom det område som utbildningen
+    avser
+prerequisites:
+  text: 60 hp i fysik varav minst 20 hp inom kvantfysik (t.ex. kvantmekanik, atom- och molekylfysik, kärnfysik,
+    fasta tillståndets fysik)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: atom- och molekylfysik
+          code: 1FA681
+      - any_of:
+        - kind: course
+          title: kärnfysik
+          code: 1FA346
+sections:
+  entry_requirements: 60 hp i fysik varav minst 20 hp inom kvantfysik (t.ex. kvantmekanik, atom- och molekylfysik,
+    kärnfysik, fasta tillståndets fysik)
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna:
+
+    - visa förmåga att söka, samla, värdera och kritiskt tolka relevant information i en problemställning samt att kritiskt diskutera företeelser, frågeställningar och situationer.
+    - visa förmåga att självständigt identifiera, formulera och lösa problem samt att genomföra uppgifter inom givna tidsramar.
+    - visa förmåga att muntligt och skriftligt redogöra för och diskutera information, problem och lösningar i dialog med olika grupper.
+    - visa sådan färdighet som fordras för att självständigt arbeta inom det område som utbildningen avser.
+  content: Inom kursen genomför studenten ett självständigt projektarbete i fysik. I detta arbete används
+    och tränas de färdigheter och förmågor som skall uppnås enligt målen för en kandidatexamen. Inom projektet
+    tillämpar studenten sina inhämtade kunskaper och erfarenheter i fysik på en specifik problemställning.
+    Projektet är vanligtvis av forsknings- eller utvecklingskaraktär.
+  instruction: Undervisningen utformas individuellt beroende på projektets inriktning. Individuell handledning
+    men även andra undervisningsformer kan förekomma. Kursen avslutas med ett redovisningsseminarium.
+  assessment: Kursen examineras utifrån det genomförda arbetet samt den skriftliga och muntliga redovisningen
+    av detta.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12161
+  sha256: 76d28487905b58505693e6d43ced1f4772715d6f46a9d131dabb2e76504904cf
+  id: '12161'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

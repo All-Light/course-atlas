@@ -1,0 +1,123 @@
+course: 3MG011
+institution: uu
+lang: sv
+valid_from: 2011-HT
+variant: 4
+title: Medicinsk genetik
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk vetenskap
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Programkommittén för masterprogrammen vid medicinska fakulteten
+  'on': '2014-08-21'
+learning_outcomes:
+- id: LO1
+  text: ha en god förståelse av molekylära och cellulära händelser vid uppkomst, utveckling och diagnostik
+    av genetiska sjukdomar inkluderande cancer
+- id: LO2
+  text: kunna analysera, bearbeta och formulera vetenskapliga frågeställningar inom ämnesområdet samt
+    ha en översikt av aktuell humangenetisk forskning
+- id: LO3
+  text: kunna redogöra för aktuella tekniker som används inom forskning, diagnostik och behandling
+prerequisites:
+  text: 120 hp på biologi-, biomedicin-, läkar- eller civilingenjörsprogrammet molekylär bioteknik, innehållande
+    kurser i kemi, biokemi om 30 hp, cell- och molekylärbiologi samt genetik om 30 hp, eller motsvarande
+    internationell utbildning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: på biologi-
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: genetik
+          code: 1BG604
+      - any_of:
+        - kind: credits
+          min: 30.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp på biologi-, biomedicin-, läkar- eller civilingenjörsprogrammet molekylär
+    bioteknik, innehållande kurser i kemi, biokemi om 30 hp, cell- och molekylärbiologi samt genetik om
+    30 hp, eller motsvarande internationell utbildning.
+  learning_outcomes: |-
+    Kursen avser att ge en fördjupad kunskap om det humana genomet och betydelsen av genetiska faktorer vid uppkomst av sjukdom samt bakomliggande molekylära mekanismer.
+
+    Efter godkänd kurs ska studenten
+
+    * ha en god förståelse av molekylära och cellulära händelser vid uppkomst, utveckling och diagnostik av genetiska sjukdomar inkluderande cancer
+
+    * kunna analysera, bearbeta och formulera vetenskapliga frågeställningar inom ämnesområdet samt ha en översikt av aktuell humangenetisk forskning
+
+    * kunna redogöra för aktuella tekniker som används inom forskning, diagnostik och behandling.
+  content: Kursen kommer att fokusera på genetisk variation och uppkomsten av genetiska sjukdomar hos
+    människan. Den aktuella kliniska diagnostiken och möjliga behandlingsterapier för genetiska sjukdomar
+    kommer att behandlas. Kursen kommer också att ge en översikt av den aktuella genetiska forskningen.
+    Genom teoretiska moment samt datorbaserade uppgifter lär sig studenterna att steg för steg bestämma
+    den molekylära orsaken till en sjukdom. Bioinformatiska verktyg används under hela kursen. Ett antal
+    aktuella tekniker för analys av geners struktur och funktion kommer att beskrivas. Vidare metoder
+    för genetisk kartläggning av en sjukdom (genetiska och fysiska kartor, kopplings- och associationsanalyser,
+    mikrosatelliter, SNP markörer) och analys av genetisk variation i populationer. I både teoretiska
+    och praktiska moment illustreras tillämpningen av DNA analyser för rättsgenetiska undersökningar.
+    Slutligen ingår etiska aspekter på utnyttjandet av DNA tekniken.
+  instruction: Undervisningen ges i form av föreläsningar, teoretiska och praktiska gruppövningar, samt
+    seminarier. Deltagande i kursens olika moment är obligatorisk. Kursen ges eventuellt på engelska.
+  assessment: |-
+    Kursen avslutas med en skriftlig tentamen. För godkänd kurs fordras godkänt deltagande i kursens alla moment, godkända uppgifter samt sluttentamina.
+
+    För denna kurs ges betygen VG Väl godkänd, G Godkänd, U Underkänd
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30129
+  sha256: ad7a29c757e6b6b2e504fdf17750944f36bc5aa896f1416143061bec33eb1d83
+  id: '30129'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.339
+      decision: review
+      reasons:
+      - score 0.339 < 0.85 (residual_ratio 0.407)

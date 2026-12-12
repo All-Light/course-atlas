@@ -1,0 +1,150 @@
+course: 1FA527
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Teknisk termodynamik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-15'
+learning_outcomes:
+- id: LO1
+  text: Beskriva och tillämpa begreppen arbete, värme, inre energi, entropi, temperatur, termodynamiska
+    observabler
+- id: LO2
+  text: Beskriva och tillämpa termodynamikens huvudsatser och tillståndsbeskrivnigar
+- id: LO3
+  text: Använda makroskopiska observabler och experimentella data i tekniska sammanhang
+- id: LO4
+  text: Beskriva utformningen av vanliga värmetekniska maskiner
+- id: LO5
+  text: Analysera kretsprocessers teoretiska funktion och använda dem i praktiska tillämpningar
+- id: LO6
+  text: Beräkna verkningsgrader för värmemotorer och värmepumpar
+- id: LO7
+  text: Beräkna värmeledning och värmestrålning i olika geometrier
+- id: LO8
+  text: Genomföra grundläggande värmetekniska beräkningar i MATLAB
+modules:
+- name: Godkända inlämningsuppgifter i MATLAB och godkända laborationer
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 4.0
+prerequisites:
+  text: |-
+    Envariabelanalys, Flervariabelanalys, Beräkningsvetenskap I (med MATLAB), Mekanik I eller motsvarande.
+
+    Elektromagnetism I eller motsvarande rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Envariabelanalys, Flervariabelanalys, Beräkningsvetenskap I (med MATLAB), Mekanik I eller motsvarande.
+
+    Elektromagnetism I eller motsvarande rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - Beskriva och tillämpa begreppen arbete, värme, inre energi, entropi, temperatur, termodynamiska observabler.
+    - Beskriva och tillämpa termodynamikens huvudsatser och tillståndsbeskrivnigar.
+    - Använda makroskopiska observabler och experimentella data i tekniska sammanhang.
+    - Beskriva utformningen av vanliga värmetekniska maskiner.
+    - Analysera kretsprocessers teoretiska funktion och använda dem i praktiska tillämpningar.
+    - Beräkna verkningsgrader för värmemotorer och värmepumpar
+    - Beräkna värmeledning och värmestrålning i olika geometrier.
+    - Genomföra grundläggande värmetekniska beräkningar i MATLAB.
+  content: |-
+    Energiöverföring och energianalys av öppna och slutna system. Rena substanser och fasövergångar samt hur dessa beskrivs genom relationer mellan tillståndsvariabler.
+
+    Tillståndsekvationer inklusive ideala gaslagen, tillståndsdiagram och tillståndstabeller samt hur dessa används i beräkningar för olika tillämpningar. Användning av tekniska diagram som Mollier- och Ts-diagram.
+
+    Klassisk kinetisk gasteori. Maxwells hastighetsfördelning. Specifik värme.
+
+    Värmeledning i olika geometrier, konvektion, värmestrålning. Stefan-Boltzmanns och Wiens lagar.
+
+    Termodynamikens huvudsatser och deras betydelser.
+
+    Carnotcykeln för värmemotor och värmepump/kylmaskin. Kretsprocessers verkningsgrad. Tekniskt arbete.
+
+    Begreppet entropi utifrån kretsprocesser och Boltzmanns entropiformel.
+
+    Kolvmaskiner och gascykler, inklusive Otto,- Diesel-, och Braytoncykeln.
+
+    Ideala ångcykler (Rankinecykeln) med värmeväxlare, ånggenerator, turbin och kondensor.
+
+    Isentropa processer och isentrop verkningsgrad samt hur man räknar på detta i tekniska sammanhang.
+
+    Framtagning av observabler ur tillståndsekvationer genom omskrivning och integrering av partiella derivator. Maxwells relationer.
+  instruction: Föreläsningar, lektioner, laborationer. Handledning vid inlämningsuppgifter. Studiebesök
+    till värmeteknisk anläggning.
+  assessment: Godkända inlämningsuppgifter i MATLAB och godkända laborationer (1 hp). Laborationerna examineras
+    med muntlig presentation i seminarieform. Skriftlig tentamen (4 hp). Om ett bonussystem används, ges
+    endast bonus vid sluttentamen och vid första ordinarie omtentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25123
+  sha256: 27b17ca709a2d92fa086a24121c30af34dc0f822dd202720ac07cd2cce856bf5
+  id: '25123'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

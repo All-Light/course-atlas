@@ -1,0 +1,111 @@
+course: 1FA158
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Symmetri i fysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: skilja mellan gaugesymmetrier och globala symmetrier
+- id: LO2
+  text: analysera gruppers roll för att generera symmetritransformationer
+- id: LO3
+  text: tillämpa symmetriprinciper inom kvantfältteori
+- id: LO4
+  text: redogöra för grundläggande begrepp för spontant symmetribrott
+- id: LO5
+  text: hitta icke-triviala lösningar i kvantfältteori
+prerequisites:
+  text: 120 hp med Analytisk mekanik och Speciell relativitetsteori. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Analytisk mekanik
+          code: 1FA163
+      - any_of:
+        - kind: course
+          title: Speciell relativitetsteori
+          code: 1FA156
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med Analytisk mekanik och Speciell relativitetsteori. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - skilja mellan gaugesymmetrier och globala symmetrier,
+    - analysera gruppers roll för att generera symmetritransformationer,
+    - tillämpa symmetriprinciper inom kvantfältteori,
+    - redogöra för grundläggande begrepp för spontant symmetribrott,
+    - hitta icke-triviala lösningar i kvantfältteori.
+  content: |-
+    Gaugesymmetrier och globala symmetrier, tillämpningar av gruppteori för symmetrier, icke-abelska gaugeteorier, spontant symmetribrott och Goldstones teorem, Breit-Englert-Higgs-effekten.
+
+    Icke-triviala klassiska lösningar: Kinks, vortices, Skyrmions och magnetiska monopoler.
+
+    Kvantisering av gaugefält, Faddeev-Popov-förfarandet och Ward-identiteterna, Becchi-Rouet-Stora-Tyutin (BRST) symmetri, supersymmetri.
+  instruction: Föreläsningar i seminarieform med aktivt deltagande.
+  assessment: |-
+    Skriftlig tentamen i kombination med frivilliga inlämningsuppgifter som kan ge bonus vid tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44934
+  sha256: 833c33121acfa3aaa71f0e7429f0a8b5efde11f5e64e7f215c4643c5cc68ecde
+  id: '44934'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

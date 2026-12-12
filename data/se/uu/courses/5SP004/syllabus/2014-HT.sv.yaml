@@ -1,0 +1,119 @@
+course: 5SP004
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Spanska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Spanska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-02-26'
+prerequisites:
+  text: Grundläggande behörighet och Spanska 3, Engelska 6 eller Spanska steg 3, Engelska B (områdesbehörighet
+    A2/2) eller Introduktionskurs i spanska A11 och A12 eller Nybörjarkurs i spanska
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+        - kind: course
+          title: Introduktionskurs i spanska A11
+          code: 5SP000
+sections:
+  entry_requirements: Grundläggande behörighet och Spanska 3, Engelska 6 eller Spanska steg 3, Engelska
+    B (områdesbehörighet A2/2) eller Introduktionskurs i spanska A11 och A12 eller Nybörjarkurs i spanska
+  learning_outcomes: |-
+    Utbildningen är huvudsakligen inriktad på språkfärdighetsträning och syftar till att lägga en säker grund för den praktiska användningen av spanska. Färdigheten ska omfatta god förståelse av enklare spansk normalprosa och vardagligt talspråk, samt god förmåga att uttrycka sig muntligt och skriftligt på spanska. För studerande inom lärarutbildningarna skall kursen också ge insikter i ämnesdidaktik.
+
+    Efter avslutad kurs ska studenten:
+
+    • i tal och skrift kunna uttrycka sig klart och tydligt på spanska
+
+    • kunna redogöra för huvuddragen i de spanskspråkiga ländernas historia,
+
+    geografi och samhällsförhållanden
+
+    • kunna läsa, förstå och analysera spanskspråkig skönlitteratur och
+
+    sakprosa
+
+    • självständigt kunna söka information med hjälp av olika medier
+  instruction: Se ovan under Innehåll.
+  assessment: |-
+    Examination sker både muntligt och skriftligt samt genom fortlöpande bedömning. Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    För att erhålla betyget Väl godkänd på hela kursen krävs att detta betyg erhållits på minst 18 högskolepoäng, vari ska ingå delkurs 1.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första.
+  other_directives: |-
+    Samtliga studerande genomgår vid studiernas början ett diagnostiskt prov. Med ledning av detta prov ges studierådgivning. Under de första veckorna uppmärksammas studietekniska frågor.
+
+    För tillträde till fortsättningskurs Spanska B krävs minst 22 högskolepoäng på baskurs Spanska A, vari ska ingå delkurs 1.
+
+    Kursen får ej medtas i examen tillsammans med Introduktionskurs i spanska A 11 eller A 12, Spanska A 2 eller Spanska A 211 eller A 212.
+
+    På delkurser och delmoment om 1-2,5 hp tillämpas den tvågradiga betygsskalan Godkänd och Underkänd.
+  transitional: Studenter som antagits till lärarprogrammet före ht 2010 och som väljer kurser inom programmet
+    omfattas inte av områdesbehörigheter, utan följer de gamla behörighetsreglerna (Sv B/Sv2 B, En A,
+    Ma B).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29704
+  sha256: 50fbccfec357ea4fa895f5e11e6c637c5d4ac11a1a7441d48f1b45317ae3bbe9
+  id: '29704'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kunna redogöra för huvuddragen i de spanskspråkiga ländernas
+        historia geografi o'''
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 18.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.624
+      decision: provisional
+      reasons:
+      - score 0.624 < 0.85 (residual_ratio 0.217)

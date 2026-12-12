@@ -1,0 +1,113 @@
+course: 1DT106
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Programmering av inbyggda system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: Utveckla låg-nivå inbyggd programvara med hjälp av högnivåspråk som t.ex. C
+- id: LO2
+  text: Förklara de viktigaste egenskaperna hos realtidsoperativsystem och deras användning i inbyggda
+    program
+- id: LO3
+  text: Använda programmerings mönster där hänsyn tas till begränsningar hos inbyggda makinvaruplattformar,
+    som t.ex. minnesstorlek, processcykler och bandbredd
+- id: LO4
+  text: Förklara grundläggande mekanismer för feltolerans och felåterhämtning
+- id: LO5
+  text: Förklara grundläggande tillvägagångssätt för validering av funktionalitet hos inbyggda system
+modules:
+- name: Det teoretiska momentet omfattar
+  credits: 3.0
+- name: Det praktiska momentet omfattar
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur och Operativsystem. Realtidssystem.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Realtidssystem
+          code: 1DT004
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur och Operativsystem. Realtidssystem.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenterna kunna:
+
+    - Utveckla låg-nivå inbyggd programvara med hjälp av högnivåspråk som t.ex. C.
+    - Förklara de viktigaste egenskaperna hos realtidsoperativsystem och deras användning i inbyggda program.
+    - Använda programmerings mönster där hänsyn tas till begränsningar hos inbyggda makinvaruplattformar, som t.ex. minnesstorlek, processcykler och bandbredd.
+    - Förklara grundläggande mekanismer för feltolerans och felåterhämtning.
+    - Förklara grundläggande tillvägagångssätt för validering av funktionalitet hos inbyggda system.
+  content: 'Kursen täcker in följande områden: utvecklingsmiljöer för inbyggda programvara, resursmedveten
+    programmering, maskinnära programmering, utveckling av multi-trådad programvara, inter-processkommunikation
+    med delade minnen och meddelandeöverföring, programmering baserad på realtidsoperativsystem, felsökning
+    och testning, feltolerans, felåterhämtning och felhantering'
+  instruction: Föreläsningar, lektioner, inlämningsuppgifter och laborationer.
+  assessment: Kursen examineras med tentamen och uppgifter. Det teoretiska momentet omfattar 3 hp och
+    det praktiska momentet omfattar 2 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32274
+  sha256: b0f16519642e5dc8e34e2cd4127d5097e56ca6b5a270b5214dd18d112a7dad10
+  id: '32274'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

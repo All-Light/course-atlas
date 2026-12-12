@@ -1,0 +1,117 @@
+course: 1TV443
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Avrinning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara och analysera hur avrinning bildas från olika ytor
+- id: LO2
+  text: beräkna avrinning från naturliga och mänskligt påverkade områden
+- id: LO3
+  text: genomföra statistisk analys av hydrologiska data
+- id: LO4
+  text: tillämpa en avrinningsmodell
+- id: LO5
+  text: analysera en avrinningsmodells styrkor och begränsningar
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Övningar
+  credits: 1.0
+prerequisites:
+  text: 120 hp, varav 90 hp inom något av huvudområdena teknik eller naturvetenskap inklusive Meteorologi,
+    hydrologi och miljömätteknik 15 hp och Markvetenskap 15 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: något av huvudområdena teknik
+        - kind: course
+          title: Meteorologi, hydrologi och miljömätteknik
+          code: 1TV015
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Markvetenskap
+          unresolved: true
+          credits: 15.0
+sections:
+  entry_requirements: 120 hp, varav 90 hp inom något av huvudområdena teknik eller naturvetenskap inklusive
+    Meteorologi, hydrologi och miljömätteknik 15 hp och Markvetenskap 15 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara och analysera hur avrinning bildas från olika ytor
+    - beräkna avrinning från naturliga och mänskligt påverkade områden
+    - genomföra statistisk analys av hydrologiska data
+    - tillämpa en avrinningsmodell
+    - analysera en avrinningsmodells styrkor och begränsningar
+  content: Teorier för avrinningsbildning. Beräkningsmetoder för avrinning från naturliga och hårdgjorda
+    ytor. Flodvågsberäkning. Avrinningsmodellering. Statistisk analys av hydrologiska data. Dimensionerande
+    flöden. Tätortshydrologi. Effekter av mänskliga ingrepp på avrinning och vattenförekomst.
+  instruction: Föreläsningar, lektioner och datorlaborationer.
+  assessment: |-
+    Skriftligt prov vid kursens slut (4 hp) samt övningar (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40065
+  sha256: abeb31a8d9f344eac36184739c355cc6d1fd354f7fd9714e74c094c356df89e6
+  id: '40065'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.821
+      decision: provisional
+      reasons:
+      - score 0.821 < 0.85 (residual_ratio 0.053)

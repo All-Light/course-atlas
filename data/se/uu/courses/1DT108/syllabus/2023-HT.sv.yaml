@@ -1,0 +1,119 @@
+course: 1DT108
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Programmering av inbyggda system, projekt
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: utveckla inbyggd programvara av hög kvalitet med hjälp av högnivåspråk som t.ex. C
+- id: LO2
+  text: utveckla inbyggda system baserat på realtidsoperativsystem
+- id: LO3
+  text: utveckla programvara på inbyggda maskinvaruplattformar där hänsyn tas till begränsningar som t.ex.
+    minnesstorlek, processcykler och bandbredd
+- id: LO4
+  text: utveckla korrekt och effektiv programvara med hjälp av felsökning och testverktyg
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur samt Operativsystem. Genomgången Realtidssystem. Genomgången
+    Programmering av inbyggda system. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Realtidssystem
+          code: 1DT004
+      - any_of:
+        - kind: course
+          title: Programmering av inbyggda system
+          code: 1DT106
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur samt Operativsystem. Genomgången Realtidssystem.
+    Genomgången Programmering av inbyggda system. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenterna kunna:
+
+    - utveckla inbyggd programvara av hög kvalitet med hjälp av högnivåspråk som t.ex. C,
+    - utveckla inbyggda system baserat på realtidsoperativsystem,
+    - utveckla programvara på inbyggda maskinvaruplattformar där hänsyn tas till begränsningar som t.ex. minnesstorlek, processcykler och bandbredd,
+    - utveckla korrekt och effektiv programvara med hjälp av felsökning och testverktyg.
+  content: 'Projektarbete i grupper som täcker in följande områden: utvecklingsmiljöer för inbyggda programvara,
+    resursmedveten programmering, maskinnära programmering, utveckling av multi-trådad programvara, inter-processkommunikation
+    med delade minnen och meddelandeöverföring, programmering baserad på realtidsoperativsystem, felsökning
+    och testning, feltolerans, felåterhämtning och felhantering.'
+  instruction: Projekt.
+  assessment: |-
+    Skriftlig och muntlig redovisning av projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47989
+  sha256: 5eeedda69a751fe6d171cbcf967080d7a96ea78c56398c298fb86a9a4da442ed
+  id: '47989'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

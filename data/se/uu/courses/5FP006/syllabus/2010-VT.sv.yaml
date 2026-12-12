@@ -1,0 +1,93 @@
+course: 5FP006
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Praktisk filosofi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2009-10-08'
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1)
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    kunna använda de begrepp och distinktioner som är nödvändiga för att kritiskt granska och ta ställning till argument
+
+    kunna läsa och förstå text som innehåller någon grad av formalisering av argument
+
+    kunna redogöra för några centrala praktisk-filosofiska problem
+
+    kunna analysera och kritiskt granska centrala normativa och värdemässiga frågor
+
+    kunna ge en systematisk behandling av vissa problem inom moralfilosofi
+
+    ha grundläggande kunskaper om värdeteori, normativa system och deras tillämpningar
+
+    kunna redogöra för huvuddragen i modern politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter
+  content: 'Kursen består av följande delar: Kritiskt tänkande 7,5 hp, Etik 7,5 hp, Värdeteori och metafysik
+    7,5 hp och politisk filosofi 7,5 hp'
+  instruction: Undervisning sker i form av föreläsningar och seminarier.
+  assessment: Varje del av kursen examineras separat genom en traditionell salsskrivning.
+  other_directives: Studenter som tidigare läst delkursen Kritiskt tänkande (eller motsvarande) inom Teoretisk
+    filosofi A ska istället för delkursen Kritiskt tänkande läsa delkursen Uppsatskurs 7,5 hp som ges
+    i form av en läskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20206
+  sha256: 2d9a9ccdecc73a73bddeb8aa23dc9ab68a9a042c9e96ab4d18887f01befc4960
+  id: '20206'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av följande delar: Kritiskt tänkande'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

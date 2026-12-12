@@ -1,0 +1,91 @@
+course: 2NE770
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: 'Nationalekonomi C: Examensarbete'
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Nationalekonomi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-01-24'
+prerequisites:
+  text: Nationalekonomi A och B 40 p/60 hp. Statistik 10 p/15 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+        - kind: credits
+          min: 15.0
+sections:
+  entry_requirements: Nationalekonomi A och B 40 p/60 hp. Statistik 10 p/15 hp.
+  learning_outcomes: Examensarbetet/uppsatsarbetet är avsett att ge övning i att självständigt och kritiskt
+    analysera olika ekonomiska problem med utnyttjande av tillgänglig vetenskaplig metodik och de kunskaper
+    som erhållits från övriga kurser, samt i att klart disponera och formulera en redovisning av analysresultaten.
+  instruction: |-
+    Undervisningen består av dels handledning med planeringsseminarium och mellanseminarium, dels en avslutande seminarieserie.
+
+    Deltagande i dessa seminarier är obligatoriskt.
+
+    Vidare ingår ett metodseminarium i inledningen till uppsatsarbetet och individuell handledning.
+  assessment: |-
+    Kursen examineras genom författande av en uppsats, som skall behandlas på ett seminarium med i förväg utsedda opponenter. Kursen förutsätter aktivt deltagande i ett antal obligatoriska seminarier med framläggande av uppsats, opposition etc.
+
+    Betygsgraderna är underkänd, godkänd eller väl godkänd.
+
+    För att slutbetyg skall erhållas krävs att en omarbetad version inlämnas till handledaren, där hänsyn tagits till de synpunkter som framförts vid slutseminariet.
+
+    Ytterligare ett krav för att slutbetyg skall erhållas är att varje student måste sända in sin uppsats via mail till granskningsföretaget Urkund. Detta för att undanröja alla misstankar om plagiat.
+  transitional: Kursen ges enligt högskoleförordning gällande före 1 juli 2007. Kursen ges för sista gången
+    läsåret 07/08.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11182
+  sha256: 48fe183377e081bbd59af21a643e885bf6b0d6362c479261c1145047f214eaaf
+  id: '11182'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

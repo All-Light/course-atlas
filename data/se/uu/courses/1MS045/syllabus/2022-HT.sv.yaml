@@ -1,0 +1,124 @@
+course: 1MS045
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Sannolikhetsteori och martingaler
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande egenskaper vid integration på sannolikhetsrum
+- id: LO2
+  text: redogöra för olika konvergenskoncept och konvergensresultat
+- id: LO3
+  text: formulera och tillämpa centrala satser inom sannolikhetsteori och martingalteori, samt kunna redogöra
+    för deras bevis
+- id: LO4
+  text: redogöra för finansiella modeller i diskret tid, samt beräkna replikerande strategier och priser
+    för finansiella derivat
+- id: LO5
+  text: använda kursens teori, metoder och tekniker vid problemlösning
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 6.0
+- name: Inlämningsuppgifter under kursens gång
+  credits: 4.0
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Sannolikhetsteori II. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Sannolikhetsteori II
+          code: 1MS036
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Sannolikhetsteori II. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande egenskaper vid integration på sannolikhetsrum,
+    - redogöra för olika konvergenskoncept och konvergensresultat,
+    - formulera och tillämpa centrala satser inom sannolikhetsteori och martingalteori, samt kunna redogöra för deras bevis,
+    - redogöra för finansiella modeller i diskret tid, samt beräkna replikerande strategier och priser för finansiella derivat,
+    - använda kursens teori, metoder och tekniker vid problemlösning.
+  content: Sannolikhetsrum, sannolikhetsmått och slumpvariabler. Integration med avseende på ett sannolikhetsmått.
+    Olika konvergensbegrepp och konvergenssatser (monoton, Fatou, dominerad). Radon-Nikodym-derivata och
+    betingade väntevärden. "Fair games" och martingaler, submartingaler och supermartingaler. Doob "decomposition".
+    Stopptider och "optional sampling". Upp-passeringar och konvergens av martingaler. Doobs maximalolikhet
+    och martingal-transformer. Finansiella modeller med diskret tid. Självfinansierande portföljer, arbitragemöjligheter
+    och martingalmått. Fullständighet och optionsprissättning.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut (6hp) samt inlämningsuppgifter under kursens gång (4hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Sannolikhetsteori 1MS038.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45912
+  sha256: 771f46ddcc3242ad25d488879c237b67c1ed5752ba6c0781bad00082eba3c328
+  id: '45912'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

@@ -1,0 +1,74 @@
+course: 5KA417
+institution: uu
+lang: sv
+valid_from: 2013-VT
+variant: 2
+title: Aktuella debatter inom kulturantropologi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Kulturantropologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-01-28'
+prerequisites:
+  text: Behörig till kursen är den som antagits till någon av historisk-filosofiska fakultetens masterkurser
+    eller masterprogram eller har kandidatexamen inom humaniora eller samhällsvetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen inom humaniora eller samhällsvetenskap
+sections:
+  entry_requirements: Behörig till kursen är den som antagits till någon av historisk-filosofiska fakultetens
+    masterkurser eller masterprogram eller har kandidatexamen inom humaniora eller samhällsvetenskap.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31001
+  sha256: 0866fdde5752cede0fbd87504fb3092dcb4c812e4feef94979d0224c6211724d
+  id: '31001'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.233
+      decision: review
+      reasons:
+      - score 0.233 < 0.85 (residual_ratio 0.478)

@@ -1,0 +1,115 @@
+course: 1TE720
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Elektrisk mätteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-11'
+learning_outcomes:
+- id: LO1
+  text: välja elektroniska mätsystem och givare samt utföra fysikaliska experiment för att ge svar på
+    en problemställning
+- id: LO2
+  text: hantera de vanligaste elektroniska mätinstrumenten
+- id: LO3
+  text: koppla upp grundläggande elektronikkretsar utifrån ett givet schema
+- id: LO4
+  text: utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformningar av mätningar
+- id: LO5
+  text: analysera mätdata med MATLAB, Excel eller annat programmerings- och beräkningsverktyg
+- id: LO6
+  text: grunderna i skriftlig presentationsteknik
+- id: LO7
+  text: redovisa och försvara sina experimentella observationer
+modules:
+- name: Skriftligt tentamen vid kursens slut
+  credits: 3.0
+- name: Praktisk examination i labbet
+  credits: 1.0
+- name: Godkända laborationer samt godkänd utförlig rapport baserad på en laboration
+  credits: 1.0
+prerequisites:
+  text: Linjär algebra och geometri I, Envariabelanalys, Beräkningsvetenskap I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Linjär algebra och geometri I, Envariabelanalys, Beräkningsvetenskap I
+  learning_outcomes: |-
+    Kursen skall förbereda för fortsatta laborativa studier i tekniska och fysikaliska ämnen. Efter
+
+    godkänd kurs ska studenten kunna:
+
+    - välja elektroniska mätsystem och givare samt utföra fysikaliska experiment för att ge svar på en problemställning,
+    - hantera de vanligaste elektroniska mätinstrumenten,
+    - koppla upp grundläggande elektronikkretsar utifrån ett givet schema,
+    - utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformningar av mätningar,
+    - analysera mätdata med MATLAB, Excel eller annat programmerings- och beräkningsverktyg,
+    - grunderna i skriftlig presentationsteknik,
+    - redovisa och försvara sina experimentella observationer.
+  content: 'Grunden till fysikaliska mätningar, fysikaliska storheter och SI-enheter. Historisk utveckling
+    av fysikalisk-tekniska mätningar fram till dagens elektroniska mätmetoder. Elektriska mätinstrument
+    (digitalmultimeter, oscilloskop) samt övrigt laborativ utrustning. Elektroniska/elektrotekniska grundbegrepp
+    och deras tillämpning: spänning, ström, resistans/impedans, frekvens. Passiva linjära elektroniska
+    komponenter: motstånd, kondensator, spole. Enkla filterkretsar, jω-metoden för beräkning av den komplexa,
+    frekvensberoende impedansen. Tillämpning av elektroniska mätmetoder inom industri, vetenskap och teknik,
+    inbyggda och trådlösa system. Olika typer av givare, deras fysikaliska funktionsprinciper och tillämpningar.
+    Analys av insamlad mätdata: kurvanpassning efter fysikaliska modeller, mätosäkerhet, felkällor.'
+  instruction: Föreläsningar, lektioner, praktiska laborationer och datorlaborationer.
+  assessment: Skriftligt tentamen vid kursens slut (3 hp), praktisk examination i labbet (1 hp), godkända
+    laborationer samt godkänd utförlig rapport baserad på en laboration (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29053
+  sha256: 0a157f6cec138556bf693feac380393e048df5201b50604e9f18541a7aad1b41
+  id: '29053'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

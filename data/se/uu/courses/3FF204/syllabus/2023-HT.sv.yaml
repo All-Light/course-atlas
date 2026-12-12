@@ -1,0 +1,131 @@
+course: 3FF204
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Grundläggande farmakologi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2022-08-25'
+learning_outcomes:
+- id: LO1
+  text: definiera farmakologiska begrepp
+- id: LO2
+  text: beskriva läkemedels verkningsmekanismer genom att ange deras målproteiner
+- id: LO3
+  text: redogöra för läkemedels effekter och bieffekter på den mänskliga organismen
+- id: LO4
+  text: beskriva principerna bakom läkemedels absorption, distribution, metabolism och elimination
+- id: LO5
+  text: ha viss förståelse för farmakologisk metodik
+prerequisites:
+  text: 30 hp farmaceutisk vetenskap (t.ex. biokemi, cellbiologi, fysiologi, molekylärbiologi och toxikologi)
+    eller motsvarande naturvetenskaplig utbildning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: farmaceutisk vetenskap
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: toxikologi
+          candidates:
+          - 1BG209
+          - 3FX208
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp farmaceutisk vetenskap (t.ex. biokemi, cellbiologi, fysiologi, molekylärbiologi
+    och toxikologi) eller motsvarande naturvetenskaplig utbildning.
+  learning_outcomes: |-
+    Den studerande skall efter avslutad kurs besitta tillräcklig kunskap i farmakologi för att på olika sätt kunna bidraga till en säker och rationell läkemedelsanvändning i samhället. Detta uppnås genom att den studerande ska efter avslutad kurs kunna:
+
+    - definiera farmakologiska begrepp
+
+    - beskriva läkemedels verkningsmekanismer genom att ange deras målproteiner
+
+    - redogöra för läkemedels effekter och bieffekter på den mänskliga organismen
+
+    - beskriva principerna bakom läkemedels absorption, distribution, metabolism och elimination
+
+    Vidare ska studenten:
+
+    - ha viss förståelse för farmakologisk metodik
+  content: Kursen syftar till att ge den studerande kunskap om läkemedels verkningsmekanismer, effekter
+    och bieffekter i den mänskliga organismen samt deras användningsområden. Vidare ges en översiktlig
+    information om hur läkemedel absorberas, distribueras, metaboliseras och elimineras.
+  instruction: |-
+    Kursen är Internetbaserad och sker på halvfart. Undervisningen bedrivs i form av handledda självstudier via webbaserad undervisningsplattform, som också utnyttjas för gruppövningar, diskussioner och inlämningsuppgifter. Kommunikation mellan deltagare och lärare sker via webbplatsen samt via e-post.
+
+    Obligatoriska moment är inlämningsuppgifter, vilket sker via webbplatsen.
+  assessment: |-
+    Individuell skriftlig examination sker i slutet av kursen. För godkänd kurs krävs godkänt prov och godkända obligatoriska moment. Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Ersätter och motsvarar kursen 3FF122, Grundläggande farmakologi, 15 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47360
+  sha256: 41dfc6992f19fa117343accbfcaf8c24b36762776d097a9694c99fd2ded007fd
+  id: '47360'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.922
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.2)

@@ -1,0 +1,81 @@
+course: 5FP004
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Praktisk filosofi C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2012-10-17'
+prerequisites:
+  text: Praktisk filosofi B, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Praktisk filosofi B
+          code: 5FP003
+          credits: 30.0
+sections:
+  entry_requirements: Praktisk filosofi B, 30 hp
+  learning_outcomes: Efter genomgången kurs förväntas studenten erhållit en fördjupning av de genom tidigare
+    studiekurser förvärvade kunskaperna i praktisk filosofi.
+  content: Kursen består av tre delar. (1) Uppsats, 15 hp (2) En praktisk-filosofisk klassiker, 7,5 hp(3)
+    Valfri specialisering, 7,5 hp.
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: Examinationen av delen Uppsats, 10 poäng sker genom ventilering av den av studerandes självständigt
+    författade uppsatsen, examinationen på de övriga delarna sker genom inlämningsuppgifter och/eller
+    salsskrivningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26513
+  sha256: a0ebe9cd1179432996e321d537d138c4615885d24603e8af923062b9bb4de63d
+  id: '26513'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av tre delar. (1) Uppsats'''
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

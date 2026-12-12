@@ -1,0 +1,110 @@
+course: 1GE042
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Geomorfologi och jordens ytprocesser
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-13'
+learning_outcomes:
+- id: LO1
+  text: beskriva de exogena och endogena processerna i landskapet och deras betydelse för landformers
+    utveckling, samt särskilja de mekanismer som kontrollerar dessa processer
+- id: LO2
+  text: utvärdera hur variationer i klimat och miljö påverkar utvecklingen av landformer
+- id: LO3
+  text: bedöma hur olika skalor i tid och rum påverkar geomorfologiska processer
+- id: LO4
+  text: beskriva den historiska bakgrunden och de historiska koncepten inom geomorfologi
+- id: LO5
+  text: förklara och tillämpa geomorfologiska metoder som används i forskningen idag
+prerequisites:
+  text: Dynamiska geosystem 1GV014 (10 hp) eller Klimatvariationer 1ME404 (5 hp).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 1GV014
+      - any_of:
+        - kind: credits
+          min: 10.0
+        - kind: course
+          title: Klimatvariationer
+          code: 1ME404
+      - any_of:
+        - kind: course
+          code: 1ME404
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: Dynamiska geosystem 1GV014 (10 hp) eller Klimatvariationer 1ME404 (5 hp).
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - beskriva de exogena och endogena processerna i landskapet och deras betydelse för landformers utveckling, samt särskilja de mekanismer som kontrollerar dessa processer
+    - utvärdera hur variationer i klimat och miljö påverkar utvecklingen av landformer
+    - bedöma hur olika skalor i tid och rum påverkar geomorfologiska processer
+    - beskriva den historiska bakgrunden och de historiska koncepten inom geomorfologi
+    - förklara och tillämpa geomorfologiska metoder som används i forskningen idag
+  content: Under kursen behandlas olika aspekter inom geomorfologi såsom; historiska och grundläggande
+    principer; landformers utveckling i olika rums- och tidsperspektiv; fysikaliska och kemiska exogena
+    och endogena processer och deras växelverkan som formar landskapet; samspelet mellan geomorfologiska
+    processer och klimatet; människans roll i landskapets utveckling.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier, uppsatsskrivande, övningar och
+    exkursion. Deltagande i seminarier och exkursion samt inlämnande av uppsats är obligatoriskt.
+  assessment: Examinationen är uppdelad på en skriftlig tentamen 5 hp, deltagande i exkursioner, övningar
+    och seminarier 2 hp samt uppsats 3 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28613
+  sha256: f15e078c92d36fbb99dfafe6cf03800f635c873f8d2ffd4ef0269f1d2ca64a0d
+  id: '28613'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

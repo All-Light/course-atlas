@@ -1,0 +1,121 @@
+course: 2ST111
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Tidsserieekonometri
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-10-23'
+learning_outcomes:
+- id: LO1
+  text: ha en gedigen kunskap om grundläggande teman i modern tidsserieanalys
+- id: LO2
+  text: känna till och kunna använda begrepp och notation som ofta används i tidsserieanalys
+- id: LO3
+  text: känna till och kunna använda olika sannolikhetsteoretiska resultat för seriellt beroende observationer
+- id: LO4
+  text: känna till olika metoder för att estimera tidsseriemodeller
+- id: LO5
+  text: kunna välja lämplig modell och estimationsmetod för en given tidsserie
+- id: LO6
+  text: kunna tolka resultaten av en genomförd modellanpassning
+- id: LO7
+  text: vara medveten om begränsningar och eventuella felkällor i analysen
+prerequisites:
+  text: Kandidatexamen om 180 hp med 90 hp i statistik. Kursen ekonometrisk teori och metodik, 15 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp i statistik
+      - any_of:
+        - kind: course
+          title: ekonometrisk teori
+          code: 2NE821
+      - any_of:
+        - kind: credits
+          min: 15.0
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med 90 hp i statistik. Kursen ekonometrisk teori och metodik,
+    15 hp
+  learning_outcomes: |-
+    Kursen är en introduktion till tidsserieekonometri på avancerad nivå och behandlar grundläggande teman i modern tidsserieanalys. En student som gått kursen skall:
+
+    - ha en gedigen kunskap om grundläggande teman i modern tidsserieanalys
+
+    - känna till och kunna använda begrepp och notation som ofta används i tidsserieanalys
+
+    - känna till och kunna använda olika sannolikhetsteoretiska resultat för seriellt beroende observationer
+
+    - känna till olika metoder för att estimera tidsseriemodeller
+
+    - kunna välja lämplig modell och estimationsmetod för en given tidsserie
+
+    - kunna tolka resultaten av en genomförd modellanpassning
+
+    - vara medveten om begränsningar och eventuella felkällor i analysen
+  content: 'Differensekvationer. Vitt brus, stationäritet och ergodicitet. Stationära ARMA processer:
+    Box-Jenkins metod. Prediktion: Wold''s teorem, test för prediktiv noggrannhet. Maximum Likelihoodestimation.
+    Asymptotisk teori för seriellt beroende observationer. Vektor autoregressiva (VAR) processer. Kalman-filtret:
+    state-spacerepresentation. Generalized Method of Moments. Modeller för icke-stationära tidsserier:
+    enhetsrotsteori. Kointegration. Modeller för tidsserier med heteroskedasticitet: ARCH, GARCH. Modeller
+    för tidsserier med långt minne: ARFIMA.'
+  instruction: Undervisning ges i form av föreläsningar.
+  assessment: 'Examinationen sker genom ett skriftligt prov i slutet av kursen samt obligatoriska inlämningsuppgifter.
+    De betyg som kan fås på kursen är: icke godkänd, godkänd respektive väl godkänd.'
+  other_directives: Kursen ingår i masterprogrammet i statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30566
+  sha256: fed8407b0ebdee6c3f9f176cc3205c8da3569cd3b37277c1976b3be5eca31f51
+  id: '30566'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.835
+      decision: provisional
+      reasons:
+      - score 0.835 < 0.85 (residual_ratio 0.077)

@@ -1,0 +1,98 @@
+course: 1TS349
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Introduktion till byggnadsinformationsmodellering (BIM)
+credits: 4.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: skapa och effektivt utbyta information inom byggnadsprojekt med hjälp av verktyg för byggnadsinformationsmodellering
+    (BIM)
+- id: LO2
+  text: värdera möjligheter och begränsningar för BIM i ett givet sammanhang
+- id: LO3
+  text: förklara och diskutera grunderna i BIM för personer med byggteknisk bakgrund
+- id: LO4
+  text: skapa visuella presentationer av idéer med hjälp av BIM, för personer utan byggteknisk bakgrund
+prerequisites:
+  text: 120 hp, varav 90 hp inom byggteknik eller arkitektur
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: byggteknik
+sections:
+  entry_requirements: 120 hp, varav 90 hp inom byggteknik eller arkitektur
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - skapa och effektivt utbyta information inom byggnadsprojekt med hjälp av verktyg för byggnadsinformationsmodellering (BIM),
+    - värdera möjligheter och begränsningar för BIM i ett givet sammanhang,
+    - förklara och diskutera grunderna i BIM för personer med byggteknisk bakgrund,
+    - skapa visuella presentationer av idéer med hjälp av BIM, för personer utan byggteknisk bakgrund.
+  content: Introduktion till Building Information Modeling (BIM) och Autodesk Revit, skillnader mellan
+    BIM och datorstödd konstruktion (CAD). Grundläggande begrepp för BIM, inklusive familjer, användargränssnitt,
+    projektmallar, navigering och urval. Mer avancerade ämnen som platskonfiguration, solljusanalys, vertikala
+    skiljeväggar, murade element och materialegenskaper samt byggnadselement, såsom tak, väggar, trappor,
+    dörrar, fönster. Skapande av olika typer av vyer, generering av tekniska planer, beräkning av bebyggda
+    ytor, samt förberedelse av ritningar för export.
+  instruction: Föreläsningar, övningar och handledning av projektarbete.
+  assessment: Skriftlig quiz, skriftlig redovisning av övningar samt skriftlig och muntlig presentation
+    av projekt.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49853
+  sha256: 157f9a313b8272fb824a8bcb737eea858f0082b04c9f3faec320442ecfba0c79
+  id: '49853'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

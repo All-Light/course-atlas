@@ -1,0 +1,116 @@
+course: 1FA022
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Reaktorfysik med nukleär termohydraulik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: använda reaktorfysikaliska begrepp för att beskriva dynamiken i en lättvattenreaktor (LWR)
+- id: LO2
+  text: använda reaktorfysikaliska begrepp för att beskriva neutronflödets energi- och rumsfördelning
+    i en lättvattenreaktor
+- id: LO3
+  text: beskriva termiska och termodynamiska processer i ett kärnkraftverk, speciellt de i lättvattenreaktorer
+- id: LO4
+  text: lösa problem om värmetransport i olika LWR-system och förklara de termiska begränsningarna för
+    kärnkraftverkssystem under normal drift
+- id: LO5
+  text: i grupp utföra experiment vid en forskningsreaktor och redovisa resultaten i en teknisk rapport
+modules:
+- name: Inlämningsuppgifter
+  credits: 2.0
+- name: Skriftlig laborationsrapport
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom fysik/teknik. Grundkurs i funktionslära/envariabelanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik/teknik
+        - kind: course
+          title: envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: 60 hp inom fysik/teknik. Grundkurs i funktionslära/envariabelanalys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda reaktorfysikaliska begrepp för att beskriva dynamiken i en lättvattenreaktor (LWR);
+    - använda reaktorfysikaliska begrepp för att beskriva neutronflödets energi- och rumsfördelning i en lättvattenreaktor;
+    - beskriva termiska och termodynamiska processer i ett kärnkraftverk, speciellt de i lättvattenreaktorer;
+    - lösa problem om värmetransport i olika LWR-system och förklara de termiska begränsningarna för kärnkraftverkssystem under normal drift;
+    - i grupp utföra experiment vid en forskningsreaktor och redovisa resultaten i en teknisk rapport.
+  content: Kursen ger en översikt över de kärnfysikaliska principerna för lättvattenreaktorer och behandlar
+    begrepp så som fission, tvärsnitt, neutronflöde och radioaktivitet. Vidare behandlas tekniska termer
+    så som kriticitet, reaktivitet och femfaktorformeln och hur dessa påverkar dynamiska skeenden i en
+    lättvattenreaktor. För termohydrauliken ingår värmebalanser för lättvattenreaktorer, ånghalt och void,
+    voidkorrelationer, liksom värmeöverföring i reaktorkomponenter, kritiskt värmeflöde, kokning, dryout
+    och departure from nucleate boiling
+  instruction: |-
+    Föreläsningar, räkneövningar, datorövningar och studiebesök.
+
+    Obligatorisk laboration vid forskningsreaktor.
+  assessment: |-
+    Inlämningsuppgifter (2 hp), skriftlig laborationsrapport (1 hp) och skriftlig tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50979
+  sha256: f827394895bd22918fc4998ea7be317c70e81c4b0a4e037203b617a8c69765e3
+  id: '50979'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

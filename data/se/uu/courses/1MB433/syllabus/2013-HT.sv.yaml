@@ -1,0 +1,142 @@
+course: 1MB433
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Syntetisk biologi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Molekylär bioteknik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+  - field: Tillämpad bioteknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-04-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur naturligt förekommande organismer reglerar uttrycket av sina arvsanlag
+- id: LO2
+  text: biotekniskt förändra regleringen av ett arvsanlag
+- id: LO3
+  text: biotekniskt förändra egenskapen av ett arvsanlag
+- id: LO4
+  text: förklara, utvärdera och redovisa praktiska tillämpningar av syntetisk biologi
+- id: LO5
+  text: självständigt planera och utföra ett laborativt projekt med syfte att skapa ett replikerande system
+    med nya reglerbara egenskaper
+- id: LO6
+  text: tillämpa ett vetenskapligt och ingenjörsmässigt arbetssätt i planering, utförande, redovisning
+    och tolkning av avancerade experiment som behandlar en aktuell problemställning inom syntetisk biologi
+- id: LO7
+  text: kritiskt analysera vetenskaplig litteratur i området
+- id: LO8
+  text: presentera och försvara sammanfattningar baserade på originallitteratur i området
+- id: LO9
+  text: göra etiska överväganden inom området
+modules:
+- name: 'Delkurser: Laborationer'
+  credits: 5.0
+- name: Seminarier och symposium
+  credits: 1.0
+- name: Teori
+  credits: 4.0
+prerequisites:
+  text: Alt. 1) 120 hp inklusive Cellbiologi, Mikrobiologi, Genomik-experimentella metoder, Genombiologi.
+    Makromolekylära maskiner rekommenderas. Alt 2) Antagen till masterprogrammet Molekylär bioteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Mikrobiologi
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+sections:
+  entry_requirements: Alt. 1) 120 hp inklusive Cellbiologi, Mikrobiologi, Genomik-experimentella metoder,
+    Genombiologi. Makromolekylära maskiner rekommenderas. Alt 2) Antagen till masterprogrammet Molekylär
+    bioteknik.
+  learning_outcomes: |-
+    Genom kursen ska studenten uppnå fördjupad kunskap inom ämnesområdet syntetisk biologi.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för hur naturligt förekommande organismer reglerar uttrycket av sina arvsanlag
+    - biotekniskt förändra regleringen av ett arvsanlag
+    - biotekniskt förändra egenskapen av ett arvsanlag
+    - förklara, utvärdera och redovisa praktiska tillämpningar av syntetisk biologi
+    - självständigt planera och utföra ett laborativt projekt med syfte att skapa ett replikerande system med nya reglerbara egenskaper
+    - tillämpa ett vetenskapligt och ingenjörsmässigt arbetssätt i planering, utförande, redovisning och tolkning av avancerade experiment som behandlar en aktuell problemställning inom syntetisk biologi
+    - kritiskt analysera vetenskaplig litteratur i området
+    - presentera och försvara sammanfattningar baserade på originallitteratur i området
+    - göra etiska överväganden inom området
+  content: Arvsanlagens struktur, uttryck och reglering i prokaryota och eukaryota system, inklusive deras
+    virus. Avancerad bioteknisk metodik omfattande klonering, mutagenes, PCR-teknologi, syntes av nukleinsyror
+    och DNA sekvensbestämning. Experimentell karaktärisering av biomolekylers strukturella och funktionella
+    egenskaper. Bioinformatisk analys och karaktärisering av arvsanlag och biomolekyler. Grundläggande
+    teoretisk och datorbaserad modellering av replikerande system. Laborationer som belyser BioBrick klonering
+    som en arbetsmetodik inom syntetisk biologi. Etiska aspekter.
+  instruction: Undervisningen ges i form av föreläsningar, seminarier, laborationer och ett litteratursymposium.
+    Deltagande i seminarier, symposium, laborationer och därtill hörande lektionsundervisning är obligatorisk.
+  assessment: |-
+    Delkurser: Laborationer 5 hp; Seminarier och symposium 1 hp; Teori 4 hp
+
+    Delkursen laborationer fordrar genomförda laborationer redovisade enligt riktlinjerna. Aktivt deltagande, inklusive egen presentation av ett ämnesområde, fordras för delkursen seminarier och symposium. Teorin examineras genom skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27715
+  sha256: ae482f2dc836ae5c990e9afe7a13a0c02eb1428a2621631a78e1a9d7b35826e3
+  id: '27715'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

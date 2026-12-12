@@ -1,0 +1,87 @@
+course: 5FP003
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Praktisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-04-16'
+prerequisites:
+  text: Praktisk filosofi A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Praktisk filosofi A
+          code: 5FP006
+sections:
+  entry_requirements: Praktisk filosofi A
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha fördjupade kunskaper om praktiska filosofins
+    problem och teorier.
+  content: |-
+    Kursen består av fyra delar:
+
+    - Fördjupad kurs i etik 7,5 hp
+    - Fördjupad kurs i värdeteori 7,5 hp
+    - Fördjupad kurs i samhällsfilosofi 7,5 hp
+    - B-uppsats 7,5 hp
+
+    Programstudenter som läser kursen inom ramen för Kandidatprogram i kultur- och samhällsanalys byter ut delkursen Fördjupad kurs i värdeteori 7,5 hp mot en annan kurs på 7,5 hp som varierar från år till år. Det kan t ex vara Feministisk filosofi eller Bioetik.
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: Examinationen på de obligatoriska delkurserna sker genom inlämningsuppgifter. Examinationen
+    på B-uppsatsen sker genom ventilering av uppsatsen. Studenten ska också opponera på en annan students
+    uppsats.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36960
+  sha256: 41426b6479d5ff17a571a0be06b4a2bfaacc7dd51727e50db164ece52ad85d2c
+  id: '36960'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.797
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Fördjupad kurs i etik'''
+      - overview paragraph used; later paragraphs break it down
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

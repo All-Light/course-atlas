@@ -1,0 +1,78 @@
+course: 5HG014
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Att undervisa om Förintelsen och andra folkmord
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Förintelse- och folkmordsstudier
+    progression: AXX
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2012-09-11'
+prerequisites:
+  text: Behörig till kursen är den som antagits till någon av humanistisk-samhällsvetenskapliga vetenskapsområdets
+    magister- eller masterprogram respektive har kandidatexamen. Kunskaper i engelska motsv. Engelska
+    B.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: school_course
+          name: Engelska B
+sections:
+  entry_requirements: Behörig till kursen är den som antagits till någon av humanistisk-samhällsvetenskapliga
+    vetenskapsområdets magister- eller masterprogram respektive har kandidatexamen. Kunskaper i engelska
+    motsv. Engelska B.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23098
+  sha256: af24376a34bba450501309a1cb812432c8eb430c52c2dc89aa3ee747f9598680
+  id: '23098'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.11
+      decision: review
+      reasons:
+      - score 0.11 < 0.85 (residual_ratio 0.56)

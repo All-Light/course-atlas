@@ -1,0 +1,119 @@
+course: 1KB550
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Kemisk bindning med beräkningskemi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: förutsäga struktur, bindning och reaktivitet hos molekyler med hjälp av kvalitativ molekylorbital-
+    och valensbindningsteori
+- id: LO2
+  text: tillämpa viktiga fysikaliska/matematiska modeller inom teoretisk kemi och beräkningskemi för att
+    beskriva experimentellt mätbara kemiska egenskaper
+- id: LO3
+  text: jämföra och redogöra för teori och modeller med anknytning till dagens kvantkemiska och statistisk-mekaniska
+    beräkningsmetoder och förklara grundbegreppen inom statistisk termodynamik och kvantkemi
+- id: LO4
+  text: föreslå och motivera val av lämplig beräkningsmetod för att studera struktur, bindning och dynamik
+    inom olika områden av kemin
+- id: LO5
+  text: utföra olika typer av datorberäkningar relevanta för kemiska problemställningar och kritiskt analysera
+    de beräknade molekyl- och ensemble-egenskaperna
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+  credits: 6.0
+- name: Laborationerna motsvarar
+  credits: 4.0
+prerequisites:
+  text: 120 hp med 40 p/60 hp kemi eller motsv. Kvantmekanik, kemisk bindning och spektroskopi, 10 hp
+    eller motsv. rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 40 p/60 hp kemi
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: spektroskopi
+          code: 1KB750
+          credits: 10.0
+sections:
+  entry_requirements: 120 hp med 40 p/60 hp kemi eller motsv. Kvantmekanik, kemisk bindning och spektroskopi,
+    10 hp eller motsv. rekommenderas.
+  learning_outcomes: |-
+    Efter kursen skall den studerande kunna:
+
+    - förutsäga struktur, bindning och reaktivitet hos molekyler med hjälp av kvalitativ molekylorbital- och valensbindningsteori
+    - tillämpa viktiga fysikaliska/matematiska modeller inom teoretisk kemi och beräkningskemi för att beskriva experimentellt mätbara kemiska egenskaper
+    - jämföra och redogöra för teori och modeller med anknytning till dagens kvantkemiska och statistisk-mekaniska beräkningsmetoder och förklara grundbegreppen inom statistisk termodynamik och kvantkemi
+    - föreslå och motivera val av lämplig beräkningsmetod för att studera struktur, bindning och dynamik inom olika områden av kemin
+    - utföra olika typer av datorberäkningar relevanta för kemiska problemställningar och kritiskt analysera de beräknade molekyl- och ensemble-egenskaperna.
+  content: Elektrontäthet och kemisk bindning. Intermolekylära växelverkningar och kraftfält. Omgivningseffekter
+    i vätskor och kristaller. Kvalitativ MO- och VB-teori. Hartree-Fock-beräkningar. DFT-beräkningar.
+    Bas-set. Elektronkorrelationsmetoder. Grundläggande statistisk termodynamik, Monte Carlo- och molekyldynamiksimuleringar.
+    Geometrioptimeringar. Molekyl- och ensemble-egenskaper från beräkningskemiska data. Tillämpningar
+    av beräkningskemi för studier av molekylära, makromolekylära, material- och bulkegenskaper.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+    6 hp. Laborationerna motsvarar 4 hp. För godkänt slutbetyg krävs att alla delmoment bedömts godkända.
+    Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15509
+  sha256: 2848153f0a9e2fee534bebf2d1db028394b236724105b116cc6a7e1415a1c6df
+  id: '15509'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

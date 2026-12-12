@@ -1,0 +1,134 @@
+course: 3FF208
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Tillämpad farmaceutisk bioinformatik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2019-10-25'
+learning_outcomes:
+- id: LO1
+  text: Förklara prediktiv kemobioinformatisk modellering och visa hur den kan användas för att lösa problem
+    inom läkemedelsområdet och biovetenskaperna
+- id: LO2
+  text: Redogöra för bakgrunden till samt utföra och utvärdera modellering med "supervised" och "unsupervised"
+    maskininlärningsmetoder
+- id: LO3
+  text: Beräkna och använda kemiska deskriptorer för proteiner, peptider och organiska molekyler samt
+    med hjälp av kemobioinformatiska verktyg
+- id: LO4
+  text: Utföra klusteranalys samt förklara hur de kan användas för att lösa kemobioinformatiska problem
+    inom läkemedelsområdet
+- id: LO5
+  text: Självständigt kunna bygga enklare QSAR och proteokemometriska modeller, validera och tolka dem
+    samt kunna applicera modellerna för att lösa problem inom biovetenskaperna och läkemedelsområdet
+modules:
+- name: För godkänd kurs krävs, förutom godkänd tentamen
+  credits: 4.0
+- name: Godkänt resultat på obligatoriska moment
+  credits: 1.0
+prerequisites:
+  text: 150 hp kemi, biologi, biokemi, farmaci, medicin eller odontologi samt minst 4 hp från Farmaceutisk
+    bioinformatik
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: Farmaceutisk bioinformatik
+          code: 3FF275
+sections:
+  entry_requirements: 150 hp kemi, biologi, biokemi, farmaci, medicin eller odontologi samt minst 4 hp
+    från Farmaceutisk bioinformatik
+  learning_outcomes: |-
+    Studenten ska efter avslutad kurs kunna:
+
+    - Förklara prediktiv kemobioinformatisk modellering och visa hur den kan användas för att lösa problem inom läkemedelsområdet och biovetenskaperna.
+    - Redogöra för bakgrunden till samt utföra och utvärdera modellering med "supervised" och "unsupervised" maskininlärningsmetoder.
+    - Beräkna och använda kemiska deskriptorer för proteiner, peptider och organiska molekyler samt med hjälp av kemobioinformatiska verktyg.
+    - Utföra klusteranalys samt förklara hur de kan användas för att lösa kemobioinformatiska problem inom läkemedelsområdet.
+    - Självständigt kunna bygga enklare QSAR och proteokemometriska modeller, validera och tolka dem samt kunna applicera modellerna för att lösa problem inom biovetenskaperna och läkemedelsområdet.
+  content: |-
+    Kursen ger en översikt över statistiska modelleringsmetoder med applikationer inom läkemedelsområdet, biovetenskap och farmakologi och fokuserar på praktiska övningar där man löser problem med de olika metoderna.
+
+    Kursen omfattar specifikt:
+
+    1. Introduktion till statistisk modellering inom farmaceutisk bioinformatik.
+    2. Fördjupad genomgång av QSAR och proteokemometri samt deskriptorer för proteiner, peptider och organiska molekyler.
+    3. Genomgång av övervakade och oövervakade metoder för statistisk modellering/analys såsom PCA, PLS, SVM, random forest, k-NN.
+    4. Genomgång av klusteranalys och experimentell design och metoder/verktyg härför.
+    5. Introduktion och genomgång av det statistiska programmeringsspråket R.
+    6. Praktiska övningar i att beräkna deskriptorer för protein och peptidsekvenser samt organiska molekyler.
+    7. Praktiska övningar i klusteranalys.
+    8. Praktiska övningar i användning av PCA, PLS, SVM, random forest och k-NN.
+    9. Praktiska övningar i att bygga QSAR och proteokemometriska modeller.
+  instruction: Kursen ges i sin helhet på distans via Internet och tillgång till dator med Internetuppkoppling
+    är obligatoriskt. Arbetet sker individuellt genom självstudier av webbaserat material och datorövningar.
+    Inläsningsmaterialet varvas med interaktiva frågor. Kommunikation mellan student och lärarer sker
+    via webb och e-post där studenten har möjlighet att ställa frågor. Obligatoriska moment är interaktiva
+    frågor, vilka besvaras via webbplatsen. Kursen ges på engelska på halvtid (50%).
+  assessment: Skriftlig tentamen sker i slutet av kursen. För godkänd kurs krävs, förutom godkänd tentamen
+    (4 hp), godkänt resultat på obligatoriska moment (1 hp). Möjlighet att komplettera icke godkända obligatoriska
+    moment kan beredas tidigast vid nästa kurstillfälle och ges endast i mån av plats. Om särskilda skäl
+    finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras
+    på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets
+    samordnare.
+  other_directives: Kursen ersätter och motsvarar Tillämpad farmaceutisk bioinformatik 3FF777, 5.0 högskolepoäng.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42035
+  sha256: 9a056840eb9ddf79b05da39a1e48c4edd5d70d1be0953d96aaf4bc4f5b263400
+  id: '42035'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

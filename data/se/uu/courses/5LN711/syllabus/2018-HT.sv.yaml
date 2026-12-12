@@ -1,0 +1,123 @@
+course: 5LN711
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Maskinöversättning (avancerad nivå)
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Språkteknologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-04-12'
+learning_outcomes:
+- id: LO1
+  text: beskriva, tillämpa och kritiskt värdera metoder för manuell och automatisk utvärdering av maskinöversättning
+- id: LO2
+  text: analysera och kritiskt bedöma vetenskapliga publikationer inom området maskinöversättning
+- id: LO3
+  text: beskriva och kritiskt diskutera arkitekturen hos maskinöversättningssystem
+- id: LO4
+  text: självständigt bygga egna översättningsmodeller med hjälp av existerande verktyg samt utvärdera
+    och analysera översättningsresultatet
+- id: LO5
+  text: jämföra olika typer av maskinöversättningsstrategier, till exempel regelbaserad, statistisk och
+    neural maskinöversättning
+- id: LO6
+  text: implementera komponenter som ingår i översättningssystem eller som används för utvärdering eller
+    förbearbetning
+prerequisites:
+  text: Kandidatexamen samt (1) 60 hp språkteknologi/datorlingvistik, eller (2) 60 hp datavetenskap, eller
+    (3) 60 hp i något språkvetenskapligt ämne, 7,5 hp programmering och 7,5 hp logik/diskret matematik.
+    Kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: språkteknologi/datorlingvistik
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+        - kind: credits
+          min: 60.0
+          field: något språkvetenskapligt ämne
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logik/diskret matematik
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen samt (1) 60 hp språkteknologi/datorlingvistik, eller (2) 60 hp datavetenskap,
+    eller (3) 60 hp i något språkvetenskapligt ämne, 7,5 hp programmering och 7,5 hp logik/diskret matematik.
+    Kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten för att förtjäna betyget Godkänd minst kunna:
+
+    1. beskriva, tillämpa och kritiskt värdera metoder för manuell och automatisk utvärdering av maskinöversättning;
+    2. analysera och kritiskt bedöma vetenskapliga publikationer inom området maskinöversättning;
+    3. beskriva och kritiskt diskutera arkitekturen hos maskinöversättningssystem;
+    4. självständigt bygga egna översättningsmodeller med hjälp av existerande verktyg samt utvärdera och analysera översättningsresultatet;
+    5. jämföra olika typer av maskinöversättningsstrategier, till exempel regelbaserad, statistisk och neural maskinöversättning;
+    6. implementera komponenter som ingår i översättningssystem eller som används för utvärdering eller förbearbetning;
+  content: Se målen.
+  instruction: Undervisningen sker i form av lektioner och laborationer under handledning.
+  assessment: Kunskapskontroll sker genom muntligt och/eller skriftligt redovisade uppgifter. Läraren
+    kan som del av examinationen kräva obligatorisk närvaro och aktivt deltagande vid undervisningsmoment.
+    Examinationens deluppgifter meddelas skriftligen av kursansvarig vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36726
+  sha256: b7ed905792058908ee75958006f7edbc6e99db64316b2dddf51b909b5b1b9ecc
+  id: '36726'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

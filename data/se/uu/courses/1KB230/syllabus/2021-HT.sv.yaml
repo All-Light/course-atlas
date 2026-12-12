@@ -1,0 +1,130 @@
+course: 1KB230
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Materialkemi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-21'
+learning_outcomes:
+- id: LO1
+  text: redogöra för samt tillämpa Ficks diffusionslagar och beskriva typiska diffusionsmekanismer
+- id: LO2
+  text: rita och tolka binära och ternära fasdiagram samt kunna beskriva sambandet mellan fasdiagrammets
+    utseende och mikrostruktur under stelning från smälta
+- id: LO3
+  text: förklara centrala begrepp i samband med fasomvandling
+- id: LO4
+  text: beskriva sambanden mellan struktur, bindningsförhållanden och egenskaper samt ange användningsområden
+    för teknologiskt viktiga materialsystem
+modules:
+- name: Tentamen
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: |-
+    150 hp inom teknik/naturvetenskap, inkluderande 60 hp materialvetenskap och/eller materialkemi
+
+    alternativt 60 hp maskinteknik tillsammans med 10 hp materialvetenskap och/eller materialkemi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: materialvetenskap
+      - any_of:
+        - kind: course
+          title: materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: maskinteknik tillsammans med 10 hp materialvetenskap
+      - any_of:
+        - kind: course
+          title: materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+sections:
+  entry_requirements: |-
+    150 hp inom teknik/naturvetenskap, inkluderande 60 hp materialvetenskap och/eller materialkemi
+
+    alternativt 60 hp maskinteknik tillsammans med 10 hp materialvetenskap och/eller materialkemi.
+  learning_outcomes: |-
+    Denna kurs avser att ge en grundläggande kunskap om centrala koncept i materialkemi för de studenter som inte har inhämtat motsvarande kunskaper på grundläggande nivå.
+
+    Efter godkänd kurs ska studenterna kunna:
+
+    - redogöra för samt tillämpa Ficks diffusionslagar och beskriva typiska diffusionsmekanismer,
+    - rita och tolka binära och ternära fasdiagram samt kunna beskriva sambandet mellan fasdiagrammets utseende och mikrostruktur under stelning från smälta,
+    - förklara centrala begrepp i samband med fasomvandling,
+    - beskriva sambanden mellan struktur, bindningsförhållanden och egenskaper samt ange användningsområden för teknologiskt viktiga materialsystem.
+  content: Grundläggande termodynamik och faslära för material. Fasomvandlingar. Grundläggande diffusionsteori.
+    Orientering om viktiga legeringssystem.
+  instruction: Föreläsningar alternativt seminarier samt laborationer
+  assessment: |-
+    Tentamen (4 hp), laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44064
+  sha256: 86166cb19d13ec132914505aded221b266fb8b329bc2fa088d7412c975033157
+  id: '44064'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.775
+      decision: provisional
+      reasons:
+      - score 0.775 < 0.85 (residual_ratio 0.05)

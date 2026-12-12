@@ -1,0 +1,148 @@
+course: 1TE663
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Programmering av enkapseldatorer
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-05-09'
+learning_outcomes:
+- id: LO1
+  text: konstruera och realisera ett inbyggt system baserat på en åttabitars enkapseldator, med hänsyn
+    tagen till energiförbrukning och eventuella mjukvarufel
+- id: LO2
+  text: programmera en enkapseldator i C, inklusive konfigurering av hårdvara och avbrottsrutiner
+- id: LO3
+  text: hantera parallella processer med olika prioritet och realtidskrav utan hjälp av ett operativsystem
+- id: LO4
+  text: välja datatyper och algoritmer lämpliga för arkitekturen och instruktionsuppsättningen för en
+    given enkapseldator
+- id: LO5
+  text: ge en detaljerad beskrivning av begränsningarna i den valda systemdesignen
+- id: LO6
+  text: felsöka en enkapseldatorapplikation med hjälp av olika hjälpmedel
+modules:
+- name: Muntlig tentamen
+  credits: 4.0
+- name: Demonstration av projektuppgift
+  credits: 2.0
+- name: Skriftlig rapport
+  credits: 3.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, varav 60 hp datavetenskap, inklusive kurser i datorarkitektur
+    och imperativ programmering. Alternativt 120 hp inom teknik/naturvetenskap, varav 60 hp inom elektroteknik,
+    inklusive kurser i analog och digital elektronik, samt imperativ programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: elektroteknik
+      - any_of:
+        - kind: course
+          title: digital elektronik
+          code: 1TE771
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, varav 60 hp datavetenskap, inklusive kurser i
+    datorarkitektur och imperativ programmering. Alternativt 120 hp inom teknik/naturvetenskap, varav
+    60 hp inom elektroteknik, inklusive kurser i analog och digital elektronik, samt imperativ programmering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - konstruera och realisera ett inbyggt system baserat på en åttabitars enkapseldator, med hänsyn tagen till energiförbrukning och eventuella mjukvarufel,
+    - programmera en enkapseldator i C, inklusive konfigurering av hårdvara och avbrottsrutiner,
+    - hantera parallella processer med olika prioritet och realtidskrav utan hjälp av ett operativsystem,
+    - välja datatyper och algoritmer lämpliga för arkitekturen och instruktionsuppsättningen för en given enkapseldator,
+    - ge en detaljerad beskrivning av begränsningarna i den valda systemdesignen,
+    - felsöka en enkapseldatorapplikation med hjälp av olika hjälpmedel.
+  content: Enkapseldatorers uppbyggnad och interna enheter, minnestyper. Anslutning av analoga och digital
+    signaler, inklusive grunder i elektronik. Seriell kommunikation. Hårdvarunära programmering i C, drivrutiner,
+    avbrottshantering. Hantering av parallella processer då operativsystem saknas, processprioritering,
+    tidsanalys, tillståndsmaskiner. Instruktions- och registeruppsättning samt adresseringsmoder för en
+    given enkapseldatorfamilj. Effektivitetsaspekter på olika datatyper och programkonstruktioner i C.
+    Utvecklingsverktyg.
+  instruction: Föreläsningar, laborationer och projekthandledning.
+  assessment: Muntlig tentamen (4 hp) samt demonstration av projektuppgift (2 hp), skriftlig rapport (3
+    hp) och laborationer (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29482
+  sha256: 080bc6df333d01c78cd9be8d31c2fee4e11504e78fc6cebb6e9525a69c5bd098
+  id: '29482'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

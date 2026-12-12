@@ -1,0 +1,108 @@
+course: 1FA401
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Energisystemfysik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-05-02'
+learning_outcomes:
+- id: LO1
+  text: tillämpa och bedöma modeller för energisystem utifrån termodynamiska och andra fysikaliska samband
+- id: LO2
+  text: förklara och värdera ekonomiska och tekniska konsekvenser av olika energiomvandlingssystem samt
+    deras användbarhet i olika tekniska sammanhang
+modules:
+- name: Skriftlig tentamen
+  credits: 7.0
+- name: Muntlig redovisning av mindre enskilt projekt och närvaro vid andras projektredovisning
+  credits: 2.0
+- name: Deltagande i seminarier
+  credits: 1.0
+prerequisites:
+  text: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa och bedöma modeller för energisystem utifrån termodynamiska och andra fysikaliska samband
+    - förklara och värdera ekonomiska och tekniska konsekvenser av olika energiomvandlingssystem samt deras användbarhet i olika tekniska sammanhang
+  content: Olika energikällor; spontana och kontrollerbara; uttömliga och förnybara. Källors tillgänglighet,
+    deras globala energiinnehåll och utvinningsbarhet. Växthuseffekten och dess fysikaliska mekanismer.
+    Översikt över grundläggande komponenter i energisystem; kondenskraft, kraftvärme, gasturbiner och
+    gaskombi, vattenkraft, kärnkraft, sol- och vindkraft, energilagring. Grundläggande termodynamik (teknisk
+    värmelära), kretsprocesser, Carnotcykeln, ångcykler, gasturbinen. Grundläggande kärnfysik och reaktordynamik,
+    samt reaktorsäkerhet. Energisystem för transportsektorn. Livscykelanalys och Ekonomiska styrmedel
+    i energisektorn. Studiebesök vid olika kraftverk.
+  instruction: Föreläsningar, lektionsövningar, gruppseminarier, projektarbeten, studiebesök, gästföreläsningar
+  assessment: Skriftlig tentamen (7 hp) fokuserad på problemlösning. Muntlig redovisning av mindre enskilt
+    projekt och närvaro vid andras projektredovisning (2 hp). Deltagande i seminarier (1 hp). Skriftliga
+    inlämningsuppgifter inför varje föreläsning, miniprov under föreläsningar och en dugga i mitten av
+    terminen ger bonuspoäng som underlättar att få högre betyg än trea. Bonus räknas endast vid sluttentamen
+    eller första ordinarie omtentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23184
+  sha256: a96eb44f6cbc17bf412ffb08d71707ce9b15087c8391a893a4239bf90c526a39
+  id: '23184'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

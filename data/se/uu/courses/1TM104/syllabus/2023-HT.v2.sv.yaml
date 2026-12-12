@@ -1,0 +1,127 @@
+course: 1TM104
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Metallpulvertillverkning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-01-31'
+learning_outcomes:
+- id: LO1
+  text: beskriva olika processer för att producera metallpulver
+- id: LO2
+  text: förklara de pulveregenskaper som går att mäta och beskriva tekniker för detta
+- id: LO3
+  text: beskriva hur pulveregenskaper kan påverkas av legeringssammansättning och hantering
+- id: LO4
+  text: redovisa för produktionsmetoders inverkan på pulvrets generiska egenskaper
+- id: LO5
+  text: beskriva och bedöma lämpligheten för olika pulverbearbetningsvägar för användning inom additiv
+    tillverkning
+modules:
+- name: Hemuppgift
+  credits: 2.0
+- name: Laboration
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive antingen Introduktion till additiv tillverkning eller
+    Materialkemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: additiv tillverkning
+          candidates:
+          - 1TM009
+          - 1TM120
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive antingen Introduktion till additiv tillverkning
+    eller Materialkemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva olika processer för att producera metallpulver,
+    - förklara de pulveregenskaper som går att mäta och beskriva tekniker för detta,
+    - beskriva hur pulveregenskaper kan påverkas av legeringssammansättning och hantering,
+    - redovisa för produktionsmetoders inverkan på pulvrets generiska egenskaper,
+    - beskriva och bedöma lämpligheten för olika pulverbearbetningsvägar för användning inom additiv tillverkning.
+  content: Metoder för att tillverka metallpulver av olika legeringar, med speciellt fokus på gasatomisering
+    av pulver för additiv tillverkning. Karakterisering av pulveregenskaper i termer av storleksfördelning,
+    rundhet, sattelitförekomst, renhet, flytbarhet, spridbarhet, etc, dvs mått som är av stor betydelse
+    för pulver som ska användas inom additiv tillverkning. Risker och rutiner för säker hantering av metallpulver.
+  instruction: Föreläsningar, hemuppgift och laboration.
+  assessment: |-
+    Hemuppgift (2 hp), laboration (1 hp) och skriftlig tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48508
+  sha256: b0d56f4a1a7cfc7d1b51e524749b71d1f215e046f3bf4dfc74606db2dcddba8f
+  id: '48508'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.333)

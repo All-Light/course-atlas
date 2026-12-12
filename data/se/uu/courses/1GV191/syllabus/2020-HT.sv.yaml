@@ -1,0 +1,108 @@
+course: 1GV191
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Fältkurs i stratigrafi och hydrologi
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-27'
+learning_outcomes:
+- id: LO1
+  text: 'insamla, klassificera och analysera fältdata som är relevanta för följande områden: lito- och
+    biostratigrafi samt hydrologi'
+- id: LO2
+  text: bearbeta och tolka insamlad data och presentera en analys anpassad efter arbetsmarknadens eller
+    forskarsamhällets behov
+prerequisites:
+  text: Sedimentologi, stratigrafi och paleobiologi, 10 hp. Hydrologi och vattenresursförvaltning, 10
+    hp och Landskapsutveckling, 10 hp, rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sedimentologi, stratigrafi och paleobiologi
+          code: 1GV206
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Hydrologi och vattenresursförvaltning
+          code: 1HY141
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Landskapsutveckling
+          code: 1GE143
+          credits: 10.0
+sections:
+  entry_requirements: Sedimentologi, stratigrafi och paleobiologi, 10 hp. Hydrologi och vattenresursförvaltning,
+    10 hp och Landskapsutveckling, 10 hp, rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - insamla, klassificera och analysera fältdata som är relevanta för följande områden: lito- och biostratigrafi samt hydrologi
+    - bearbeta och tolka insamlad data och presentera en analys anpassad efter arbetsmarknadens eller forskarsamhällets behov
+  content: Kartering och annat fältarbete i för ämnet lämpliga miljöer. Sammanställning av kartor och
+    profiler, samt att utföra dataanalys och tolkningar presenterade i rapportform. På kursen förekommer
+    ämnesintegrerad kommunikationsträning med återkoppling och självvärdering.
+  instruction: Föreläsningar, övningar och fältarbete.
+  assessment: |-
+    Två skriftliga rapporter (vardera om 2,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: |-
+    Fältkursen är förenad med rese- och boendekostnader för studenten.
+
+    Kursen kan inte ingå i samma examen som 1GV053.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41980
+  sha256: 3dff5b6badfb207e04392f1dfd20e72a6e495ce1894fca923eba3385ad881488
+  id: '41980'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.835
+      decision: provisional
+      reasons:
+      - score 0.835 < 0.85 (residual_ratio 0.077)

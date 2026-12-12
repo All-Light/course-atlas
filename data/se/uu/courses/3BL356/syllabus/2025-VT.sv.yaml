@@ -1,0 +1,133 @@
+course: 3BL356
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Vetenskaplig kommunikation
+credits: 2.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk vetenskap
+    progression: A1F
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2023-09-19'
+learning_outcomes:
+- id: LO1
+  text: Förklara de grundläggande principerna för olika former av vetenskaplig kommunikation
+  category: knowledge
+- id: LO2
+  text: Använda vetenskapliga och populärvetenskapliga kommunikationsformat för att förmedla biomedicinsk
+    kunskap och forskning på ett korrekt och begripligt sätt
+  category: skills
+- id: LO3
+  text: Bedöma och argumentera för olika presentationsmetoder
+  category: judgement
+prerequisites:
+  text: Grundutbildning om 180 hp inom naturvetenskap (t.ex. biomedicin, bioteknik, medicin, veterinärmedicin)
+    samt 30 hp på avancerad nivå inom naturvetenskap. Dessutom krävs kunskaper i engelska motsvarande
+    vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå inom naturvetenskap
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Grundutbildning om 180 hp inom naturvetenskap (t.ex. biomedicin, bioteknik, medicin,
+    veterinärmedicin) samt 30 hp på avancerad nivå inom naturvetenskap. Dessutom krävs kunskaper i engelska
+    motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    **Kunskap och förståelse **
+
+    Efter avslutad kurs ska studenten kunna:
+
+    * Förklara de grundläggande principerna för olika former av vetenskaplig kommunikation.
+
+    **Färdigheter och förmågor **
+
+    Efter avslutad kurs ska studenten kunna:
+
+    * Använda vetenskapliga och populärvetenskapliga kommunikationsformat för att förmedla biomedicinsk kunskap och forskning på ett korrekt och begripligt sätt.
+
+    **Värderingsförmåga och förhållningssätt **
+
+    Efter avslutad kurs ska studenten kunna:
+
+    * Bedöma och argumentera för olika presentationsmetoder.
+  content: |-
+    Kursen omfattar olika format av vetenskaplig och populärvetenskaplig kommunikation:
+
+    * Vetenskaplig skrivande: akademiskt skrivande på engelska, struktur för vetenskapliga abstrakt och artiklar
+
+    * Muntlig presentation: vetenskapliga föredrag, podcast, pitch-kommunikation
+
+    * Populärvetenskap: från pressmeddelanden till tidningsartiklar, sociala medier och Wikipedia
+  instruction: |-
+    Undervisningen ges i form av:
+
+    * Föreläsningar, obligatoriska praktiska övningar och gruppdiskussioner om vetenskaplig presentation och kommunikation.
+
+    * Deltagarna kommer att presentera olika uppgifter för varandra och få feedback från lärarna och kurskamraterna om olika kommunikationstekniker.
+  assessment: |-
+    För godkänd kurs krävs godkänt resultat på alla uppgifter och att alla obligatoriska moment genomförs.
+
+    Studenter som inte klarar av enskilda delar av kursen kan komplettera dessa under pågående kurs eller vid nästkommande kurstillfälle.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna bedömningssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49451
+  sha256: ad826adbd95fba4fdeaa9f8473d20a11117c506ac1c4710accf8cbbb2d9c0bca
+  id: '49451'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.827
+      decision: provisional
+      reasons:
+      - 'unparsed line: Efter avslutad kurs ska studenten kunna:'
+      - 'unparsed line: Efter avslutad kurs ska studenten kunna:'
+      - score 0.827 < 0.85 (unexplained_ratio 0.154)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

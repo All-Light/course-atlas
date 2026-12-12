@@ -1,0 +1,113 @@
+course: 1TM007
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Projektkurs i tribomaterial
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: analysera kontaktförhållandena i en tribologisk komponent
+- id: LO2
+  text: genomföra en tribologisk studie
+- id: LO3
+  text: utföra relevant materialanalys
+- id: LO4
+  text: redogöra för de prestandabestämmande tribologiska mekanismerna för kontakten
+modules:
+- name: Skriftlig försöksplanering
+  credits: 1.0
+- name: Muntlig presentation
+  credits: 4.0
+- name: Skriftlig slutrapport
+  credits: 5.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap. Tribomaterial. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Tribomaterial
+          code: 1TE022
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap. Tribomaterial. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera kontaktförhållandena i en tribologisk komponent,
+    - genomföra en tribologisk studie,
+    - utföra relevant materialanalys,
+    - redogöra för de prestandabestämmande tribologiska mekanismerna för kontakten.
+  content: 'I form av ett projektarbete ska studenterna studera, analysera och utföra systematisk provning
+    av en tribologisk komponent, system eller kontaktsituation. En inledande litteraturstudie kring komponenten,
+    dess användning och tribologiska utmaningar ger träning i teknisk/vetenskaplig informationssökning.
+    Därefter ska en testplan utformas för hur provningen bör utföras och vilka parametrar som bör studeras:
+    Därefter utförs själva provningen. Efter provning ska komponenter och material studeras med relevanta
+    analysmetoder.'
+  instruction: Projektmöten med lärare. Seminarier. Instruktion för användning av provutrustningar.
+  assessment: Skriftlig försöksplanering (1 hp).Muntlig presentation (4 hp). Skriftlig slutrapport (5
+    hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48444
+  sha256: 39ffe85ebd3617f13a104cd9058b4908a95b03160ae939383d0f7accd1a5985d
+  id: '48444'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

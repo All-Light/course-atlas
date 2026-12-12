@@ -1,0 +1,85 @@
+course: 1FA518
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Mekanik HI
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-05-12'
+learning_outcomes:
+- id: LO1
+  text: analysera mekaniska förlopp och situationer med hjälp av grundläggande begrepp och samband
+- id: LO2
+  text: utföra beräkningar av storheter som är av betydelse för enklare mekaniska maskiner
+prerequisites:
+  text: Algebra och vektorgeometri och Funktionslära eller motsvarande kurser.
+  requirements:
+    alternatives: []
+    equivalent_ok: true
+sections:
+  entry_requirements: Algebra och vektorgeometri och Funktionslära eller motsvarande kurser.
+  learning_outcomes: |-
+    Kursens mål är att den studerande ska tillgodogöra sig den Newtonska mekanikens beskrivning av rörelse och lära sig tillämpa denna på mekaniska situationer av ingenjörsmässig betydelse.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera mekaniska förlopp och situationer med hjälp av grundläggande begrepp och samband.
+    - utföra beräkningar av storheter som är av betydelse för enklare mekaniska maskiner.
+  content: 'Dimensioner och enheter i mekaniken. Begreppen kraft, kraftmoment, rörelsemängd och rörelsemängdsmoment
+    och deras användning i den Newtonska beskrivningen av translations- och rotationsrörelse. Begreppen
+    arbete, effekt, kinetisk och potentiell energi och deras användning vid beskrivning av rörelse med
+    energilagen. Speciell tillämpning: Svängningsrörelse.'
+  instruction: Föreläsningar, lektionsövningar och laborationer.
+  assessment: Skriftlig tentamen vid kursens slut. För godkänd kurs fordras även godkänd laborationskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17547
+  sha256: ea1a54c6bd3cbf3f8ab4874794ae2fe223a2b2bfe61fd5aaff663d05734cc698
+  id: '17547'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.375)

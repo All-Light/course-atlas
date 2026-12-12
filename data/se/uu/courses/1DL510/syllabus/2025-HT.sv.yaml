@@ -1,0 +1,127 @@
+course: 1DL510
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Examensarbete E i dataanalys
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-14'
+learning_outcomes:
+- id: LO1
+  text: planera och genomföra ett individuellt projektarbete inom dataanalysområdet inom givna tidsramar
+- id: LO2
+  text: på ett kritisk sätt analysera en öppen problemställning, formulera delproblem, samt hitta och
+    välja lösningar till dessa
+- id: LO3
+  text: självständigt söka, värdera och använda vetenskaplig och teknisk information för att uppnå projektmålen
+- id: LO4
+  text: demonstrera en fungerande lösning till en komplex dataanalysuppgift, samt visa att denna uppfyller
+    given specifikation
+- id: LO5
+  text: göra bedömningar med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter i tillämpning
+    av dataanalys
+- id: LO6
+  text: skriftligt och muntligt redovisa förutsättningar, argumentera för vald lösningsmetod samt presentera
+    resultat
+- id: LO7
+  text: ge konstruktiv kritik till andras texter inom huvudområdet
+prerequisites:
+  text: Kandidatexamen, samt därutöver 30 hp dataanalys på avancerad nivå. Data, etik och rätt. Projekt
+    i dataanalys genomgången. Kursen kan endast genomgås efter för examensarbetet erforderliga kurser
+    på avancerad nivå. För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: dataanalys på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Data, etik och rätt
+          code: 1DL002
+      - any_of:
+        - kind: course
+          title: Projekt i dataanalys
+          code: 1DL507
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen, samt därutöver 30 hp dataanalys på avancerad nivå. Data, etik och
+    rätt. Projekt i dataanalys genomgången. Kursen kan endast genomgås efter för examensarbetet erforderliga
+    kurser på avancerad nivå. För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - planera och genomföra ett individuellt projektarbete inom dataanalysområdet inom givna tidsramar,
+    - på ett kritisk sätt analysera en öppen problemställning, formulera delproblem, samt hitta och välja lösningar till dessa,
+    - självständigt söka, värdera och använda vetenskaplig och teknisk information för att uppnå projektmålen,
+    - demonstrera en fungerande lösning till en komplex dataanalysuppgift, samt visa att denna uppfyller given specifikation,
+    - göra bedömningar med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter i tillämpning av dataanalys,
+    - skriftligt och muntligt redovisa förutsättningar, argumentera för vald lösningsmetod samt presentera resultat,
+    - ge konstruktiv kritik till andras texter inom huvudområdet.
+  content: Självständigt examensarbete på ett dataanalysföretag eller forskningslab.
+  instruction: Föreläsningar, projektarbete, handledning.
+  assessment: |-
+    För godkänt betyg fordras en godkänd muntlig och skriftlig presentation av examensarbetet. Den skriftliga presentationen ska bestå av en vetenskaplig rapport, en populärvetenskaplig sammanfattning och en sammanfattning på engelska. För att bli godkänd ska studenten också ha opponerat på ett annat examensarbete inom datanalys.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51067
+  sha256: 2cfab7217f29046b7f8878c4aae5b6fa98004d73103099deafc32000dd290e99
+  id: '51067'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

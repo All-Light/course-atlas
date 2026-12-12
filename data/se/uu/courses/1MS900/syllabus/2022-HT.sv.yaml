@@ -1,0 +1,119 @@
+course: 1MS900
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Bayesiansk statistik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-15'
+learning_outcomes:
+- id: LO1
+  text: redogöra för filosofin bakom Bayesianska modeller och därtill hörande modellantaganden
+- id: LO2
+  text: välja lämpliga informativa och ickeinformativa priorfördelningar
+- id: LO3
+  text: härleda posteriorfördelningar
+- id: LO4
+  text: tillämpa datorintensiva metoder med R för att approximera posteriorfördelningen
+- id: LO5
+  text: genomföra inferens från teoretiska och approximativa posteriorfördelningar
+- id: LO6
+  text: tolka resultaten från analys genomföra med Bayesianska metoder
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Genomgången Regressionsanalys. Genomgången Inferensteori II.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Regressionsanalys
+          code: 1MS555
+      - any_of:
+        - kind: course
+          title: Inferensteori II
+          code: 1MS037
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Genomgången Regressionsanalys. Genomgången Inferensteori
+    II. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för filosofin bakom Bayesianska modeller och därtill hörande modellantaganden;
+    - välja lämpliga informativa och ickeinformativa priorfördelningar;
+    - härleda posteriorfördelningar;
+    - tillämpa datorintensiva metoder med R för att approximera posteriorfördelningen;
+    - genomföra inferens från teoretiska och approximativa posteriorfördelningar;
+    - tolka resultaten från analys genomföra med Bayesianska metoder.
+  content: Beslutsteoretiska grunder. Minimaxprincipen. Val av priorfördelningar. Konjugerade familjer.
+    Bayesiansk punktskattning. Bayesianska test. MCMC. Gibbs sampler. Bayesiansk modellval. Empirisk Bayes.
+  instruction: Föreläsningar och datorövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med obligatoriska inlämningsuppgifter under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45581
+  sha256: 6c9a6d027937d61313c9cc6b31509b7a04f251fc056a36e13bed5ab949a8b680
+  id: '45581'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

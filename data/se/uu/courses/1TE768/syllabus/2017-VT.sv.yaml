@@ -1,0 +1,107 @@
+course: 1TE768
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Projekt i mät- och styrsystem
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: konstruera och realisera en mät- och styrtillämpning i LabVIEW, givet en delvis ofullständig specifikation
+    från en beställare
+- id: LO2
+  text: skriftligt redovisa en genomförd konstruktionsuppgift, på engelska, med särskild betoning på uppfyllande
+    av kravspecifikationen
+modules:
+- name: Demonstration och muntlig redovisning av fungerande konstruktionsuppgift
+  credits: 4.0
+- name: Skriftlig redovisning av densamma på engelska
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap. Analog elektronik, Beräkningsvetenskap I, grundkurs i statistik,
+    grundkurs i reglerteknik, Grafisk programmering i LabVIEW.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Analog elektronik
+          code: 1TE770
+      - any_of:
+        - kind: course
+          title: grundkurs i statistik
+          code: 2ST109
+      - any_of:
+        - kind: course
+          title: Grafisk programmering i LabVIEW
+          code: 1TE689
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap. Analog elektronik, Beräkningsvetenskap I, grundkurs
+    i statistik, grundkurs i reglerteknik, Grafisk programmering i LabVIEW.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - konstruera och realisera en mät- och styrtillämpning i LabVIEW, givet en delvis ofullständig specifikation från en beställare,
+    - skriftligt redovisa en genomförd konstruktionsuppgift, på engelska, med särskild betoning på uppfyllande av kravspecifikationen.
+  content: Design och realisering av ett reglersystem i LabVIEW utifrån delvis ofullständiga specifikationer.
+    Signalkonditionering och anpassningskretsar för sensorer och aktuatorer. Rapportskrivning på engelska.
+  instruction: Föreläsningar samt projekthandledning.
+  assessment: Demonstration och muntlig redovisning av fungerande konstruktionsuppgift (4 hp) samt skriftlig
+    redovisning av densamma på engelska (1 hp).
+  other_directives: Kursen ersätter projektdelen av den tidigare kursen 1TE672 mät- och styrsystem och
+    kan inte medräknas i en examen samtidigt med denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34281
+  sha256: 859a51671196610607701a44189ad5109b68c33fe079898c3f270b6921280c29
+  id: '34281'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

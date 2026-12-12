@@ -1,0 +1,135 @@
+course: 3FF204
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Grundläggande farmakologi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Ordförande Anja Sandström
+  'on': '2023-03-07'
+learning_outcomes:
+- id: LO1
+  text: definiera farmakologiska begrepp
+- id: LO2
+  text: beskriva principerna bakom läkemedels absorption, distribution, metabolism och elimination
+- id: LO3
+  text: beskriva läkemedels verkningsmekanismer genom att ange deras målproteiner
+- id: LO4
+  text: redogöra för läkemedels effekter och bieffekter på den mänskliga organismen
+modules:
+- name: 'För godkänd kurs krävs godkänt moment 1: allmän farmakologi och perifera nervsystemets farmakologi'
+  credits: 4.0
+- name: 'Godkänt moment 2: cirklationssystemets farmakologi'
+  credits: 3.0
+- name: 'Godkänt moment 3: centrala nervsystemets farmakologi'
+  credits: 4.0
+- name: 'Godkänt moment 4: endokrin, gastrointestinal och luftvägarnas farmakologi, samt läkemedel mot
+    inflammation, infektioner och cancer'
+  credits: 4.0
+prerequisites:
+  text: 30 hp farmaceutisk vetenskap (t.ex. biokemi, cellbiologi, fysiologi, molekylärbiologi och toxikologi)
+    eller motsvarande naturvetenskaplig utbildning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: farmaceutisk vetenskap
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: toxikologi
+          candidates:
+          - 1BG209
+          - 3FX208
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp farmaceutisk vetenskap (t.ex. biokemi, cellbiologi, fysiologi, molekylärbiologi
+    och toxikologi) eller motsvarande naturvetenskaplig utbildning.
+  learning_outcomes: |-
+    Den studerande skall efter avslutad kurs besitta tillräcklig kunskap i farmakologi för att på olika sätt kunna bidraga till en säker och rationell läkemedelsanvändning i samhället. Detta uppnås genom att den studerande ska efter avslutad kurs kunna:
+
+    - definiera farmakologiska begrepp
+    - beskriva principerna bakom läkemedels absorption, distribution, metabolism och elimination
+    - beskriva läkemedels verkningsmekanismer genom att ange deras målproteiner
+    - redogöra för läkemedels effekter och bieffekter på den mänskliga organismen
+  content: Kursen behandlar grundläggande principer om läkemedels verkningsmekanismer, effekter och bieffekter
+    i den mänskliga organismen. Vidare ges en översiktlig information om hur läkemedel absorberas, distribueras,
+    metaboliseras och elimineras.
+  instruction: |-
+    Kursen ges på distans och sker på halvfart. Undervisning bedrivs i form av handledda självstudier via webbaserad undervisningsplattform och omfattar webbföreläsningar samt seminarier. Kommunikation mellan deltagare och lärare sker via webbplatsen samt via e-post.
+
+    Obligatoriska moment: samtliga moment som ingår i examinationerna.
+  assessment: |-
+    Skriftlig examination sker löpande under kursens gång. För godkänd kurs krävs godkänt moment 1: allmän farmakologi och perifera nervsystemets farmakologi (4 hp); godkänt moment 2: cirklationssystemets farmakologi (3 hp); godkänt moment 3: centrala nervsystemets farmakologi (4 hp); samt godkänt moment 4: endokrin, gastrointestinal och luftvägarnas farmakologi, samt läkemedel mot inflammation, infektioner och cancer (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Ersätter och motsvarar kursen 3FF122, Grundläggande farmakologi, 15 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48835
+  sha256: 450c50ea829a60a78036ce10e1abb0cf8b6059c6c21dbdb598c4f19814abb7b1
+  id: '48835'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.62
+      decision: provisional
+      reasons:
+      - score 0.62 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.2)

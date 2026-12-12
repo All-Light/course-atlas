@@ -1,0 +1,111 @@
+course: 1DL330
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Funktionell programmering I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: definiera de grundläggande begreppen i funktionell programmering
+- id: LO2
+  text: manuellt exekvera ett enkelt funktionellt program
+- id: LO3
+  text: härleda typen av ett enkelt funktionellt program
+- id: LO4
+  text: implementera enkla algoritmer och datastrukturer som funktionella program
+- id: LO5
+  text: designa större funktionella program på ett modulärt sätt och med återanvändbara komponenter
+- id: LO6
+  text: förklara med hjälp av enkla problem hur funktionell programmering skiljer sig från imperativ och
+    objektorienterad programmering
+prerequisites:
+  text: 120 hp med en fortsättningskurs i programmering. 15 hp matematik inklusive grundläggande algebra.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: grundläggande algebra
+          code: 1MA348
+sections:
+  entry_requirements: 120 hp med en fortsättningskurs i programmering. 15 hp matematik inklusive grundläggande
+    algebra.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - definiera de grundläggande begreppen i funktionell programmering.
+    - manuellt exekvera ett enkelt funktionellt program.
+    - härleda typen av ett enkelt funktionellt program.
+    - implementera enkla algoritmer och datastrukturer som funktionella program.
+    - designa större funktionella program på ett modulärt sätt och med återanvändbara komponenter.
+    - förklara med hjälp av enkla problem hur funktionell programmering skiljer sig från imperativ och objektorienterad programmering.
+  content: |-
+    Grundläggande begrepp: funktioner och relationer, rekursion och svansrekursion, typsystem, polymorfism, datatyper, rekursiva datatyper, inledning till högre ordningens funktioner, data-abstraktion.
+
+    Programmering i ett funktionellt språk, t.ex. Standard ML.
+
+    Likheter och skillnader i förhållande till imperativ och objektorienterad programmering.
+  instruction: Laborationer och eventuellt föreläsningar.
+  assessment: Uppgifter. En frivillig tentamen ges för dem som vill ha möjlighet till högre betyg.
+  other_directives: Kursen kan ej räknas in i examen tillsammans med Programkonstruktion (1IT020, 1IT021,
+    1DL200).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18066
+  sha256: 28dc6349ace356b4256953cc3cfe3af6a932ba5d53bbb8cf0609a2435d66c1ef
+  id: '18066'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

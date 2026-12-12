@@ -1,0 +1,130 @@
+course: 1TD186
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Finansiella beräkningsmetoder - prissättning och värdering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för lösningsmetodiker baserade på finita differensmetoder, Monte Carlo-metoder och Gitter-metoder
+- id: LO2
+  text: redogöra för likheter och skillnader i effektivitet, konvergenshastighet och komplexitet för metodikerna
+    i föregående punkt i både en och flera rumsdimensioner
+- id: LO3
+  text: implementera lösare baserade på Monte Carlo- och finit differensmetodik för finansiella derivat
+    av europeisk typ i en underliggande tillgång
+- id: LO4
+  text: redogöra för hur lösare till mer komplicerade typer av finansiella derivat kan utvecklas, och
+    för högre betyg implementera sådana lösare
+- id: LO5
+  text: använda avancerad programvara för prissättning av finansiella derivat
+- id: LO6
+  text: bedöma, tolka och diskutera resultat dels muntligt och dels i form av en skriftlig rapport
+- id: LO7
+  text: redogöra för en vetenskaplig artikel i ämnet
+prerequisites:
+  text: Beräkningsvetenskap II, 5 hp, alternativt Beräkningsvetenskap, bryggningskurs, 5 hp. Finansiella
+    derivat rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Beräkningsvetenskap II
+          unresolved: true
+          credits: 5.0
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Finansiella derivat
+          code: 1MA209
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Beräkningsvetenskap II, 5 hp, alternativt Beräkningsvetenskap, bryggningskurs, 5
+    hp. Finansiella derivat rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för lösningsmetodiker baserade på finita differensmetoder, Monte Carlo-metoder och Gitter-metoder;
+    - redogöra för likheter och skillnader i effektivitet, konvergenshastighet och komplexitet för metodikerna i föregående punkt i både en och flera rumsdimensioner;
+    - implementera lösare baserade på Monte Carlo- och finit differensmetodik för finansiella derivat av europeisk typ i en underliggande tillgång;
+    - redogöra för hur lösare till mer komplicerade typer av finansiella derivat kan utvecklas, och för högre betyg implementera sådana lösare;
+    - använda avancerad programvara för prissättning av finansiella derivat;
+    - bedöma, tolka och diskutera resultat dels muntligt och dels i form av en skriftlig rapport;
+    - redogöra för en vetenskaplig artikel i ämnet.
+  content: |-
+    Kursen innehåller olika moment som är viktiga att behärska när man praktiskt arbetar med beräkningsmetoder inom finansiell matematik i arbetslivet eller inom forskning. De moment som ingår är Monte Carlo- och Monte Carloliknande metoder, finita differensmetoder samt användning i avancerad programvara inom området. Kursen innehåller dels allmänna delar som alla kursdeltagare följer, och dels ett antal valbara moment. På detta sätt kan kursen delvis individanpassas.
+
+    Den programvara som används är Front Arena och MATLAB.
+  instruction: Inspelade webbföreläsningar, föreläsningar, gästföreläsningar, seminarier, grupphandledning
+    och laborationer. I kursen ingår både arbete enskilt och i grupp.
+  assessment: |-
+    Inlämningsuppgifter. Uppgifterna redovisas skriftligt i rapporter och muntligt vid seminarier.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med 1TD185 Beräkningsmetoder i finansiell matematik
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38713
+  sha256: 81e42bf681cf4abc0edecf136e81fb8e4352e6d174ad8613fb8a7326e5b302c6
+  id: '38713'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.347
+      decision: review
+      reasons:
+      - score 0.347 < 0.85 (residual_ratio 0.368)

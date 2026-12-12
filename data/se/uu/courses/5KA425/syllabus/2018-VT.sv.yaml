@@ -1,0 +1,73 @@
+course: 5KA425
+institution: uu
+lang: sv
+valid_from: 2018-VT
+title: Aktuella frågor inom medicinsk antropologi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Kulturantropologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-10-25'
+prerequisites:
+  text: Behörig till kursen är den som antagits till någon av historisk-filosofiska fakultetens masterkurser
+    eller masterprogram eller har kandidatexamen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Behörig till kursen är den som antagits till någon av historisk-filosofiska fakultetens
+    masterkurser eller masterprogram eller har kandidatexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35473
+  sha256: 0027e12a6c9353596de2e48ae8bd8b7f3dc57e03014194d6693fa93e5476c82a
+  id: '35473'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.082
+      decision: review
+      reasons:
+      - score 0.082 < 0.85 (residual_ratio 0.579)

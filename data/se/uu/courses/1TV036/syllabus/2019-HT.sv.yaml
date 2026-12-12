@@ -1,0 +1,116 @@
+course: 1TV036
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Fördjupning i meteorologi och klimat
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-03-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för meteorologiska processer från lokal till global skala
+- id: LO2
+  text: redogöra för klimatets variationer i tid och rum
+- id: LO3
+  text: tillämpa metoder att klassificera klimat
+- id: LO4
+  text: utföra beräkningar av de processer som styr förhållandena i det atmosfäriska gränsskiktet
+modules:
+- name: Skriftligt tentamen
+  credits: 5.0
+prerequisites:
+  text: 120 hp varav 90 hp inom teknik/naturvetenskap inklusive Meteorologi, hydrologi och miljömätteknik,
+    15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Meteorologi, hydrologi och miljömätteknik
+          code: 1TV015
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp inom teknik/naturvetenskap inklusive Meteorologi, hydrologi och
+    miljömätteknik, 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för meteorologiska processer från lokal till global skala
+    - redogöra för klimatets variationer i tid och rum
+    - tillämpa metoder att klassificera klimat
+    - utföra beräkningar av de processer som styr förhållandena i det atmosfäriska gränsskiktet
+  content: Vädrets och klimatets variabilitet i tid och rum (från dygns-, årstidsvariationer till längre
+    perioder och från mikro- till global skala). Hög- och lågtryck, vindar, luftmassor och fronter. Sjöbris,
+    konvektion och terrängeffekter. Strukturen på atmosfären närmast markytan och hur dessa atmosfärsprocesser
+    kan beskrivas och kvantifieras.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt tentamen (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Går ej att kombinera i examen med 1TV026 Klimat
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37715
+  sha256: 60e6bd032eed4f6598a76c592e102a234b37a472f74557a967d470a2c86e9d72
+  id: '37715'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

@@ -1,0 +1,74 @@
+course: 3DR401
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Strålskydd och medicinska effekter av strålning
+credits: 6.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk nuklidteknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Ordförandebeslut Olle Nilsson
+  'on': '2007-08-22'
+prerequisites:
+  text: Examen om minst 120 p/180 hp inom naturvetenskap (fysik, radiofysik, kemi eller biologi), medicin,
+    farmaci eller annat relevant område.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: naturvetenskap
+sections:
+  entry_requirements: Examen om minst 120 p/180 hp inom naturvetenskap (fysik, radiofysik, kemi eller
+    biologi), medicin, farmaci eller annat relevant område.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10716
+  sha256: 45716a0f8c86d9b795043fffaa4f674f7d4ba25902bf3971dac8170004db51ae
+  id: '10716'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.117
+      decision: review
+      reasons:
+      - score 0.117 < 0.85 (residual_ratio 0.556)

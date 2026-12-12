@@ -1,0 +1,145 @@
+course: 1TD352
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Beräkningsvetenskap för dataanalys
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-16'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen
+- id: LO2
+  text: beskriva, använda och implementera de algoritmer som ingår i kursen
+- id: LO3
+  text: analysera olika algoritmers beräknings- och minneskomplexitet
+- id: LO4
+  text: lösa tekniska och naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet,
+    välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod;·
+- id: LO5
+  text: presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre
+    rapport
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter som redovisas in en mindre rapport
+  credits: 2.0
+prerequisites:
+  text: 60 hp inklusive Algebra och geometri/Linjär algebra och geometri I/Linjär algebra I. Genomgången
+    programmeringskurs i Python (exempelvis Programmeringsteknik I). En av kurserna Introduktion till
+    beräkningsvetenskap, Beräkningsvetenskap I eller Statistisk maskininlärning ska vara genomgången.
+    En av kurserna Sannolikhet och statistik och Matematisk statistik KF ska vara genomgången. Linjär
+    algebra II/Linjär algebra för dataanalys/Geometri och analys II ska vara genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linjär algebra I
+          code: 1MA350
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+        - kind: course
+          title: Beräkningsvetenskap I
+          unresolved: true
+        - kind: course
+          title: Statistisk maskininlärning
+          code: 1RT700
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+        - kind: course
+          title: Matematisk statistik KF
+          code: 1MS029
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+        - kind: course
+          title: Linjär algebra för dataanalys
+          code: 1MA330
+        - kind: course
+          title: Geometri och analys II
+          code: 1MA188
+      - any_of:
+        - kind: credits
+          min: 60.0
+sections:
+  entry_requirements: 60 hp inklusive Algebra och geometri/Linjär algebra och geometri I/Linjär algebra
+    I. Genomgången programmeringskurs i Python (exempelvis Programmeringsteknik I). En av kurserna Introduktion
+    till beräkningsvetenskap, Beräkningsvetenskap I eller Statistisk maskininlärning ska vara genomgången.
+    En av kurserna Sannolikhet och statistik och Matematisk statistik KF ska vara genomgången. Linjär
+    algebra II/Linjär algebra för dataanalys/Geometri och analys II ska vara genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen;
+    - beskriva, använda och implementera de algoritmer som ingår i kursen;
+    - analysera olika algoritmers beräknings- och minneskomplexitet;
+    - lösa tekniska och naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet, välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod;·
+    - presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre rapport.
+  content: Stokastiska modeller, Monte-Carlo metoder, Inverse Transform Sampling (ITS), stokastisk simulering,
+    Gillespies algoritm. Minsta kvadratapproximation med tillämpning på linjära system och regressionsmodeller.
+    QR-faktorisering och ortogonalisering. Metoder för egenvärden och egenvektorer (potensmetoden och
+    QR-metoden). Singulärvärdesuppdelning (SVD) och tillämpningar. Viktiga nyckelbegrepp som ingår i kursen
+    är bl.a. stokastisk/deterministisk modell och metod, , matrisfaktorisering, singulärvärden och singulärvektorer.
+  instruction: Föreläsningar, laborationer, räkneövningar.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Räkneövningar. Inlämningsuppgifter som redovisas in en mindre rapport (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51329
+  sha256: fc695328a3c452eeeabe9a9518ced6fd9b66677974b1c949f23e73bf95b7109d
+  id: '51329'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.703
+      decision: provisional
+      reasons:
+      - score 0.703 < 0.85 (residual_ratio 0.131)

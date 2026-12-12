@@ -1,0 +1,142 @@
+course: 1TE700
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Elkraftsystemanalys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energiteknik
+    progression: A1F
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: kritiskt analysera elkraftsystemet och elnätets struktur ur ett helhetsperspektiv, inklusive sårbarhet
+- id: LO2
+  text: utföra beräkningar på hopkopplade komplexa elektriska nät med multipla källor och laster vad avser
+    stabilitet, förluster och lastflöden under stationära förhållanden
+- id: LO3
+  text: redogöra för anslutning till elnätet av distribuerade och nya förnybara källor
+- id: LO4
+  text: utföra felanalys både för symmetriska och osymmetriska förhållanden
+- id: LO5
+  text: redogöra för olika regleringsprinciper, kompenseringsprinciper och utrustning
+- id: LO6
+  text: förklara dynamiska tillstånd och instabilitet i elkraftsystem
+- id: LO7
+  text: använda matematiska modeller för analys av dynamiska förlopp och stabilitet
+- id: LO8
+  text: analysera effekten av olika tekniska lösningar för dämpning av nätpendlingar och stabilisering
+modules:
+- name: Skriftlig tentamen
+  credits: 5.0
+- name: Laborationer
+  credits: 2.0
+- name: Designrapport på engelska
+  credits: 2.0
+- name: Seminarier
+  credits: 1.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap I, Reglerteknik I, Elektriska
+    transmissionssystem och en av kurserna Vindkraft - teknik och system, Vågkraft - teknik och system
+    eller Vattenkraft-teknik och system.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Reglerteknik I
+          code: 1RT490
+        - kind: course
+          title: Elektriska transmissionssystem
+          code: 1TE744
+        - kind: course
+          title: Vindkraft - teknik och system
+          code: 1TE038
+        - kind: course
+          title: Vågkraft - teknik och system
+          code: 1TE043
+        - kind: course
+          title: Vattenkraft-teknik och system
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap I, Reglerteknik
+    I, Elektriska transmissionssystem och en av kurserna Vindkraft - teknik och system, Vågkraft - teknik
+    och system eller Vattenkraft-teknik och system.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - kritiskt analysera elkraftsystemet och elnätets struktur ur ett helhetsperspektiv, inklusive sårbarhet,
+    - utföra beräkningar på hopkopplade komplexa elektriska nät med multipla källor och laster vad avser stabilitet, förluster och lastflöden under stationära förhållanden,
+    - redogöra för anslutning till elnätet av distribuerade och nya förnybara källor,
+    - utföra felanalys både för symmetriska och osymmetriska förhållanden,
+    - redogöra för olika regleringsprinciper, kompenseringsprinciper och utrustning,
+    - förklara dynamiska tillstånd och instabilitet i elkraftsystem,
+    - använda matematiska modeller för analys av dynamiska förlopp och stabilitet,
+    - analysera effekten av olika tekniska lösningar för dämpning av nätpendlingar och stabilisering.
+  content: Elektriska kraftsystems dynamiska tillstånd. Metoder och modeller för analys av elkraftsystemets
+    dynamik, stabilitet och kontroll. Elmarknaden. Introduktion av intermittenta (förnybara) källor på
+    elnätet. Spännings-, frekvens- och småsignalstabilitet. Tillgänglighet och sårbarhet.
+  instruction: Föreläsningar, räkneövningar, gästföreläsningar, laborationer, studiebesök, seminarier,
+    redovisningsuppgifter och fallstudier.
+  assessment: |-
+    Skriftlig tentamen (5 hp). Laborationer (2 hp). Designrapport på engelska (2 hp). Seminarier (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej tillgodoräknas i examen tillsammans med 1TE213, Elektriska nätet som
+    system.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40374
+  sha256: 86e47590ea1159d74b7e748ee1f25a67e69311ee6cf4ecbd521bd681bcbebedf
+  id: '40374'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.846
+      decision: provisional
+      reasons:
+      - score 0.846 < 0.85 (residual_ratio 0.036)

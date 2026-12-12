@@ -1,0 +1,75 @@
+course: 5FP019
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Politisk filosofi
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2009-10-08'
+prerequisites:
+  text: Ma B (områdesbehörighet 7)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '7'
+sections:
+  entry_requirements: Ma B (områdesbehörighet 7)
+  learning_outcomes: Efter genomgången kurs förväntas studenten kunna redogöra för huvuddragen i modern
+    politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter.
+  content: En översikt av några centrala rättsfilosofiska och politisk-filosofiska frågor grupperade kring
+    begreppen rättvisa, gällande rätt och rättigheter. Diskussion av frågor om den rättvisa fördelningens
+    natur, rättvisans förhållande till marknadsekonomin, jämlikheten och välfärden.
+  instruction: Undervisningen sker i form av föreläsningar.
+  assessment: Examination sker genom skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20204
+  sha256: bda18c2a743a4c5e418363891440595764d5426059099565f52ea7db97bc45d8
+  id: '20204'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

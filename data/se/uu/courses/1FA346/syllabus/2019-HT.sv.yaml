@@ -1,0 +1,126 @@
+course: 1FA346
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Kärnfysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: tillämpa de modeller som beskriver kärnors och nukleoners grundläggande egenskaper
+- id: LO2
+  text: förklara egenskaperna hos stark och svag växelverkan
+- id: LO3
+  text: redogöra för olika former av radioaktivitet och dess förekomst
+- id: LO4
+  text: beräkna kärnreaktioner och sönderfall med relativistisk kinematik
+- id: LO5
+  text: beskriva hur grundämnen har uppstått vid astrofysikaliska kärnreaktioner
+- id: LO6
+  text: kategorisera partiklar och kärntillstånd i termer av kvanttal
+- id: LO7
+  text: redogöra för fissions- och fusionsprocesserna samt grunderna hos kärn- och fusionsreaktorer
+- id: LO8
+  text: förklara de olika processerna med vilka joniserande strålning växelverkar med materia och hur
+    detektorer för radioaktivitet fungerar
+- id: LO9
+  text: förklara effekter av strålning på biologiska material
+modules:
+- name: Skriftlig tentamen vid kursens slut i kombination med inlämningsuppgift
+  credits: 3.5
+- name: Laboration med muntlig och skriftlig redovisning
+  credits: 1.5
+prerequisites:
+  text: 120 hp inklusive grundläggande kurs i kvantfysik/kvantmekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: kvantfysik
+          code: 1FA521
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+sections:
+  entry_requirements: 120 hp inklusive grundläggande kurs i kvantfysik/kvantmekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa de modeller som beskriver kärnors och nukleoners grundläggande egenskaper
+    - förklara egenskaperna hos stark och svag växelverkan
+    - redogöra för olika former av radioaktivitet och dess förekomst
+    - beräkna kärnreaktioner och sönderfall med relativistisk kinematik
+    - beskriva hur grundämnen har uppstått vid astrofysikaliska kärnreaktioner
+    - kategorisera partiklar och kärntillstånd i termer av kvanttal
+    - redogöra för fissions- och fusionsprocesserna samt grunderna hos kärn- och fusionsreaktorer
+    - förklara de olika processerna med vilka joniserande strålning växelverkar med materia och hur detektorer för radioaktivitet fungerar
+    - förklara effekter av strålning på biologiska material
+  content: |-
+    Kursen ger en översikt av modern kärnfysik med tonvikt på grundläggande begrepp och processer samt orientera om mätmetoder och tillämpningar inom olika kärnteknologier.
+
+    Kärnor och nukleoners egenskaper samt modeller för att beskriva dessa. Stark och svag växelverkan. Alfa-, beta- och gammasönderfall. Kvanttal, symmetrier och konserveringslagar. Kärnisotoper och halveringstid. Kärnreaktioner, fission och fusion. Kärn - och fusionsreaktorer. Acceleratorer. Elementens ursprung. Relativistisk kinematik och tvärsnitt. Strålningens växelverkan med materia. Detektorer. Biologiska effekter av radioaktiv strålning. Kärnfysikaliska tillämpningar inom industri och sjukvård.
+
+    Laboration inom strålning och detektorer.
+  instruction: |-
+    Föreläsningar, lektioner, inlämningsuppgift och laboration.
+
+    Studiebesök: The Svedberglaboratoriet
+  assessment: |-
+    Skriftlig tentamen vid kursens slut i kombination med inlämningsuppgift (3,5 hp). Laboration med muntlig och skriftlig redovisning (1,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39819
+  sha256: 45c1ebb2c53151268761d1407f93b2815c965a5ee92b196efe324c7fb592744d
+  id: '39819'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

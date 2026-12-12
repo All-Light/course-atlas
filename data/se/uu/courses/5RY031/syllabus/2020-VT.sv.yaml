@@ -1,0 +1,98 @@
+course: 5RY031
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Rysk text
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Slaviska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-31'
+learning_outcomes:
+- id: LO1
+  text: obehindrat kunna läsa olika typer av text
+- id: LO2
+  text: kunna analysera texter språkligt och innehållsmässigt mot bakgrund av den föreliggande politiska
+    och kulturella kontexten
+prerequisites:
+  text: 120 hp inklusive minst 105 hp ryska. Dessutom krävs kunskaper i svenska motsvarande vad som krävs
+    för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 105.0
+          field: ryska
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive minst 105 hp ryska. Dessutom krävs kunskaper i svenska motsvarande
+    vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    - obehindrat kunna läsa olika typer av text
+
+    - kunna analysera texter språkligt och innehållsmässigt mot bakgrund av den föreliggande politiska och kulturella kontexten.
+  content: Läsning av originaltexter på ryska med utblickar mot rysk litteratur- och kulturhistoria. Kursen
+    omfattar 1200 normalsidor rysk text (större delen skönlitteratur men även ett antal sidor samhällsvetenskaplig
+    text).
+  instruction: Självständig läsning av rysk litteratur vald efter samråd med examinator.
+  assessment: |-
+    Kunskapskontroll sker genom ett muntligt slutprov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får tillgodoräknas i Slaviska språk E1 som delkurs Rysk text, 7,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43310
+  sha256: 80997945049052e29cd9f9fe07169c3128f63638b38782a7674036b246c2a866
+  id: '43310'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

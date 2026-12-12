@@ -1,0 +1,144 @@
+course: 1TE065
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Generatordesign
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-18'
+learning_outcomes:
+- id: LO1
+  text: dimensionera en synkronmaskin med hjälp av datorbaserade hjälpmedel
+- id: LO2
+  text: föreslå förändringar i den elektriska, mekaniska eller termiska designen av en generator och redogöra
+    för följderna därav
+- id: LO3
+  text: förklara kopplingen mellan den elektriska, mekaniska och termiska designen i en generator
+- id: LO4
+  text: härleda generatorformeln utifrån Maxwell's ekvationer
+- id: LO5
+  text: optimera designen av den magnetiska kretsen i en generator
+- id: LO6
+  text: beräkna effektfaktor och lastvinkel utifrån fasdiagram
+modules:
+- name: Muntlig eller skriftlig examination vid kursens slut
+  credits: 4.0
+- name: Laborationer
+  credits: 2.0
+- name: Rapport från individuell konstruktionsuppgift
+  credits: 4.0
+prerequisites:
+  text: |-
+    180 hp inom teknik/naturvetenskap, varav 20 hp på avancerad nivå. Elektromagnetism II, Mekanik I/Mekanik baskurs, Elkraftteknik och någon kurs inom elkraftområdet på avancerad nivå skall ingå.
+
+    Exempel på kurs inom elkraftområdet på avancerad nivå är Vindkraft - teknik och system och Vattenkraft - teknik och system.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Elektromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Vindkraft - teknik och system
+          code: 1TE038
+      - any_of:
+        - kind: course
+          title: Vattenkraft - teknik och system
+          code: 1TE029
+sections:
+  entry_requirements: |-
+    180 hp inom teknik/naturvetenskap, varav 20 hp på avancerad nivå. Elektromagnetism II, Mekanik I/Mekanik baskurs, Elkraftteknik och någon kurs inom elkraftområdet på avancerad nivå skall ingå.
+
+    Exempel på kurs inom elkraftområdet på avancerad nivå är Vindkraft - teknik och system och Vattenkraft - teknik och system.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - dimensionera en synkronmaskin med hjälp av datorbaserade hjälpmedel,
+    - föreslå förändringar i den elektriska, mekaniska eller termiska designen av en generator och redogöra för följderna därav,
+    - förklara kopplingen mellan den elektriska, mekaniska och termiska designen i en generator,
+    - härleda generatorformeln utifrån Maxwell's ekvationer,
+    - optimera designen av den magnetiska kretsen i en generator,
+    - beräkna effektfaktor och lastvinkel utifrån fasdiagram.
+  content: Magnetiska och magnetiskt kopplade kretsar. Principer för elektromekanisk energiomvandling.
+    Konstruktion av synkronmaskiner. Olika typer av synkronmaskiner. Konventionella generatorlindningar
+    och högspänningslindningar. Fasdiagram för synkronmaskiner, effektfaktor och lastvinkel. Förluster,
+    normaldrift och transienter i synkrongeneratorer. Excitationssystem, kylsystem, reaktiv effektreglering.
+    Generatordesign med FEM verktyg. Produktionsteknik inklusive robotstyrning.
+  instruction: Föreläsningar, laborationer och konstruktionsuppgift med handledning.
+  assessment: Muntlig eller skriftlig examination vid kursens slut (4 hp). Laborationer (2 hp) samt rapport
+    från individuell konstruktionsuppgift (4 hp).
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE120, Generatordesign eller
+    1TE209, Generatordesign.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25267
+  sha256: da63fdac0d484b5b9d22f5c74b8073543123d88a6e9bd6aae843b56251096104
+  id: '25267'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.643
+      decision: provisional
+      reasons:
+      - score 0.643 < 0.85 (residual_ratio 0.205)

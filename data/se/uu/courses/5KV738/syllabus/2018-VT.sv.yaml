@@ -1,0 +1,106 @@
+course: 5KV738
+institution: uu
+lang: sv
+valid_from: 2018-VT
+title: Kulturegendomsrätt
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Kulturvård
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-04-16'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de grundläggande principerna för den svenska rättsordningen
+- id: LO2
+  text: redogöra för de väsentliga nationella och internationella rättsregler som har särskild betydelse
+    för skyddet, förvaltningen och handeln med kulturegendom
+- id: LO3
+  text: problematisera kulturegendomsrättsliga frågor i förhållande till gällande rättsregler
+- id: LO4
+  text: analysera hur rättsordningen används för att värna kulturegendom
+prerequisites:
+  text: 60 hp kulturvård, arkeologi/osteologi eller konstvetenskap alternativt minst 30 hp i juridik eller
+    relevant yrkeserfarenhet.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kulturvård
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: juridik
+sections:
+  entry_requirements: 60 hp kulturvård, arkeologi/osteologi eller konstvetenskap alternativt minst 30
+    hp i juridik eller relevant yrkeserfarenhet.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna
+
+    - redogöra för de grundläggande principerna för den svenska rättsordningen,
+    - redogöra för de väsentliga nationella och internationella rättsregler som har särskild betydelse för skyddet, förvaltningen och handeln med kulturegendom,
+    - problematisera kulturegendomsrättsliga frågor i förhållande till gällande rättsregler,
+    - analysera hur rättsordningen används för att värna kulturegendom.
+  content: Kursen ger en översikt av principerna för den svenska rättsordningen samt de särskilda rättsliga
+    regler som gäller för skyddet och förvaltningen av och i förekommande fall handeln med fast och lös
+    kulturegendom. Kulturegendom som behandlas under kursen är främst fornlämningar, fornfynd, sjöfynd,
+    kulturhistoriska byggnader, kyrkliga kulturminnen, antikviteter, konst och arkivalier. Såväl offentligrättsliga
+    som civilrättsliga regler tas upp. Även straffrättsliga regler berörs liksom EG-rättsliga, europakonventionsrättsliga
+    och folkrättsliga aspekter. Immaterialrättsliga regler tas upp i den mån de har betydelse för historisk
+    kulturegendom.
+  instruction: Nätbaserad distansundervisning. För att kunna följa kursen behöver du dator, internetuppkoppling
+    samt Flash. Lärarstöd via e-post, diskussionsforum etc.
+  assessment: |-
+    Kursen examineras genom individuella skrivuppgifter och hemtentamen. Som betyg på kursen används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36888
+  sha256: a9863ee9b00c5cb6f4480e377ea7a8e457f710392eb95ce89b37f0df972c7ff8
+  id: '36888'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

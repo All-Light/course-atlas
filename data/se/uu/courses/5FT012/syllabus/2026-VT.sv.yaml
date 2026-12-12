@@ -1,0 +1,102 @@
+course: 5FT012
+institution: uu
+lang: sv
+valid_from: 2026-VT
+title: Teoretisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-02-24'
+prerequisites:
+  text: 22,5 hp från Teoretisk filosofi A, inkl. delkursen Kritiskt tänkande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+      - any_of:
+        - kind: course
+          title: Kritiskt tänkande
+          code: 5FP018
+sections:
+  entry_requirements: 22,5 hp från Teoretisk filosofi A, inkl. delkursen Kritiskt tänkande
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha:
+
+    - fördjupade kunskaper på centrala filosofiska problemområden
+    - grundläggande färdigheter i probleminriktat filosofiskt arbete
+    - förmåga att formulera filosofiska tankegångar skriftligt.
+
+    Kursen består av delkurser, se nedan under Innehåll. Delkurserna finns som egna kurser med egna kursplaner. Se dessa
+
+    kursplaner för ytterligare mål.
+  content: |-
+    Följande delkurser ingår:
+
+    1. Logik, 6 hp
+    2. Filosofins historia, 12 hp
+    3. Språkfilosofi, 6 hp
+    4. Specialiseringskurs, 6 hp
+  instruction: Delkurserna finns som egna kurser, se dessa för undervisningssätt.
+  assessment: Delkurserna finns som egna kurser, se dessa för examinationssätt.
+  transitional: |-
+    Studenter som tidigare på A-nivå läst kursen **Filosofins klassiker från Platon till Nietzsche** får ta ena halvan av filosofihistoriekursen på B-nivå som en fördjupningskurs med extra uppgifter samt läsa två specialiseringskurser istället för en.
+
+    Studenter som tidigare på B-nivå läst delar av kursen **Filosofins klassiker från Platon till Nietzsche** kan tillgodogöra sig dessa och ersätta motsvarande delar av Filosofins historia.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51205
+  sha256: 22f4835b97b3a34c1691656d28094f8d39a84732bfd50b5bcb9cf634fdb529b6
+  id: '51205'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.504
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''förmåga att formulera filosofiska tankegångar skriftligt
+        kursplaner för ytterlig'''
+      - 'unparsed line: Kursen består av delkurser, se nedan under Innehåll. Delkurserna finns som egna '
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Logik'''
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

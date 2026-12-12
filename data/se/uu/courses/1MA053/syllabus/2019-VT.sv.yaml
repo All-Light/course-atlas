@@ -1,0 +1,143 @@
+course: 1MA053
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Partiella differentialekvationer, introduktionskurs
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva de vanligaste partiella differentialekvationerna som uppträder då man studerar problem
+    rörande t.ex. värmeledning, strömning, elasticitet och vågutbredning
+- id: LO2
+  text: redogöra för grundläggande frågor rörande existens och entydighet av lösningar, och kontinuerligt
+    beroende av begynnelse- och randvärden
+- id: LO3
+  text: lösa enklare första ordningen ekvationer genom metoden med karakteristikor
+- id: LO4
+  text: klassificera andra ordningens ekvationer
+- id: LO5
+  text: lösa enklare begynnelse- och randvärdesproblem genom att använda exempelvis d'Alemberts lösningsformel,
+    variabelseparation och utveckling i Fourierserier eller andra ortogonalsystem
+- id: LO6
+  text: i matematisk form beskriva, beräkna och analysera vågutbredning och värmeledning
+- id: LO7
+  text: formulera maximumprinciper för olika ekvationer och härleda konsekvenser
+prerequisites:
+  text: 120 hp varav 60 hp matematik, inklusive Flervariabelanalys, Linjär algebra II och Transformmetoder.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 60 hp matematik, inklusive Flervariabelanalys, Linjär algebra II och
+    Transformmetoder. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de vanligaste partiella differentialekvationerna som uppträder då man studerar problem rörande t.ex. värmeledning, strömning, elasticitet och vågutbredning;
+    - redogöra för grundläggande frågor rörande existens och entydighet av lösningar, och kontinuerligt beroende av begynnelse- och randvärden;
+    - lösa enklare första ordningen ekvationer genom metoden med karakteristikor;
+    - klassificera andra ordningens ekvationer;
+    - lösa enklare begynnelse- och randvärdesproblem genom att använda exempelvis d'Alemberts lösningsformel, variabelseparation och utveckling i Fourierserier eller andra ortogonalsystem;
+    - i matematisk form beskriva, beräkna och analysera vågutbredning och värmeledning;
+    - formulera maximumprinciper för olika ekvationer och härleda konsekvenser.
+  content: |-
+    Introduktion av några vanligt förekommande partiella differentialekvationer, fysikalisk bakgrund och härledning utifrån fysikaliska principer.
+
+    Första ordningens partiella differentialekvationer: karakteristikor, linjära, kvasilinjära och allmänna olinjära ekvationer.
+
+    Klassificering av andra ordningens partiella differentialekvationer i två variabler.
+
+    Endimensionella vågekvationen, Cauchys problem, d'Alemberts formel, icke-homogena vågekvationen.
+
+    Separation av variabler, värmelednings- och vågekvationen. Energimetoden, entydighet.
+
+    Sturm-Liouvilleproblem och egenfunktionsutveckling.
+
+    Elliptiska ekvationer. Dirichlets problem, harmoniska funktioner, maximumprincipen. Poissons formel.
+
+    Greenfunktioner och integralrepresentation. Värmeledningskärnan.
+
+    Partiella differentialekvationer i högre dimensioner.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38343
+  sha256: 9f296ab3b8ddb112b54aa19453c5ae678cd8bcd8cba44b336903921cfe6e98ad
+  id: '38343'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

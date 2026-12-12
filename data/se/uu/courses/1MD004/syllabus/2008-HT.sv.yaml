@@ -1,0 +1,91 @@
+course: 1MD004
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: IT, etik och organisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+prerequisites:
+  text: 120 hp med 60 p/90 hp datavetenskap och 20 p/30 hp matematik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 p/90 hp datavetenskap
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+sections:
+  entry_requirements: 120 hp med 60 p/90 hp datavetenskap och 20 p/30 hp matematik.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    Redogöra för vilka etiska teorier och arbetsorganisationsteorier som är relevanta att använda vid analys vid konstruktion och användning av IT-system;
+
+    Uppvisa kunskaper och färdigheter när det gäller att hantera och lösa etiska problem i samband med konstruktion och användning av IT-system;
+
+    Uppvisa färdighet i att använda enkäter, frågeformulär, intervjuer o.d. i samband med IT-systemutveckling och användning.
+  content: Föreläsningar, seminarier och gruppövningar med typiska problemfall, individuell inlämningsuppgift
+    om etiska frågor relaterade till informationsteknologisk verksamhet. Användning av speciella verktyg
+    för att identifiera verkliga IT-etiska problem och för att planera utveckling, införande och användning
+    av specifika system. Gruppövningar där deltagarna tränar sin etiska kompetens på verkliga etiska konflikter
+    och problem.
+  instruction: Undervisningen innehåller föreläsningar, handledning av inlämningsuppgiften samt obligatoriska
+    seminarier och gruppövningar.
+  assessment: Skriftlig tentamen, inlämningsuppgift samt deltagande i seminarier och gruppövningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=16039
+  sha256: cb21360377928a5a0f862f155aefa47d22027ecd1522c0513d0c436dd0a18693
+  id: '16039'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,125 @@
+course: 1FA326
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Digital elektronikkonstruktion med VHDL
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-01'
+learning_outcomes:
+- id: LO1
+  text: redogöra för VHDL-språkets syntax och beteende
+- id: LO2
+  text: använda moderna utvecklingsverktyg för att konstruera komplexa digitala kretsar
+- id: LO3
+  text: simulera och göra en syntes av omfattande konstruktioner i s.k. "Field-Programmable Gate Arrays"
+    (FPGA:er)
+modules:
+- name: Laborationer med skriftlig rapport
+  credits: 3.0
+- name: Projektarbete med skriftlig rapport och muntlig tentamen
+  credits: 7.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive en grundläggande kurs i digitalteknik (speciellt tillståndsmaskiner),
+    t.ex. Elektronik I, och programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive en grundläggande kurs i digitalteknik
+    (speciellt tillståndsmaskiner), t.ex. Elektronik I, och programmering. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för VHDL-språkets syntax och beteende
+    - använda moderna utvecklingsverktyg för att konstruera komplexa digitala kretsar
+    - simulera och göra en syntes av omfattande konstruktioner i s.k. "Field-Programmable Gate Arrays" (FPGA:er).
+  content: |-
+    Introduktion: Genomgång av olika konstruktionsstilar och abstraktionsmetoder.
+
+    VHDL: De språkliga aspekterna för modellering och specificering. VHDL-språkets abstraktionsnivåer. Komponenter (entity, architecture). Instansiering. Parallella uttryck (if, case wait, loop). Funktioner och Procedurer.
+
+    Konstruktionsverktyg: Från enklare VHDL-editorer till grafiska editorer samt simulatorer och verktyg för syntetisering av VHDL-beskrivningar i FPGA-kretsar.
+
+    Laborationer: Relaterade till grundläggande komponenter som används bl.a. i s.k. inbyggda system.
+
+    Hur färdiga konstruktionsblock (s.k. IP:n) kan användas för att åstadkomma omfattande kretslösningar i FPGA:er och s.k. System on a Programmable Chip där en avancerad processor sätts samman och testas via programmering i C.
+
+    Projekt: Ett relativt omfattande projekt i simulering och syntes för att åstadkomma en icke-trivial (industri-relevant) konstruktion i en FPGA.
+  instruction: Föreläsningar, laborationer och projektarbete.
+  assessment: |-
+    Laborationer med skriftlig rapport (3 hp). Projektarbete med skriftlig rapport och muntlig tentamen (7 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48616
+  sha256: e7f20d6072373d8e7769d294199c34d7a80b96e8bf76a162df978ee2efdcfa77
+  id: '48616'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

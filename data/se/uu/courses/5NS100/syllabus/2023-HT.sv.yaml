@@ -1,0 +1,104 @@
+course: 5NS100
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Norska 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Svenska
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-01-24'
+learning_outcomes:
+- id: LO1
+  text: med hjälpmedel översätta en svensk text av normal svårighetsgrad till korrekt norska
+- id: LO2
+  text: med hjälpmedel omformulera en norsk text av normal svårighetsgrad från bokmål till nynorsk och
+    vice versa
+- id: LO3
+  text: utförligt redogöra för skillnaderna mellan norskt och svenskt skriftspråk
+- id: LO4
+  text: utförligt redogöra för skillnaderna mellan bokmål och nynorsk
+prerequisites:
+  text: Norska 1 7,5 hp eller Danska och norska 7,5 hp eller Grannspråken i Norden 7,5 hp eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Norska 1
+          unresolved: true
+          credits: 7.5
+        - kind: course
+          title: Danska och norska
+          unresolved: true
+          credits: 7.5
+        - kind: course
+          title: Grannspråken i Norden
+          unresolved: true
+          credits: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Norska 1 7,5 hp eller Danska och norska 7,5 hp eller Grannspråken i Norden 7,5 hp
+    eller motsvarande.
+  learning_outcomes: |-
+    Kursen syftar till at ge goda kunskaper om norskt skriftspråk, i dess båda målformer; hur målformerna skiljer sig från varandra och från svenskt skriftspråk. Kursen ska även ge viss praktisk förmåga at skriva norska.
+
+    Efter kursen ska studenten kunna
+
+    - med hjälpmedel översätta en svensk text av normal svårighetsgrad till korrekt norska
+    - med hjälpmedel omformulera en norsk text av normal svårighetsgrad från bokmål till nynorsk och vice versa
+    - utförligt redogöra för skillnaderna mellan norskt och svenskt skriftspråk
+    - utförligt redogöra för skillnaderna mellan bokmål och nynorsk.
+  instruction: Undervisning ges huvudsakligen i form av seminarier och övningar. Obligatoriska moment
+    kan förekomma.
+  assessment: Hemtentamen. För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle
+    inom rimlig tid efter det första. En student som underkänts i visst prov två gånger har efter hänvändelse
+    till prefekten möjlighet att på egen begäran byta examinator eller examinationsform.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48737
+  sha256: 9101f4897bd30f9d31f277234b345b98493d4c97fb2f603d50896e3b8ce9c29a
+  id: '48737'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85

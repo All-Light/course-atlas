@@ -1,0 +1,115 @@
+course: 1EL202
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: FPGA-baserad motorstyrning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: jämföra FPGA och mikrokontroller
+- id: LO2
+  text: genomföra grundläggande programmering av FPGA med LabVIEW
+- id: LO3
+  text: implementera vissa avancerade programmeringskoncept
+- id: LO4
+  text: utveckla styrkoder specifikt för olika typer av elmotorer
+- id: LO5
+  text: simulera och implementera styrkoder på verkliga system
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, varav minst 60 hp inom elektroteknik. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: elektroteknik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, varav minst 60 hp inom elektroteknik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursen syftar till att ge en god förståelse för hur elmotorer kan styras med hjälp av Field Programmable Gate Arrays (FPGA) hårdvara.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - jämföra FPGA och mikrokontroller,
+    - genomföra grundläggande programmering av FPGA med LabVIEW,
+    - implementera vissa avancerade programmeringskoncept,
+    - utveckla styrkoder specifikt för olika typer av elmotorer,
+    - simulera och implementera styrkoder på verkliga system.
+  content: Bakgrund till styrning av elmotorer. Introduktion till Labview-programvara. Steg för steg-utveckling
+    av FPGA-kod för styrning av elmotorer. Integration av digitala sensorer och dataanalys. Verifiering
+    av koden genom laborationer.
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetetssamordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45778
+  sha256: e69a3c52a817dca5a13196785910137fc43760896697541bcd1af5f18aaabd46
+  id: '45778'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

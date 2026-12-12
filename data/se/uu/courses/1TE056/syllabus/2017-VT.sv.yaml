@@ -1,0 +1,135 @@
+course: 1TE056
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Vattenkraft och reglerkraft
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energiteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-05-04'
+prerequisites:
+  text: 120 hp inklusive Mekanik och antingen Strömningslära/Fluidmekanik eller Elkraftteknik. Kursen
+    ges i två parallella varianter, Strömningslära/Fluidmekanik är nödvändig för att kunna läsa fluidmekanikinriktning
+    och Elkraftteknik för att kunna läsa elkraftteknisk inriktning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Strömningslära
+          code: 1EL002
+        - kind: course
+          title: Fluidmekanik
+          candidates:
+          - 1FA253
+          - 1TV024
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Strömningslära
+          code: 1EL002
+        - kind: course
+          title: Fluidmekanik
+          candidates:
+          - 1FA253
+          - 1TV024
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+sections:
+  entry_requirements: 120 hp inklusive Mekanik och antingen Strömningslära/Fluidmekanik eller Elkraftteknik.
+    Kursen ges i två parallella varianter, Strömningslära/Fluidmekanik är nödvändig för att kunna läsa
+    fluidmekanikinriktning och Elkraftteknik för att kunna läsa elkraftteknisk inriktning.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beräkna utskovskapacitet,
+    - beskriva hur en älv regleras för reglerkraft och baskraft,
+    - förklara frekvensstabilitet och spänningsreglering, samt utföra analyser med hjälp av swingekvationen,
+    - redogöra för mijöpåverkan från vattenkraften,
+
+    dessutom för fluidmekanikinriktning kunna
+
+    - utföra beräkningar med Eulers turbinekvation,
+    - beskriva skillnaden mellan olika turbintyper,
+    - utföra beräkningar av trycktransienter i vattenvägar,
+
+    dessutom för elkraftteknisk inriktning kunna
+
+    - beräkna aktiv och reaktiv effekt utgående från generatorparametrar,
+    - förklara hur effekt överförs i elnätet.
+  content: |-
+    Historik och vattenkraftverkens utformning. Damm, utskov och vattenvägar. Meteorologi, hydrologi och tillrinning. Reglering och dynamik. Miljö/natur och lagar. Undervattenkraft, pumpkraft, produktionsplanering.
+
+    *Fuidmekanikinriktning :* Hydromekanik, tillämpad flödesmekanik. Turbin och Sugrör. Hydrauliska transienter.
+
+    *Elkraftteknisk inriktning: *Generator, generatorns beteende på nätet. Transmission av elkraft.
+  instruction: Föreläsningar, lektioner och seminarier.
+  assessment: Skriftlig tentamen med problem och teorifrågor i slutet av kursen. Aktivt deltagande vid
+    seminarieverksamhet.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE029, 1TE208 eller 1ET202,
+    Vattenkraft - Teknik och system.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34667
+  sha256: 6bff49bfc8ec6c51f59d1cd81faa7e7cba4d5f4e7d5427b8614ff14c06e128ec
+  id: '34667'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''redogöra för mijöpåverkan från vattenkraften dessutom för
+        fluidmekanikinriktning'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.053
+      decision: review
+      reasons:
+      - score 0.053 < 0.85 (residual_ratio 0.531)

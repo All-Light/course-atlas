@@ -1,0 +1,133 @@
+course: 2IS227
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Databaser 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: förklara hur NoSQL-databaser (databaser som inte är relationsbaserade) fungerar och diskutera
+    deras skillnader och likheter med relationsdatabaser
+- id: LO2
+  text: förklara vad data warehouse, data mining och distribuerade databaser är och hur de relaterar till
+    relations- och NoSQL-databaser
+- id: LO3
+  text: implementera hantering av databastransaktioner
+- id: LO4
+  text: tillämpa avancerade tekniker i relationsdatabaser, exempelvis index, vyer, triggers och stored
+    procedures
+- id: LO5
+  text: utforma och hantera NoSQL-databaser
+- id: LO6
+  text: implementera databasåtkomst med object-relational mapping (ORM)
+- id: LO7
+  text: värdera lämpligheten i att tillämpa relationsdatabaser och/eller NoSQL-databaser givet en verksamhets
+    informationshanteringsbehov
+prerequisites:
+  text: 30 hp informationssystem eller motsvarande inklusive 7,5 hp databaser
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: informationssystem
+        - kind: credits
+          min: 7.5
+          field: databaser
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp informationssystem eller motsvarande inklusive 7,5 hp databaser
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - förklara hur NoSQL-databaser (databaser som inte är relationsbaserade) fungerar och diskutera deras skillnader och likheter med relationsdatabaser,
+    - förklara vad data warehouse, data mining och distribuerade databaser är och hur de relaterar till relations- och NoSQL-databaser.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - implementera hantering av databastransaktioner,
+    - tillämpa avancerade tekniker i relationsdatabaser, exempelvis index, vyer, triggers och stored procedures,
+    - utforma och hantera NoSQL-databaser,
+    - implementera databasåtkomst med object-relational mapping (ORM).
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgången kurs kunna:
+
+    - värdera lämpligheten i att tillämpa relationsdatabaser och/eller NoSQL-databaser givet en verksamhets informationshanteringsbehov.
+  content: |-
+    Kursen består av två delar. Den första delen är en fördjupning i relationsdatabaser där transaktionshantering och fleranvändarsystem behandlas samt en fördjupning i SQL. I andra delen behandlas olika typer av NoSQL-databaser med fokus på deras användning i applikationer och deras funktionalitet. Vidare behandlas användningsområden och designprinciper för de olika typerna av databaser.
+
+    Moment 1: Relationsdatabaser 3 hp
+
+    Momentet innehåller en fördjupning i relationsdatabaser. Övningar i att arbeta med vyer, index, triggers och stored procedures.
+
+    Moment 2: NoSQL-databaser 2,5 hp
+
+    Momentet behandlar olika typer av NoSQL-databaser med fokus på deras funktionalitet och användning.
+
+    Moment 3: Databaser 2 hp
+
+    Momentet består av studier av och reflektion kring användningsområden för relations- respektive NoSQL-databaser, samt hur utformning av olika typer av databaser påverkas av tekniska förutsättningar och verksamhetsbehov.
+  instruction: Kursen ges i form av föreläsningar och laborationer.
+  assessment: |-
+    Kursen examineras genom inlämningsuppgifter och skriftlig tentamen.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd krävs väl godkänt på minst två av momenten.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38599
+  sha256: 2a9eff417ea81c5cf9f861ba07e1f0a7f9ea5d46c6cba63625e0204850dd02c2
+  id: '38599'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgånge'
+      - score 0.8 < 0.85 (unexplained_ratio 0.188)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Relationsdatabaser'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

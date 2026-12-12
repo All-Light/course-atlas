@@ -1,0 +1,105 @@
+course: 1TE692
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Elektriska framdrivningssystem
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-03-06'
+learning_outcomes:
+- id: LO1
+  text: kategorisera och redogöra för olika elektriska fordonstekniker
+- id: LO2
+  text: tillämpa matematiska modeller av elektriska maskiner (*dq*-modeller) för att bygga robusta styrsystem
+- id: LO3
+  text: konstruera och simulera en komplett drivlinemodell i MATLAB/Simulink
+- id: LO4
+  text: jämföra olika tekniker och värdera deras framtida potential
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap, inkl. Elkraftteknik och Kraftelektronik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Kraftelektronik
+          code: 1TE300
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap, inkl. Elkraftteknik och Kraftelektronik.
+  learning_outcomes: |-
+    Syftet med denna kurs är att sprida kunskap om olika typer av elfordon och de olika komponenterna i sådana system. Tyngdpunkten i kursen handlar om framdrivningssystem: elmotor och kontroll.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - kategorisera och redogöra för olika elektriska fordonstekniker,
+    - tillämpa matematiska modeller av elektriska maskiner (*dq*-modeller) för att bygga robusta styrsystem,
+    - konstruera och simulera en komplett drivlinemodell i MATLAB/Simulink,
+    - jämföra olika tekniker och värdera deras framtida potential.
+  content: Introduktion till elektrisk fordonsteknik, historia, körcykler, befintlig teknik på marknaden,
+    hybrid vs elbilar. Energilagring i batterier, bränsleceller, superkondensatorer, svänghjul.* *Laddnings
+    och urladdningstekniker, BMS. AC-motorer och DC-motorer. Styrning och kontroll av DC-maskiner, induktionsmaskiner
+    och synkronmotorer. Elektriska fordon som energilager i smarta elnät.
+  instruction: Föreläsningar och simuleringslaborationer.
+  assessment: Hemtentamen och laborationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24665
+  sha256: 43c0162e6a0af04f0cd6bf9891544b91aa65dd87009e1fc9af4c358f9ae18a5e
+  id: '24665'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

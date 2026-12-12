@@ -1,0 +1,77 @@
+course: 5MU047
+institution: uu
+lang: sv
+valid_from: 2010-HT
+variant: 2
+title: Allmän musiklära
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G
+decision:
+  by: martr101
+  'on': '2011-12-05'
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1)
+  learning_outcomes: Efter genomgången kurs förväntas studenterna ha kännedom om den traditionella notskriften,
+    tonnamn, intervall, ackord, tonarter, rytmer och taktarter samt grundläggande musikterminologi.
+  content: 'Webbaserade övningar i allmän musiklära: notskriftens grunder, intervall, ackord, tonarter,
+    rytmer och taktarter samt övningar i den grundläggande musikteoretiska terminologin.'
+  instruction: Kursen är helt webbaserad.
+  assessment: Inlämning av examinerande uppgifter via webbplattformen.
+  transitional: Behörig att söka kursen är inte den som läst kursen Allmän musiklära 5MU037 då kursinnehållet
+    är detsamma.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24640
+  sha256: 613a6fca9fedff979827c189d2993b0ed3954c4520962c5ce9a3d3d3c71d65dd
+  id: '24640'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

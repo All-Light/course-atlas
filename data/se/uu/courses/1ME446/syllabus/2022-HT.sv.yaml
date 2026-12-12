@@ -1,0 +1,98 @@
+course: 1ME446
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Projekt i meteorologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: självständigt planera, genomföra och redovisa ett forsknings- eller utvecklingsarbete inom meteorologi
+prerequisites:
+  text: 120 hp inklusive 30 hp meteorologi på avancerad nivå. För antagning krävs av institutionen godkänd
+    projektplan. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: meteorologi på avancerad nivå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 30 hp meteorologi på avancerad nivå. För antagning krävs av institutionen
+    godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - självständigt planera, genomföra och redovisa ett forsknings- eller utvecklingsarbete inom meteorologi.
+  content: Genomförande av ett självständigt arbete i vilket kunskaper från tidigare studier i meteorologi
+    tillämpas och fördjupas. Ämnet väljs i samråd med handledare och examinator. Arbetet utförs under
+    ledning av handledare i nära anslutning till pågående forsknings- eller utvecklingsprojekt vid en
+    universitetsinstitution, ett företag eller en myndighet.
+  instruction: Individuell handledning.
+  assessment: |-
+    Projektarbetet skall redovisas muntligt och skriftligt enligt anvisningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45064
+  sha256: 97185f7e2cd591dac24a4ef411a13ffc131b94d02d5bada10166afd45156c200
+  id: '45064'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

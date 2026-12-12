@@ -1,0 +1,140 @@
+course: 1BG319
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Beteendeekologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-04-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och kritiskt utvärdera teorier och modeller för sexuell selektion, furagering, parnings-
+    och livhistoriestrategier, socialitet, predation, artbildning och kommunikation
+- id: LO2
+  text: redogöra för och kritiskt utvärdera sambandet mellan beteendeekologi och bevarande av biologisk
+    mångfald
+- id: LO3
+  text: hantera och redovisa beteendeekologiska problemställningar skriftligt såväl som muntligt
+- id: LO4
+  text: självständigt kritiskt granska vetenskapliga texter och teorier
+modules:
+- name: 'Delkurser: Teori'
+  credits: 10.0
+- name: Övningar
+  credits: 5.0
+prerequisites:
+  text: 150 hp avslutade kurser, inklusive alt. 1) 60 hp biologi samt 30 hp kemi eller 30 hp geovetenskap
+    alt. 2) 90 hp biologi. I båda fallen dessutom 15 hp Ekologi på C-nivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: avslutade kurser
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates: &id001
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: credits
+          min: 30.0
+          field: geovetenskap alt
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: avslutade kurser
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates: *id001
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biologi
+sections:
+  entry_requirements: 150 hp avslutade kurser, inklusive alt. 1) 60 hp biologi samt 30 hp kemi eller 30
+    hp geovetenskap alt. 2) 90 hp biologi. I båda fallen dessutom 15 hp Ekologi på C-nivå.
+  learning_outcomes: |-
+    Alla djur är selekterade för att vara uppmärksamma på andras beteende, vare sig det gäller artfränder, bytesdjur eller predatorer. Kursen behandlar dessa beteenden som evolverade karaktärer med ett överlevnads- och fortplantningsvärde. Efter godkänd kurs ska studenten kunna
+
+    - redogöra för och kritiskt utvärdera teorier och modeller för sexuell selektion, furagering, parnings- och livhistoriestrategier, socialitet, predation, artbildning och kommunikation
+    - redogöra för och kritiskt utvärdera sambandet mellan beteendeekologi och bevarande av biologisk mångfald
+    - hantera och redovisa beteendeekologiska problemställningar skriftligt såväl som muntligt
+    - självständigt kritiskt granska vetenskapliga texter och teorier.
+  content: Sexuell reproduktion, reproduktionssätt och sexuell selektion. Modeller för sexuell selektion,
+    furagering, alternativa parnings- och livshistoriestrategier, samarbete och grupplevande. Sambandet
+    mellan sexuell selektion och artbildning, livshistorieteori, sexuell konflikt och partnermanipulation.
+    Sambandet mellan livshistorieteori, energianvändning, predation och överlevnad. Evolution av kommunikation
+    och design av signaler. Beteendeekologiska bakgrunder till bevarande av artdiversitet. Orientering
+    om aktuell beteendeekologisk forskning med forskningsförberedande inslag.
+  instruction: Undervisningen ges i form av föreläsningar, gruppövningar (laborationer, dator- och fältövningar),
+    seminarier och grupp- och enskilda litteraturuppgifter. Enskilda arbeten liksom diskussioner och grupparbeten
+    är ett viktigt inslag i kursen. I kursen ingår att hantera och redovisa beteendeekologiska problemställningar
+    skriftligen såväl som muntligen samt självständigt och kritiskt granska vetenskapliga texter och teorier.
+    Deltagande i gruppövningar, seminarier och litteraturuppgifter är obligatoriskt. På kursen förekommer
+    ämnesintegrerad kommunikationsträning med återkoppling och självvärdering.
+  assessment: |-
+    Delkurser: Teori 10 hp; Övningar 5 hp.
+
+    Delkursen övningar fordrar aktivt deltagande i gruppövningar (laborationer, dator- och fältövningar), seminarier, grupp- och enskilda litteraturuppgifter. Teorikursen omfattas av ett skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23224
+  sha256: 39723029dcbfd435dcecf9493c7a91292002afd1dccdaed13fc37698221a8989
+  id: '23224'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.78
+      decision: provisional
+      reasons:
+      - score 0.78 < 0.85 (residual_ratio 0.08)

@@ -1,0 +1,119 @@
+course: 1MP044
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Mineralogi och petrologi
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G2F
+  - field: Kemi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande petrologiska fasjämvikter och termodynamiska principer
+- id: LO2
+  text: tillämpa mineralogisk och geokemisk klassificering av vanliga bergarter
+- id: LO3
+  text: använda allmän metodik och geokemi för analys av mineral och bergarter
+- id: LO4
+  text: identifiera vanliga bergarter samt viktiga bergartsbildande, accessoriska och malmbildande mineral
+- id: LO5
+  text: redogöra för den optiska mineralogin och petrografins grunder
+- id: LO6
+  text: med polarisationsmikroskopi identifiera viktiga bergartsbildande mineral
+- id: LO7
+  text: översiktligt redogöra för Sveriges berggrundsgeologiska utveckling
+prerequisites:
+  text: 60 hp geovetenskap, inklusive Geovetenskap - planeten jorden, 30 hp och Sedimentologi, stratigrafi
+    och paleobiologi, 10 hp. Kemi rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: geovetenskap
+      - any_of:
+        - kind: course
+          title: Geovetenskap - planeten jorden
+          code: 1GV004
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Sedimentologi, stratigrafi och paleobiologi
+          code: 1GV206
+          credits: 10.0
+sections:
+  entry_requirements: 60 hp geovetenskap, inklusive Geovetenskap - planeten jorden, 30 hp och Sedimentologi,
+    stratigrafi och paleobiologi, 10 hp. Kemi rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande petrologiska fasjämvikter och termodynamiska principer
+    - tillämpa mineralogisk och geokemisk klassificering av vanliga bergarter
+    - använda allmän metodik och geokemi för analys av mineral och bergarter
+    - identifiera vanliga bergarter samt viktiga bergartsbildande, accessoriska och malmbildande mineral
+    - redogöra för den optiska mineralogin och petrografins grunder
+    - med polarisationsmikroskopi identifiera viktiga bergartsbildande mineral
+    - översiktligt redogöra för Sveriges berggrundsgeologiska utveckling
+  content: Systematisk mineralogi, optisk mineralogi och petrografi av huvudsakligen magmatiska och metamorfa
+    bergarter. Magmatisk och metamorf petrologi. Klassificering av bergarter baserat på deras mineralogi
+    och geokemi. Bedömning av magmatiska och metamorfa bergarter i Sverige.
+  instruction: Föreläsningar, seminarier, fältarbete, övningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen (5 hp), praktisk tentamen (2 hp), fältarbete med skriftlig rapport (2 hp) och muntlig redovisning av projektarbete (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Exkursionen är förenad med rese- och boendekostnader för studenten.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47968
+  sha256: 1ab1b282685331591069605457215aa10d0d1093d2b45488be49a975280b8530
+  id: '47968'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.133)

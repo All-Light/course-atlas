@@ -1,0 +1,96 @@
+course: 1TE670
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Roterande elektriska maskiner
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika elektriska maskiners funktion
+- id: LO2
+  text: räkna med ekvivalenta kretsar för synkronmaskin och asynkronmaskin
+- id: LO3
+  text: planera och genomföra mätningar på elektriska maskiner samt analysera mätdata och redovisa slutsatser
+    därav
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap, inklusive grundkurser i elkretsteori och elektromagnetism.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektromagnetism
+          code: 1FA603
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap, inklusive grundkurser i elkretsteori och elektromagnetism.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för olika elektriska maskiners funktion,
+    - räkna med ekvivalenta kretsar för synkronmaskin och asynkronmaskin,
+    - planera och genomföra mätningar på elektriska maskiner samt analysera mätdata och redovisa slutsatser därav.
+  content: Roterande elektriska maskiner i termer av roterande växelverkande magnetfält. DC-maskins grundläggande
+    funktion. Synkronmaskiners linding, effektfaktor och lastvinkel. Förluster, normaldrift och transienter
+    i synkronmaskiner. Asynkronmaskinen som motor och generator samt dess ekvivalenta krets. Reaktiv och
+    aktiv effekt.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftlig tentamen i slutet av kursen samt laborationer.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40624
+  sha256: 9f3ea3565d72693d7fab5f85321683535cf2b392372bd86fe607b10fb5a70929
+  id: '40624'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

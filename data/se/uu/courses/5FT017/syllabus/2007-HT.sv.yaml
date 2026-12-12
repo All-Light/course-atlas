@@ -1,0 +1,83 @@
+course: 5FT017
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Teoretisk filosofi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Sv B/Sv2 B, Hi A, Sh A
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B, Hi A, Sh A
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    1)kunna översiktligt beskriva viktigare problem och teorier i filosofins historia, särskild inom antikens filosofi och inom den nya tidens rationalism och empirism.
+
+    2)kunna återge grunddragen i de viktigaste filosofiska riktningar under 1900-talet.
+
+    3)besitta grundläggande kunskaper i logik.
+  content: 'Kursen består av följande delar: Filosofins klassiker,15 hp; 1900-talets filosofi, 7,5 hp;
+    Logik, 7,5 hp.'
+  instruction: Undervisningen sker i form av föreläsningar och seminarier. Obligatorisk närvaro på seminarierna
+    på delen Filosofins klassiker.
+  assessment: Examinationen på Filosofins klassiker sker genom två salsskrivningar och ett antal inlämningsuppgifter,
+    examinationen på 1900-talets filosofi sker genom en inlämningsuppgift, examination på Logik sker genom
+    en salsskrivning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13174
+  sha256: 03727753c52dce31fc717d06bb57c0fe9064ec412b907b4fcfbc1d90e57c52be
+  id: '13174'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av följande delar: Filosofins klassiker'''
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

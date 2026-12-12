@@ -1,0 +1,73 @@
+course: 5LV256
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Retorikvetenskaplig teori och metod
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Retorik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-02-27'
+prerequisites:
+  text: Behörig att antas till kursen är den som antagits till någon av fakultetens magisterkurser, magisterprogram
+    eller masterprogram eller har kandidatexamen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Behörig att antas till kursen är den som antagits till någon av fakultetens magisterkurser,
+    magisterprogram eller masterprogram eller har kandidatexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13992
+  sha256: e1beddcc723eb7469d8a4264f250c3e6a7aca48eb0e2b4449b0dd05219c15d6f
+  id: '13992'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - score 0.05 < 0.85 (residual_ratio 0.6)

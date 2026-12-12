@@ -1,0 +1,110 @@
+course: 5TU317
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Turkiska språk 3A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Turkiska språk
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-10-15'
+learning_outcomes:
+- id: LO1
+  text: översätta och redogöra för innehållet i turkietturkiska nyhetsartiklar ur dagspress (en del texter
+    kan ersättas med texter på ett annat turkiskt språk)
+- id: LO2
+  text: läsa och översätta turkietturkiska skönlitterära texter (en del texter kan ersättas med texter
+    på ett annat turkiskt språk)
+- id: LO3
+  text: föra en konversation på turkietturkiska med turkietturkiska modersmålstalare om aktuella händelser
+    och samhällsförhållanden
+- id: LO4
+  text: skriva brev och redogörelser på turkietturkiska
+- id: LO5
+  text: översiktligt redogöra för Turkiets historia, litteratur och geografi samt olika kulturer och levnadssätt
+    i landet
+prerequisites:
+  text: Turkiska språk 1, 30 hp, och minst 22,5 hp från Turkiska språk 2
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Turkiska språk 1
+          code: 5TU116
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Turkiska språk 2
+          code: 5TU216
+sections:
+  entry_requirements: Turkiska språk 1, 30 hp, och minst 22,5 hp från Turkiska språk 2
+  learning_outcomes: |-
+    För betyget godkänd ska studenten efter avslutad kurs kunna
+
+    - översätta och redogöra för innehållet i turkietturkiska nyhetsartiklar ur dagspress (en del texter kan ersättas med texter på ett annat turkiskt språk)
+    - läsa och översätta turkietturkiska skönlitterära texter (en del texter kan ersättas med texter på ett annat turkiskt språk)
+    - föra en konversation på turkietturkiska med turkietturkiska modersmålstalare om aktuella händelser och samhällsförhållanden
+    - skriva brev och redogörelser på turkietturkiska
+    - översiktligt redogöra för Turkiets historia, litteratur och geografi samt olika kulturer och levnadssätt i landet.
+  content: Studier under en termin vid ett universitet i Turkiet eller i Cypern som Uppsala universitet
+    har studentutbytesavtal med för den avsedda terminen. Studierna avser 30 hp språkstudier och undervisningen
+    sker på turkiska.
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. I vissa delkurser
+    ingår även grupparbeten/individuella arbeten med muntliga och skriftliga redovisningar. Studentens
+    egna lärandeaktiviteter är av avgörande betydelse för arbetet på kursen och det krävs närvaro och
+    aktivt deltagande vid kursens undervisningstillfällen.
+  assessment: |-
+    Examination sker i form av fortlöpande muntliga och skriftliga uppgifter, samt muntliga och skriftliga slutprov (inom ramen för undervisningen vid värduniversitetet).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Vid sidan av ordinarie ansökningsförfarande i Sverige krävs också en separat ansökan
+    till värduniversitetet. Denna ansökan administreras av Institutionen för lingvistik och filologi.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46318
+  sha256: 456e8a4825e3786538d129af02000c1ac3aafbc0c6e2e5c94b46f1d3e2098113
+  id: '46318'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Studierna avser'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

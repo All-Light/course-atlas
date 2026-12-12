@@ -1,0 +1,94 @@
+course: 1DT012
+institution: uu
+lang: sv
+valid_from: 2009-VT
+variant: 2
+title: IT i samhället
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-11-03'
+modules:
+- name: Det gemensamma projektet omfattande
+  credits: 9.0
+- name: Den individuella delen examineras med uppgifter och omfattar
+  credits: 6.0
+prerequisites:
+  text: 120 hp där minst 60 hp är i datavetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: där minst 60 hp är i datavetenskap
+sections:
+  entry_requirements: 120 hp där minst 60 hp är i datavetenskap.
+  learning_outcomes: Efter kursen ska studenten kunna visa en betydande teoretisk och praktisk kunskap
+    om samspelet mellan teknik, användare och konstruktör baserat på relevanta kunskaper inom psykologi
+    och systemkonstruktion samt erfarenhet av hur systemutvecklingsprojekt bedrivs i praktiken. Detta
+    inbegriper kunskaper om, och erfarenhet av, arbete i projektform och med verkliga användare och kunna
+    praktisera det i ett projekt med en extern uppdragsgivare. Studenten kan på ett konstruktivt sätt
+    i en projektgrupp hantera ett komplext och mångfacetterat problem och presentera en lösning, både
+    muntligt och skriftligt.
+  content: Kursen innehåller moment som systemkonstruktion, gruppdynamik, kommunikation i projektgrupp
+    och med användare, samt resonemang om moraliska och etiska frågor. Ett konkret projekt med verkliga
+    användare kommer att löpa som en röd tråd i kursen där t.ex. konstruktion av en prototyplösning för
+    ett aktuellt problem kommer att belysas ur de olika momenten i kursen. I detta kommer även rapportskrivning
+    och muntlig presentation att ingå.
+  instruction: Föreläsningar, seminarier, inlämningsuppgifter och projektarbete.
+  assessment: Det gemensamma projektet omfattande 9 hp examineras med deltagande och rapport. Den individuella
+    delen examineras med uppgifter och omfattar 6 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18942
+  sha256: 1ecc0ce1b87f963dd9e8cee99dcdfaf3c13f27ab94f3c0206695a9ae004f7557
+  id: '18942'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,107 @@
+course: 1MA255
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Partiella differentialekvationer med finansiella tillämpningar
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för Ito-integralen och kunna använda stokastisk differentialkalkyl
+- id: LO2
+  text: använda Feynman - Kacs representationsformel och Kolmogorovs ekvationer
+- id: LO3
+  text: redogöra för teorin för stokastisk kontroll, optimala stopptidsproblem och fria randproblem
+- id: LO4
+  text: tillämpa teorin på finansiella problem
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Kursens mål är att ge grundläggande kunskaper om paraboliska partiella differentialekvationer och sambandet med stokastiska differentialekvationer och relaterade tillämpningar.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för Ito-integralen och kunna använda stokastisk differentialkalkyl;
+    - använda Feynman - Kacs representationsformel och Kolmogorovs ekvationer;
+    - redogöra för teorin för stokastisk kontroll, optimala stopptidsproblem och fria randproblem;
+    - tillämpa teorin på finansiella problem;
+  content: Stokastisk kalkyl och diffusionsprocesser. Kolmogorovs ekvationer. Stokastisk kontrollteori,
+    optimala stopptidsproblem och fria randproblem. Integro-differentialekvationer.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38341
+  sha256: 7394c629a9feb7ed283776961a04cd3101c179d76c9b513b41fec6814d20d90c
+  id: '38341'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

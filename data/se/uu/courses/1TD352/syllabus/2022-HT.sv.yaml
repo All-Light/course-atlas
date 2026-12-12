@@ -1,0 +1,138 @@
+course: 1TD352
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Beräkningsvetenskap för dataanalys
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen
+- id: LO2
+  text: beskriva, använda och implementera de algoritmer som ingår i kursen
+- id: LO3
+  text: analysera olika algoritmers beräknings- och minneskomplexitet
+- id: LO4
+  text: lösa tekniska och naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet,
+    välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod;·
+- id: LO5
+  text: presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre
+    rapport
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Räkneövningar och inlämningsuppgifter som redovisas in en mindre rapport
+  credits: 2.0
+prerequisites:
+  text: 60 hp inklusive programmeringskurs i Python (exempelvis Programmeringsteknik I) och Algebra och
+    geometri/Linjär algebra I. En av kurserna Introduktion till beräkningsvetenskap och Beräkningsvetenskap
+    I ska vara genomgången. Genomgången kurs Sannolikhet och statistik. Linjär algebra II/Linjär algebra
+    för dataanalys ska vara genomgången eller läsas parallellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+          concurrent_ok: true
+        - kind: course
+          title: Linjär algebra I
+          code: 1MA350
+          concurrent_ok: true
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+          concurrent_ok: true
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+          concurrent_ok: true
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+          concurrent_ok: true
+        - kind: course
+          title: Linjär algebra för dataanalys
+          code: 1MA330
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 60.0
+sections:
+  entry_requirements: 60 hp inklusive programmeringskurs i Python (exempelvis Programmeringsteknik I)
+    och Algebra och geometri/Linjär algebra I. En av kurserna Introduktion till beräkningsvetenskap och
+    Beräkningsvetenskap I ska vara genomgången. Genomgången kurs Sannolikhet och statistik. Linjär algebra
+    II/Linjär algebra för dataanalys ska vara genomgången eller läsas parallellt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen;
+    - beskriva, använda och implementera de algoritmer som ingår i kursen;
+    - analysera olika algoritmers beräknings- och minneskomplexitet;
+    - lösa tekniska och naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet, välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod;·
+    - presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre rapport.
+  content: Stokastiska modeller, Monte-Carlo metoder, Inverse Transform Sampling (ITS), stokastisk simulering,
+    Gillespies algoritm. Minsta kvadratapproximation med tillämpning på linjära system och regressionsmodeller.
+    QR-faktorisering och Householder transformer. Metoder för egenvärden och egenvektorer (potensmetoden
+    och QR-metoden). Singulärvärdesuppdelning (SVD) och Principalkomponentanalys med tillämpningar. Viktiga
+    nyckelbegrepp som ingår i kursen är bl.a. stokastisk/deterministisk modell och metod, rotationer och
+    speglingar, matrisfaktorisering, singulära värden.
+  instruction: Föreläsningar, laborationer, räkneövningar.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Räkneövningar och inlämningsuppgifter som redovisas in en mindre rapport (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45663
+  sha256: 7a5629d9a18c02a719ee6a7d426202ff20bf60a5955e9a3d165e3ce8159e06f0
+  id: '45663'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.717
+      decision: provisional
+      reasons:
+      - score 0.717 < 0.85 (residual_ratio 0.156)

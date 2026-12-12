@@ -1,0 +1,110 @@
+course: 1TE633
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Produktutveckling och design I
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-12-01'
+learning_outcomes:
+- id: LO1
+  text: utnyttja grundläggande skisstekniker för att kommunicera idéer
+- id: LO2
+  text: planera, genomföra och redovisa ett designprojekt
+- id: LO3
+  text: använda ett CAD-program för att konstruera produkter med rörliga delar och med hjälp av top-down
+    metodik
+- id: LO4
+  text: skapa avancerade solid- och ytmodeller
+- id: LO5
+  text: producera presentationsmaterial av produkter i form av realistiska bilder och enkla animationer
+- id: LO6
+  text: utnyttja ett PDM/PLM-system för att administrera CAD-filer och dokumentation för ett produktutvecklingsprojekt
+modules:
+- name: Delpoäng ges i kursen för skissteknik och tillämpad design
+  credits: 4.0
+- name: Datorstödd produktutveckling och design
+  credits: 6.0
+prerequisites:
+  text: Datorstödd konstruktion, Konstruktionsmaterial, Maskinelement, Mekanik och Tillverkningsteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Maskinelement
+          code: 1TE790
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: Datorstödd konstruktion, Konstruktionsmaterial, Maskinelement, Mekanik och Tillverkningsteknik.
+  learning_outcomes: |-
+    Kursen syftar till att ge grundläggande färdigheter i skissteknik och förståelse av designens betydelse för en produkt, samt fördjupade kunskaper och färdigheter i datorstött konstruktionsarbete.
+
+    Efter fullgjord kurs skall studenten kunna
+
+    - utnyttja grundläggande skisstekniker för att kommunicera idéer,
+    - planera, genomföra och redovisa ett designprojekt,
+    - använda ett CAD-program för att konstruera produkter med rörliga delar och med hjälp av top-down metodik,
+    - skapa avancerade solid- och ytmodeller,
+    - producera presentationsmaterial av produkter i form av realistiska bilder och enkla animationer,
+    - utnyttja ett PDM/PLM-system för att administrera CAD-filer och dokumentation för ett produktutvecklingsprojekt.
+  content: 'Skissteknik: frihandsteckning, perspektiv, teckning och redigering. Tillämpad design med modellbygge.
+    Avancerad solidmodellering och ytmodellering i 3D-CAD. Mekanisk rörelsesimulering, animering, fotorendering,
+    layout, top-down-design och ritningsgenerering. Tillämpat arbete med PDM/PLM-system. Som programvara
+    används Pro/ENGINEER med tillhörande moduler.'
+  instruction: Föreläsningar, övningar, inlämningsuppgifter och projektarbeten.
+  assessment: Inlämningsuppgifter och projektuppgifter. Delpoäng ges i kursen för skissteknik och tillämpad
+    design (4 hp), samt datorstödd produktutveckling och design (6 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20767
+  sha256: c99059eb41f5dfc234fc918a47f1030e83874b5d231ac60071981887b2b3c8cf
+  id: '20767'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.093
+      decision: review
+      reasons:
+      - score 0.093 < 0.85 (residual_ratio 0.571)

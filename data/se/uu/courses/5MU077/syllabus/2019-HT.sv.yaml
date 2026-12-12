@@ -1,0 +1,89 @@
+course: 5MU077
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Musikvetenskapliga textstudier
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Musikvetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-11-04'
+prerequisites:
+  text: Kandidatexamen. Dessutom krävs kunskaper i engelska motsvarande vad som krävs för grundläggande
+    behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen. Dessutom krävs kunskaper i engelska motsvarande vad som krävs för
+    grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: Vid kursens slut ska studenten kunna analysera och källkritiskt granska musikvetenskapliga
+    texters forskningsfrågor, perspektiv, argumentation och slutsatser.
+  content: Kursen omfattar studium av texter som haft stor betydelse inom musikvetenskapen. Dessa texter
+    växlar mellan olika kurstillfällen och kan vara tagna från olika deldiscipliner, såsom musikhistoria,
+    musikteori, musiketnologi eller estetik.
+  instruction: Undervisningen sker i form av seminarier över inför studietillfällena utsända och lästa
+    texter. Studenterna övar att både tillsammans som grupp och som individer under lärarens handledning
+    analysera texterna, deras vidare relevans och centrala innebörder. Studenternas gemensamma och aktiva
+    deltagande i seminariediskussionerna är avgörande för kursen och gemensamma gruppuppgifter utdelas
+    mellan seminarietillfällena.
+  assessment: |-
+    Aktiv medverkan i seminariediskussioner, muntliga presentationer och skriftliga inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42246
+  sha256: 0dfe60d24140fcd394d22b2df678b939c757f538db58678f6ec02e06be8b3677
+  id: '42246'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.332
+      decision: review
+      reasons:
+      - score 0.332 < 0.85 (residual_ratio 0.412)

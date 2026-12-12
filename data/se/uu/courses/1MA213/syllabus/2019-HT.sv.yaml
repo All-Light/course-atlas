@@ -1,0 +1,111 @@
+course: 1MA213
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Matematisk logik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Matematik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara väsentliga begrepp från kursen så som konsistens, fullständighet, kategoricitet, kardinalitet,
+    (primitiv) rekursivitet, rekursiv uppräknelighet, elementär ekvivalens/delstruktur
+- id: LO2
+  text: formulera väsentliga resultat från kursen så som sundhetssatsen, modellexistenssatsen, fullständighetssatsen,
+    kompakthetssatsen, villkor som är ekvivalenta med urvalsaxiomet, Löwenheim-Skolem satserna, Vaughts
+    kriterium för fullständighet, karakteriseringar av rekursivt uppräkneliga mängder, Rices sats, Gödels
+    ofullständighetssats
+- id: LO3
+  text: använda begrepp, metoder och resultat från kursen för att lösa problem rörande begreppen konsistens,
+    fullständighet, kategoricitet, kardinalitet, rekursivitet, rekursiv uppräknelighet, elementär ekvivalens/delstruktur
+- id: LO4
+  text: beskriva huvuddragen i viktigare satsers bevis
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Obligatoriska inlämningsuppgifter under kursens gång
+  credits: 6.0
+prerequisites:
+  text: 60 hp matematik inklusive Algebra II, Diskret matematik eller Mängdlära.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+sections:
+  entry_requirements: 60 hp matematik inklusive Algebra II, Diskret matematik eller Mängdlära.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara väsentliga begrepp från kursen så som konsistens, fullständighet, kategoricitet, kardinalitet, (primitiv) rekursivitet, rekursiv uppräknelighet, elementär ekvivalens/delstruktur;
+    - formulera väsentliga resultat från kursen så som sundhetssatsen, modellexistenssatsen, fullständighetssatsen, kompakthetssatsen, villkor som är ekvivalenta med urvalsaxiomet, Löwenheim-Skolem satserna, Vaughts kriterium för fullständighet, karakteriseringar av rekursivt uppräkneliga mängder, Rices sats, Gödels ofullständighetssats;
+    - använda begrepp, metoder och resultat från kursen för att lösa problem rörande begreppen konsistens, fullständighet, kategoricitet, kardinalitet, rekursivitet, rekursiv uppräknelighet, elementär ekvivalens/delstruktur;
+    - beskriva huvuddragen i viktigare satsers bevis.
+  content: |-
+    Det formella språket första ordningens logik (FOL) introduceras, liksom dess semantik, dvs. hur påståenden i FOL tolkas som sanna/falska i matematiska strukturer (som t.ex. grafer eller grupper). Ett formellt bevissystem för FOL beskrivs och begreppet konsistens introduceras. Ett starkt samband mellan formell bevisbarhet och logisk konsekvens i strukturer bevisas; den s.k. sundhetssatsen och fullständighetssatsen. Modellexistenssatsen är en viktig ingrediens i beviset. De mest använda axiomen inom mängdläran, betecknade ZF(C), kan uttryckas med FOL. Begreppen ordinaltal, kardinaltal och kardinalitet introduceras, liksom grundläggande räkneregler för kardinaltal. Påståenden som är ekvivalenta med urvalsaxiomet tas upp.
+
+    Kursen behandlar grundläggande modellteori, dvs. studiet av de strukturer (modeller) som uppfyller en mängd axiom som kan uttryckas med FOL, samt relationer mellan sådana strukturer så som elementär ekvivalens och (elementär) delstruktur. Kompakthetssatsen och Löwenheim-Skolem satserna bevisas, vilka har som konsekvens att om en uppräknelig mängd axiom i FOL har en oändlig modell, så har den en oändlig modell av varje oändlig kardinalitet. Begreppen 'fullständig' samt 'kategorisk' mängd av axiom behandlas, liksom Vaught-kriteriet för fullständighet. Ett kriterium, Ehrenfeucht-Fraïssé-spel, för att avgöra om två strukturer satisifierar samma påståenden inom första ordningens logik tas upp.
+
+    -.
+
+    En introduktion ges till rekursionsteorin, dvs. studiet av beräkningsbara (partiella) funktioner och beräkningsbart uppräkneliga mängder, och exempel samt kriterier för algoritmiskt olösbara problem ges. Vidare används FOL för att bevisa Gödels ofullständighetssats, som säger att de grundläggande axiomen för addition och multiplikation på de naturliga talen, tillsammans med alla instanser av induktionsaxiomen som kan formuleras i FOL, inte utgör en fullständig mängd av axiom; dvs. det finns aritmetiska påståenden som inte kan formellt bevisas eller motbevisas från dessa axiom.
+  instruction: Föreläsningar och eventuellt räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut (4 hp). Obligatoriska inlämningsuppgifter under kursens gång (6 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Logik II.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39270
+  sha256: 53cd1d4800e1dbefd14dc1ebe28932d169aa9d3ac0c0283462d6c68651540e8d
+  id: '39270'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

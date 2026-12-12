@@ -1,0 +1,101 @@
+course: 2HT301
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Textilvetenskap A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-01-24'
+prerequisites:
+  text: Dokumenterade kunskaper i sömnad och vävning från gymnasieskola, komvux eller folkhögskola med
+    lägst betyget godkänt alt. godkänt resultat på genomfört behörighetsprov inom vävning och sömnad eller
+    motsvarande.
+  requirements:
+    alternatives: []
+    equivalent_ok: true
+sections:
+  entry_requirements: Dokumenterade kunskaper i sömnad och vävning från gymnasieskola, komvux eller folkhögskola
+    med lägst betyget godkänt alt. godkänt resultat på genomfört behörighetsprov inom vävning och sömnad
+    eller motsvarande.
+  learning_outcomes: |-
+    Efter genomgången kurs skall den studerande;
+
+    - ha en grundläggande kännedom om det textilhistoriska förloppet i Norden och
+
+    övriga världen
+
+    - ha förmåga att på ett elementärt plan bestämma, analysera, förklara och tolka textila föremål/företeelser i deras samhälleliga kontext
+  content: |-
+    Moment 1. Allmän kulturhistoria, 3,5 hp
+
+    Moment 2. Grundläggande textilhistoria, 9 hp
+
+    Moment 3. Broderikonsten, 4 hp
+
+    Moment 4. Vävkonsten, 12 hp
+  instruction: Undervisningen består av föreläsningar, analysseminarier och studiebesök. Aktivt deltagande
+    krävs.
+  assessment: Examination sker genom skriftliga prov. Hemskrivning kan ges på ett moment. Inom ramen för
+    kursen anordnas för varje prov/examination två examinationstillfällen. Efter terminen finns ytterligare
+    ett examinationstillfälle, därefter finns möjlighet till examination vid påföljande ordinarie examinationstillfälle.
+    Som betyg används betygen Väl godkänd, Godkänd eller Underkänd. För betyget Godkänd krävs att samtliga
+    ingående moment är godkända. För betyget Väl godkänd krävs att ca 75% av momenten bedöms som Väl godkänd.
+  other_directives: Vid kursstart skall betygssättande lärare/kursansvarig lärare informera om vilken
+    undervisning som kräver obligatorisk närvaro. Samtidigt skall kursansvarig lärare presentera former
+    för närvarokontroll och anvisningar för hur obligatoriska moment skall tas igen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12178
+  sha256: 97b7c36751e50ae707a4c7aabde0b949cf8e37b0631cc6ee3fe49f66f3e91547
+  id: '12178'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''ha en grundläggande kännedom om det textilhistoriska förloppet
+        i Norden övriga v'''
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Allmän kulturhistoria'''
+      - 'modules_sum_to_credits: 28.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.444)

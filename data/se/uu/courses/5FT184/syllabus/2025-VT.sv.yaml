@@ -1,0 +1,105 @@
+course: 5FT184
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Självständigt arbete i filosofi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G2E
+  - field: Teoretisk filosofi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-08-29'
+learning_outcomes:
+- id: LO1
+  text: avgränsa och formulera en filosofisk frågeställning
+- id: LO2
+  text: självständigt söka fram och sammanfatta för frågeställningen relevant forskning
+- id: LO3
+  text: författa ett självständigt arbete med tydlig struktur och argumentation och god språklig form
+- id: LO4
+  text: kritiskt diskutera andras självständiga arbeten och muntligt försvara det egna
+prerequisites:
+  text: 52,5 hp i filosofi (undervisningsämne eller huvudområde)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: filosofi
+sections:
+  entry_requirements: 52,5 hp i filosofi (undervisningsämne eller huvudområde)
+  learning_outcomes: |-
+    Syftet med kursen är att studenten skall utveckla sina teoretiska, praktiska och metodologiska färdigheter i filosofi och få en första erfarenhet av att bedriva egen forskning.
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - avgränsa och formulera en filosofisk frågeställning
+    - självständigt söka fram och sammanfatta för frågeställningen relevant forskning
+    - författa ett självständigt arbete med tydlig struktur och argumentation och god språklig form
+    - kritiskt diskutera andras självständiga arbeten och muntligt försvara det egna.
+  content: |-
+    Inledande orientering:
+
+    - ämnesval och forskningsfrågor.
+
+    Fördjupning och författande av ett självständigt arbete:
+
+    - insamling och analys av material
+    - författande av ett självständigt arbete
+    - försvar av det egna arbetet
+    - opposition på ett annat självständigt arbete.
+  instruction: Undervisning ges i form av seminarier och handledning. Inledande föreläsningar kan förekomma.
+  assessment: |-
+    Kursen examineras dels genom att det självständiga arbetet ventileras, dels genom att den studerande opponerar på ett annat självständigt arbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan. t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50687
+  sha256: a333b460d501e402ba0a6cbde174ad6d24ef43098b3a4a91f6554ca4242bbe93
+  id: '50687'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

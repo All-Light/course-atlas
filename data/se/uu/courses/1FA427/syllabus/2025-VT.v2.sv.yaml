@@ -1,0 +1,144 @@
+course: 1FA427
+institution: uu
+lang: sv
+valid_from: 2025-VT
+variant: 2
+title: Kärnkraftdrift
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-03-03'
+learning_outcomes:
+- id: LO1
+  text: övergripande redovisa innehållet i kärntekniklagen samt hur lagstiftarens intentioner tillgodoses
+    på en kärnteknisk anläggning
+- id: LO2
+  text: jämföra olika typer av strålningsdetektorer samt förklara hur joniserande strålning påverkar levande
+    organismer
+- id: LO3
+  text: redogöra för hur den internationella kärnämneskontrollen fungerar, och hur det påverkar driften
+    av ett kärnkraftverk
+- id: LO4
+  text: redovisa hur erfarenhetsåterkoppling används för att dra lärdomar av tidigare händelser för att
+    öka säkerheten
+- id: LO5
+  text: motivera principerna för hur projekt startas, genomförs och avslutas på en kärnteknisk anläggning
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laboration
+  credits: 1.0
+prerequisites:
+  text: '60 hp inom teknik/naturvetenskap. Kärnkraftssäkerhet skall vara genomgången. Genomgångna kurser
+    i Reaktorfysik, Nukleär termohydraulik och ångturbinteknik eller alternativt till de två: Reaktorfysik
+    med nukleär termohydraulik.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Reaktorfysik med nukleär termohydraulik
+          code: 1FA022
+sections:
+  entry_requirements: '60 hp inom teknik/naturvetenskap. Kärnkraftssäkerhet skall vara genomgången. Genomgångna
+    kurser i Reaktorfysik, Nukleär termohydraulik och ångturbinteknik eller alternativt till de två: Reaktorfysik
+    med nukleär termohydraulik.'
+  learning_outcomes: |-
+    - övergripande redovisa innehållet i kärntekniklagen samt hur lagstiftarens intentioner tillgodoses på en kärnteknisk anläggning.
+    - jämföra olika typer av strålningsdetektorer samt förklara hur joniserande strålning påverkar levande organismer.
+    - redogöra för hur den internationella kärnämneskontrollen fungerar, och hur det påverkar driften av ett kärnkraftverk
+    - redovisa hur erfarenhetsåterkoppling används för att dra lärdomar av tidigare händelser för att öka säkerheten
+    - motivera principerna för hur projekt startas, genomförs och avslutas på en kärnteknisk anläggning.
+  content: |-
+    Hantering av nytt respektive använt kärnbränsle.
+
+    **Operativt regelverk**
+
+    - Kärntekniklagen.
+
+    - Exempel på strålsäkerhetsmyndighetens föreskrifter för kärnkraftsdrift.
+
+    - Implementering av regelverk i svenska kärntekniska anläggningar.
+
+    **Strålskydd**
+
+    Grundläggande strålningsfysik.
+
+    - Strålningsdetektorer.
+
+    - Joniserande strålnings biologiska verkningar.
+
+    - Strålskyddslagen.
+
+    **Kärnämneskontroll**
+
+    Kärnämneskontrollens historia och framväxt.
+
+    Hur IAEA genomför kärnämneskontroll - Implementering av kärnämneskontroll på svenska kärntekniska anläggningar.
+
+    **Erfarenhetsåterföring**
+
+    Hur erfarenhetsåterföringkoppling och vidareutbildning används för att höja säkerheten vid kärnkraftverk Hur erfarenhetsåterföringkoppling går till i praktiken.
+
+    **Projekthantering**
+
+    Projekthantering t.ex. organisation, budget och budgetuppföljning, resurstilldelning på projekt- och aktivitetsnivå, tids- och utläggskontroll, styrande dokument och dokumenthantering, Gantt-diagram.
+  instruction: Obligatoriska gästföreläsningar, lektionsövningar och gruppseminarier. Laboration vid kärnkraftsimulator.
+  assessment: |-
+    Skriftlig tentamen (4 hp), laboration (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51661
+  sha256: 6a099b803fb5a7bcbe8a1fb3bbff3a56d482b544218a9809f8a4a828bfb49f5f
+  id: '51661'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.53
+      decision: review
+      reasons:
+      - score 0.53 < 0.85 (residual_ratio 0.28)

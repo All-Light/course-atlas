@@ -1,0 +1,130 @@
+course: 1TM146
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Yt- och materialanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: motivera och diskutera val av analysmetod genom att jämföra prestanda för, och bedöma lämplighet
+    av, olika metoder utifrån en given frågeställning
+- id: LO2
+  text: kritiskt bedöma val av metod och slutsatser i vetenskapliga artiklar där metoder för avbildning
+    och analys använts för att lösa specifika frågeställningar
+- id: LO3
+  text: beskriva principerna för ytanalys med ett antal metoder, inkluderande röntgen-, elektron-, jon-,
+    vibrations- och optisk spektroskopi, samt beskriva konstruktionen av vissa instrument
+- id: LO4
+  text: förklara och jämföra möjlig information från, och prestanda för, olika metoder för ytanalys utifrån
+    växelverkan mellan aktiverande strålning (t.ex. elektroner, joner, eller röntgen) och provyta och
+    utifrån inställningar och prestanda hos instrumentet
+- id: LO5
+  text: beskriva principerna för djupprofilanalys med jonetsning/sputtering och för provpreparering med
+    fokuserad jonstråle (FIB)
+- id: LO6
+  text: beskriva principen för transmissionselektronmikroskopi (TEM), samt vilken typ av information och
+    analysresultat denna metod kan ge
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Laborationer, seminarier och inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, Genomgången kurs Ytavbildning. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Ytavbildning
+          code: 1TM144
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, Genomgången kurs Ytavbildning. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens syfte är att introducera moderna analysmetoder för yt- och materialkarakterisering, vilka används inom både akademisk och industriell forskning och utveckling.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - motivera och diskutera val av analysmetod genom att jämföra prestanda för, och bedöma lämplighet av, olika metoder utifrån en given frågeställning,
+    - kritiskt bedöma val av metod och slutsatser i vetenskapliga artiklar där metoder för avbildning och analys använts för att lösa specifika frågeställningar,
+    - beskriva principerna för ytanalys med ett antal metoder, inkluderande röntgen-, elektron-, jon-, vibrations- och optisk spektroskopi, samt beskriva konstruktionen av vissa instrument,
+    - förklara och jämföra möjlig information från, och prestanda för, olika metoder för ytanalys utifrån växelverkan mellan aktiverande strålning (t.ex. elektroner, joner, eller röntgen) och provyta och utifrån inställningar och prestanda hos instrumentet,
+    - beskriva principerna för djupprofilanalys med jonetsning/sputtering och för provpreparering med fokuserad jonstråle (FIB),
+    - beskriva principen för transmissionselektronmikroskopi (TEM), samt vilken typ av information och analysresultat denna metod kan ge.
+  content: 'Kemisk analys av ytor och djupprofiler: metoder som behandlas är bl.a. röntgenspektroskopi
+    (XRF), elektronspektroskopi (ESCA/XPS, Auger), jonmasspektroskopi (SIMS, AP), jonstrålebaserad spektroskopi
+    (RBS och ERDA), optisk spektroskopi (GD-OES) och vibrationsspektroskopi (Raman och IR). Introduktion
+    till TEM för avbildning och analys av ett materials inre struktur, inklusive beskrivning av provpreparering
+    och analys med EDS. Introduktion till FIB för provpreparering.'
+  instruction: Föreläsningar, seminarier, inlämningsuppgifter, laborationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (4 hp). Laborationer, seminarier och inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1TE013 Materialanalys.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45738
+  sha256: 819f293ad04077f997743afae547f31c98f93ef4456ba1d0a82d11bacf569af5
+  id: '45738'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

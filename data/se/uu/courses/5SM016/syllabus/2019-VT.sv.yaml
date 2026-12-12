@@ -1,0 +1,123 @@
+course: 5SM016
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Praktik i samiska
+credits: 15.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-31'
+learning_outcomes:
+- id: LO1
+  text: genomgått ett ansökningsförfarande, något som förutsätter utarbetande av ansökningshandlingar,
+    CV m.m
+- id: LO2
+  text: tillämpat förvärvade kunskaper och färdigheter i sitt huvudområde i arbetslivet
+- id: LO3
+  text: fått tillfälle att formulera ett ämne för det avslutande självständiga arbetet
+- id: LO4
+  text: genomfört ett meningsfullt projektarbete
+- id: LO5
+  text: utvecklat förmågan att arbeta såväl självständigt som i samverkan med andra
+- id: LO6
+  text: bildat sig en uppfattning om vad utbildningen kan leda till
+- id: LO7
+  text: fått möjligheter att bygga upp ett personligt kontaktnät och vid praktik utomlands dessutom ha
+- id: LO8
+  text: utvecklat förmågan att kommunicera på det aktuella språket i både skrift och tal
+- id: LO9
+  text: förvärvat erfarenheter av att leva i en främmande miljö
+prerequisites:
+  text: 75 hp nord- eller sydsamiska
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: nord-
+sections:
+  entry_requirements: 75 hp nord- eller sydsamiska
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten ha:
+
+    - genomgått ett ansökningsförfarande, något som förutsätter utarbetande av ansökningshandlingar, CV m.m.
+    - tillämpat förvärvade kunskaper och färdigheter i sitt huvudområde i arbetslivet
+    - fått tillfälle att formulera ett ämne för det avslutande självständiga arbetet
+    - genomfört ett meningsfullt projektarbete
+    - utvecklat förmågan att arbeta såväl självständigt som i samverkan med andra
+    - bildat sig en uppfattning om vad utbildningen kan leda till
+    - fått möjligheter att bygga upp ett personligt kontaktnät
+
+    och vid praktik utomlands dessutom ha
+
+    - utvecklat förmågan att kommunicera på det aktuella språket i både skrift och tal
+    - förvärvat erfarenheter av att leva i en främmande miljö.
+  content: För att syftet med praktiken skall uppnås är det viktigt att praktikanten får möjlighet att
+    arbeta med en mer omfattande arbetsuppgift (utredning eller projektarbete) som löper över en längre
+    tidsperiod. I den teoretiska utbildningen utgör problemformulering, insamling av data, analys och
+    presentation av resultat viktiga inslag. Praktiken ska leda till ökad anställningsbarhet.
+  instruction: |-
+    Praktikplats
+
+    Praktik kan genomföras vid myndighet, organisation eller företag i Sverige eller utomlands som erbjuder arbetsuppgifter av värde för praktikantens studieinriktning och framtida yrkesverksamhet. Praktik kan ske endast på en av institutionen i förväg godkänd praktikplats. Det är den enskilde studenten som ansvarar för att han/hon får en praktikplats.
+
+    Omfattning
+
+    Praktiken omfattar en halv termin (ca 10 veckor) och fullgörs normalt under terminstid.
+  assessment: |-
+    För att bli godkänd på kursen fordras att praktikanten tillfredsställande utfört tilldelade arbetsuppgifter på arbetsplatsen. Efter avslutad praktik visar studenterna resultatet av sitt lärande genom dels en skriftlig utvärdering, dels en muntlig presentation vid ett seminarium. Examinator är praktiksamordnaren.
+
+    Praktiken bedöms med något av betygen Godkänd eller Underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38660
+  sha256: 4a5558a9b5746952f03d14007706c27a6b4e9460b6452b53c12a7e707a6ace9c
+  id: '38660'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

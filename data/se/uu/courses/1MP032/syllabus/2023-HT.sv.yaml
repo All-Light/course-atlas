@@ -1,0 +1,128 @@
+course: 1MP032
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Malmprospektering
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+  - field: Hållbar utveckling
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: utvärdera förekomster av mineralresurser i jordskorpan
+- id: LO2
+  text: bedöma malmbildande processer för olika typer av malmer baserat på den lokala geologin och från
+    ett plattektoniskt perspektiv
+- id: LO3
+  text: kritiskt utvärdera viktiga aspekter av malmbildande processer som ursprung, transport och utfällning
+    av metaller
+- id: LO4
+  text: utvärdera geologiska, geofysiska och geokemiska prospekteringsmetoder och hur dessa används för
+    olika malmtyper och i prospekteringsprocessens olika steg
+- id: LO5
+  text: utvärdera ekonomiska faktorer kopplade till mineralresurser och deras betydelse för samhället
+- id: LO6
+  text: kritiskt bedöma gruvindustrins miljöpåverkan och initiativ för att öka hållbarheten
+prerequisites:
+  text: 120 hp varav 90 hp inom teknik/naturvetenskap inklusive 15 hp matematik eller fysik samt 10 hp
+    kemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: kemi
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp inom teknik/naturvetenskap inklusive 15 hp matematik eller fysik
+    samt 10 hp kemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - utvärdera förekomster av mineralresurser i jordskorpan,
+    - bedöma malmbildande processer för olika typer av malmer baserat på den lokala geologin och från ett plattektoniskt perspektiv,
+    - kritiskt utvärdera viktiga aspekter av malmbildande processer som ursprung, transport och utfällning av metaller,
+    - utvärdera geologiska, geofysiska och geokemiska prospekteringsmetoder och hur dessa används för olika malmtyper och i prospekteringsprocessens olika steg,
+    - utvärdera ekonomiska faktorer kopplade till mineralresurser och deras betydelse för samhället,
+    - kritiskt bedöma gruvindustrins miljöpåverkan och initiativ för att öka hållbarheten.
+  content: Introduktion till olika mineralresursers egenskaper, fördelning och bildningssätt. Genomgång
+    av de vanligaste malmtyperna och malmbildande processer (magmatiska, hydrotermala och sedimentära).
+    Prospekteringsmetoder (geologiska, geofysiska och geokemiska). Case-studier av aktuella prospekteringsuppslag.
+    Under hela kursen belyses frågor kring ekonomi, miljöpåverkan, resursanvändning, hållbarhet och samhällsnytta.
+    Lika villkor avseende samtliga diskrimineringsgrunder.
+  instruction: Föreläsningar, seminarier, case-baserat lärande och praktiska övningar.
+  assessment: |-
+    Skriftlig tentamen (5 hp), praktisk tentamen och projektarbete (2 hp), seminarier och presentation (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1MP017 Malmprospektering 5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47623
+  sha256: 23375a3bffae34c1d709bd958c47054d7e7078018b7582d6a1dc0e5c2639a8ed
+  id: '47623'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.624
+      decision: provisional
+      reasons:
+      - score 0.624 < 0.85 (residual_ratio 0.217)

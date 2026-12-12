@@ -1,0 +1,147 @@
+course: 2PS171
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Psykologisk utredningsmetod
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Psykologi
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-12-06'
+learning_outcomes:
+- id: LO1
+  text: redogöra för fördelar och nackdelar förknippade med användningen av psykologiska test vid utredning
+    i arbetslivet
+- id: LO2
+  text: redogöra för principerna bakom val av metoder vid utredning samt metodernas lämplighet och användbarhet
+    i olika sammanhang
+- id: LO3
+  text: beskriva skillnaden mellan test som mäter "maximal prestation" och sådana som mäter "typiskt utförande"
+- id: LO4
+  text: genomföra utredningar under handledning
+- id: LO5
+  text: självständigt använda ett urval av dessa metoder samt bedöma, tolka och dokumentera genomförande
+    och resultat av utredningarna
+- id: LO6
+  text: redogöra för samhällets responser och stödinsatser för grupper såsom föräldrar, barn eller vid
+    missbruk och beroende
+- id: LO7
+  text: kritiskt granska och värdera effekten av olika stödinsatser på individ- och samhällsnivå ur ett
+    beteendevetenskapligt perspektiv
+- id: LO8
+  text: tillämpa presentationsteknik
+- id: LO9
+  text: redogöra för betydelsen av att integrera frågor om kön, genus och etnicitet i utredningsarbete
+modules:
+- name: Kön, Genus och Etnicitet
+  credits: 2.5
+- name: Presentationsteknik
+  credits: 1.5
+- name: Psykologiska testmetoder
+  credits: 3.0
+- name: Folkhälsa och samhällets psykosociala insatser
+  credits: 3.0
+prerequisites:
+  text: Behörig till kursen är de studenter som är antagna till Beteendevetenskapligt kandidatprogram
+    och har avklarat minst 22,5 hp från B-kurs i Psykologi, Pedagogik eller Socialpsykologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: från B-kurs i Psykologi
+        - kind: course
+          title: Socialpsykologi
+          code: 2PS106
+sections:
+  entry_requirements: Behörig till kursen är de studenter som är antagna till Beteendevetenskapligt kandidatprogram
+    och har avklarat minst 22,5 hp från B-kurs i Psykologi, Pedagogik eller Socialpsykologi.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna:
+
+    - redogöra för fördelar och nackdelar förknippade med användningen av psykologiska test vid utredning i arbetslivet
+
+    - redogöra för principerna bakom val av metoder vid utredning samt metodernas lämplighet och användbarhet i olika sammanhang
+
+    - beskriva skillnaden mellan test som mäter "maximal prestation" och sådana som mäter "typiskt utförande"
+
+    - genomföra utredningar under handledning
+
+    - självständigt använda ett urval av dessa metoder samt bedöma, tolka och dokumentera genomförande och resultat av utredningarna
+
+    - redogöra för samhällets responser och stödinsatser för grupper såsom föräldrar, barn eller vid missbruk och beroende
+
+    - kritiskt granska och värdera effekten av olika stödinsatser på individ- och samhällsnivå ur ett beteendevetenskapligt perspektiv
+
+    - tillämpa presentationsteknik
+
+    - redogöra för betydelsen av att integrera frågor om kön, genus och etnicitet i utredningsarbete
+  content: |-
+    Kursen syftar till att ge grundläggande kunskap och färdighet inom utredningsarbete gällande testeori samt tillämpning av testmetoder, preventiva och hälsofrämjande samhällsinsatser, presentationsteknik samt frågeställningar utifrån perspektivet kön, genus och etnicitet.
+
+    Delkursen delas upp i fyra moment:
+
+    1. Kön, Genus och Etnicitet (2,5 hp)
+
+    2. Presentationsteknik (1,5 hp)
+
+    3. Psykologiska testmetoder (3 hp)
+
+    4. Folkhälsa och samhällets psykosociala insatser (3 hp)
+  instruction: Undervisning ges i form av lektioner, seminarier/gruppövningar och handledning i samband
+    med de tillämpade momenten.
+  assessment: Kursen examineras med skriftlig tentamen, redovisningar och seminarier. Vid examinationen
+    används betygsgraderna väl godkänd, godkänd och underkänd för momenten Kön, Genus och Etnicitet, Psykologiska
+    testmetoder, samt Folkhälsa och samhällets psykosociala insatser. Vid examinationen av momentet Presentationsteknik
+    används endast godkänd och underkänd. För väl godkänd på kursen krävs väl godkänd på momenten Kön,
+    Genus och Etnicitet, Psykologiska testmetoder, och Folkhälsa och samhällets psykosociala insatser,
+    samt godkänd på Presentationsteknik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51546
+  sha256: 84f5356686f3b375cf8905a60428a5af54cded16a0573cd7fca938cbd3dfcf2e
+  id: '51546'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

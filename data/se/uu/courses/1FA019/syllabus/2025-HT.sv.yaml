@@ -1,0 +1,130 @@
+course: 1FA019
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Principer för kvantdatorer och kvantprogrammering F
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: förklara fysiken som ligger till grund för kvantdatorer respektive klassiska datorer
+- id: LO2
+  text: tillämpa fysikaliska och tekniska principer för att diskutera skillnader mellan klassiska datorer
+    och kvantdatorer
+- id: LO3
+  text: jämföra olika typer av problem och beskriva vilka som lämpar sig för att lösas med kvantdatorer
+    kontra problem som lika väl kan lösas med klassisk datorhårdvara
+- id: LO4
+  text: beskriva de grundläggande byggstenarna i kvantprocessorenheter (QPU)
+- id: LO5
+  text: klassificera olika kvantprogrammeringsspråk och beskriva deras roller i utvecklingen av kvantalgoritmer
+- id: LO6
+  text: implementera kvantalgoritmer med hjälp av ett kvantprogrammeringsspråk
+- id: LO7
+  text: simulera kvantsystem och beskriva exekvering av program på verklig kvanthårdvara
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Kvantfysik I eller Kvantfysik F. Programmeringsteknik I eller
+    Introduktion till beräkningsvetenskap. Linjär algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+        - kind: course
+          title: Kvantfysik F
+          code: 1FA535
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Kvantfysik I eller Kvantfysik F. Programmeringsteknik
+    I eller Introduktion till beräkningsvetenskap. Linjär algebra II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara fysiken som ligger till grund för kvantdatorer respektive klassiska datorer,
+    - tillämpa fysikaliska och tekniska principer för att diskutera skillnader mellan klassiska datorer och kvantdatorer,
+    - jämföra olika typer av problem och beskriva vilka som lämpar sig för att lösas med kvantdatorer kontra problem som lika väl kan lösas med klassisk datorhårdvara,
+    - beskriva de grundläggande byggstenarna i kvantprocessorenheter (QPU),
+    - klassificera olika kvantprogrammeringsspråk och beskriva deras roller i utvecklingen av kvantalgoritmer,
+    - implementera kvantalgoritmer med hjälp av ett kvantprogrammeringsspråk,
+    - simulera kvantsystem och beskriva exekvering av program på verklig kvanthårdvara.
+  content: |-
+    - Fysik och teknik för kvantberäkningar: kvantmekaniska principer, klassiska beräkningar kontra kvantberäkningar, kvantbitar, kvantgrindar och kvantkretsar.
+    - Fysikens och teknikens gränser för klassiska och kvantbaserade datorer: klassiska och icke-klassiska Turing-maskiner.
+    - Introduktion till kvantprogrammeringsspråk: en översikt över välkända kvantprogrammeringsspråk, grundläggande begrepp för programmering av QPU, t.ex. beskrivning av qubits, kvanttillstånd och kvantoperationer, samt inställning av programmeringsmiljön.
+    - Skriva kvantalgoritmer: grundläggande kvantalgoritmer, t.ex. kvantteleportering, supertät kodning, Shors algoritm och kvantkryptering, kvantkretsdesign med Qiskit.
+    - QPU-primitiver och tillämpningar: viktiga kvantalgoritmer, t.ex. amplitudförstärkning, kvantfouriertransformationen och fasuppskattning; verkliga tillämpningar, t.ex. kvantsökningsteknik.
+    - Simulering av kvantsystem: tekniker för kvantsimulering; praktisk erfarenhet av kvantsimulatorer och felkorrigering.
+    - Exekvering av program på kvanthårdvara: introduktion till leverantörer av kvanthårdvara, t.ex. IBM Quantum, Rigetti, IonQ, Google Quantum AI; hur kvantprogram körs på faktisk kvanthårdvara.
+  instruction: Föreläsningar, lektioner, seminarier, laborationer.
+  assessment: Programmeringsuppgifter. Skriftlig tentamen. Muntliga och skriftliga projektpresentationer.
+  other_directives: 1FA023 Introduktion till kvantdatorer och programmering och 1FA019 kan inte ingå i
+    samma examen. 1FA019 är en mer avancerad kurs som innefattar innehållet i 1FA023.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51178
+  sha256: 1c608dc25527df124523b1311b04c42d435a220a8695092aebb767b9e4824adf
+  id: '51178'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

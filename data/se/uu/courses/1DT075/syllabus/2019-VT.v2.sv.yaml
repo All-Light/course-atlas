@@ -1,0 +1,117 @@
+course: 1DT075
+institution: uu
+lang: sv
+valid_from: 2019-VT
+variant: 2
+title: Kryptologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: ge exempel på hur teorier, principer och tekniker för hur kryptografiska metoder kan användas
+    för att åstadkomma datasäkerhet
+- id: LO2
+  text: förklara teorin bakom vanliga kryptografiska metoder, bl.a. olika typer av hashfunktione, symmetriska
+    och asymmetriska chiffer, digitala signaturer och slumptal
+- id: LO3
+  text: analysera, använda och implementera sådana metoder samt reflektera över deras begränsningar och
+    tillämpbarhet
+modules:
+- name: Tentamen
+  credits: 3.0
+- name: Muntlig och skriftlig redovisning
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive en fortsättningskurs i programmering, Algoritmer och datastrukturer, och Diskret
+    matematik eller Algebra I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer
+          code: 2IS206
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive en fortsättningskurs i programmering, Algoritmer och datastrukturer,
+    och Diskret matematik eller Algebra I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - ge exempel på hur teorier, principer och tekniker för hur kryptografiska metoder kan användas för att åstadkomma datasäkerhet
+    - förklara teorin bakom vanliga kryptografiska metoder, bl.a. olika typer av hashfunktione, symmetriska och asymmetriska chiffer, digitala signaturer och slumptal
+    - analysera, använda och implementera sådana metoder samt reflektera över deras begränsningar och tillämpbarhet
+  content: Teori och praktik för olika typer av chiffer, t.ex. klassiska chiffer, blockchiffer, flödeschiffer,
+    affina chiffer, publika chiffer. Hashfunktioner med och utan nyckel, nyckelhantering, digitala signaturer
+    och slumptal.
+  instruction: Föreläsningar, laborationer, seminarier.
+  assessment: |-
+    Tentamen (3 hp) samt muntlig och skriftlig redovisning (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38743
+  sha256: db8551a6ee7b1d280b498f2e003f84ef33a67d488b3ed66bc787bda1907f9390
+  id: '38743'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

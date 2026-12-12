@@ -1,0 +1,135 @@
+course: 1GE071
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Regional strukturseismologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för de fysikaliska principerna bakom olika passiva seismiska metoder (analys av bakgrundsbrus
+    och ytvågor, regional och teleseismisk tomografi, receiver functions och shear wave splitting) och
+    hur mätningar med dessa metoder genomförs
+- id: LO2
+  text: Redogöra för hur jordens inre struktur på regional skala kan härledas från olika seismologiska
+    analyser
+- id: LO3
+  text: Beskriva hur man parametriserar modeller för de olika seismologiska metoderna
+- id: LO4
+  text: Tillämpa och jämföra specifika inversa metoder samt tillämpa numeriska verktyg för implementering
+    av dessa metoder
+- id: LO5
+  text: Diskutera och utvärdera osäkerheter och begränsningar i upplösningen av olika seismologiska metoder
+prerequisites:
+  text: 180 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och 45 hp fysik och
+    matematik. I båda fallen Kontinuummekanik inom geofysik, 5 hp, och Introduktion till Seismologi, 5
+    hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 70.0
+          field: geovetenskap
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Kontinuummekanik inom geofysik
+          code: 1GE048
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Introduktion till Seismologi
+          code: 1GE068
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och
+    45 hp fysik och matematik. I båda fallen Kontinuummekanik inom geofysik, 5 hp, och Introduktion till
+    Seismologi, 5 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - Redogöra för de fysikaliska principerna bakom olika passiva seismiska metoder (analys av bakgrundsbrus och ytvågor, regional och teleseismisk tomografi, receiver functions och shear wave splitting) och hur mätningar med dessa metoder genomförs.
+    - Redogöra för hur jordens inre struktur på regional skala kan härledas från olika seismologiska analyser.
+    - Beskriva hur man parametriserar modeller för de olika seismologiska metoderna.
+    - Tillämpa och jämföra specifika inversa metoder samt tillämpa numeriska verktyg för implementering av dessa metoder.
+    - Diskutera och utvärdera osäkerheter och begränsningar i upplösningen av olika seismologiska metoder.
+  content: Analys av bakgrundsbrus, analys av ytvågor, tomografiska metoder, receiver functions, shear
+    wave splitting. Tolkning av seismologiska modeller, deras osäkerheter och begränsningar, konstruktion
+    och parameterisering av seismologiska modeller, inversa metoder.
+  instruction: Föreläsningar, övningar, inlämningsuppgifter och seminarium.
+  assessment: |-
+    Skriftlig tentamen (2,5 hp), inlämningsuppgifter (2 hp) och seminarium (0,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49443
+  sha256: 6f79f7b8788114299f2b4df3cc6e786a6e77b9145a5322bfc7442f7a8f962890
+  id: '49443'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.607
+      decision: provisional
+      reasons:
+      - score 0.607 < 0.85 (residual_ratio 0.229)

@@ -1,0 +1,102 @@
+course: 1MD004
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: IT, etik och organisation
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgift
+  credits: 2.0
+prerequisites:
+  text: 120 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    Redogöra för vilka etiska teorier och arbetsorganisationsteorier som är relevanta att använda vid analys vid konstruktion och användning av IT-system;
+
+    Uppvisa kunskaper och färdigheter när det gäller att hantera och lösa etiska problem i samband med konstruktion och användning av IT-system;
+
+    Uppvisa färdighet i att använda enkäter, frågeformulär, intervjuer o.d. i samband med IT-systemutveckling och användning.
+  content: Föreläsningar, seminarier och gruppövningar med typiska problemfall, individuell inlämningsuppgift
+    om etiska frågor relaterade till informationsteknologisk verksamhet. Användning av speciella verktyg
+    för att identifiera verkliga IT-etiska problem och för att planera utveckling, införande och användning
+    av specifika system. Gruppövningar där deltagarna tränar sin etiska kompetens på verkliga etiska konflikter
+    och problem.
+  instruction: Undervisningen innehåller föreläsningar, handledning av inlämningsuppgiften samt obligatoriska
+    seminarier och gruppövningar.
+  assessment: |-
+    Skriftlig tentamen 3 hp, inlämningsuppgift 2 hp samt deltagande i seminarier och gruppövningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38725
+  sha256: bd284abb9087e31a485cd61c00597b749ae7b8ddcd1cca936be6db828607c4db
+  id: '38725'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

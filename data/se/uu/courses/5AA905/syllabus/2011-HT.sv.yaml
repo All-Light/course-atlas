@@ -1,0 +1,71 @@
+course: 5AA905
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: 'Semitiska språk: självständigt arbete, påbyggnad'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitiska språk
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-08-25'
+prerequisites:
+  text: Magisterexamen med semitiska språk som huvudområde
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Magisterexamen
+sections:
+  entry_requirements: Magisterexamen med semitiska språk som huvudområde
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24401
+  sha256: de876037f85cb6b98d4236b874aa8b252cf8d0b8aab52922525a3d04c2b572ff
+  id: '24401'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

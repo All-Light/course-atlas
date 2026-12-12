@@ -1,0 +1,156 @@
+course: 2IS222
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Databaser 1
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-06-13'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för grundläggande databasbegrepp
+- id: LO2
+  text: Förklara begrepp, struktur och säkerhet i en relationsdatabas
+- id: LO3
+  text: Redogöra för tekniker och modeller för utformning av en databas
+- id: LO4
+  text: Beskriva rättsregler och rättsprinciper gällande datalagring, dataskydd och personlig integritet
+- id: LO5
+  text: Utforma datamodeller med utgångspunkt från verksamhetsbehov
+- id: LO6
+  text: Analysera en konceptuell datamodell och med utgångspunkt från denna implementera en relationsdatabas
+- id: LO7
+  text: Konstruera en relationsdatabas samt lägga in, ändra och söka data ur denna
+- id: LO8
+  text: Förbättra databasdesign genom att tillämpa normalisering
+- id: LO9
+  text: Värdera kvalitén hos datamodeller givet olika kriterier
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2 eller Engelska
+    B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: school_course
+          code: MATMAT03b
+          name: Matematik 3b
+        - kind: school_course
+          name: Matematik 3c
+          quote: 3c
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: school_course
+          name: Matematik C
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A4
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2
+    eller Engelska B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - Redogöra för grundläggande databasbegrepp
+    - Förklara begrepp, struktur och säkerhet i en relationsdatabas
+    - Redogöra för tekniker och modeller för utformning av en databas
+    - Beskriva rättsregler och rättsprinciper gällande datalagring, dataskydd och personlig integritet
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - Utforma datamodeller med utgångspunkt från verksamhetsbehov
+    - Analysera en konceptuell datamodell och med utgångspunkt från denna implementera en relationsdatabas
+    - Konstruera en relationsdatabas samt lägga in, ändra och söka data ur denna
+    - Förbättra databasdesign genom att tillämpa normalisering
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgången kurs kunna:
+
+    - Värdera kvalitén hos datamodeller givet olika kriterier
+  content: |-
+    Kursen är en introduktion till databaser med fokus på relationsdatabasdesign. Kursen inkluderar konceptuell datamodellering med stöd av ER-diagram och konstruktion av databaser. Arbeta med lagring och hämtning av data i relationsdatabas, med stöd av det standardiserade frågespråket structured query language (SQL). Kursen behandlar även databashanterarens uppgift att tillhandahåller databastjänster samt upprätthålla dataintegritet. Slutligen ger kursen en översikt av lagrum och etiska ställningstaganden som påverkar arbete med lagrade data.
+
+    *Moment 1: Grunder databaser, 2 hp*
+
+    Genomgång av grundläggande principer för relationsdatabaser. Vidare behandlas databasers historik samt alternativa typer av databaser som används i systemutveckling.
+
+    *Moment 2: Databasutveckling, 3,5 hp*
+
+    Momentet tar upp datamodellering med ER-diagram på konceptuell, logisk och fysisk nivå, samt implementation av datamodeller. Studenten genomför övningar i SQL för definition av databaser samt för sökning i och uppdatering av databaser.
+
+    *Moment 3: Etisk och juridisk utvärdering, 2 hp*
+
+    Momentet behandlar säkerhet och risker i samband med datalagring med utgångspunkt från såväl relevanta lagrum som etiska aspekter.
+  instruction: Kursen ges i form av föreläsningar, övningsuppgifter och grupparbete.
+  assessment: |-
+    Kursen examineras genom inlämningsuppgifter enskilt och i grupp, muntlig redovisning och opposition samt skriftlig tentamen.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd på hel kurs krävs godkänt på samtliga moment samt godkänt på avslutande skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34975
+  sha256: 8359257678d1994e57d5d4b7d20c4eaca8d936c71ec606b54a9b52f23f1e189e
+  id: '34975'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.791
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgånge'
+      - score 0.791 < 0.85 (unexplained_ratio 0.199)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''*Moment 1: Grunder databaser'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

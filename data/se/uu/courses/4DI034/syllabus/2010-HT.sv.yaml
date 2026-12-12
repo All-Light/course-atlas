@@ -1,0 +1,122 @@
+course: 4DI034
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Examensarbete i specialpedagogik
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Specialpedagogik
+    progression: A1E
+grading: U-G-VG
+decision:
+  by: Utbildningsvetenskapliga fakultetsnämnden
+  'on': '2010-06-28'
+learning_outcomes:
+- id: LO1
+  text: redovisa fördjupad kunskap om valt område inom forskningsområdet specialpedagogik
+- id: LO2
+  text: redogöra för och kritiskt granska olika forskningsansatser inom specialpedagogik
+- id: LO3
+  text: formulera syfte och forskningsfrågor utifrån specialpedagogiska perspektiv
+- id: LO4
+  text: välja och tillämpa relevant forskningsteori och metodik
+- id: LO5
+  text: bearbeta och analysera data samt författa en vetenskapligt upplagd uppsats
+- id: LO6
+  text: i skrift kommunicera specialpedagogiska och didaktiska konsekvenser av den egna undersökningen
+- id: LO7
+  text: med kritiskt förhållningssätt värdera och diskutera sitt eget vetenskapliga arbete och andras
+    arbeten vid ett ventileringsseminarium
+prerequisites:
+  text: Lärarutbildning eller motsv. med avlagd examen på grundnivå om minst 180 hp samt kurser i specialpedagogik
+    på avancerad nivå omfattande 22,5 hp inkl. kursen Vetenskaplig teori och metod inom specialpedagogisk
+    forskning, 7,5 hp eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: inkl
+      - any_of:
+        - kind: course
+          title: Vetenskaplig teori och metod inom specialpedagogisk forskning
+          unresolved: true
+          credits: 7.5
+sections:
+  entry_requirements: Lärarutbildning eller motsv. med avlagd examen på grundnivå om minst 180 hp samt
+    kurser i specialpedagogik på avancerad nivå omfattande 22,5 hp inkl. kursen Vetenskaplig teori och
+    metod inom specialpedagogisk forskning, 7,5 hp eller motsv.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande självständigt kunna
+
+    – redovisa fördjupad kunskap om valt område inom forskningsområdet specialpedagogik
+
+    – redogöra för och kritiskt granska olika forskningsansatser inom specialpedagogik
+
+    – formulera syfte och forskningsfrågor utifrån specialpedagogiska perspektiv
+
+    – välja och tillämpa relevant forskningsteori och metodik
+
+    – bearbeta och analysera data samt författa en vetenskapligt upplagd uppsats
+
+    – i skrift kommunicera specialpedagogiska och didaktiska konsekvenser av den egna undersökningen
+
+    – med kritiskt förhållningssätt värdera och diskutera sitt eget vetenskapliga arbete och andras arbeten vid ett ventileringsseminarium
+  content: |-
+    – Självständigt genomförande av en undersökning av forskningskaraktär med ett specialpedagogiskt perspektiv av relevans för pedagogisk verksamhet i förskola/skola
+
+    – Författande av vetenskapligt upplagd uppsats
+
+    – Försvar och opposition av uppsats
+  instruction: Examensarbetet bedrivs som ett självständigt arbete under handledning. Handledning kan
+    ske både enskilt och i grupp. Till kursen hör också deltagande i ventileringsseminarium.
+  assessment: Bedömning av examensarbete, samt försvar av eget och opposition på annat arbete.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21772
+  sha256: beca598ae0a855b8a169cbc200c2bbc51da499f850abfe057f1d78c6b9683062
+  id: '21772'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

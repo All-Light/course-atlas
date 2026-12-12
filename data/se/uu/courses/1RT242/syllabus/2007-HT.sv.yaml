@@ -1,0 +1,113 @@
+course: 1RT242
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Tillämpad systemanalys
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: förstå och översiktligt redogöra för de grundläggande delarna i ett systemanalytiskt projekt,
+    från problemformulering, via modellkonstruktion, validering och problemlösning, till resultatutvärdering,
+    resultatpresentation och implementering
+- id: LO2
+  text: formulera matematiska modeller av verkliga problem i kontinuerlig och diskret tid
+- id: LO3
+  text: utföra datorsimuleringar av modellerna med aktuella simuleringsprogram, samt analysera resultaten
+    med relevanta statiskiska metoder
+- id: LO4
+  text: formulera optimeringsproblem och lösa linjärprogrammeringsproblem med Simplexmetoden samt med
+    lämplig optimeringsprogramvara, utföra känslighetsanalys med hjälp av Simplextablå, och arbeta med
+    både primala och duala formuleringar av linjärprogrammeringsproblem
+- id: LO5
+  text: formulera och lösa optimeringsproblem med hjälp av Dynamisk Programmering
+- id: LO6
+  text: formulera och lösa beslutsproblem med hjälp av beslutsträd
+prerequisites:
+  text: Matematik 20 p/30 hp. Sannolikhetsteori MN1, Beräkningsvetenskap NVI samt Programmeringsteknik
+    MN1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Matematik 20
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Matematik 20 p/30 hp. Sannolikhetsteori MN1, Beräkningsvetenskap NVI samt Programmeringsteknik
+    MN1.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - förstå och översiktligt redogöra för de grundläggande delarna i ett systemanalytiskt projekt, från problemformulering, via modellkonstruktion, validering och problemlösning, till resultatutvärdering, resultatpresentation och implementering
+    - formulera matematiska modeller av verkliga problem i kontinuerlig och diskret tid
+    - utföra datorsimuleringar av modellerna med aktuella simuleringsprogram, samt analysera resultaten med relevanta statiskiska metoder
+    - formulera optimeringsproblem och lösa linjärprogrammeringsproblem med Simplexmetoden samt med lämplig optimeringsprogramvara, utföra känslighetsanalys med hjälp av Simplextablå, och arbeta med både primala och duala formuleringar av linjärprogrammeringsproblem
+    - formulera och lösa optimeringsproblem med hjälp av Dynamisk Programmering
+    - formulera och lösa beslutsproblem med hjälp av beslutsträd
+  content: |-
+    Det systemanalytiska arbetssättet för modellbaserad problemlösning, innefattande problemformulering, modellkonstruktion, validering, problemlösning och resultatutvärdering. Speciellt betonas arbetet med att hitta lämplig lösningsteknik till praktiska problemställningar i arbetslivet. Olika systemanalytiska och operationsanalytiska metoder. Optimeringsmetoder beskrivs utgående från olika praktiska problemställningar som resursallokering, produktionsplanering, transport- och flödesproblem. I första hand behandlas formuleringen av linjära problem och en introduktion ges till simplexmetoden. Grundläggande principer och tillämpningar. Tidssekvensering. Tidsstyrd, händelsestyrd och pseudoparallell simulering. Statistiska metoder, bl.a. pseudoslumptalsgenerering, variansreduktion och känslighetsanalys.
+
+    Inlämningsuppgifter:
+
+    1. Simulering av händelsemodeller.
+
+    2. Modellering och simulering av tidskontinuerliga modeller.
+
+    3. Optimering.
+  instruction: Föreläsningar, lektioner samt frivilliga uppgifter.
+  assessment: Skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11843
+  sha256: 3e6aa2169d8224c7d14e451e19bf1ca827c87c8d3ac7be2aa47f445553997f00
+  id: '11843'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

@@ -1,0 +1,136 @@
+course: 1RT002
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Processreglering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-09-28'
+learning_outcomes:
+- id: LO1
+  text: implementera en PID-regulator med hänsyn till praktiska begränsningar
+- id: LO2
+  text: beskriva och använda empiriska metoder för trimning av PID-regulatorer
+- id: LO3
+  text: använda och motivera olika reglerstrategier
+- id: LO4
+  text: redogöra för industriella styrsystem inklusive PLC
+- id: LO5
+  text: föreslå, motivera och utvärdera reglertekniska lösningar för en tillämpning, till exempel en industriell
+    process, som bidrar till en säker, robust och resurseffektiv drift
+modules:
+- name: Inlämningsuppgifter med muntlig och skriftlig redovisning
+  credits: 4.5
+- name: Laboration
+  credits: 0.5
+prerequisites:
+  text: 120 hp inklusive 60 hp naturvetenskap/teknik varav 20 hp matematik samt Reglerteknik I eller Introduktion
+    till datorbaserade reglersystem. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Reglerteknik I
+          code: 1RT490
+        - kind: course
+          title: Introduktion till datorbaserade reglersystem
+          code: 1RT485
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 60 hp naturvetenskap/teknik varav 20 hp matematik samt Reglerteknik
+    I eller Introduktion till datorbaserade reglersystem. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med kursen processreglering är att ge en beskrivning av reglertekniska metoder och problem som är vanligt förekommande i industrin med tonvikt på processindustrin.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - implementera en PID-regulator med hänsyn till praktiska begränsningar,
+    - beskriva och använda empiriska metoder för trimning av PID-regulatorer,
+    - använda och motivera olika reglerstrategier,
+    - redogöra för industriella styrsystem inklusive PLC,
+    - föreslå, motivera och utvärdera reglertekniska lösningar för en tillämpning, till exempel en industriell process, som bidrar till en säker, robust och resurseffektiv drift.
+  content: |-
+    Digital implementering av PID-regulatorn där hänsyn tas till praktiska aspekter såsom integratoruppvridning, stötfri övergång mellan manuell och automatisk drift, börvärdesviktning, val av samplingshastighet, och approximering av derivatadelen för att minska bruskänsligheten.
+
+    Inställningsmetoder för PID-regulatorn baserat på enkla experiment och estimerade processmodeller. Utvärdering av reglerprestanda och koppling till resurseffektiv drift. Övervakning av reglerprestanda.
+
+    Reglerstrategier: framkoppling, kaskadreglering och exakt linjärisering. Orientering om några andra vanligt förekommande reglerstrategier.
+
+    Industriella styrsystem.
+
+    Genomgång av reglerproblem för en specifik industriell process.
+  instruction: Föreläsningar, lektioner och laborationer. Gästföreläsning.
+  assessment: |-
+    Inlämningsuppgifter med muntlig och skriftlig redovisning (4,5 hp), samt laboration (0,5 hp). Kompletterande skriftligt prov för högre betyg.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning
+  other_directives: Studenter som läser terminsblocket Uthålliga vatten- och avloppssystem ska som tillämpning
+    studera reglerstrategier för ett avloppsreningsverk.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47702
+  sha256: 3403a4d0c2f3387d79c0cb177a02f9bcbe9d67628fb42818abf7a5d7a9990872
+  id: '47702'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - score 0.71 < 0.85 (residual_ratio 0.16)

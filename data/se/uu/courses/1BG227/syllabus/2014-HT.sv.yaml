@@ -1,0 +1,132 @@
+course: 1BG227
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Limnologi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-13'
+learning_outcomes:
+- id: LO1
+  text: redogöra för struktur och dynamik i biogeokemiska kretslopp och organismsamhällen
+- id: LO2
+  text: analysera och utvärdera abiotiska och biotiska förhållanden i akvatiska system
+- id: LO3
+  text: utföra grundläggande limnologisk provtagning och analys i fält/laboratorium
+- id: LO4
+  text: planera och genomföra experiment/fältstudier
+- id: LO5
+  text: redovisa och utvärdera experiment/fältstudier både muntligen och skriftligen
+modules:
+- name: 'Delkurser: Artkunskap'
+  credits: 5.0
+- name: Fältkurs
+  credits: 4.0
+- name: Teori
+  credits: 6.0
+prerequisites:
+  text: 'Något av följande krävs: (1) 80 hp biologi motsvarande basblocket i biologi inom Kandidatprogram
+    i biologi/molekylärbiologi, eller (2) kemi 60 hp och biologi minst 15 hp, eller (3) geovetenskap 30
+    hp och biologi minst 15 hp, och i alla tre fall Floristik och faunistik, 7,5 hp.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: biologi motsvarande basblocket i biologi inom Kandidatprogram i biologi/molekylärbiologi
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Floristik och faunistik
+          candidates:
+          - 1BG106
+          - 1BG607
+          credits: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: 'Något av följande krävs: (1) 80 hp biologi motsvarande basblocket i biologi inom
+    Kandidatprogram i biologi/molekylärbiologi, eller (2) kemi 60 hp och biologi minst 15 hp, eller (3)
+    geovetenskap 30 hp och biologi minst 15 hp, och i alla tre fall Floristik och faunistik, 7,5 hp.'
+  learning_outcomes: |-
+    Kursens övergripande syfte är att studenterna skall tillägna sig kunskaper i limnologi av relevans för sin framtida forsknings- och yrkesverksamhet. Efter godkänd kurs ska studenten kunna
+
+    - redogöra för struktur och dynamik i biogeokemiska kretslopp och organismsamhällen
+    - analysera och utvärdera abiotiska och biotiska förhållanden i akvatiska system
+    - utföra grundläggande limnologisk provtagning och analys i fält/laboratorium
+    - planera och genomföra experiment/fältstudier
+    - redovisa och utvärdera experiment/fältstudier både muntligen och skriftligen.
+  content: |-
+    Kursen förmedlar ett systemekologiskt perspektiv på inlandsvatten vilket omfattar både fysikaliska, kemiska och biologiska delar. Olika typer av inlandsvatten studeras såsom näringsrika slättlandssjöar och näringsfattiga skogssjöar.
+
+    Sjömorfometri. Vattnets optiska och termiska egenskaper, lösta gaser, spårämnen, näringsämnen, lösta salter och organiska ämnen. I avsnittet ingår även provtagningsteori, sedimentologi, paleolimnologi och en orientering om vattenmiljöproblem som eutrofiering och försurning.
+
+    Limniska ekosystem och samhällen inklusive växtplankton, makrofyter, samt djurplankton, bottenfauna, fisk och bakterier behandlas. Vanliga arter och karaktärsarter för olika sjötyper behandlas. Även organismers årstidsvariation och dess styrfaktorer, samt tillväxt och näringsval hos olika organismgrupper ingår i denna del av limnologikursen. Dessutom ingår mikrobiell limnologi samt bakteriernas roll i kolets, kvävets och fosforns kretslopp samt aeroba och anaeroba mikrobiella processer.
+
+    Fältkurs. Praktisk träning i provtagnings- och analysmetodik, träning i självständigt arbete och gruppsamarbete samt i muntlig och skriftlig framställning.
+  instruction: Undervisningen ges i form av föreläsningar, seminarier, datorövningar, fältkurs och laborationer.
+    Deltagande i seminarier, fältkurs och laborationer är obligatoriskt.
+  assessment: |-
+    Delkurser: Artkunskap 5 hp; Fältkurs 4 hp; Teori 6 hp.
+
+    Delkursen artkunskap examineras med skriftliga artprov. Fältkursen fordrar aktivt deltagande samt muntliga och skriftliga redovisningar. Teoridelen fordrar aktivt deltagande i seminarier och laborationer samt godkänt skriftligt prov.
+  other_directives: Kan ej samtidigt tillgodoräknas med 1BG380 Limnologi I D eller 1BG202 Limnologi I.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28979
+  sha256: 34f82e865c493ef79a77d7eeea41d55d3b61a22fa8365d3fb7d828fa5e839324
+  id: '28979'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.584
+      decision: review
+      reasons:
+      - score 0.584 < 0.85 (residual_ratio 0.211)

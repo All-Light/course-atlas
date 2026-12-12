@@ -1,0 +1,117 @@
+course: 2IS225
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: .NET-programmering
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: beskriva möjligheter som .NET-ramverket tillhandahåller för utveckling av webbapplikationer
+- id: LO2
+  text: redogöra för språkmekanismer i C#
+- id: LO3
+  text: beskriva principerna för Object-Relational Mapping (ORM)
+- id: LO4
+  text: utveckla och konfigurera webbapplikationer med ASP.NET, med separerade skikt för presentation,
+    affärslogik och databas
+- id: LO5
+  text: använda ASP.NET:s säkerhetsmodell för autentisering och auktorisering
+- id: LO6
+  text: konstruera applikationer med dataåtkomst via LINQ
+- id: LO7
+  text: värdera lösningars lämplighet med tanke på underhåll och prestanda
+prerequisites:
+  text: 30 hp programvaruteknik eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: programvaruteknik
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp programvaruteknik eller motsvarande
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    * beskriva möjligheter som .NET-ramverket tillhandahåller för utveckling av webbapplikationer,
+
+    * redogöra för språkmekanismer i C#,
+
+    * beskriva principerna för Object-Relational Mapping (ORM).
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    * utveckla och konfigurera webbapplikationer med ASP.NET, med separerade skikt för presentation, affärslogik och databas,
+
+    * använda ASP.NET:s säkerhetsmodell för autentisering och auktorisering,
+
+    * konstruera applikationer med dataåtkomst via LINQ.
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    * värdera lösningars lämplighet med tanke på underhåll och prestanda.
+  content: Kursen behandlar språket C# och dess specifika språkkonstruktioner samt centrala delar av .NET-ramverket.
+    I kursen ingår utveckling av en webbapplikation där .NET-ramverket används, vilket även inkluderar
+    aspekter kring datahantering med ORM, och säkerhetskonfiguration. Utvecklingen av en webbapplikation
+    innefattar problemlösning samt att skriftligen dokumentera lösningen och redogöra för dess kvaliteter.
+  instruction: Undervisning sker i form av föreläsningar och laborationer.
+  assessment: |-
+    Kursen examineras genom skriftlig tentamen, inlämningsuppgifter och muntliga redovisningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38596
+  sha256: 9cd8fd25778108756f44aa1daec258710b6e774b15fc466117ce7a37243c3737
+  id: '38596'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.761
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.761 < 0.85 (unexplained_ratio 0.236)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

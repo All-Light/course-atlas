@@ -1,0 +1,141 @@
+course: 1DL507
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Projekt i dataanalys
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: planera och genomföra ett projektarbete inom dataanalysområdet i en mindre grupp och inom givna
+    tidsramar
+- id: LO2
+  text: analysera en öppen teknisk problemställning, formulera delproblem, samt hitta och välja lösningar
+    till dessa
+- id: LO3
+  text: självständigt söka, värdera och använda vetenskaplig och teknisk information för att uppnå projektmålen
+- id: LO4
+  text: demonstrera en fungerande lösning till en komplex dataanalysuppgift, samt visa att denna uppfyller
+    given specifikation
+- id: LO5
+  text: göra bedömningar med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter i tillämpning
+    av dataanalys
+- id: LO6
+  text: skriftligt och muntligt redovisa förutsättningar, argumentera för vald lösningsmetod samt presentera
+    resultat
+modules:
+- name: Skriftlig rapport
+  credits: 10.0
+- name: Muntlig redovisning
+  credits: 5.0
+prerequisites:
+  text: 150 hp inklusive 30 hp dataanalys på avancerad nivå (inklusive Data, etik och rätt) samt inklusive
+    75 hp datavetenskap och matematik, varav minst 15 hp datavetenskap. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: dataanalys på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Data, etik och rätt
+          code: 1DL002
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: datavetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 150 hp inklusive 30 hp dataanalys på avancerad nivå (inklusive Data, etik och rätt)
+    samt inklusive 75 hp datavetenskap och matematik, varav minst 15 hp datavetenskap. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - planera och genomföra ett projektarbete inom dataanalysområdet i en mindre grupp och inom givna tidsramar,
+    - analysera en öppen teknisk problemställning, formulera delproblem, samt hitta och välja lösningar till dessa,
+    - självständigt söka, värdera och använda vetenskaplig och teknisk information för att uppnå projektmålen,
+    - demonstrera en fungerande lösning till en komplex dataanalysuppgift, samt visa att denna uppfyller given specifikation,
+    - göra bedömningar med hänsyn till relevanta vetenskapliga, samhälleliga och etiska aspekter i tillämpning av dataanalys,
+    - skriftligt och muntligt redovisa förutsättningar, argumentera för vald lösningsmetod samt presentera resultat.
+  content: 'Specialisering inom ett tekniskt tillämpningsområde. Projektarbete i grupper fokuserade på
+    att arbeta på ett praktiskt dataanalysprojekt. Kursen har två möjliga inslag; dataanalysstudenter
+    möter studenter från andra program som bidrar med problemställningar, ämneskompetens och data eller
+    datakällor. Alternativt utförs projektet i en forskargrupp under ledning av en forskare vid Uppsala
+    universitet. Kursen innehåller också generella färdigheter: etik, grupparbete, introduktion till projekt-
+    och tidshantering samt presentationsteknik.'
+  instruction: Föreläsningar, projektarbete, handledning.
+  assessment: |-
+    Skriftlig rapport (10 hp) samt muntlig redovisning (5 hp) av projektet.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ing i samma examen som kurserna Projekt i dataanalys (1DL505) eller
+    Projekt i data science (1DL506).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45825
+  sha256: d65a937f8b20f6b9aee3af6b59e85c0866fe298fa64d645434caf3afc14bdb44
+  id: '45825'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.708
+      decision: provisional
+      reasons:
+      - score 0.708 < 0.85 (residual_ratio 0.161)

@@ -1,0 +1,105 @@
+course: 1DT038
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Datorarkitektur I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-01-31'
+learning_outcomes:
+- id: LO1
+  text: ingående beskriva funktionen hos och uppbyggnaden av en dators delar såsom dess styrenhet, minnessystem,
+    och in- och utmatningssystem (I/O system)
+- id: LO2
+  text: implementera enkla processorer, både med och utan pipeline, med logiska grindar
+- id: LO3
+  text: analysera prestandaöverväganden vad gäller instruktionsuppsättning, processorer, minnessystem
+    och I/O system
+- id: LO4
+  text: skriva och testa enkla program i assemblerspråk
+modules:
+- name: Skriftlig tentamen
+  credits: 2.0
+- name: Skriftlig och muntlig redovisning av inlämningsuppgifter och laborationer
+  credits: 3.0
+prerequisites:
+  text: Programmeringsteknik I. Genomgången Programmeringsteknik II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+sections:
+  entry_requirements: Programmeringsteknik I. Genomgången Programmeringsteknik II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - ingående beskriva funktionen hos och uppbyggnaden av en dators delar såsom dess styrenhet, minnessystem, och in- och utmatningssystem (I/O system).
+    - implementera enkla processorer, både med och utan pipeline, med logiska grindar.
+    - analysera prestandaöverväganden vad gäller instruktionsuppsättning, processorer, minnessystem och I/O system.
+    - skriva och testa enkla program i assemblerspråk.
+  content: von Neumannmodellen. RISC- arkitekturer. Instruktionsuppbyggnad och exekvering. Instruktionsuppsättningsarkiteturer.
+    Implementering av kontrollenhet och dataflöden. Funktion och uppbyggnad av "pipeline", "cache" och
+    virtuellt minne, inklusive aspekter som "hazards", "branch prediction" och parallellism. Assemblerprogrammering.
+  instruction: Föreläsningar, seminarier och laborationer.
+  assessment: |-
+    Skriftlig tentamen (2 hp). Skriftlig och muntlig redovisning av inlämningsuppgifter och laborationer (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med 1DT016 Datorarkitektur I eller 1DT093 Datorarkitektur.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51568
+  sha256: 631f9878d32d32474f4cff3ee767ecf1ffeb74604dad9097c258c03b55a03a20
+  id: '51568'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

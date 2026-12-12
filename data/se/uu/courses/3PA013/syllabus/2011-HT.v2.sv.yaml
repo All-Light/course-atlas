@@ -1,0 +1,116 @@
+course: 3PA013
+institution: uu
+lang: sv
+valid_from: 2011-HT
+variant: 2
+title: Molekylära mekanismer vid cancer
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk vetenskap
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Medicinska fakultetens grundutbildningskommitté/ordförandebeslut
+  'on': '2011-11-24'
+prerequisites:
+  text: Behöriga är studenter med avklarade studier om 120 hp på biologi-, biomedicinsk-, läkar- eller
+    civilingenjörsprogrammet molekylär bioteknik, innehållande kurser i kemi,/biokemi om 30 hp, cell-
+    och molekylärbiologi samt genetik om 30 hp eller motsvarande internationell utbildning
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: på biologi-
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: genetik
+          code: 1BG604
+      - any_of:
+        - kind: credits
+          min: 30.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Behöriga är studenter med avklarade studier om 120 hp på biologi-, biomedicinsk-,
+    läkar- eller civilingenjörsprogrammet molekylär bioteknik, innehållande kurser i kemi,/biokemi om
+    30 hp, cell- och molekylärbiologi samt genetik om 30 hp eller motsvarande internationell utbildning
+  learning_outcomes: |-
+    Kursens mål är att ge fördjupade kunskaper om de molekylära mekanismer som bidrar till utveckling av cancer. Kursen ger studenterna kunskaper och verktyg att formulera relevanta vetenskapliga frågeställningar inom tumörbiologin. Kursen kommer också att ge en översikt över forskningsfronten inom cancerområdet samt syftar till att ge studenterna insikter i de avancerade metoder, teknologier och webbverktyg som används inom cancerforskningen.
+
+    Efter genomgången kurs ska studenten:
+
+    Ha god kännedom om de grundläggande aspekter som särskiljer en tumörcell från en normal cell samt de genetiska, epigenetiska och molekylära mekanismer som driver transformationen från en normal cell till tumörcell.
+
+    Ha god kunskap om de viktigaste riskfaktorerna för carcinogenes och förståelse för hur dessa är kopplade till de molekylära mekanismer som ligger bakom cancerutveckling.
+
+    Förstå hur cellen bevarar sin genomiska integritet och de mekanismer som är involverade i genetisk instabilitet vid cancer samt den genetiska instabilitetens betydelse för tumörutveckling.
+
+    Förstå de grundläggande principerna för hur en tumörcell interagerar med sin mikromiljö, omfattande t.ex. invasiv växt och metastasering, och betydelsen av inflammation och infiltration av normala celler i tumören. Även hur immunsystemet känner igen tumörceller och eliminerar dessa samt de förändringar som tillåter cancerceller att undkomma immunförsvaret.
+
+    Ha god kunskap om de nya terapeutiska strategier som är inriktade mot tumörassocierade molekylära förändringar samt hur den nya genetiska och epigenetiska kunskapen kan användas kliniskt.
+  content: |-
+    Kursen fokuseras på förståelse av mekanismer för uppkomst, progression, diagnos samt behandling av cancer. Kursen inleds med föreläsningar och demonstrationer inom allmän tumörlära, tumörklassifikation. Därefter följer djuplodande föreläsningar i cell- och molekylärbiologi viktiga för uppkomsten och tillväxt av tumörer. Även kroppens immunförsvar mot cancer kommer att diskuteras, samt ärftlighetens betydelse för cancer. Den aktuella kliniska diagnostiken och behandlingen av cancer kommer att presenteras, liksom möjliga framtida metoder och tekniker. Praktiska övningsmoment under kursen kan utgöras av gruppdemonstrationer belysande histopatologiska avvikelser vid cancer. Även webbaserat material kommer att användas. Seminarier tillsammans med forskare kommer att ge studenterna möjlighet att diskutera aktuella problemställningar inom cancerforskning under kursens gång.
+
+    Ämnen som behandlas under kursen:
+
+    Tumörbiologi och tumörklassifikation, tumörvirus, onkgener, tillväxtfaktorer och receptorer, cellsignalering, tumörsuppressorgener, epigenetiska mekanismer vid cancer, apoptos och cellcykelkontroll i tumörceller, carcinogenes, genomisk instabilitet, angiogenes, tumörimmunologi, cancerdiagnostik, cancerbehandling, aktuella och framtida cancerterapier, aktuella metoder och tekniker använda inom cancerdiagnostik och forskning.
+  instruction: Undervisningen ges i form av föreläsningar, seminarier och demonstrationer. Problemorienterade
+    övningar samt presentationer relaterade till aktuella forskningsområden. Deltagande på seminarier,
+    demonstrationer och andra övningar är obligatorisk. Kursen ges eventuellt på engelska.
+  assessment: Prov anordnas under kursens gång och vid slutet av kursen. För att kursen skall bedömas
+    med betyget godkänd eller väl godkänd fordras att tentamen (eller liknande kunskapsprov) och seminarier
+    samt skriftliga, muntliga och praktiska övningar bedömts godkända.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24592
+  sha256: 6f816ab09687359e774b72d99af62340e8ff7fa90178bdd8a1daa05c637e6619
+  id: '24592'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.376
+      decision: review
+      reasons:
+      - score 0.376 < 0.85 (residual_ratio 0.382)

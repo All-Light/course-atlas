@@ -1,0 +1,114 @@
+course: 1TD388
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Datorgrafik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-23'
+learning_outcomes:
+- id: LO1
+  text: beskriva dataflödet i ett grafikrenderingssystem
+- id: LO2
+  text: använda matrisalgebra i datorgrafiktillämpningar
+- id: LO3
+  text: implementera grundläggande algoritmer och transformationer som ingår i betraktningsmodeller, projektionsmodeller,
+    belysningsmodeller och vid hantering av skymda ytor i polygonorienterad datorgrafik
+- id: LO4
+  text: beskriva olika effekter som texturmappning, bumpmappning och antialiasing
+- id: LO5
+  text: beskriva hur kurvor och ytor kan representeras utav splines
+- id: LO6
+  text: använda ett lågnivåbibliotek, OpenGL tillsammans med C++, för 3D-grafikprogrammering
+- id: LO7
+  text: programmera GPU-hårdvara, s k shader-programmering
+modules:
+- name: Skriftligt prov
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 6.0
+prerequisites:
+  text: 120 hp inklusive 30 hp matematik och Programmeringsteknik II eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive 30 hp matematik och Programmeringsteknik II eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beskriva dataflödet i ett grafikrenderingssystem;
+    - använda matrisalgebra i datorgrafiktillämpningar;
+    - implementera grundläggande algoritmer och transformationer som ingår i betraktningsmodeller, projektionsmodeller, belysningsmodeller och vid hantering av skymda ytor i polygonorienterad datorgrafik;
+    - beskriva olika effekter som texturmappning, bumpmappning och antialiasing;
+    - beskriva hur kurvor och ytor kan representeras utav splines;
+    - använda ett lågnivåbibliotek, OpenGL tillsammans med C++, för 3D-grafikprogrammering
+    - programmera GPU-hårdvara, s k shader-programmering.
+  content: Datorgrafikens pipeline. Färgsystem. Geometriska objekt. Matrisalgebra för transformationer,
+    projektioner och koordinatsystem i 2D och 3D. Ljussättningsmodeller. Clipping och hantering av skymda
+    ytor. Rastrering, linjer och polygonritning. Texturmappning. Global rendering. Grafikrenderingssystem
+    och lågnivåbibliotek (OpenGL). Shader programmering på GPU.
+  instruction: Föreläsningar, laborationer och obligatoriska inlämningsuppgifter.
+  assessment: Skriftligt prov (4 hp) samt inlämningsuppgifter (6 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20275
+  sha256: f37d6e2357f2e584cad6de0326b9bbe36eed172139607a52d6dfe5660ade940e
+  id: '20275'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

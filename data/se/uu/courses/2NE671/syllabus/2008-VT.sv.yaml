@@ -1,0 +1,98 @@
+course: 2NE671
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: 'Nationalekonomi B: Makroteori'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Nationalekonomi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-05-31'
+learning_outcomes:
+- id: LO1
+  text: kunna analysera centrala frågor inom makroekonomin med hjälp av makroekonomiska modeller
+- id: LO2
+  text: ha god kännedom om makroekonomisk teori för både långsiktig tillväxt och kortsiktiga konjunkturfluktuationer
+- id: LO3
+  text: förstå hur ekonomin påverkas av internationella makroekonomiska sammanhang
+- id: LO4
+  text: förstå hur penning- och finanspolitik påverkar ekonomin
+prerequisites:
+  text: Nationalekonomi A 20 poäng/30 högskolepoäng.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+sections:
+  entry_requirements: Nationalekonomi A 20 poäng/30 högskolepoäng.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten:
+
+    - kunna analysera centrala frågor inom makroekonomin med hjälp av makroekonomiska modeller
+
+    - ha god kännedom om makroekonomisk teori för både långsiktig tillväxt och kortsiktiga konjunkturfluktuationer
+
+    - förstå hur ekonomin påverkas av internationella makroekonomiska sammanhang
+
+    - förstå hur penning- och finanspolitik påverkar ekonomin
+  content: Kursen behandlar central makroekonomisk teori för både långsiktig tillväxt och kortsiktiga
+    fluktuationer, inflation och arbetslöshet, växelkurser och utrikeshandel. Jämfört med tidigare nivåer
+    sker en fördjupad analys av konsumtions- och investeringsteori, konjunkturcykler, de finansiella marknadernas
+    roll, lönebildning och arbetslöshet. Kursen behandlar också den ekonomiska politikens möjligheter
+    och begränsningar, betydelsen av normer och institutionella förhållanden, växelkurssystem, riksbankens
+    ställning, samt finanspolitikens roll på kort och lång sikt.
+  instruction: Undervisningen består av föreläsningar
+  assessment: Examinationen består av en skriftlig tentamen på kurslitteraturen. Betygsgraderna är väl
+    godkänd, godkänd eller underkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10598
+  sha256: 874d6abb2055024fdb66c56bc254cfdf50a9f4bfb94ecfa7e4e26de1d2a7a3e3
+  id: '10598'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

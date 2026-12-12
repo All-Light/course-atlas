@@ -1,0 +1,131 @@
+course: 1HY041
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Grundvatten- och ytvattenmodellering
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva modelltillämpningar i hydrologi, inklusive kalibrering, validering samt osäkerheter
+- id: LO2
+  text: använda hydrologiska modeller för översvämningsprognoser, vattenresursbedömning samt konsekvensbeskrivningar
+    av klimatförändring och förändringar i markanvändning
+- id: LO3
+  text: utvärdera hydrologiska modeller med avseende på tillämpningar på avrinningsområde med och utan
+    flödesmätningar samt på stationära/ icke stationära klimatologiska förhållanden
+- id: LO4
+  text: simulera icke reaktiv- och reaktiv föroreningstransport i grundvatten
+- id: LO5
+  text: tillämpa modeller på geologiskt heterogena system med hjälp av geostatistiska metoder och osäkerhetsuppskattningar
+modules:
+- name: Examinationen inkluderar två skriftliga tentamina, en för grundvattendelen
+  credits: 3.0
+- name: En för avrinningsdelen
+  credits: 3.0
+- name: Datorövningar
+  credits: 2.0
+- name: Muntlig och skriftlig redovisning av projektarbete
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 90 hp geovetenskap alternativt teknik eller fysik. 15 hp matematik. Genomgången kurs
+    Hydrologiska processer varav 3 hp ska vara avklarade. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp geovetenskap alternativt teknik
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Hydrologiska processer
+          code: 1HY039
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: ska vara avklarade
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 90 hp geovetenskap alternativt teknik eller fysik. 15 hp matematik. Genomgången
+    kurs Hydrologiska processer varav 3 hp ska vara avklarade. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva modelltillämpningar i hydrologi, inklusive kalibrering, validering samt osäkerheter.
+    - använda hydrologiska modeller för översvämningsprognoser, vattenresursbedömning samt konsekvensbeskrivningar av klimatförändring och förändringar i markanvändning
+    - utvärdera hydrologiska modeller med avseende på tillämpningar på avrinningsområde med och utan flödesmätningar samt på stationära/ icke stationära klimatologiska förhållanden
+    - simulera icke reaktiv- och reaktiv föroreningstransport i grundvatten
+    - tillämpa modeller på geologiskt heterogena system med hjälp av geostatistiska metoder och osäkerhetsuppskattningar
+  content: |-
+    Allmänna teorier kring matematisk modellering. Integrering av grundläggande processer (avdunstning, snösmältning, avrinning, markvattendynamik, grundvattenflöde) i matematiska modeller. Kalibrering, parameteroptimering, validering av avrinnings- och grundvattenmodeller och deras osäkerhet. Reservoarteori. Tillämpning av nederbördsavrinningsmodeller.
+
+    Principer för föroreningstransport i grundvatten. Modellering av icke reaktiv och reaktiv föroreningstransport i grundvatten. Parameteruppskattning och geostatistiska/stokastiska metoder för grundvattenmodellering. Tillämpningar med MODFLOW och GMS modelleringspaket.
+  instruction: Föreläsningar, datorövningar, projektarbete.
+  assessment: |-
+    Examinationen inkluderar två skriftliga tentamina, en för grundvattendelen (3 hp) och en för avrinningsdelen (3 hp), datorövningar (2 hp) samt muntlig och skriftlig redovisning av projektarbete (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45507
+  sha256: 7d90bb8bf0356675a2f4b4c2ee23b9e4ec20e05655eac3cc9a6036364dace0f9
+  id: '45507'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.629
+      decision: provisional
+      reasons:
+      - score 0.629 < 0.85 (residual_ratio 0.214)

@@ -1,0 +1,85 @@
+course: 5MU045
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Barockkontrapunkt 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen vid institutionen för musikvetenskap
+  'on': '2010-09-22'
+learning_outcomes:
+- id: LO1
+  text: kunna komponera enklare polyfona stycken i senbarockens kontrapunktiska stil
+- id: LO2
+  text: ha en grundläggande repertoarkännedom om Bachs musik
+prerequisites:
+  text: Musikteori 2 eller Musikanalys Schenker, alternativt motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikteori 2
+          code: 5MU137
+    equivalent_ok: true
+sections:
+  entry_requirements: Musikteori 2 eller Musikanalys Schenker, alternativt motsvarande kunskaper.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten
+
+    - kunna komponera enklare polyfona stycken i senbarockens kontrapunktiska stil,
+
+    - ha en grundläggande repertoarkännedom om Bachs musik
+  content: Grundläggande kurs i kontrapunkt i Bachstil.
+  instruction: Undervisningen är webbaserad. Viss personlig handledning kan ges. Kursen kan läsas helt
+    på distans.
+  assessment: I denna kurs tillämpas löpande examination i form av inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21862
+  sha256: 199544dfa09791f9936d2701a4bec3174487fcd12d7eb2528b3a932650009906
+  id: '21862'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

@@ -1,0 +1,120 @@
+course: 5KV775
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: Examensarbete i kulturvård
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kulturvård
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-01-30'
+learning_outcomes:
+- id: LO1
+  text: områdets vetenskapliga grund
+- id: LO2
+  text: aktuella forskningsfrågor
+- id: LO3
+  text: planera och genomföra en vetenskaplig undersökning i kulturvård
+- id: LO4
+  text: formulera och diskutera problem, dilemman och angelägna frågor med relevans för kulturvård
+- id: LO5
+  text: författa en vetenskaplig text
+- id: LO6
+  text: kunna kommunicera väl i tal och skrift
+- id: LO7
+  text: relevanta vetenskapliga, samhälleliga och etiska perspektiv
+prerequisites:
+  text: 60 hp kulturvård med successiv fördjupning inklusive Vetenskapliga metoder i kulturvård, 7,5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kulturvård med successiv fördjupning
+      - any_of:
+        - kind: course
+          title: Vetenskapliga metoder i kulturvård
+          code: 5KV774
+          credits: 7.5
+sections:
+  entry_requirements: 60 hp kulturvård med successiv fördjupning inklusive Vetenskapliga metoder i kulturvård,
+    7,5 hp
+  learning_outcomes: |-
+    Studenten ska efter kursen
+
+    *ha kunskap och förståelse om*
+
+    - områdets vetenskapliga grund
+    - aktuella forskningsfrågor
+
+    *visa färdighet och förmåga att*
+
+    - planera och genomföra en vetenskaplig undersökning i kulturvård
+    - formulera och diskutera problem, dilemman och angelägna frågor med relevans för kulturvård
+    - författa en vetenskaplig text
+    - kunna kommunicera väl i tal och skrift
+
+    *kunna värdera och förhålla sig till*
+
+    - relevanta vetenskapliga, samhälleliga och etiska perspektiv
+  content: Kursen omfattar eget arbete med att undersöka ett för kulturvården intressant problem samt
+    författande av en egen vetenskaplig text. I kursen ingår att agera som opponent på ett eller flera
+    examensarbeten samt att delta som auditorium vid ventilering av andra examensarbeten.
+  instruction: Undervisningen sker i form av individuell handledning/gruppseminarier. Examensarbetet är
+    ett självständigt arbete och genomförs enskilt eller i par. Det skall framgå vad var och en av studenterna
+    har bidragit med under arbetets genomförande. Handledning ges normalt endast inom kurstillfället.
+  assessment: |-
+    Examensarbetet utgör det skriftliga prov som avslutar kursen. Opponering och försvar utgör den muntliga delen av examinationen. Som betyg används något av uttrycken Väl godkänd (VG), Godkänd (G) eller Underkänd (U).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48807
+  sha256: f597aee67da79ada8fd5bff06ed7b376423b32919b449a0e739795148e2b5acd
+  id: '48807'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.833
+      decision: provisional
+      reasons:
+      - 'unparsed line: *visa färdighet och förmåga att*'
+      - 'unparsed line: *kunna värdera och förhålla sig till*'
+      - score 0.833 < 0.85 (unexplained_ratio 0.146)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

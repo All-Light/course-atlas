@@ -1,0 +1,117 @@
+course: 1TS336
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kvalitetsteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: förklara centrala begrepp inom kvalitetsteknik och kvalitetsledning
+- id: LO2
+  text: motivera hur olika metoder och arbetssätt inom kvalitetstekniken kan stödja verksamhetsutveckling
+- id: LO3
+  text: beskriva produktutvecklingsprocessen samt tillämpa metoden kundcentrerad planering (QFD) som stöd
+    vid produktutveckling
+- id: LO4
+  text: använda försöksplanering för att lösa optimeringsproblem
+- id: LO5
+  text: tillämpa statistiska metoder (såsom styrdiagram och duglighetsstudier) för förbättring av processer
+- id: LO6
+  text: förklara hur kvalitetsledningssystem såsom ISO 9000 är uppbyggda och hur de kan implementeras
+    i en verksamhet
+- id: LO7
+  text: analysera hur metoder och arbetssätt inom kvalitetstekniken förhåller sig till hållbar utveckling
+modules:
+- name: Laborationer, inlämningsuppgifter och seminarier
+  credits: 3.0
+- name: Skriftlig tentamen vid kursens slut
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom ingenjörsprogram, inkluderande Algebra och vektorgeometri. Genomgången kurs Statistik
+    för ingenjörer.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: ingenjörsprogram
+      - any_of:
+        - kind: course
+          title: Statistik för ingenjörer
+          code: 1MS008
+sections:
+  entry_requirements: 60 hp inom ingenjörsprogram, inkluderande Algebra och vektorgeometri. Genomgången
+    kurs Statistik för ingenjörer.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - förklara centrala begrepp inom kvalitetsteknik och kvalitetsledning,
+    - motivera hur olika metoder och arbetssätt inom kvalitetstekniken kan stödja verksamhetsutveckling,
+    - beskriva produktutvecklingsprocessen samt tillämpa metoden kundcentrerad planering (QFD) som stöd vid produktutveckling,
+    - använda försöksplanering för att lösa optimeringsproblem,
+    - tillämpa statistiska metoder (såsom styrdiagram och duglighetsstudier) för förbättring av processer,
+    - förklara hur kvalitetsledningssystem såsom ISO 9000 är uppbyggda och hur de kan implementeras i en verksamhet,
+    - analysera hur metoder och arbetssätt inom kvalitetstekniken förhåller sig till hållbar utveckling.
+  content: Kvalitetsutvecklingens historia. Kvalitetsdefinitioner och kvalitetsperspektiv. Kundcentrerad
+    planering. De sju förbättringsverktygen, styrdiagram och duglighetsstudier. Ledarskap för kvalitet.
+    Processer och processledning. Internationella kvalitetssystemet såsom ISO 9000. Teorier om hur kvalitetsutveckling
+    förhåller sig till hållbar utveckling.
+  instruction: Föreläsningar, övningar, seminarier och laborationer.
+  assessment: |-
+    Laborationer, inlämningsuppgifter och seminarier (3 hp). Skriftlig tentamen vid kursens slut (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan inte ingå i examen tillsammans med 1TE785 Kvalitetsteknik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47695
+  sha256: b0de11cf0d6d39b834cd0d5bf3c1749b85758eb80985ed70287f09c6ab9e26f7
+  id: '47695'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

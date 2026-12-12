@@ -1,0 +1,151 @@
+course: 1KB274
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Batterier och lagring
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energiteknik
+    progression: A1N
+  - field: Förnybar elproduktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-03-05'
+learning_outcomes:
+- id: LO1
+  text: redovisa väsentligt fördjupade kunskaper om de viktigaste batterisystemen och deras roll i energisystemet
+    och som konsumentprodukter
+- id: LO2
+  text: beräkna energitätheter på batteriers lagringsförmåga
+- id: LO3
+  text: analysera urladdnings/laddningskurvor hos de vanligaste uppladdningsbara batterierna och tolka
+    begrepp som beskriver batteriers prestanda (SOC, SOH etc.)
+- id: LO4
+  text: värdera och analysera datorsimuleringar där olika energilager jämförs ur ett systemperspektiv
+- id: LO5
+  text: diskutera innehållet i vetenskapliga rapporter, samt utvärdera olika energilagringssystems fördelar
+    och nackdelar i förhållande till specifika behov
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Laboration med rapport på engelska
+  credits: 1.0
+prerequisites:
+  text: |-
+    Alternativ 1: 120 hp inom teknik och naturvetenskap, varav 5 hp elkraftteknik, 5 hp reglerteknik och 5 hp beräkningsvetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+
+    Alternativ 2: 130 hp inom teknik och naturvetenskap inklusive 10 hp inom energiteknik på avancerad nivå. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik
+      - any_of:
+        - kind: course
+          title: elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: reglerteknik
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: beräkningsvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik
+      - any_of:
+        - kind: course
+          title: energiteknik
+          code: 1FA333
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: |-
+    Alternativ 1: 120 hp inom teknik och naturvetenskap, varav 5 hp elkraftteknik, 5 hp reglerteknik och 5 hp beräkningsvetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+
+    Alternativ 2: 130 hp inom teknik och naturvetenskap inklusive 10 hp inom energiteknik på avancerad nivå. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa väsentligt fördjupade kunskaper om de viktigaste batterisystemen och deras roll i energisystemet och som konsumentprodukter,
+    - beräkna energitätheter på batteriers lagringsförmåga,
+    - analysera urladdnings/laddningskurvor hos de vanligaste uppladdningsbara batterierna och tolka begrepp som beskriver batteriers prestanda (SOC, SOH etc.),
+    - värdera och analysera datorsimuleringar där olika energilager jämförs ur ett systemperspektiv,
+    - diskutera innehållet i vetenskapliga rapporter, samt utvärdera olika energilagringssystems fördelar och nackdelar i förhållande till specifika behov.
+  content: 'Beskrivning av primära och sekundära batterier och deras plats i energisystemet: olika batterityper,
+    de begrepp som beskriver batteriers lagringsförmåga ur både energi- och effekt hänseende. Hur ett
+    elkraftsystem kan påverka hur ett batteri fungerar i t.ex. ett fordon eller för storskalig lagring.
+    Olika sätt att modellera batterier från atomär- till systemnivå. Beskrivning av andra lagringssystem:
+    vattenkraft, svänghjul, superkondensatorer, bränsleceller, etc. Simuleringslaboration kring värdering
+    av olika energilager ur ett systemperspektiv. Olika energilagringssystems fördelar och nackdelar i
+    förhållande till specifika behov.'
+  instruction: Föreläsningar, lektioner, litteraturseminarium och laboration.
+  assessment: |-
+    Skriftligt prov vid kursens slut (4 hp), samt laboration med rapport på engelska (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38010
+  sha256: e2c48e94c8ffec942c3b73e17753e99d9038204b17c4dd4c97b5354510d49a6b
+  id: '38010'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.583
+      decision: review
+      reasons:
+      - score 0.583 < 0.85 (residual_ratio 0.244)

@@ -1,0 +1,112 @@
+course: 1ME038
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Klimatologi och klimatologiska arbetsmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för jordens klimatfördelning på global och regional skala
+- id: LO2
+  text: tillämpa metoder att klassificera klimat
+- id: LO3
+  text: tillämpa statistiska metoder på stora mängder meteorologiska observationer för att erhålla klimatologisk
+    information
+- id: LO4
+  text: koppla klimatsystemets transportprocesser som en följd av klassiska fysikens lagar
+prerequisites:
+  text: 120 hp inklusive 35 hp matematik och 35 hp fysik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 35 hp matematik och 35 hp fysik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för jordens klimatfördelning på global och regional skala
+    - tillämpa metoder att klassificera klimat
+    - tillämpa statistiska metoder på stora mängder meteorologiska observationer för att erhålla klimatologisk information
+    - koppla klimatsystemets transportprocesser som en följd av klassiska fysikens lagar
+  content: |-
+    Regional klimatologi, klimatklassificering (Köppen, Hendl), allmänna cirkulationen och dess koppling till bevarandet av energi och rörelsemängdsmoment för jord/atmosfärs systemet.
+
+    Statistisk bearbetning av meteorologiska observationer, lägesmått, spridningsmått, fördelningar, normalfördelning, Weibullfördelning, sannolikhetsberäkningar, regressionsanalys, korrelationer, homogenisering av mätserier, trendanalys, stadseffekter.
+  instruction: Föreläsningar, statistiska räkneövningar, hemuppgift
+  assessment: |-
+    Skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40009
+  sha256: 2155b96bab8247f117b9e4e118c435df9ef8cceff6c30520bcc5d223cd921c14
+  id: '40009'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

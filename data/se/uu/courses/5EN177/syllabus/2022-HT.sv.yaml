@@ -1,0 +1,108 @@
+course: 5EN177
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Praktik i engelska med globala perspektiv
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: på engelska redogöra för praktikplatsens verksamhetsmål, struktur och arbetsuppgifter
+- id: LO2
+  text: visa kunskap om relevanta arbetsmetoder och rutiner
+- id: LO3
+  text: visa förmåga att på ett konstruktivt sätt kunna ta emot handledning och samarbeta med handledare
+    och övrig personal på praktikplatsen
+- id: LO4
+  text: visa förmåga att reflektera över den på praktikplatsen erhållna erfarenheten i förhållande till
+    utbildningens teoretiska delar
+prerequisites:
+  text: Engelska A1 och Engelska B1
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Engelska A1
+          code: 5EN114
+      - any_of:
+        - kind: course
+          title: Engelska B1
+          code: 5EN121
+sections:
+  entry_requirements: Engelska A1 och Engelska B1
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna
+
+    - på engelska redogöra för praktikplatsens verksamhetsmål, struktur och arbetsuppgifter,
+    - visa kunskap om relevanta arbetsmetoder och rutiner,
+    - visa förmåga att på ett konstruktivt sätt kunna ta emot handledning och samarbeta med handledare och övrig personal på praktikplatsen,
+    - visa förmåga att reflektera över den på praktikplatsen erhållna erfarenheten i förhållande till utbildningens teoretiska delar.
+  content: |-
+    Kursen genomförs som arbetsförlagd praktik vid en verksamhet förenlig med målen på kandidatprogrammet i engelska med globala perspektiv. Praktiken kan genomföras i Sverige. Alla avtal om praktik måste vara klara i god tid innan praktiken börjar. Det är studentens ansvar att säkra en praktikplats. Studenten ska kunna uppvisa ett intyg från arbetsgivaren där det framgår under vilken tidsperiod praktiken skall genomföras. Där skall också framgå praktikhandledarens namn och kontaktuppgifter. Praktik kan endast ske på en av institutionen godkänd arbetsplats, så potentiella praktikplatser ska diskuteras med institutionens studievägledare innan studenten kontaktar dem.
+
+    Engelska institutionen har ett antal praktikpaket som studenter kan utforska i samråd med studievägledaren. Engelska institutionen erbjuder även praktik som konsult vid universitetets Språkverkstad. Om en student vill göra sin praktik utomlands måste studenten läsa kursen om 15 högskolepoäng.
+
+    Engelska institutionen finansierar inte praktikplatser men kan ge studenter råd om möjliga finansiella stöd.
+  instruction: Praktik fullgörs normalt under terminstid och omfattar det tillämpliga, obligatoriska antalet
+    arbetstimmar (200 timmar för 7,5 högskolepoäng). Närvaro är obligatorisk under de arbetstider som
+    råder vid praktikplatsen.
+  assessment: |-
+    Efter avklarad praktik ska studenten lämna in en skriftlig rapport och bedömning av praktiken till kursens examinator. Som betyg används något av uttrycken underkänd eller godkänd. Betyget baseras på den skriftliga rapporten och en utvärdering av praktikplatsens handledare.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+  transitional: För övergångsbestämmelser vid ändringar i kursplaner, var god kontakta studievägledaren.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46384
+  sha256: bf0ec45605ca415e299ee7be3bc3930c72a0d6f013c562e5d37d5c863d59e56a
+  id: '46384'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Om en student vill göra sin praktik utomlands måste studenten
+        läsa kursen om'''
+      - 'modules_sum_to_credits: 15.0 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

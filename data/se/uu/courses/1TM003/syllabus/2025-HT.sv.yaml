@@ -1,0 +1,132 @@
+course: 1TM003
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Optiska material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-18'
+learning_outcomes:
+- id: LO1
+  text: förklara den klassiska teorin för hur ljus propagerar i en fast kropp
+- id: LO2
+  text: göra kvalitativa och kvantitativa analyser av optiska egenskaper för olika material utifrån deras
+    elektroniska egenskaper, samt förklara samband mellan elektronstruktur, storlek och optiska egenskaper
+- id: LO3
+  text: redogöra för olika typer av elektroniska och optiska processer i isolatorer, metaller, halvledare
+    och kvantbegränsade strukturer
+- id: LO4
+  text: redogöra för olika tillämpningar av optiska material såsom optiska filter, ljusdioder, diodlasrar,
+    solceller, solabsorbatorer, smarta fönster, och metamaterial
+- id: LO5
+  text: bedöma betydelse, möjligheter och begränsningar för att funktionalisera material med specifika
+    elektroniska och optiska egenskaper
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Genomgången kurs i Fasta tillståndets fysik I eller 30 hp inom
+    fysik/materialteknik/materialvetenskap samt Introduktion till materialvetenskap 10hp. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+        - kind: credits
+          min: 30.0
+          field: fysik/materialteknik/materialvetenskap
+      - any_of:
+        - kind: course
+          title: Introduktion till materialvetenskap
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Genomgången kurs i Fasta tillståndets fysik I
+    eller 30 hp inom fysik/materialteknik/materialvetenskap samt Introduktion till materialvetenskap 10hp.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara den klassiska teorin för hur ljus propagerar i en fast kropp,
+    - göra kvalitativa och kvantitativa analyser av optiska egenskaper för olika material utifrån deras elektroniska egenskaper, samt förklara samband mellan elektronstruktur, storlek och optiska egenskaper,
+    - redogöra för olika typer av elektroniska och optiska processer i isolatorer, metaller, halvledare och kvantbegränsade strukturer,
+    - redogöra för olika tillämpningar av optiska material såsom optiska filter, ljusdioder, diodlasrar, solceller, solabsorbatorer, smarta fönster, och metamaterial,
+    - bedöma betydelse, möjligheter och begränsningar för att funktionalisera material med specifika elektroniska och optiska egenskaper.
+  content: |-
+    Bandstruktur och optiska egenskaper för olika typer av material klassificerade utifrån deras elektroniska struktur: isolatorer, halvledare, metaller, kvantbrunnar, kvanttrådar och kvantprickar.
+
+    Fresnels formler och geometrisk optik. Komplex formalism och vågfunktionen. Oscillatormodeller. Interband absorption. Fononer - gitter vibrationer. Luminescence. Excitoner. Tunnfilmsoptik med interferenseffekter i tunna ytskikt - koherent och icke-koherent interferens. Låg-dimensionella system. Nano-optik. Metamaterial. Tillämpningar inom funktionella optiska material, inklusive absorberande ytor i termiska solfångare, solceller, smarta fönster, displayer, fotokatalys, strålningskylning och värmereflekterande ytor.
+  instruction: Föreläsningar, laborationer och räkneövningar.
+  assessment: |-
+    Skriftlig tentamen (4 hp). Laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51128
+  sha256: 424920f54a5c7fc9819acfedb800d3d7d3827de782b1a634efc37ccdfc923304
+  id: '51128'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.658
+      decision: provisional
+      reasons:
+      - score 0.658 < 0.85 (residual_ratio 0.161)

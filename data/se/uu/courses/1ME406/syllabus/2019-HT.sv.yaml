@@ -1,0 +1,130 @@
+course: 1ME406
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Numerisk modellering av atmosfären
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva hur atmosfärens rörelsesystem kan simuleras med hjälp av datormodeller
+- id: LO2
+  text: redogöra för olika typer av modeller som används för att simulera vädret/atmosfären på olika skalor
+- id: LO3
+  text: förklara inverkan av approximationer av atmosfärens fysik som görs i de olika modellerna
+- id: LO4
+  text: approximera rörelseekvationerna med olika numeriska metoder
+- id: LO5
+  text: beskriva olika numeriska metoder som används i numeriska atmosfärsmodeller
+- id: LO6
+  text: beskriva metoder att värdera resultatet från en numerisk vädermodell
+modules:
+- name: Skriftlig examination
+  credits: 6.0
+- name: Hemuppgift
+  credits: 1.0
+- name: Projekt arbete
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive 35 hp matematik och 35 hp fysik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 35 hp matematik och 35 hp fysik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    * beskriva hur atmosfärens rörelsesystem kan simuleras med hjälp av datormodeller
+
+    * redogöra för olika typer av modeller som används för att simulera vädret/atmosfären på olika skalor
+
+    * förklara inverkan av approximationer av atmosfärens fysik som görs i de olika modellerna
+
+    * approximera rörelseekvationerna med olika numeriska metoder
+
+    * beskriva olika numeriska metoder som används i numeriska atmosfärsmodeller
+
+    * beskriva metoder att värdera resultatet från en numerisk vädermodell
+  content: Numeriska approximationer av olika termer i rörelseekvationen. Finita differenser, spektrala
+    metoder. Olika numeriska modeller (RANS modeller, LES, DNS m.fl.) och vad som karaktäriserar dem.
+    Olika gridstrukturer. Parametrisering av olika processer.
+  instruction: Föreläsningar, datorövningar, hemuppgifter, projektarbete
+  assessment: |-
+    Skriftlig examination (6 hp), hemuppgift (1 hp), projekt arbete (3 hp) . För godkänd kurs ska även datorövningarna vara godkända.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39982
+  sha256: a0106cd7b3aa83de2e85b178cda39c20c2adf6c05b218200bd9e686473a0a9db
+  id: '39982'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,105 @@
+course: 1TM135
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Projektkurs i material för medicinska tillämpningar
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-02'
+learning_outcomes:
+- id: LO1
+  text: noggrant och systematiskt planera, genomföra och dokumentera experimentellt arbete i ett forsknings-
+    eller utvecklingsprojekt inom material för medicinska tillämpningar
+- id: LO2
+  text: självständigt söka, värdera och sammanställa relevant teoretisk information som krävs för forsknings-
+    eller utvecklingsprojektets genomförande
+- id: LO3
+  text: sammanfatta och formulera egna slutsatser av det genomförda projektet i en skriftlig rapport
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Biomaterial I. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Biomaterial I
+          code: 1KB263
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Biomaterial I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - noggrant och systematiskt planera, genomföra och dokumentera experimentellt arbete i ett forsknings- eller utvecklingsprojekt inom material för medicinska tillämpningar,
+    - självständigt söka, värdera och sammanställa relevant teoretisk information som krävs för forsknings- eller utvecklingsprojektets genomförande,
+    - sammanfatta och formulera egna slutsatser av det genomförda projektet i en skriftlig rapport.
+  content: Genomförande av ett forsknings- eller utvecklingsprojekt i vilket kunskaper från tidigare kurser
+    i material för medicinska tillämpningar tillämpas och fördjupas. Studenterna väljer en handledare
+    i samråd med examinator. Arbetsuppgift väljs i samråd med handledare och examinator, och en, av examinator
+    godkänd, projektplan upprättas.
+  instruction: Projektmöten med lärare samt seminarier.
+  assessment: |-
+    Skriftlig rapport och muntlig redovisning av projektarbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44118
+  sha256: ab887365b76ba576a4f07362d4c71a24850bf5fd80e0a71257cedc35cdb5a7a5
+  id: '44118'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

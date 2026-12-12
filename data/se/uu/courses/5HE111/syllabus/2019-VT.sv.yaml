@@ -1,0 +1,107 @@
+course: 5HE111
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Hebreiska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitiska språk
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-03-07'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  learning_outcomes: |-
+    Kursen syftar till att ge en introduktion till den klassiska hebreiskans grammatik, samt ge en orientering om kulturerna i Främre Orienten.
+
+    För att erhålla betyg G ska studenten efter avslutad kurs minst kunna:
+
+    Avseende delkurs 1: Se kursplan för 5HE104 Bibelhebreiska I, 7,5 hp
+
+    Avseende delkurs 2: Se kursplan för 5AS103 Främre orientens äldre kulturer: Introduktion, 7,5 hp
+
+    Avseende delkurs 3: Se kursplan för 5HE106 Bibelhebreiska II, 7,5 hp
+
+    Avseende delkurs 4: Se kursplan för 5HE107 Bibelhebreiska III, 7,5 hp
+  content: |-
+    Kursen består av fyra delkurser:
+
+    5HE104 Bibelhebreiska I (7,5 hp)
+
+    5HE106 Bibelhebreiska II (7,5 hp)
+
+    5AS103 Främre orientens äldre kulturer: Introduktion (7,5 hp)
+
+    5HE107 Bibelhebreiska III (7,5 hp).
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: |-
+    Se kursplaner för respektive delkurs. För att erhålla betyget VG krävs VG på minst tre av de ingående delkurserna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37962
+  sha256: 5ff7bda11bc999a8c976a9f948dd4ff106282c6bcbcade9d364503cd6df1e65c
+  id: '37962'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''5HE104 Bibelhebreiska I'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

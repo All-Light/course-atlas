@@ -1,0 +1,93 @@
+course: 5EN201
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Engelska för årskurs 7-9 och gymnasiet T1
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Engelska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Utbildningsvetenskapliga fakultetsnämnden
+  'on': '2011-03-22'
+modules:
+- name: För erhållande av slutbetyget väl godkänd på hela kursen gäller att studenten ska ha uppnått resultatet
+    väl godkänd på minst 18 av
+  credits: 30.0
+prerequisites:
+  text: En B, Sh A (områdesbehörighet 6c)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: 6C
+sections:
+  entry_requirements: En B, Sh A (områdesbehörighet 6c)
+  content: Kursen består av fem delkurser.
+  instruction: Undervisningen sker i regel i form av föreläsningar och gruppundervisning. Självstudier
+    förutsätts. På delkurs 2 tillkommer dessutom handledning och genomgång av övningsuppsatser.
+  assessment: |-
+    Examinationen i de olika delkurserna sker genom muntliga redovisningar, skriftliga hemuppgifter och skriftliga slutprov. Som betyg används uttrycken väl godkänd, godkänd eller underkänd. För erhållande av slutbetyget väl godkänd på hela kursen gäller att studenten ska ha uppnått resultatet väl godkänd på minst 18 av 30 hp. För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första.
+
+    En student som ej blivit godkänd vid examination genom fortlöpande bedömning får i mån av plats gå om delkursen. Aktivt deltagande vid kursens seminarier är obligatoriskt. Vid frånvaro ges möjlighet till extrauppgift inom ramen för kursperioden.
+
+    Förutom de ordinarie kunskapsproven anordnas i studievägledande syfte för samtliga nybörjare i kursen obligatoriskt diagnostiskt prov i engelsk grammatik.
+  other_directives: |-
+    För tillträde till fortsättningskurs Engelska HS2 gäller att studenten ska ha uppnått minst resultatet godkänd på tre av de fem delkurserna där delkurserna 1 och 2 ska ingå. Närvaro är obligatorisk vid gruppundervisningen i samtliga delkurser.
+
+    Kursen får inte medtas i examen tillsammans med kurserna Engelska A1, Engelska LS, kurser som ingår i kurspaketet Praktisk Engelska (30 hp) eller med kurser i engelska med fackspråklig inriktning om 7,5 eller 15 hp.
+
+    Resultat som är fem år gamla eller äldre på delkurser gäller normalt ej om planen för delkursen ändrats.
+
+    Om planen eller kurslitteraturen för en delkurs ändras äger studenten rätt att prövas enligt den ursprungliga planen och kurslitteraturen vid tre provtillfällen under de följande tre terminerna. Därefter upphör denna rätt normalt. I övrigt gäller inga begränsningar för antalet provtillfällen.
+  transitional: För övergångsbestämmelser vid ändringar i kursplanen var god kontakta studievägledaren.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22206
+  sha256: 99ff0c97a35d4c8bdd2d8805b3966c03b3252a25c2570986b95f9406a850978f
+  id: '22206'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

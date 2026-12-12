@@ -1,0 +1,121 @@
+course: 1MA330
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Linjär algebra för dataanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och använda sig av grundläggande begrepp inom linjär algebra, såsom linjärt rum,
+    linjärt beroende, bas, dimension, linjär avbildning
+- id: LO2
+  text: redogöra för och använda sig av grundläggande begrepp inom teorin för ändligtdimensionella euklidiska
+    rum
+- id: LO3
+  text: definiera begreppen egenvärde, egenrum och egenvektor, samt beräkna sådana i konkreta fall
+- id: LO4
+  text: formulera spektralsatsen för symmetriska operatorer
+- id: LO5
+  text: beräkna singulärvärdesuppdelning av en matris
+- id: LO6
+  text: redogöra för hur begreppen i de föregående punkterna teoretiskt hänger samman
+- id: LO7
+  text: använda kursens teori, metoder och tekniker för att lösa matematiska problem
+prerequisites:
+  text: 120 hp. Envariabelanalys. Linjär algebra och geometri I eller Algebra och geometri. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Envariabelanalys. Linjär algebra och geometri I eller Algebra och geometri.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och använda sig av grundläggande begrepp inom linjär algebra, såsom linjärt rum, linjärt beroende, bas, dimension, linjär avbildning,
+    - redogöra för och använda sig av grundläggande begrepp inom teorin för ändligtdimensionella euklidiska rum,
+    - definiera begreppen egenvärde, egenrum och egenvektor, samt beräkna sådana i konkreta fall;
+    - formulera spektralsatsen för symmetriska operatorer,
+    - beräkna singulärvärdesuppdelning av en matris,
+    - redogöra för hur begreppen i de föregående punkterna teoretiskt hänger samman,
+    - använda kursens teori, metoder och tekniker för att lösa matematiska problem.
+  content: 'Linjära rum: delrum, linjärt hölje, linjärt beroende, bas, dimension, basbyte. Matriser: rang,
+    kolonnrum, radrum, rangfaktorisering. Linjära avbildningar: dess matris, matrisens beroende av baserna,
+    sammansättning och invers, värderum och nollrum, dimensionssatsen. Euklidiska rum: skalärprodukt,
+    Cauchy-Schwarz olikhet, ortogonalitet, ON-bas, ortogonalisering, ortogonal projektion, isometrier.
+    Spektralteori: egenvärden, egenvektorer, egenrum, karakteristiskt polynom, diagonaliserbarhet, spektralsatsen,
+    singulärvärdesuppdelning.'
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som 1MA024 eller 1MA323.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45947
+  sha256: 30b08a2a653e8f10bf751d077d5aade6cd0627ee736284448a7101183217c7ac
+  id: '45947'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.275
+      decision: review
+      reasons:
+      - score 0.275 < 0.85 (residual_ratio 0.45)

@@ -1,0 +1,133 @@
+course: 1BG382
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Ekologi D
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-13'
+modules:
+- name: Deltagande i fältkurs, exkursioner, seminarier och räkneövningar är obligatoriskt och motsvarar
+  credits: 3.0
+- name: Teoridelen
+  credits: 10.0
+- name: För delkursen Aktuella trender i biologin
+  credits: 2.0
+prerequisites:
+  text: |-
+    120 hp, inklusive alt. 1) 40 p/60 hp biologi samt 20 p/30 hp kemi eller 20 p/30 hp geovetenskap.
+
+    alt 2) 60 p/90 hp biologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biologi
+sections:
+  entry_requirements: |-
+    120 hp, inklusive alt. 1) 40 p/60 hp biologi samt 20 p/30 hp kemi eller 20 p/30 hp geovetenskap.
+
+    alt 2) 60 p/90 hp biologi.
+  learning_outcomes: |-
+    Efter kursen ska studenten kunna
+
+    - redogöra för grundläggande evolutionsteori, samt teorier för beteenden och livshistorier
+    - redogöra för teorier kring populationsdynamik, mellanartskonkurrens och trofiska interaktioner
+    - redogöra för faktorer som påverkar artrikedom och dynamik i växt- och djursamhällen
+    - redogöra för grundläggande födovävsteori inse hur ekologiska teorier är relevanta för att förstå naturvårdsproblem
+    - redogöra för ekologiska processer och naturvårdsproblem i barrskog och myrmark
+    - genomföra enkla datorsimuleringar av populationsdynamik
+    - genomföra och rapportera en ekologisk undersökning
+    - aktivt delta i diskussioner under seminarier där vetenskapliga texter ventileras
+
+    För studenter som läser kursen som startkurs på masterprogrammet i biologi ingår delkursen Aktuella trender i biologin. Efter denna delkurs ska studenten
+
+    visa insikt om biologins forskningsfront, historia och roll i samhället samt biologers yrkesliv
+
+    visa insikt i genusperspektiv, forskningsetik och vetenskapsfilosofi.
+  content: |-
+    Kursen orienterar om pågående ekologisk forskning och utgör en bas för högre utbildning och arbete inom de områden där kunskaper i ekologi är viktiga, t.ex. naturvård och som underlag för arbete med hållbar utveckling. På kursen förekommer ämnesintegrerad kommunikationsträning med återkoppling och självvärdering.
+
+    Beteendeekologi, inkluderande kopplingen mellan ekologi och evolutionsteori, sexuell selektion, furageringsteori, parningssystem, släktskap, altruism, samarbete och grupplevande, anpassningar till biologiska fiender, evolutionen av signaler och kommunikation samt grundläggande livshistorieteori. I populationsekologin ingår modeller för populationstillväxt och populationsreglering. På samhällsnivå tar kursen upp modeller för mellanartskonkurrens och trofiska interaktioner (t.ex. Lotka-Volterramodeller, Tilmans modell för växtkonkurrens, skördemodeller), vad som driver succession och andra förändringar i växt- och djursamhällen, jämvikts och icke-jämviktsprocesser som förklaringar till variation i artrikedom samt födovävsteori. Flera moment som är relevanta för ett framtida arbete inom ekologi-naturvårdssektorn ingår, såsom kvantitativa metoder och datorsimuleringar, och tillämpade exempel från naturvården i viktiga ekosystem (barrskog, myr).
+  instruction: Kursen omfattar en teoridel i vilken ingår föreläsningar, datorsimuleringar, räkneövningar,
+    seminarier och exkursioner. Delkursen Aktuella trender i biologin löper som en seminarieserie under
+    hela kursen.
+  assessment: Deltagande i fältkurs, exkursioner, seminarier och räkneövningar är obligatoriskt och motsvarar
+    3 hp. Teoridelen (10 hp) omfattas av ett skriftligt prov och obligatoriska seminarier. Fältkursprojektet
+    rapporteras som en skriftlig rapport och en symposiepresentation. För delkursen Aktuella trender i
+    biologin (2 hp) fordras närvaro och aktivt deltagande i seminarier.
+  other_directives: Kursen kan ej samtidigttillgodoräknas med 1BG200 Ekologi.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=16546
+  sha256: bc2fb94d399ab99a59cbbfad5b1ddbb5852af8d991c7356556787b781ed66c10
+  id: '16546'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.828
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''aktivt delta i diskussioner under seminarier där vetenskapliga
+        texter ventileras'''
+      - 'unparsed line: För studenter som läser kursen som startkurs på masterprogrammet i biologi ingår'
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

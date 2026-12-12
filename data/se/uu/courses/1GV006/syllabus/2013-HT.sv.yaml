@@ -1,0 +1,96 @@
+course: 1GV006
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Presentation och publicering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-02-18'
+learning_outcomes:
+- id: LO1
+  text: presentera vetenskapliga arbeten muntligt och skriftligt
+- id: LO2
+  text: identifiera de krav som ställs för muntliga och skriftliga presentationer i förhållande till målgruppen
+    och tillämpa dem i presentationen av vetenskapliga arbeten
+- id: LO3
+  text: bedöma olika stilar av muntliga och skriftliga presentationer i förhållande till målgruppen
+prerequisites:
+  text: 120 hp med minst 90 hp inom området geovetenskap eller biologi alternativt fysik tillsammans med
+    30 hp geovetenskap (geofysik).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med minst 90 hp inom området geovetenskap
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+sections:
+  entry_requirements: 120 hp med minst 90 hp inom området geovetenskap eller biologi alternativt fysik
+    tillsammans med 30 hp geovetenskap (geofysik).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - presentera vetenskapliga arbeten muntligt och skriftligt
+    - identifiera de krav som ställs för muntliga och skriftliga presentationer i förhållande till målgruppen och tillämpa dem i presentationen av vetenskapliga arbeten
+    - bedöma olika stilar av muntliga och skriftliga presentationer i förhållande till målgruppen
+  content: De grundläggande kraven och olika stilar för muntlig och skriftlig presentation. Beskrivning
+    av innehåll i olika delar av en vetenskaplig artikel. Hur undviker man typiska språkliga och stilistiska
+    misstag? Övningar i skriftlig och muntlig presentation av olika typer av vetenskapliga arbeten, samt
+    i hur man granskar manuskript.
+  instruction: Föreläsningar, obligatoriska individuella övningar i muntliga och skriftliga presentationer.
+  assessment: Muntliga och skriftliga presentationer och redovisningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28461
+  sha256: b531ef82bf2c86b35ce0ad2108cf8bbe3979ceddb69f2c2ed50c6376d6815538
+  id: '28461'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

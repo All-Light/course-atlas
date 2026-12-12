@@ -1,0 +1,125 @@
+course: 1DT024
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Avancerad datorarkitektur
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: Redogöra och argumentera för hur moderna datorsystem är uppbyggda, inklusive detaljer om pipelines,
+    minnesorganisation, virtuellt och fysiskt minne samt minnesteknologi
+- id: LO2
+  text: Redogöra och argumentera för tekniker för att skapa och utnyttja instruktionsnivåparallellism,
+    minnes-nivå parallellism, och tråd-nivå parallellism
+- id: LO3
+  text: Redogöra och argumentera för uppbyggnaden av samt programmera multiprocessorer med delat minne,
+    men tonvikt på coherens och minnesmodeller
+- id: LO4
+  text: Konstruera effektiva synkroniseringsprimitiv
+- id: LO5
+  text: Redogöra och argumentera för vad som sätter begränsningar för datorsystem avseende bandbredd,
+    effektförbrukning och kylning
+- id: LO6
+  text: Redogöra och argumentera för uppbyggnaden av samt programmera multiprocessorer av kombinerad SIMD/MIMD
+    typ, speciellt grafikprocessorer och andra typer av acceleratorer
+- id: LO7
+  text: Redogöra och argumentera för önskvärda egenskaper samt hur dessa uppnås för datorer i inbyggda
+    system, persondatorer och PDA-er samt servrar för kommersiella och tekniska beräkningar
+prerequisites:
+  text: 120 hp inklusive 90 hp inom datavetenskap och matematik inklusive Datorarkitektur eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive 90 hp inom datavetenskap och matematik inklusive Datorarkitektur
+    eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - Redogöra och argumentera för hur moderna datorsystem är uppbyggda, inklusive detaljer om pipelines, minnesorganisation, virtuellt och fysiskt minne samt minnesteknologi.
+
+    - Redogöra och argumentera för tekniker för att skapa och utnyttja instruktionsnivåparallellism, minnes-nivå parallellism, och tråd-nivå parallellism.
+
+    - Redogöra och argumentera för uppbyggnaden av samt programmera multiprocessorer med delat minne, men tonvikt på coherens och minnesmodeller.
+
+    - Konstruera effektiva synkroniseringsprimitiv.
+
+    - Redogöra och argumentera för vad som sätter begränsningar för datorsystem avseende bandbredd, effektförbrukning och kylning.
+
+    - Redogöra och argumentera för uppbyggnaden av samt programmera multiprocessorer av kombinerad SIMD/MIMD typ, speciellt grafikprocessorer och andra typer av acceleratorer.
+
+    - Redogöra och argumentera för önskvärda egenskaper samt hur dessa uppnås för datorer i inbyggda system, persondatorer och PDA-er samt servrar för kommersiella och tekniska beräkningar.
+  content: Kursen har en tonvikt mot uppbyggnaden av parallella datorsystem system av modern tappning
+    (idag multicores och grafikprocessorer) samt programmeringen av dessa. Kursens delmoment består av
+    minnessystemets uppbyggnad, principer för multiprocessorer samt detaljerad genomgång av CPU:ns uppbyggnad.
+  instruction: Föreläsningar och laborationer.
+  assessment: Godkända laborationer och tentamen. Betyget 3 kan erhållas utan tentamen om inlämningsuppgifter
+    och extra uppgifter vid laborationerna godkänts.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20294
+  sha256: 4f58741abb6df0ce16199496bbe995b62c5612e7343bc6c39527be4f3a59e110
+  id: '20294'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

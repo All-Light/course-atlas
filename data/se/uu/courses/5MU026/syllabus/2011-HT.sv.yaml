@@ -1,0 +1,111 @@
+course: 5MU026
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Musikteori 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2010-10-25'
+learning_outcomes:
+- id: LO1
+  text: behärska traditionell harmonilära och funktionsanalys av västerländsk konstmusik från perioden
+    ca 1700 - ca 1850
+- id: LO2
+  text: kunna notera melodier och ackordföljder av enklare slag
+- id: LO3
+  text: kunna genomföra musikanalyser på elementär nivå
+modules:
+- name: 'Delkurs 1: Satslära och funktionsanalys'
+  credits: 7.5
+- name: 'Delkurs 2: Verkstudier och musikanalys'
+  credits: 7.5
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1) samt grundläggande kunskaper i notläsning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1) samt grundläggande kunskaper i notläsning.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten
+
+    - behärska traditionell harmonilära och funktionsanalys av västerländsk konstmusik från perioden ca 1700 - ca 1850
+
+    - kunna notera melodier och ackordföljder av enklare slag.
+
+    - kunna genomföra musikanalyser på elementär nivå.
+  content: |-
+    Delkurs 1: Satslära och funktionsanalys 7,5 hp
+
+    Satslära: Elementär harmonilära (fyrstämmig sats med given melodi och med givna ackordbeteckningar/funktionsanalysbeteckningar). Funktionsanalys: Grunderna i harmonisk analys. Gehör: transkriptionsövningar
+
+    Delkurs 2: Verkstudier och musikanalys 7,5 hp
+
+    Verkstudier. Övningar i musikanalys: steg- och generalbasbeteckningar, motivanalys, formanalys och Schenkeranalys.
+  instruction: 'Campuskursen: Föreläsningar och/eller grupplektioner. Distanskursen: webbaserad undervisning
+    via lärplattformen PingPong.'
+  assessment: |-
+    Delkurs 1: Satslära och funktionsanalys 7,5 hp
+
+    Campuskursen: Skriftligt prov
+
+    Distanskursen: fullgjorda inlämningsuppgifter
+
+    Delkurs 2: Verkstudier och musikanalys 7,5 hp
+
+    Campuskursen: aktivt deltagande i undervisningen samt fullgjorda inlämningsuppgifter. Distanskursen: fullgjorda inlämningsuppgifter.
+  other_directives: Kursen kan ej ingå i examen tillsammans med någon av kurserna Musikvetenskap A, 30
+    hp, eller Musikvetenskap AB, 30 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21845
+  sha256: 297a8a4e3d5325fa19ab010fccc4cc49b72711e95b050b219a1ebe0385374541
+  id: '21845'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

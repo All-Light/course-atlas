@@ -1,0 +1,111 @@
+course: 1MI077
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Produktutveckling II
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-05-15'
+learning_outcomes:
+- id: LO1
+  text: tillämpa metoder för insamling av kundkrav och för formulering av produktkrav
+- id: LO2
+  text: tillämpa metoderna DFM (Design for Manufacturing) och DFE (Design for the Environment) vid produktutveckling
+- id: LO3
+  text: angripa och lösa konstruktionsproblem på ett systematiskt sätt med hänsyn till såväl beställare
+    som produktionstekniska förutsättningar
+- id: LO4
+  text: lösa givna uppgifter som kräver självständigt förvärvande av ny kunskap
+- id: LO5
+  text: kravsätta ett komplext tillverkningsunderlag med måttsättning, toleranser samt form- och lägestoleranser
+modules:
+- name: Inlämningsuppgifter
+  credits: 5.0
+- name: Projekt
+  credits: 5.0
+prerequisites:
+  text: 90 hp inklusive Datorstödd konstruktion, Maskinelement samt Produktutveckling och design I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+      - any_of:
+        - kind: course
+          title: Maskinelement
+          code: 1TE790
+      - any_of:
+        - kind: course
+          title: Produktutveckling och design I
+          code: 1TE633
+sections:
+  entry_requirements: 90 hp inklusive Datorstödd konstruktion, Maskinelement samt Produktutveckling och
+    design I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - tillämpa metoder för insamling av kundkrav och för formulering av produktkrav,
+    - tillämpa metoderna DFM (Design for Manufacturing) och DFE (Design for the Environment) vid produktutveckling,
+    - angripa och lösa konstruktionsproblem på ett systematiskt sätt med hänsyn till såväl beställare som produktionstekniska förutsättningar,
+    - lösa givna uppgifter som kräver självständigt förvärvande av ny kunskap,
+    - kravsätta ett komplext tillverkningsunderlag med måttsättning, toleranser samt form- och lägestoleranser.
+  content: Metoder för insamling av kundkrav och för översättning av kundkrav till produktkrav. Formulering
+    av tekniska produktkrav. Produktarkitektur och modularisering. Produktdekomposition (reverse engineering).
+    Tillämpning av metoder för produktionsanpassad konstruktion (DFM) och miljöanpassad konstruktion (DFE).
+    Färdighetsträning i tillämpad produktutveckling.
+  instruction: Föreläsningar, studiebesök, seminarier, inlämningsuppgifter och projektarbete.
+  assessment: |-
+    Inlämningsuppgifter (5 hp) och projekt (5 hp) examineras genom skriftlig redovisning samt presentation och diskussion vid seminarier. Aktivt deltagande i studiebesök.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43410
+  sha256: 9c0b4b3f974e02621bdbfcae42f217cc40af8dfc3d364296a27d8728e4dea8ed
+  id: '43410'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

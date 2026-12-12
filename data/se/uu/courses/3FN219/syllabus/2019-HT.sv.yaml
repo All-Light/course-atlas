@@ -1,0 +1,109 @@
+course: 3FN219
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Farmakognostisk forskningsmetodik
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2019-04-25'
+prerequisites:
+  text: Kandidatexamen inklusive minst 90 hp inom farmaci, farmaceutisk vetenskap, kemi, biologi eller
+    motsvarande (inklusive 30 hp på avancerad nivå). Kurser om minst 15 hp på avancerad nivå ska vara
+    inom ämnet farmakognosi eller motsvarande. Dessutom krävs kunskaper i svenska och/eller engelska motsvarande
+    vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: farmaci
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: course
+          title: farmakognosi
+          code: 3FN400
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen inklusive minst 90 hp inom farmaci, farmaceutisk vetenskap, kemi,
+    biologi eller motsvarande (inklusive 30 hp på avancerad nivå). Kurser om minst 15 hp på avancerad
+    nivå ska vara inom ämnet farmakognosi eller motsvarande. Dessutom krävs kunskaper i svenska och/eller
+    engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Studenten skall självständigt kunna bearbeta en vetenskaplig problemställning, efter en av studenten och handledaren gemensamt formulerad arbetsplan. Studenten skall därvid förstå och ha ett vetenskapligt förhållningssätt till aktuella vetenskapliga frågeställningar inom ramen för den bearbetade problemställningen.
+
+    Studenten skall efter fullgjord kurs kunna redovisa det vetenskapliga arbetet, inklusive de uppnådda resultaten, i såväl muntlig som skriftlig form.
+
+    Studenten skall vidare kunna söka, bearbeta, kritiskt bedöma information och kunskaper enligt vetenskaplig praxis, samt ha förmågan att självständigt formulera och lösa vetenskapliga problem.
+  content: |-
+    Kursen omfattas av ett självständigt arbete som bygger på vetenskaplig grund och som genomförs under ledning av handledare i nära anslutning till pågående forsknings- och utvecklingsprojekt vid avdelningen. I anslutning till arbetet fördjupar sig studenten i aktuell och tillämplig vetenskapsteori och forskningsmetodik.
+
+    Under arbetet får studenten tillfälle att tillämpa kunskaper som har förvärvats under tidigare studier. Arbetet skall belysa de samband som råder mellan grundutbildning, forskning och utvecklingsarbete. Det skall vidare knyta an till kommande yrkesverksamhet genom att tillämpa metoder som används inom området.
+  instruction: Undervisningen anordnas enskilt för varje student genom individuell handledning. Obligatoriska
+    moment omfattar deltagande i forskningsseminarier vid avdelningen, samt muntlig och skriftlig presentation
+    av genomfört forskningsprojekt.
+  assessment: |-
+    Forskningsprojektet redovisas muntlig inför publik vid annonserat seminarium, samt skriftligen i en rapport som har formen av en vetenskaplig uppsats.
+
+    För godkänt betyg krävs godkänd muntlig presentation och skriftlig redovisning av genomfört forskningsprojekt, samt deltagande i samtliga övriga obligatoriska moment inklusive forskningsseminarier vid avdelningen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41314
+  sha256: d207140bba4f11e383e270ac78ca32687cb56bd413c538634bd5debae3ed221f
+  id: '41314'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.53
+      decision: review
+      reasons:
+      - score 0.53 < 0.85 (residual_ratio 0.28)

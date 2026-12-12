@@ -1,0 +1,109 @@
+course: 1MA215
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Integrationsteori
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: använda begreppet mätbarhet hos funktioner och mängder
+- id: LO2
+  text: redogöra för konstruktionen av Lebesgue-integralen och kunna använda denna
+- id: LO3
+  text: använda satserna om monoton och dominerad konvergens och Fatous lemma
+- id: LO4
+  text: beskriva konstruktionen av produktmått samt använda Fubinis sats
+- id: LO5
+  text: redogöra för L^p-rummens egenskaper
+- id: LO6
+  text: definiera begreppen absolutkontinuitet och singularitet hos mått, använda Lebesgueuppdelning och
+    Radon-Nikodyms sats
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Reell analys rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Reell analys rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - använda begreppet mätbarhet hos funktioner och mängder;
+    - redogöra för konstruktionen av Lebesgue-integralen och kunna använda denna;
+    - använda satserna om monoton och dominerad konvergens och Fatous lemma;
+    - beskriva konstruktionen av produktmått samt använda Fubinis sats;
+    - redogöra för L^p-rummens egenskaper;
+    - definiera begreppen absolutkontinuitet och singularitet hos mått, använda Lebesgueuppdelning och Radon-Nikodyms sats.
+  content: Mått och yttre mått. Lebesguemått i en och flera dimensioner. Mätbarhet hos funktioner. Lebesgue-integralen
+    och konvergenssatser. Samband med Riemann-integralen. Produktmått och Fubinis sats. L^1- och L^2-teori.
+    Hilbertrum. Fourierserier och Fourierintegraler. Konvergens av Fourierserier i L^2-norm. Konvergens
+    i mått, nästan överallt och i *Lp*. *Lp* som normerat rum. Hölders och Minkowskis olikheter. Absolutkontinuerliga
+    och singulära mått. Lebesgueuppdelning och Radon-Nikodyms sats, Radon-Nikodymderivata.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Muntligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar
+    som lämnas vid kursens start.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Mått- och integrationsteori
+    I, II eller motsvarande.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24186
+  sha256: 177fdd41065251ce071dba0a9ddefece962f43fb85d0836fe9098cc776f6c084
+  id: '24186'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

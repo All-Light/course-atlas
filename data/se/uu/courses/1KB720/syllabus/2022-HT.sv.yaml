@@ -1,0 +1,132 @@
+course: 1KB720
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Cell- och systemmodellering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Batteriteknik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: konstruera elektrokemiska modeller för att simulera responsen hos batterier och bränsleceller,
+    och identifiera de mest kritiska parametrarna för förutsägelser av deras beteenden
+- id: LO2
+  text: använda relevant mjukvara föratt simulera upp- och urladdningskurvor, cellresistans och impedans
+    för Li-jonbatterier
+- id: LO3
+  text: redovisa för styrkor och svagheter avseende finita elementmetoder och ekvivalentkretsmodellering
+    för batterisimulering
+- id: LO4
+  text: analysera prestandan hos batterier genom jämförelse mellan simuleringar och experiment
+- id: LO5
+  text: implementera ekvivalentkretsmodellering för att simulera elektrokemiskt beteende hos moduler och
+    pack av batterier
+- id: LO6
+  text: förklara hur artificiell intelligens och maskinlärningsmetoder kan användas tillsammans med batterisimulering
+modules:
+- name: Skriftlig examination vid kursens slut
+  credits: 3.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 180 hp varav 100 hp inom teknik/naturvetenskap. Genomgången Tillämpad elektrokemi, 10 hp. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 100.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektrokemi
+          code: 1KB204
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp varav 100 hp inom teknik/naturvetenskap. Genomgången Tillämpad elektrokemi,
+    10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - konstruera elektrokemiska modeller för att simulera responsen hos batterier och bränsleceller, och identifiera de mest kritiska parametrarna för förutsägelser av deras beteenden,
+    - använda relevant mjukvara föratt simulera upp- och urladdningskurvor, cellresistans och impedans för Li-jonbatterier,
+    - redovisa för styrkor och svagheter avseende finita elementmetoder och ekvivalentkretsmodellering för batterisimulering,
+    - analysera prestandan hos batterier genom jämförelse mellan simuleringar och experiment,
+    - implementera ekvivalentkretsmodellering för att simulera elektrokemiskt beteende hos moduler och pack av batterier,
+    - förklara hur artificiell intelligens och maskinlärningsmetoder kan användas tillsammans med batterisimulering.
+  content: 'Konstruktion av fysikaliska elektrokemiska modeller av celler: simulering av reaktionskinetik,
+    masstransport, elektrisk ledning. Randvillkor. Integrering av materialegenskaper i elektrokemiska
+    modeller. Modellering av masstransport. Tidsberoende modellering av battericeller i 1D, 2D och 3D
+    med finita elementmetoder. Simulering av batteridata och korrelation med experiment, tillämpat på
+    Li-jonbatterier. Simulering av bränsleceller och andra typer av batterier än Li-jon. Ekvivalentkretsmodellering
+    av battericeller, -moduler och -system. Jämförelser av olika modelleringstekniker. Introduktion till
+    relevant mjukvara (Comsol, Simulink) samt tillämpningar av maskininlärning och multiskalemodellering.'
+  instruction: Föreläsningar, lektioner och datorlaborationer.
+  assessment: |-
+    Skriftlig examination vid kursens slut (3 hp). Laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45949
+  sha256: 04238e14ecdb2da9609edc9ba3def82558e7a6a7819630f6520cb4c12b5c7a80
+  id: '45949'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

@@ -1,0 +1,121 @@
+course: 1DT004
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Realtidssystem
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-06-08'
+learning_outcomes:
+- id: LO1
+  text: förklara grundläggande principer för programmering av realtidssystem med tids- och resursbegränsningar
+- id: LO2
+  text: beskriva grunderna för programspråk avsedda för realtidsprogrammering
+- id: LO3
+  text: redovisa hur realtidsoperativsystem är uppbyggda och fungerar
+- id: LO4
+  text: beskriva vad ett realtids nätverk är
+- id: LO5
+  text: använda realtidsprogrammeringsspråk och realtidsoperativsystem för realtidstillämpningar
+- id: LO6
+  text: analysera realtidssystem med avseende på att garantera att tids- och resurskrav uppfylls
+modules:
+- name: Det teoretiska momentet omfattar
+  credits: 7.0
+- name: Det praktiska momentet omfattar
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur samt Operativsystem eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur samt Operativsystem eller motsvarande kunskaper.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studentena kunna:
+
+    - förklara grundläggande principer för programmering av realtidssystem med tids- och resursbegränsningar
+    - beskriva grunderna för programspråk avsedda för realtidsprogrammering
+    - redovisa hur realtidsoperativsystem är uppbyggda och fungerar
+    - beskriva vad ett realtids nätverk är
+    - använda realtidsprogrammeringsspråk och realtidsoperativsystem för realtidstillämpningar
+    - analysera realtidssystem med avseende på att garantera att tids- och resurskrav uppfylls
+  content: |-
+    Kursen täcker in följande områden:
+
+    - Programmeringsspråk för realtidstillämpningar, stöd i programmeringsspråk, som t.ex. "Ada tasking"
+    - Realtidsoperativsystem (RTOS)
+    - Systemsupport: skedulering, resurshantering
+    - Design och analys av realtidsprogramvara
+    - Modellering och verifiering av realtidssystem
+    - Pålitlighet och feltolerans
+    - Avbrottshantering
+    - Felåterhämtning
+    - Distribuerade realtidssystem
+    - Realtidskommunikation
+    - Realtidssystem för multiprocessor
+  instruction: Föreläsningar, lektioner, inlämningsuppgifter, laborationer och projekt
+  assessment: Kursen examineras med tentamen och uppgifter. Det teoretiska momentet omfattar 7 hp och
+    det praktiska momentet omfattar 3 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23045
+  sha256: 79eec6538d91306f24124e49b24669667c6f153dde193744595fda59b866899f
+  id: '23045'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

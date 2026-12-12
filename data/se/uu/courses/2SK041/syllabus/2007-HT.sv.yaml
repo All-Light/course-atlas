@@ -1,0 +1,108 @@
+course: 2SK041
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Utvecklingsstudier C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Utvecklingsstudier
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-01-24'
+learning_outcomes:
+- id: LO1
+  text: ha ytterligare förtrogenhet med samhällsvetenskapliga metoder
+- id: LO2
+  text: ha en fördjupad insikt i en specialiserad del av utvecklingsproblematiken
+- id: LO3
+  text: kunna självständigt formulera ett undersökningsbart utvecklingsproblem utifrån tidigare forskning
+    samt med en eller flera samhällsvetenskapliga metoder i en egen undersökning besvara den ställda frågan
+    samt självständigt och kritiskt diskutera undersökningens resultat
+prerequisites:
+  text: U-landskunskap B/Utvecklingsstudier B eller motsvarande kunskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Utvecklingsstudier B
+          code: 2SK031
+    equivalent_ok: true
+sections:
+  entry_requirements: U-landskunskap B/Utvecklingsstudier B eller motsvarande kunskap.
+  learning_outcomes: |-
+    Efter genomgången C-kurs i Utvecklingsstudier förväntas de studerande:
+
+    - ha ytterligare förtrogenhet med samhällsvetenskapliga metoder
+    - ha en fördjupad insikt i en specialiserad del av utvecklingsproblematiken
+    - kunna självständigt formulera ett undersökningsbart utvecklingsproblem utifrån tidigare forskning samt med en eller flera samhällsvetenskapliga metoder i en egen undersökning besvara den ställda frågan samt självständigt och kritiskt diskutera undersökningens resultat
+  content: |-
+    Kursen består av tre moment:
+
+    1. Metod, 7,5 p
+
+    2. Tragedy of the Commons:
+
+    Climate, Water, and the Politics of Natural Resource Management 7,5 hp
+
+    Delkurs 2 är en alternativ kurs; dvs. studenten kan välja annan relevant C-kurs vid institutionen eller vid annan institution. Helst bör alternativkursen väljas av studenten så att den kan användas sen vid uppsatsskrivandet. Kontakta kursföreståndare Hans Blomkvist.
+
+    3. Egen undersökning (uppsatsarbete)15 hp
+  instruction: Undervisningen består av föreläsningar och seminarier.
+  assessment: Examination sker genom skriftlig tentamen, inlämningsuppgifter och aktivt seminariedeltagande.
+    För godkännande på moment 3 fordras godkänt uppsatsarbete, opposition, samt aktivt deltagande i (minst
+    fem) uppsatsseminarier. För betyget VG på hela kursen krävs Väl Godkänd på minst 15 poäng av kursens
+    30 poäng.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11457
+  sha256: 08b3625c6c6c9706e3a75f0d4f668d0a2d0ee476866378259d0ce7e6e7d80b7f
+  id: '11457'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Climate, Water, and the Politics of Natural Resource
+        Management'''
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,134 @@
+course: 5SV076
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Svenska språket/nordiska språk C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Svenska
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-01-18'
+learning_outcomes:
+- id: LO1
+  text: genomföra en vetenskaplig undersökning där han/hon avgränsar ämnesområdet på ett rimligt sätt
+    tillämpar en relevant metod och analyserar ett adekvat material ger en kortare översikt över relevant
+    forskning inom området redovisar resultat från en empirisk studie diskuterar och drar väl underbyggda
+    slutsatser av resultaten
+- id: LO2
+  text: presentera undersökningen i en uppsats enligt ett vetenskapligt framställningssätt med tydlig
+    struktur med god språklig form
+- id: LO3
+  text: kritiskt granska och diskutera andras uppsatsarbeten i olika stadier
+prerequisites:
+  text: 20 p/30 hp i Svenska språket/Nordiska språk B, Svenska 3 inom Lärarprogrammet, 60 p/90 hp i Svenska
+    GRP eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Nordiska språk B
+          code: 5NS229
+      - any_of:
+        - kind: school_course
+          name: Svenska 3
+        - kind: credits
+          min: 90.0
+          field: Svenska GRP
+sections:
+  entry_requirements: 20 p/30 hp i Svenska språket/Nordiska språk B, Svenska 3 inom Lärarprogrammet, 60
+    p/90 hp i Svenska GRP eller motsv.
+  learning_outcomes: |-
+    Utbildningen syftar till att den studerande ska fördjupa och/eller bredda sina kunskaper inom ett eller flera områden av ämnet, med hänsyn tagen till sin intresseinriktning. Den studerande ska också tillägna sig ett vetenskapligt betraktelsesätt och kunna genomföra och presentera en självständig undersökning.
+
+    Lärandemål för delkursen Examensarbete 15 hp
+
+    Efter genomgången kurs ska studenten kunna
+
+    - genomföra en vetenskaplig undersökning där han/hon
+
+    avgränsar ämnesområdet på ett rimligt sätt
+
+    tillämpar en relevant metod och analyserar ett adekvat material
+
+    ger en kortare översikt över relevant forskning inom området
+
+    redovisar resultat från en empirisk studie
+
+    diskuterar och drar väl underbyggda slutsatser av resultaten
+
+    - presentera undersökningen i en uppsats
+
+    enligt ett vetenskapligt framställningssätt
+
+    med tydlig struktur
+
+    med god språklig form
+
+    - kritiskt granska och diskutera andras uppsatsarbeten i olika stadier
+  content: Utbildningen består av delkurserna Examensarbete 15 hp, samt två valfria delkurser (se separat
+    lista). I delkursen Examensarbete ingår att göra ett självständigt examensarbete i form av en undersökning
+    av ett begränsat problem inom nordisk språkvetenskap. Ämnet bestäms i samråd med examinator och redovisas
+    skriftligt i form av en uppsats som presenteras vid ett seminarium.
+  instruction: Undervisningen ges i form av föreläsningar och seminarieövningar.
+  assessment: |-
+    I delkursen Examensarbete avgörs godkännande och betygsgrad framför allt av uppsatsens kvalitet men även av den studerandes insatser vid seminariegruppens sammanträden. Inom de valfria delkurserna kontrolleras kunskaperna genom skriftligt eller muntligt prov.
+
+    För studerande som underkänts i prov anordnas extra provtillfällen enligt särskilt schema. En student som underkänts i visst prov tre gånger har efter hänvändelse till prefekten möjlighet att på egen begäran byta examinator eller examinationsform.
+
+    Betygsskala: Väl godkänd, Godkänd, Underkänd.
+
+    För betyget Väl godkänd på hela kursen krävs betyget Väl godkänd på delkursen Examensarbete samt på minst en av de valfria delkurserna.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10671
+  sha256: d372515523760f9be46051c9d9f87d1cb5900db839f6516c8c342cb847fee4b4
+  id: '10671'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Utbildningen består av delkurserna Examensarbete'''
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

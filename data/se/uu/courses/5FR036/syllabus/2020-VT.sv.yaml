@@ -1,0 +1,99 @@
+course: 5FR036
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Fransk språkvetenskap II
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Franska
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-31'
+prerequisites:
+  text: Franska A och minst 22,5 hp från Franska B1, inklusive delkursen Skriftlig språkfärdighet.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Franska B1
+          code: 5FR022
+sections:
+  entry_requirements: Franska A och minst 22,5 hp från Franska B1, inklusive delkursen Skriftlig språkfärdighet.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    - kunna tillgodogöra sig vetenskaplig originallitteratur på franska inom
+
+    ett givet språkvetenskapligt problemområde
+
+    - kunna följa lingvistisk argumentation inom det givna problemområdet
+
+    - kunna identifiera de teoretiska paradigm som kommer till uttryck i de
+
+    studerade texterna
+
+    - kunna analysera autentiska korpusexempel inom det givna problemområdet
+
+    med hjälp av de språkvetenskapliga texterna
+
+    - kunna skriftligt och muntligt redogöra på franska för teorier och
+
+    resultat inom det givna problemområdet
+  content: Fördjupning av insikter i modern fransk språkvetenskap genom studium av vetenskaplig originallitteratur
+    på franska rörande ett centralt eller aktuellt problemområde inom fransk syntax, semantik eller pragmatik.
+  assessment: |-
+    Skriftlig examination.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte medtas i examen om motsvarande delkurs lästs inom Franska C.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43294
+  sha256: 1dcb26839e89a1875aaca516d341528a189c98b1c042d469eb8fc8f4515318fa
+  id: '43294'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kunna skriftligt och muntligt redogöra på franska för teorier
+        resultat inom det '''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

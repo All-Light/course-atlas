@@ -1,0 +1,114 @@
+course: 1FA164
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Introduktion till Mathematica
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-02-02'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den grundläggande strukturen hos datoralgebrasystem
+- id: LO2
+  text: implementera olika algoritmer i Mathematica
+- id: LO3
+  text: jämföra olika programmeringsstilar
+- id: LO4
+  text: använda funktionell och regelbaserad programmering på ett effektivt sätt
+- id: LO5
+  text: testa och optimera Mathematicakod
+- id: LO6
+  text: designa och bygga upp ett Mathematica paket
+- id: LO7
+  text: tillämpa Mathematica för att lösa problem inom matematik, fysik, kemi och biologi
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för den grundläggande strukturen hos datoralgebrasystem,
+    - implementera olika algoritmer i Mathematica,
+    - jämföra olika programmeringsstilar,
+    - använda funktionell och regelbaserad programmering på ett effektivt sätt,
+    - testa och optimera Mathematicakod,
+    - designa och bygga upp ett Mathematica paket,
+    - tillämpa Mathematica för att lösa problem inom matematik, fysik, kemi och biologi.
+  content: 'Introduktion till datoralgebrasystem och symbolisk programmering. Grunderna i Mathematica
+    som programmeringsspråk: symboliska uttryck, vektorer och matriser, villkorade uttryck, loopar. Substitueringar
+    och mönster. Linjär algebra och analys med Mathematica. Olika programmeringsstilar i Mathematica:
+    procedurell, funktionell och regel-baserad programmering. Grafik. MathLink-gränssnittet, överföring
+    av C/C++ funktioner till Mathematica. Något om optimering och parallellprogrammering. Att skriva ett
+    eget Mathematica-paket. Tillämpningar av Mathematica inom matematik, fysik och kemi och biologi.'
+  instruction: Föreläsningar och problemlösningstillfällen.
+  assessment: |-
+    Inlämningsuppgifter som inkluderar grupparbete. Projekt med skriftlig rapport.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46807
+  sha256: bb8b4e429d97de4ac0b841bbfb265ed9ad9f6653d7edcc390797e6431a4a8d9e
+  id: '46807'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

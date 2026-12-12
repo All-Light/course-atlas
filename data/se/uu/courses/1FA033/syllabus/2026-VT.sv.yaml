@@ -1,0 +1,109 @@
+course: 1FA033
+institution: uu
+lang: sv
+valid_from: 2026-VT
+title: Fusionsenergi och plasmateknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-05-13'
+learning_outcomes:
+- id: LO1
+  text: analysera termonukleära fusionskonfigurationer med avseende på frigjord fusionsenergi och värmeförluster
+- id: LO2
+  text: genomföra beräkningar av partikeltransport och magnetohydrodynamisk jämvikt för olika plasmakonfigurationer
+- id: LO3
+  text: redogöra för de viktigaste instabiliteterna som förekommmer i fusionsplasma
+- id: LO4
+  text: analysera och värdera olika tekniker för att innesluta och värma upp fusionsplasma
+prerequisites:
+  text: 120 hp teknik och naturvetenskap inklusive Elektromagnetisk fältteori och Kärnfysik Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik
+      - any_of:
+        - kind: course
+          title: Elektromagnetisk fältteori
+          code: 1FA252
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp teknik och naturvetenskap inklusive Elektromagnetisk fältteori och Kärnfysik
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera termonukleära fusionskonfigurationer med avseende på frigjord fusionsenergi och värmeförluster.
+    - genomföra beräkningar av partikeltransport och magnetohydrodynamisk jämvikt för olika plasmakonfigurationer.
+    - redogöra för de viktigaste instabiliteterna som förekommmer i fusionsplasma.
+    - analysera och värdera olika tekniker för att innesluta och värma upp fusionsplasma.
+  content: Fusionsreaktioner, beskrivning av reaktionstvärsnitt med kvantmekanik, grundläggande plasmafysik,
+    jämvikt och plasmainstabiliteter. Grunderna för kinetisk beskrivning av plasma, magnetisk inneslutning,
+    tokamakfysik, fusionsteknik.
+  instruction: Föreläsningar, lektioner, gruppdiskussioner, hemuppgifter och studiebesök.
+  assessment: |-
+    Muntlig tentamen. Muntlig och skriftlig presentation av hemuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51916
+  sha256: a98b1ceb4c6d5dcab4834c1536d26248b0fb1c94bd0606222affb1fb675411fb
+  id: '51916'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

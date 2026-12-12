@@ -1,0 +1,101 @@
+course: 1ME404
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Klimatvariationer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-04-26'
+learning_outcomes:
+- id: LO1
+  text: beskriva klimatets variationer på tidsskalor 10 år till hundratals miljoner år (paleoklimatologi)
+- id: LO2
+  text: tillämpa grundläggande kunskaper i meteorologi för att förstå klimat
+- id: LO3
+  text: redogöra för paleoklimatologiska arbetsmetoder, klimatindikatorer, dateringsmetoder och klimatfaktorer
+- id: LO4
+  text: beskriva skillnaden mellan en klimatfluktuation och en klimatvariation
+- id: LO5
+  text: beskriva metoder som kan användas för att studera / prediktera framtida klimat
+prerequisites:
+  text: 120 hp med 90 hp fysik, geovetenskap eller biologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp fysik
+sections:
+  entry_requirements: 120 hp med 90 hp fysik, geovetenskap eller biologi.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva klimatets variationer på tidsskalor 10 år till hundratals miljoner år (paleoklimatologi)
+
+    - tillämpa grundläggande kunskaper i meteorologi för att förstå klimat
+
+    - redogöra för paleoklimatologiska arbetsmetoder, klimatindikatorer, dateringsmetoder och klimatfaktorer
+
+    - beskriva skillnaden mellan en klimatfluktuation och en klimatvariation
+
+    - beskriva metoder som kan användas för att studera / prediktera framtida klimat
+  content: 'Klimatets variationer: isborrkärnor, sedimentprover, trädringsanalys, pollenanalys, utbredning
+    av växter och djur, syreisotopanalyser, kol-14 metoden, havsisutbredning, glaciärer, vattennivån i
+    avloppslösa sjöar. Klimatfaktorer: jordens banelement, kontinentaldrift, havsströmmar, vulkanism,
+    bergsveckning, växthusgaser, solaktivitet, moln, global fördunkling (stoft). Klimatmodellering, IPCC,
+    negativa- och positiva återkopplingsmekanismer.'
+  instruction: Föreläsningar och seminarier
+  assessment: Skriftlig examination
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28767
+  sha256: e5b73451ccba95c84911c1368639fe27e0fd4649b3ce5331b060d3e0fcf58028
+  id: '28767'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

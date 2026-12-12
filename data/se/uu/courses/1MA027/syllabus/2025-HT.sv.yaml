@@ -1,0 +1,110 @@
+course: 1MA027
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Logik och bevisteknik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-07'
+learning_outcomes:
+- id: LO1
+  text: förklara hur formler i predikatlogik tolkas som sanna eller falska
+- id: LO2
+  text: redogöra för induktion och rekursion över termer, formler och bevis samt genomför enkla induktionsbevis
+    i detta område
+- id: LO3
+  text: översätta utsagor och resonemang givna i naturligt språk till satslogiskt respektive predikatlogiskt
+    språk
+- id: LO4
+  text: redogöra för begreppen tautologi, giltig slutledning, logisk sanning och logisk konsekvens
+- id: LO5
+  text: avgöra, i enkla fall, om en satslogisk eller predikatlogisk slutledning är giltig och i så fall
+    genomföra ett formellt bevis av slutledningen, och i annat fall kunna formulera ett motexempel
+- id: LO6
+  text: genomföra enkla formella bevis i ett interaktiv bevissystem
+- id: LO7
+  text: formulera sundhetssatsen och fullständighetssatsen, samt kunna förklara deras innebörd och tillämpa
+    dem i konkreta fall
+prerequisites:
+  text: 5 hp matematik eller datavetenskap. Algebra I genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: matematik
+sections:
+  entry_requirements: 5 hp matematik eller datavetenskap. Algebra I genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara hur formler i predikatlogik tolkas som sanna eller falska;
+    - redogöra för induktion och rekursion över termer, formler och bevis samt genomför enkla induktionsbevis i detta område;
+    - översätta utsagor och resonemang givna i naturligt språk till satslogiskt respektive predikatlogiskt språk;
+    - redogöra för begreppen tautologi, giltig slutledning, logisk sanning och logisk konsekvens;
+    - avgöra, i enkla fall, om en satslogisk eller predikatlogisk slutledning är giltig och i så fall genomföra ett formellt bevis av slutledningen, och i annat fall kunna formulera ett motexempel;
+    - genomföra enkla formella bevis i ett interaktiv bevissystem;
+    - formulera sundhetssatsen och fullständighetssatsen, samt kunna förklara deras innebörd och tillämpa dem i konkreta fall.
+  content: |-
+    Satslogikens språk, olika predikatlogiska språk. Funktionellt komplett mängd av konnektiv.
+
+    Formalisering och precisering av naturliga språk. Induktion över termer, formler och bevis. Tautologi, valuering, motvaluering. Sanningsvärdestabell. Struktur för ett givet predikatlogiskt språk. Tolkning av ett givet första ordningens språk i en given struktur för språket. Modell och motmodell. Satisfierbarhet. Axiom för en teori. Bevisbarhet, naturlig deduktion, konsistens och oberoende. Begreppen sundhet och fullständighet för ett bevissystem. Kompakthetssatsen.
+
+    Översättning av enkla formella bevis eller bevis i naturliga språk i ett interaktiv bevissystem. Något om ofullständighet.
+  instruction: Föreläsningar och lektioner. Inlämningsuppgifter och datorövningar som kan ge bonus till
+    ordinarie tentan.
+  assessment: |-
+    Skriftligt prov vid kursens slut.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51601
+  sha256: 2e6798d0b746415812470c2fb1251fa75721f376dad0a25d4edd95a1cff9a098
+  id: '51601'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

@@ -1,0 +1,128 @@
+course: 1DT034
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Programmeringsteori
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: Skriva rigorösa beskrivningar av specifikation och implementering av program
+- id: LO2
+  text: Verifiera program, dvs. kunna bevisa att implementeringen av ett program uppfyller specifikationen
+    av programmet
+- id: LO3
+  text: Syntetisera program, dvs. skapa ett korrekt program från en given specifikation
+prerequisites:
+  text: 120 hp med 30 hp matematik och 30 hp datavetenskap, inklusive grundläggande programmering, datastrukturer
+    och grundläggande logik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 30 hp matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 30 hp matematik och 30 hp datavetenskap, inklusive grundläggande programmering,
+    datastrukturer och grundläggande logik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    * Skriva rigorösa beskrivningar av specifikation och implementering av program.
+
+    * Verifiera program, dvs. kunna bevisa att implementeringen av ett program uppfyller specifikationen av programmet
+
+    * Syntetisera program, dvs. skapa ett korrekt program från en given specifikation.
+  content: |-
+    Kursen innehåller följande områden:
+
+    * Logiska bevis
+
+    * Specifikation av, och korrekthet hos, program
+
+    * "weakest precondition"
+
+    * Invarianter
+
+    * Partiell korrekthet
+
+    * Termineringsbevis
+
+    * Fullständig korrekthet
+
+    * Programsyntes
+  instruction: Föreläsningar och lektioner
+  assessment: |-
+    Skriftlig tentamen och inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen får ej tillgodoräknas i examen tillsammans med kursen 2AD094 Programteori.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38765
+  sha256: 3be4943e996deb8e986db4b3fe861aca640ee4a4d0c27c806216cdec212c71ff
+  id: '38765'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

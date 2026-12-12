@@ -1,0 +1,111 @@
+course: 1DT109
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Accelerering av system med programmerbara logikenheter
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-05-17'
+learning_outcomes:
+- id: LO1
+  text: definiera komplexa digitala kretsar med hjälp av maskinvarubeskrivande språk såsom VHDL eller
+    Verilog
+- id: LO2
+  text: testa, korrigera, och verifiera digitala konstruktioner med hjälp av test- och simuleringsverktyg
+- id: LO3
+  text: integrera skräddarsydda logikkomponenter med system som är baserade på vanliga processorer
+- id: LO4
+  text: analysera energiförbrukningen och prestanda som resulterar av accelerering av systemkomponenter
+- id: LO5
+  text: demonstrera hur en processor interagerar med acceleratorer genom mjukvarukomponenter
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur, grundläggande kurs i digitalteknik (speciellt tillståndsmaskiner)
+    samt grundläggande kurs i programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur, grundläggande kurs i digitalteknik (speciellt
+    tillståndsmaskiner) samt grundläggande kurs i programmering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenterna kunna:
+
+    - definiera komplexa digitala kretsar med hjälp av maskinvarubeskrivande språk såsom VHDL eller Verilog
+    - testa, korrigera, och verifiera digitala konstruktioner med hjälp av test- och simuleringsverktyg
+    - integrera skräddarsydda logikkomponenter med system som är baserade på vanliga processorer
+    - analysera energiförbrukningen och prestanda som resulterar av accelerering av systemkomponenter
+    - demonstrera hur en processor interagerar med acceleratorer genom mjukvarukomponenter.
+  content: |-
+    - Syntax och semantik av maskinvarubeskrivande språk, och tillämpningen att definera digitala system.
+    - Design och implementering av testmiljöer, och användning av simulering och felsökningsmetoder för att verifiera system.
+    - Parallelisering av algorithmer för att förbättra genomströmning och latenstid.
+    - Integrering av acceleratorer på system- och mjukvarunivå.
+    - En överblick av olika konstruktionsstrategier och abstraktionsmetoder för digitala system.
+    - Ett omfattande projekt inom simulering och syntes av hårdvaruacceleratorer, i samband med systemkonstruktion på kisel.
+  instruction: Föreläsningar, lektioner, inlämningsuppgifter, laborationer och projekt
+  assessment: Inlämningsuppgifter, projekt med skriftlig och muntlig redovisning
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32276
+  sha256: d57d0ddd9fd3924b2dec2b9d24669b9d14aeedcb34cfc051f8825fa0c0ab09df
+  id: '32276'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

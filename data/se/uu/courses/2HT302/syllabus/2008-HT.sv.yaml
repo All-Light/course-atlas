@@ -1,0 +1,119 @@
+course: 2HT302
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Textilvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Gunnel Westring-Bastin
+  'on': '2007-10-18'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade kunskaper om det textilhistoriska förloppet i Norden och övriga världen
+- id: LO2
+  text: ha grundläggande kunskaper om det dräkthistoriska förloppet i Norden och övriga världen
+- id: LO3
+  text: kunna uppvisa fördjupad förmåga att bestämma, analysera, förklara och tolka textila föremål/företeelser
+    i deras samhälleliga kontext
+- id: LO4
+  text: ha grundläggande kunskaper om källkritik och textilvetenskaplig metod kunna författa en textilvetenskaplig
+    text på elementär nivå
+prerequisites:
+  text: Textilvetenskap A eller motsvarande samt dokumenterade kunskaper i sömnad från gymnasieskola,
+    komvux eller folkhögskola alt. godkänt resultat på genomfört behörighetsprov.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Textilvetenskap A
+          code: 2HT301
+    equivalent_ok: true
+sections:
+  entry_requirements: Textilvetenskap A eller motsvarande samt dokumenterade kunskaper i sömnad från gymnasieskola,
+    komvux eller folkhögskola alt. godkänt resultat på genomfört behörighetsprov.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande
+
+    - ha fördjupade kunskaper om det textilhistoriska förloppet i Norden och övriga världen
+
+    - ha grundläggande kunskaper om det dräkthistoriska förloppet i Norden och övriga världen
+
+    - kunna uppvisa fördjupad förmåga att bestämma, analysera, förklara och tolka textila föremål/företeelser i deras samhälleliga kontext
+
+    - ha grundläggande kunskaper om källkritik och textilvetenskaplig metod
+
+    kunna författa en textilvetenskaplig text på elementär nivå
+  content: |-
+    Moment 1. Textilhistoria, 10,5 hp
+
+    Moment 2. Grundläggande dräkthistoria, 9 hp
+
+    Moment 3. Metod och källkritik, 3,5 hp
+
+    Moment 4. Uppsats, 7,5 hp
+  instruction: Undervisningen består av föreläsningar, analysseminarier, studiebesök och handledning.
+    I undervisningen ingår muntliga och skriftliga övningar.
+  assessment: På moment 1 – 3 sker redovisningen genom examinatorium och muntlig redovisning. Moment 4
+    utgörs av uppsatsskrivning. Här ska den studerande arbeta med problemformulering, materialinsamling,
+    bearbetning och skriftlig presentation enligt anvisningar. Den studerande kan även arbeta med textila
+    tekniker och skriva rapport i uppsatsform över erfarenheter och iakttagelser. Som betyg används Väl
+    godkänd, Godkänd eller Underkänd.
+  other_directives: |-
+    Vid kursstart skall betygssättande lärare/kursansvarig lärare informera om vilken undervisning som kräver obligatorisk närvaro. Samtidigt skall kursansvarig lärare presentera former för närvarokontroll och anvisningar för hur obligatoriska moment skall tas igen.
+
+    Utvärdering sker efter varje avslutad kurs och resultaten skall finnas med i planering av påföljande kurstillfälle.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15437
+  sha256: f93f059bddd9023ff26e577212fad2c43128a0aadba896a1dafc7d457a84ec51
+  id: '15437'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Textilhistoria'''
+      - 'modules_sum_to_credits: 30.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

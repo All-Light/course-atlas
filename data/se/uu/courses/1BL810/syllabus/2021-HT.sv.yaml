@@ -1,0 +1,110 @@
+course: 1BL810
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Bioinformatik i skolan för ämneslärare
+credits: 3.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-25'
+learning_outcomes:
+- id: LO1
+  text: använda öppna databaser för bioinformatik
+- id: LO2
+  text: tillämpa några vanliga verktyg för att analysera och tolka genetiska data
+- id: LO3
+  text: didaktiskt utvärdera undervisningsmoment för skolan där bioinformatiska verktyg ingår
+modules:
+- name: Deltagande vid kursens seminarier
+  credits: 1.0
+- name: Skriftlig redovisning av datorövningar
+  credits: 1.0
+- name: Didaktiskt bioinformatikprojekt med skriftlig och muntlig redovisning
+  credits: 1.0
+prerequisites:
+  text: Lärarexamen med inriktning mot arbete i grundskolans årskurs 7-9 och/eller gymnasieskolan. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Lärarexamen med inriktning mot arbete i grundskolans årskurs 7-9 och/eller gymnasieskolan
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Lärarexamen med inriktning mot arbete i grundskolans årskurs 7-9 och/eller gymnasieskolan.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens syfte är att studenterna ska tillägna sig kunskaper om bioinformatik och didaktik kopplat till anpassade bioinformatikövningar för undervisning i årskurs 7-9 och gymnasieskolan.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda öppna databaser för bioinformatik,
+    - tillämpa några vanliga verktyg för att analysera och tolka genetiska data,
+    - didaktiskt utvärdera undervisningsmoment för skolan där bioinformatiska verktyg ingår.
+  content: Kopplingen mellan bioinformatik och olika tillämpningar i biologi samt relationen till skolämnet
+    biologi; principer för uppbyggnaden av databaser för genetisk information (DNA, protein); några vanliga
+    analysmetoder och verktyg som används inom bioinformatik; användning av bioinformatik för att studera
+    släktskap mellan olika organismer såsom människor och andra djur, växter, svampar, bakterier och virus;
+    homologa sekvenser; alignment/sekvensinpassning; etiska aspekter på lagring och analys av genetiska
+    data med bioinformatik; didaktiska aspekter på arbete med bioinformatik i skolan.
+  instruction: Föreläsningar, seminarier och datorövningar samt ett bioinformatikprojekt anpassat för
+    skolundervisning. Deltagande i seminarier och datorövningar är obligatoriskt.
+  assessment: |-
+    Deltagande vid kursens seminarier (1 hp), skriftlig redovisning av datorövningar (1 hp) samt didaktiskt bioinformatikprojekt med skriftlig och muntlig redovisning (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44819
+  sha256: 57d5d286d9607cd189d2f6d5f51da1f45806594385bfa9ca3a4b2892935fcb1f
+  id: '44819'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

@@ -1,0 +1,122 @@
+course: 1DT195
+institution: uu
+lang: sv
+valid_from: 2023-VT
+title: Trådlös kommunikation och inbyggda system, projekt
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: utifrån lämplig forskningslitteratur utforma och implementera programvara för trådlösa inbyggda
+    system
+- id: LO2
+  text: planera ett projekt så att det kan genomföras inom givna ramar
+- id: LO3
+  text: genomföra ett strukturerat projektarbete tillsammans med andra studenter samt, under processen,
+    reflektera över och utveckla gruppens samarbete
+- id: LO4
+  text: presentera och diskutera vald lösningsmetod och projektresultat muntligt och skriftligt
+prerequisites:
+  text: 120 hp inklusive 90 hp datavetenskap/teknik/matematik, inklusive Datakommunikation I och en fortsättningskurs
+    i programmering. Genomgången kurs Trådlös kommunikation och inbyggda system. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: datavetenskap/teknik/matematik
+      - any_of:
+        - kind: course
+          title: Datakommunikation I
+          code: 1DT052
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp datavetenskap/teknik/matematik, inklusive Datakommunikation
+    I och en fortsättningskurs i programmering. Genomgången kurs Trådlös kommunikation och inbyggda system.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - utifrån lämplig forskningslitteratur utforma och implementera programvara för trådlösa inbyggda system,
+    - planera ett projekt så att det kan genomföras inom givna ramar,
+    - genomföra ett strukturerat projektarbete tillsammans med andra studenter samt, under processen, reflektera över och utveckla gruppens samarbete,
+    - presentera och diskutera vald lösningsmetod och projektresultat muntligt och skriftligt.
+  content: 'Projektarbete i grupper som täcker in följande områden: inbyggda system, sensormaskinvara,
+    distribuerade algoritmer, radiokommunikation (utbredning och modulation), energieffektivitet, and
+    kommunikationsprotokoll för trådlösa system.'
+  instruction: Projektarbete i grupper under handledning.
+  assessment: |-
+    Skriftlig och muntlig redovisning av projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Trådlös kommunikation och inbyggda system, 10 hp (1DT103) kan inte räknas in i examen
+    tillsammans med denna kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45827
+  sha256: 24f1f50a0f8eecfc9be6375d480a451c13e40069857b8846fc1ab1ee64ce21c3
+  id: '45827'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

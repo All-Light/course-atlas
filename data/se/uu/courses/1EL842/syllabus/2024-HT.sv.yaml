@@ -1,0 +1,114 @@
+course: 1EL842
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Spårbundna elektriska transporter I
+credits: 3.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: beräkna acceleration, bromskraft, energiförbrukning och förluster för spårbundna transporter
+- id: LO2
+  text: göra kvantitativa bedömningar för begränsningarna inom det spårbundna transportsystemet
+- id: LO3
+  text: kritiskt analysera transportsystemet för spårbunden trafik samt hur spårbundna elektriska transporter
+    samspelar med andra aktörer i kollektivtrafiken
+- id: LO4
+  text: redogöra för järnvägssäkerhetsystem och deras signalsystem
+modules:
+- name: Aktivt deltagande i seminarier
+  credits: 1.0
+- name: Muntlig och skriftlig inlämningsuppgift
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, varav minst 10 hp elektroteknik. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: elektroteknik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, varav minst 10 hp elektroteknik. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beräkna acceleration, bromskraft, energiförbrukning och förluster för spårbundna transporter,
+    - göra kvantitativa bedömningar för begränsningarna inom det spårbundna transportsystemet,
+    - kritiskt analysera transportsystemet för spårbunden trafik samt hur spårbundna elektriska transporter samspelar med andra aktörer i kollektivtrafiken,
+    - redogöra för järnvägssäkerhetsystem och deras signalsystem.
+  content: Huvudkomponenterna och deras funktion i ett elektriskt järnvägssystem, inklusive spåret, rullande
+    materiel, utrustning ombord, strömavtagare och rälsåterledning. Transportsystemets kapacitet och beroende
+    av hastighet, avgångar per timme, avståndet mellan hållplatser och eventuella ytterligare parametrar
+    som påverkar systemets kapacitet. Dynamiska modellers beroende av hastighet, lutning, spårradier,
+    m.m. för tåg, tunnelbanor och spårvagnar. Spårfordons dynamik och krafter mellan hjul och bana. effektbehov,
+    drag- och bromskraft. Säkerhet och introduktion till signalsystem.
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Aktivt deltagande i seminarier (1 hp), muntlig och skriftlig inlämningsuppgift (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49594
+  sha256: f1afa29a272fbbbc252600b3bf563e0f7203bac9bb11257024bd4d75524b6b7b
+  id: '49594'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

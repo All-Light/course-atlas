@@ -1,0 +1,131 @@
+course: 1TM008
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Optoelektronik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kvantteknologi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-07'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur ljus växelverkar med materia kvantmekaniskt
+- id: LO2
+  text: förklara kvantfysikaliskt fotoelektrisk och fotovoltaisk effekt, fotokonduktivitet, rekombination
+    samt stimulerad emission
+- id: LO3
+  text: redogöra för och jämföra tekniker för att omvandla optisk energi till elektrisk energi samt elektrisk
+    energi till optisk energi
+- id: LO4
+  text: förklara och jämföra fysikaliska begränsningar för olika optoelektroniska komponenter
+- id: LO5
+  text: förklara och jämföra miljöpåverkan hos olika optoelektroniska tekniker
+- id: LO6
+  text: muntligt presentera hur ett optoelektroniskt system fungerar
+- id: LO7
+  text: tillämpa mätmetoder som karakteriserar ett optoelektroniskt system
+modules:
+- name: Skriftlig tentamen
+  credits: 3.5
+- name: Laborationer och datorsimuleringar samt muntlig och skriftlig redovisning av projekt
+  credits: 1.5
+prerequisites:
+  text: 120 hp teknik/naturvetenskap. Genomgångna kurser Kvantmekanik och Fasta tillståndets fysik I/F.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp teknik/naturvetenskap. Genomgångna kurser Kvantmekanik och Fasta tillståndets
+    fysik I/F. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - redogöra för hur ljus växelverkar med materia kvantmekaniskt,
+    - förklara kvantfysikaliskt fotoelektrisk och fotovoltaisk effekt, fotokonduktivitet, rekombination samt stimulerad emission,
+    - redogöra för och jämföra tekniker för att omvandla optisk energi till elektrisk energi samt elektrisk energi till optisk energi,
+    - förklara och jämföra fysikaliska begränsningar för olika optoelektroniska komponenter,
+    - förklara och jämföra miljöpåverkan hos olika optoelektroniska tekniker,
+    - muntligt presentera hur ett optoelektroniskt system fungerar,
+    - tillämpa mätmetoder som karakteriserar ett optoelektroniskt system.
+  content: Kvantmekanisk beskrivning av växelverkan mellan ljus och materia. Optoelektroniska energiomvandlingsprocesser
+    i tekniker som bygger på klassiska halvledarkomponenter, komponenter som innehåller ferroelektriska
+    effekter samt tekniker som bygger på hybrid- och organisk elektronik. Elektronisk styrning av omvandlingsprocesser
+    och minimering av energiförluster. Solceller, lysdiodteknologi, lasrar och detektorer (t.ex. CCD).
+    Effektivitet ur ett miljöperspektiv. Kursen ger även inblick i omvandlingsprocesser utanför det synliga
+    området. Muntlig presentationsteknik.
+  instruction: Föreläsningar, laborationer och lektionsövningar samt projektarbete.
+  assessment: |-
+    Skriftlig tentamen (3,5 hp). Laborationer och datorsimuleringar samt muntlig och skriftlig redovisning av projekt (1,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48004
+  sha256: c6331d998c7a86a05470dac38455a7c92a91854580f0f3c5bacd58039829f16f
+  id: '48004'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

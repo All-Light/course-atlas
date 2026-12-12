@@ -1,0 +1,108 @@
+course: 1RT485
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Introduktion till datorbaserade reglersystem
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-06-17'
+learning_outcomes:
+- id: LO1
+  text: definiera grundläggande reglertekniska begrepp
+- id: LO2
+  text: beräkna samband mellan olika modellrepresentationer, i diskret och kontinuerlig tid
+- id: LO3
+  text: analysera linjära tidsinvarianta system med avseende på relevanta egenskaper
+- id: LO4
+  text: utforma och implementera enkla regulatorer
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp naturvetenskap/teknik, inklusive Envariabelanalys och Linjär algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+sections:
+  entry_requirements: 60 hp naturvetenskap/teknik, inklusive Envariabelanalys och Linjär algebra II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - definiera grundläggande reglertekniska begrepp
+    - beräkna samband mellan olika modellrepresentationer, i diskret och kontinuerlig tid
+    - analysera linjära tidsinvarianta system med avseende på relevanta egenskaper
+    - utforma och implementera enkla regulatorer
+  content: |-
+    *Modellrepresentationer: *Tillståndsbeskrivningar och tillståndsekvationens lösning i diskret och kontinuerlig tid. Sampling. Överföringsfunktioner och -operatorer. Övergång från överföringsfunktion till tillståndsform och vice versa.
+
+    *Systemegenskaper:* Styrbarhet och observerbarhet. Statisk förstärkning. Stegsvar och impulssvar i diskret och kontinuerlig tid. Frekvensegenskaper. Stabilitet i diskret och kontinuerlig tid; asymptotisk stabilitet, insignal-utsignalstabilitet, Nyquistkriteriet.
+
+    *Regulatordesign:* Polplacering med tillståndsmetoder. Tillståndsåterkoppling med observatör. PID-regulatorer. Stabilitetsmarginaler. Känslighetsfunktionerna. Begreppet robusthet. Datorimplementering (sampling, vikningseffekten, etc.).
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Skriftligt prov vid kursens slut (4 hp), samt laborationer (1 hp).
+  transitional: Denna har överlappande innehåll med kurserna Reglerteknik I 5 hp (1RT490), Reglerteknik
+    6 hp (1RT491), Reglerteknik 4,5 hp (1TV231), Reglerteknik 4,5 hp (1MB290), Reglerteknik 6 hp (1TT491)
+    samt Återkopplade system och reglerteknik (1TS150), och kan inte räknas in i examen tillsammans med
+    någon av dessa.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31220
+  sha256: f6dc31e8a00158843067c5e519a17275f4e26ac9e150f1cf111375a3fb78c349
+  id: '31220'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,129 @@
+course: 5BU002
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Bulgariska II
+credits: 15.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2006-12-07'
+learning_outcomes:
+- id: LO1
+  text: ha ökade praktiska och teoretiska kunskaper om det bulgariska språket
+- id: LO2
+  text: ha viss kännedom om bulgarisk litteratur och bulgariska realia
+- id: LO3
+  text: ha ökad säkerhet i användningen av relevanta språkliga hjälpmedel
+prerequisites:
+  text: Bulgariska I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Bulgariska I
+          code: 5BU001
+sections:
+  entry_requirements: Bulgariska I
+  learning_outcomes: |-
+    Utbildningen syftar till att ge ökade praktiska och teoretiska kunskaper om det bulgariska språket och viss kännedom om bulgarisk litteratur och bulgarisk realia.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha ökade praktiska och teoretiska kunskaper om det bulgariska språket
+
+    - ha viss kännedom om bulgarisk litteratur och bulgariska realia
+
+    - ha ökad säkerhet i användningen av relevanta språkliga hjälpmedel
+  content: |-
+    Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens självständiga lärandeaktiviteter är av avgörande vikt för måluppfyllelsen på kursen.
+
+    Kursen består av följande tre delkurser:
+
+    Delkurs 1. Skriftlig och muntlig språkfärdighet, 7,5 hp
+
+    Delkursen innehåller moment för träning av den bulgariska formläran och syntaxen.
+
+    Efter avslutad delkurs ska studenten:
+
+    - kunna översätta från svenska till bulgariska och omvänt med inriktning främst på vardagsspråkets ordförråd
+
+    - kunna i ökad utsträckning tala och uppfatta bulgariska.
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen (muntlig språkfärdighet) och genom ett skriftligt slutprov (skriftlig språkfärdighet).
+
+    Delkurs 2. Text, 3 hp
+
+    Delkursen innehåller genomgång av texter. I textkursen ingår 30 normalsidor bulgarisk skön- och facklitteratur efter fastställd lista.
+
+    Efter avslutad delkurs ska studenten:
+
+    - ha en viss kännedom om bulgarisk litteratur
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen eller genom skriftligt alternativt muntligt slutprov.
+
+    Delkurs 3. Realia, 4,5 hp
+
+    Delkursen innehåller en grundläggande genomgång av Bulgariens historia, politiska förhållanden och geografi samt av slaviska folk och språk.
+
+    Efter avslutad delkurs ska studenten:
+
+    - ha grundläggande kännedom om Bulgariens historia, politiska förhållanden och geografi
+
+    - ha viss kännedom om slaviska folk och språk
+
+    Kunskapskontroll sker genom ett skriftligt slutprov.
+  instruction: Se ovan under Innehåll.
+  assessment: Studenterna visar resultatet av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga (se under varje delkurs). Kursen betygssätts med någon
+    av betygsgraderna Väl godkänd, Godkänd eller Underkänd. För betyget Väl godkänd på hela kursen krävs
+    att detta betyg erhållits på delkurser motsvarande mer än hälften av kursens poäng.
+  other_directives: Kursen tillhör ett biområde och kan ej utgöra huvudområde i en kandidatexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10988
+  sha256: 2b564378eedf99c33c3eac93e69ec3a757170eee9048d90384b27bda2817eab5
+  id: '10988'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Skriftlig och muntlig språkfärdighet'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

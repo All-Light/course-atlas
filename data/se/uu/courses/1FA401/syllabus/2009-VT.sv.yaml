@@ -1,0 +1,103 @@
+course: 1FA401
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Energisystemfysik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-16'
+learning_outcomes:
+- id: LO1
+  text: visa att hon/han har en grundläggande kunskap om energikällor och energiomvandling, speciellt
+    vad gäller olika energislag och system av väsentlig betydelse för den nordiska energiförsörjningen
+- id: LO2
+  text: formulera, tillämpa och bedöma olika modeller för energisystem, dvs. energiomvandling, lagring
+    och distribution, utifrån gällande termodynamiska och termohydrauliska samband
+- id: LO3
+  text: förklara och ta ställning till ekonomiska/tekniska konsekvenser av olika energiomvandlingssystem
+    samt deras användbarhet i olika tekniska sammanhang
+prerequisites:
+  text: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: 20 hp matematik, Introduktion till system i teknik och samhälle, Mekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - visa att hon/han har en grundläggande kunskap om energikällor och energiomvandling, speciellt vad gäller olika energislag och system av väsentlig betydelse för den nordiska energiförsörjningen,
+    - formulera, tillämpa och bedöma olika modeller för energisystem, dvs. energiomvandling, lagring och distribution, utifrån gällande termodynamiska och termohydrauliska samband,
+    - förklara och ta ställning till ekonomiska/tekniska konsekvenser av olika energiomvandlingssystem samt deras användbarhet i olika tekniska sammanhang.
+  content: |-
+    Inledning till energifysik i teknisk/ekonomisk mening. Terminologi och definition av grundläggande begrepp och samband. Olika energikällor; spontana och kontrollerbara; uttömliga och förnybara. Källors tillgänglighet, deras globala energiinnehåll och utvinningsbarhet. Jämförelse av energitätheten hos olika källor och deras öppenhet eller slutenhet visavi biosfären. Växthuseffekten och dess fysikaliska mekanismer. Översikt över grundläggande komponenter i energisystem; kondenskraft, kraftvärme, gasturbiner och gaskombi, vattenkraft, kärnkraft, sol- och vindkraft, energilagring. Grundläggande termodynamik (teknisk värmelära), kretsprocesser, Carnotcykeln, ångcykler, gasturbinen. Grundläggande kärnfysik och reaktordynamik, samt reaktorsäkerhet. Energisystem för transportsektorn. Gäst föreläsningar om Livscykelanalys och Ekonomiska styrmedel i energisektorn.
+
+    Gruppseminarier om energikällor, -tekniker och -system.
+
+    Studiebesök vid olika kraftverk.
+  instruction: Föreläsningar, lektionsövningar, gruppseminarier, projektarbeten, studiebesök
+  assessment: Skriftlig tentamen fokuserad på problemlösning. Deltagande i seminarier och studiebesök
+    är obligatoriska. Skriftlig rapportering från seminarier och studiebesök. Muntlig redovisning av mindre
+    enskilt projekt.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18719
+  sha256: 7e262c29e9bd22701d0d5451059203c63de26eeed7908300af7eea225e41419f
+  id: '18719'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

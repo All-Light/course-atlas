@@ -1,0 +1,134 @@
+course: 2IS206
+institution: uu
+lang: sv
+valid_from: 2014-VT
+title: Algoritmer och datastrukturer
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-02-21'
+learning_outcomes:
+- id: LO1
+  text: Beskriva begreppen komplexitet och rekursion
+- id: LO2
+  text: Redogöra för grundläggande algoritmer och datastrukturer
+- id: LO3
+  text: Implementera och anpassa datastrukturer och algoritmer
+- id: LO4
+  text: Värdera algoritmiska lösningar i relation till komplexitet
+- id: LO5
+  text: Bedöma datastrukturers och algoritmers lämplighet för ett visst problem
+prerequisites:
+  text: Programmering med Java 15 hp och Diskret matematik 7,5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Diskret matematik
+          unresolved: true
+          credits: 7.5
+sections:
+  entry_requirements: Programmering med Java 15 hp och Diskret matematik 7,5 hp
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    • Beskriva begreppen komplexitet och rekursion
+
+    • Redogöra för grundläggande algoritmer och datastrukturer
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    • Implementera och anpassa datastrukturer och algoritmer
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    • Värdera algoritmiska lösningar i relation till komplexitet
+
+    • Bedöma datastrukturers och algoritmers lämplighet för ett visst problem
+  content: |-
+    Uppbyggnad av datastrukturerna länkad lista, stack, kö, träd och graf samt grundläggande algoritmer för sökning, sortering, komprimering och rekursion implementerade i Java.
+
+    Moment 1: Listor, stackar och köer, 1,5 hp
+
+    Momentet tar upp de grundläggande datastrukturerna listor, stackar och köer samt operationer på dessa.
+
+    Moment 2: Träd och rekursion, 2 hp
+
+    I detta moment behandlas träd och operationer på dessa samt rekursion.
+
+    Moment 3: Grafer, 2 hp
+
+    I momentet tas grafer och grafoperationer upp.
+
+    Moment 4: Sortering, hashing och komprimering, 2 hp
+
+    Momentet behandlar sorteringsalgoritmer, tekniker för hashing samt komprimering av text.
+  instruction: Kursen ges i form av föreläsningar, övningsuppgifter och laborationer.
+  assessment: |-
+    Momenten examineras genom inlämningsuppgifter och laborationer. Som betyg på moment och kursen i sin helhet används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd krävs dessutom väl godkänt på minst tre av momenten.
+  other_directives: Kursen ges på Campus Gotland samt som distanskurs
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26500
+  sha256: 0f046abbb97a277cac5010ced52819249e33cf4db90fd472c3c2a17d2c6159a5
+  id: '26500'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.69
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.69 < 0.85 (unexplained_ratio 0.325)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Listor, stackar och köer'''
+    prerequisites:
+      method: rule
+      score: 0.712
+      decision: provisional
+      reasons:
+      - score 0.712 < 0.85 (residual_ratio 0.125)

@@ -1,0 +1,136 @@
+course: 2IS013
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: 'Informationssystem A: Logik'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1N
+  - field: Matematik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2 eller Engelska
+    B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: school_course
+          code: MATMAT03b
+          name: Matematik 3b
+        - kind: school_course
+          name: Matematik 3c
+          quote: 3c
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: school_course
+          name: Matematik C
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A4
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2
+    eller Engelska B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  learning_outcomes: Efter genomgången kurs ska studenten kunna grundläggande begrepp inom den formella
+    logiken, särskilt de som är viktiga för förståelsen av strukturen hos konstruerade språk och formella
+    system i allmänhet. Tillämpa logikens metoder vid problemlösning.
+  content: |-
+    Satslogik
+
+    satslogikens språk
+
+    formalisering
+
+    tautologibegreppet
+
+    satslogik
+
+    konsekvens
+
+    naturlig deduktion
+
+    Predikatlogik
+
+    predikatlogikens språk
+
+    formalisering
+
+    rudimentär mängdteori
+
+    modeller
+
+    logisk sanning och konsekvens
+
+    naturlig deduktion
+
+    sambandet mellan logisk konsekvens och deduktion.
+  instruction: Föreläsningar och lektioner med räkneövningar
+  assessment: |-
+    Tentamen och inlämningsuppgifter. Som betyg på kursen används något av uttrycken väl godkänd, godkänd eller underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38621
+  sha256: ba37e8ab12670107405a5385c4581550a28e3c67b17d13adf8eebc80481e9c6b
+  id: '38621'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

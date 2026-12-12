@@ -1,0 +1,114 @@
+course: 5HD101
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Hindi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indologi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-05-13'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  learning_outcomes: |-
+    Utbildningen syftar till att ge en orientering om hindispråkets allmänlingvistiska och sydasiatiska kontext. Bakgrundskunskaper för en fortsatt inlärning av hindispråkets fonetik och grammatik samt viss läs- och skrivfärdighet skall erhållas liksom kunskaper om den historiska och kulturella bakgrunden till dagens Indien. Kursen syftar också till att förbättra generiska färdigheter, som att skriva koherent akademisk text på god svenska samt utveckla studentens kritiska tänkande.
+
+    För specifika mål på enskild delkurs, se:
+
+    Delkurs 1:
+
+    Kursplanen för Hindigrammatik I (5HD131) 7,5 hp
+
+    Delkurs 2:
+
+    Kursplanen för Hinditext I (5HD132) 7,5 hp
+
+    Delkurs 3:
+
+    Kursplanen för Muntlig och skriftlig språkfärdighet i hindi I (5HD133) 7,5 hp
+
+    Delkurs 4:
+
+    Kursplanen för Sydasiens moderna historia (5AA000) 7,5 hp
+  content: |-
+    Kursen består av följande 4 delkurser:
+
+    Delkurs 1: Hindigrammatik I (5HD131) 7,5 hp
+
+    Delkurs 2: Hinditext I (5HD132) 7,5 hp
+
+    Delkurs 3: Muntlig och skriftlig språkfärdighet i hindi I (5HD133) 7,5 hp
+
+    Delkurs 4: Sydasiens moderna historia (5AA000) 7,5 hp
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen. Vid lektionsundervisning med språkliga
+    moment krävs en god förberedelse till och aktiv medverkan vid varje lektionstillfälle.
+  assessment: Examination sker genom fortlöpande muntliga eller skriftliga prov inom ramen för undervisningen
+    samt genom muntliga eller skriftliga prov efter varje moments avslutning.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33185
+  sha256: 9bdc9587375755fbbd54e49772e3b92fc20fe59463020b27c7ef50da152d037e
+  id: '33185'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1: Hindigrammatik I (5HD131)'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

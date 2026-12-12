@@ -1,0 +1,119 @@
+course: 1KB766
+institution: uu
+lang: sv
+valid_from: 2025-HT
+variant: 2
+title: Laserspektroskopi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-05'
+learning_outcomes:
+- id: LO1
+  text: beskriva och förklara grundläggande begrepp inom laserfysiken
+- id: LO2
+  text: kritiskt analysera funktion och egenskaper hos ett antal vanligt förekommande lasrar
+- id: LO3
+  text: beskriva och kritiskt analysera de viktigaste laserspektroskopiska metoderna samt deras användning
+    för att studera fotokemiska och fotofysiska processer
+- id: LO4
+  text: tillämpa och praktiskt använda laserspektroskopisk instrumentering
+modules:
+- name: Seminarier
+  credits: 6.0
+- name: Skriftlig och muntlig projektpresentation
+  credits: 2.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 75 hp kemi, fysik, materialvetenskap och/eller materialteknik, varav 10 hp spektroskopi.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 75 hp kemi
+      - any_of:
+        - kind: course
+          title: spektroskopi
+          code: 1KB750
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 75 hp kemi, fysik, materialvetenskap och/eller materialteknik, varav
+    10 hp spektroskopi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - beskriva och förklara grundläggande begrepp inom laserfysiken,
+    - kritiskt analysera funktion och egenskaper hos ett antal vanligt förekommande lasrar,
+    - beskriva och kritiskt analysera de viktigaste laserspektroskopiska metoderna samt deras användning för att studera fotokemiska och fotofysiska processer,
+    - tillämpa och praktiskt använda laserspektroskopisk instrumentering.
+  content: Ljusets egenskaper, växelverkan mellan ljus och materia, principen för laserverkan, laserstrålningens
+    egenskaper, icke-linjära fenomen och generering av korta pulser, lasersystem för spektroskopi, instrumentering
+    för detektering av optiska signaler och för tidsupplösta mätningar, absorptions- och fluorescensspektroskopi,
+    Raman-spektroskopi, icke-linjär spektroskopi, tidsupplöst och ultrasnabb laserspektroskopi, speciella
+    tillämpningar av laserspektroskopi, laborativa övningar.
+  instruction: Föreläsningar, lektionsövningar, seminarier, laborationer och projekt.
+  assessment: |-
+    Seminarier (6 hp), skriftlig och muntlig projektpresentation (2 hp), laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej tillgodoräknas tillsammans med 1KB757 Laserspektorskopi.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51639
+  sha256: c12bc6d74d5d1d185cb6107c6b74cf8436901b4c6f187c40e59113de9addff7a
+  id: '51639'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

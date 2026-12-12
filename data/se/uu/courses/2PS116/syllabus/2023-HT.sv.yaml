@@ -1,0 +1,115 @@
+course: 2PS116
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Arbets- och organisationspsykologi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psykologi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-04-28'
+learning_outcomes:
+- id: LO1
+  text: Beskriva teorier, modeller och empiriska rön inom arbets- och organisationspsykologi
+- id: LO2
+  text: Analysera och diskutera hur forskning inom arbets- och organisationspsykologi kan tillämpas
+- id: LO3
+  text: Visa medvetenhet om komplexiteten i det moderna arbetslivet i olika länder
+- id: LO4
+  text: Kritiskt reflektera över hur arbetsfältet och organisationspsykologin kan bidra till ett hållbart
+    arbetsliv för alla
+prerequisites:
+  text: Kandidatexamen, motsvarande svensk kandidatexamen, från ett internationellt erkänt universitet.
+    Dessutom krävs 90 hp psykologi med minst 7,5 hp metoder och statistik. Kunskaper i engelska motsvarande
+    den svenska gymnasiekursen Engelska 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psykologi med minst 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: metoder
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen, motsvarande svensk kandidatexamen, från ett internationellt erkänt
+    universitet. Dessutom krävs 90 hp psykologi med minst 7,5 hp metoder och statistik. Kunskaper i engelska
+    motsvarande den svenska gymnasiekursen Engelska 6.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - Beskriva teorier, modeller och empiriska rön inom arbets- och organisationspsykologi;
+    - Analysera och diskutera hur forskning inom arbets- och organisationspsykologi kan tillämpas;
+    - Visa medvetenhet om komplexiteten i det moderna arbetslivet i olika länder;
+    - Kritiskt reflektera över hur arbetsfältet och organisationspsykologin kan bidra till ett hållbart arbetsliv för alla.
+  content: Kursen behandlar centrala teman inom arbets- och organisationspsykologi ur ett internationellt
+    perspektiv. Ämnen relevant från arbetspsykologiområde är rekrytering och urval, arbetsförhållanden,
+    stress och arbetstagares hälsa. Ämnen relevant från organisationspsykologiområde är ledarskap, motivation,
+    organisatorisk förändring och prestation. Kursen behandlar hur enskilda arbetare, grupper och organisationer
+    är sammankopplade och belyser komplexiteten i det moderna arbetslivet i olika länder.
+  instruction: Undervisningen består av interaktiva seminarier och föreläsningar. Studenter förväntas
+    också ägna sig åt självständiga studier. Undervisningen sker på engelska.
+  assessment: Kursen examineras genom gruppdiskussioner, muntliga presentationer, skriftliga inlämningar
+    och aktivt deltagande i seminarier och andra undervisningstillfällen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49053
+  sha256: ef5fdfd303987dd1ac6f9fabb2325a01b5757e576e6d989e4f7093feebf192ad
+  id: '49053'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.506
+      decision: review
+      reasons:
+      - score 0.506 < 0.85 (residual_ratio 0.296)

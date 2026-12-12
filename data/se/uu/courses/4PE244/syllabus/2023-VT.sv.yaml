@@ -1,0 +1,115 @@
+course: 4PE244
+institution: uu
+lang: sv
+valid_from: 2023-VT
+title: Läroplansteori och didaktik, grundlärare F-3
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1F
+  - field: Pedagogik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2022-05-19'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika inriktningar inom didaktisk och läroplansteoretisk forskning
+- id: LO2
+  text: kritiskt granska utbildning och val av undervisningsinnehåll från ett utbildningspolitiskt styrningsperspektiv
+- id: LO3
+  text: beskriva och jämföra läro- och kursplaner med avseende på innehåll, funktion och framväxt
+- id: LO4
+  text: redogöra för och kritiskt reflektera över val av innehåll och arbetssätt i undervisning i förskoleklass
+    och grundskolans tidiga år utifrån olika didaktiska perspektiv
+- id: LO5
+  text: analysera läromedel med avseende på kunskaper och värden
+prerequisites:
+  text: 'Inom grundlärarprogrammet F-3: Lärande och utveckling; Ledarskap; VFU I 7,5 hp; sammanlagt 30
+    hp ämnesstudier i svenska, engelska och/eller matematik.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: program
+          name: grundlärarprogrammet F-3
+      - any_of:
+        - kind: course
+          title: VFU I
+          unresolved: true
+          credits: 7.5
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: ämnesstudier i svenska
+sections:
+  entry_requirements: 'Inom grundlärarprogrammet F-3: Lärande och utveckling; Ledarskap; VFU I 7,5 hp;
+    sammanlagt 30 hp ämnesstudier i svenska, engelska och/eller matematik.'
+  learning_outcomes: |-
+    Kursens syfte är att problematisera undervisningens grunder utifrån ett läroplansteoretiskt och didaktiskt perspektiv. Avsikten är att utveckla kunskap om konsekvenserna av dessa grunder för lärares arbete, undervisningens innehåll, metoder samt elevers lärande.
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - redogöra för olika inriktningar inom didaktisk och läroplansteoretisk forskning
+    - kritiskt granska utbildning och val av undervisningsinnehåll från ett utbildningspolitiskt styrningsperspektiv
+    - beskriva och jämföra läro- och kursplaner med avseende på innehåll, funktion och framväxt
+    - redogöra för och kritiskt reflektera över val av innehåll och arbetssätt i undervisning i förskoleklass och grundskolans tidiga år utifrån olika didaktiska perspektiv
+    - analysera läromedel med avseende på kunskaper och värden.
+  content: |-
+    - Modeller och perspektiv på läroplansteori och didaktik.
+    - Politisk styrning av undervisningens förutsättningar, processer och innehåll.
+    - Läroplaner och kursplaner i historiskt, nationellt och internationellt perspektiv.
+    - Didaktiska val i relation till kunskaper, normer och värden .
+    - Läromedelskunskap, inklusive digitala läromedel.
+  instruction: Undervisningen sker i form av föreläsningar, workshops och seminarier. Seminarier och workshops
+    är obligatoriska och förutsätter aktivt deltagande.
+  assessment: |-
+    Kursen examineras muntligt och skriftligt, exempelvis genom skriftlig salstentamen eller PM och muntlig presentation.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att studenten får examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47377
+  sha256: e192348d4fa485fd9bf6bc992f60cb1d5badd8e9866b5ac4bdc90495aae862da
+  id: '47377'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.505
+      decision: review
+      reasons:
+      - score 0.505 < 0.85 (residual_ratio 0.263)

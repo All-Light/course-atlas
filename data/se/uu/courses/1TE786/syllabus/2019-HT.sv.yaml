@@ -1,0 +1,116 @@
+course: 1TE786
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Medicinsk mätteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-03-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för uppkomsten av mätbara fysiologiska signaler i människokroppen
+- id: LO2
+  text: redogöra för funktion och tillämpning av moderna medicintekniska givare och mätprinciper, bearbetning
+    och presentation av mätresultat
+- id: LO3
+  text: redogöra för uppkomst och eliminering av störningar
+- id: LO4
+  text: redogöra för principer och användningsområden bakom de vanligaste mätmetoderna inom klinisk fysiologi,
+    patientövervakning och klinisk mikrobiologi
+- id: LO5
+  text: praktiskt använda några medicintekniska mätsystem för att mäta fysiologiska signaler t.ex. temperatur,
+    blodtryck, SpO2, EKG och EEG
+- id: LO6
+  text: värdera fördelar och nackdelar med olika mätsystem samt redogöra för dessas begränsningar
+- id: LO7
+  text: förklara innebörden av kvalitetssäkring vid mätningar och redogöra för begreppen mätosäkerhet
+    och spårbarhet
+- id: LO8
+  text: redogöra för olika kalibreringsmetoder av medicinteknisk utrustning
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Skriftlig och muntlig redovisning av laborationer
+  credits: 1.0
+prerequisites:
+  text: Introduktion till medicinsk teknik och Elektriska mätmetoder
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Elektriska mätmetoder
+          code: 1TE759
+sections:
+  entry_requirements: Introduktion till medicinsk teknik och Elektriska mätmetoder
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för uppkomsten av mätbara fysiologiska signaler i människokroppen,
+    - redogöra för funktion och tillämpning av moderna medicintekniska givare och mätprinciper, bearbetning och presentation av mätresultat,
+    - redogöra för uppkomst och eliminering av störningar,
+    - redogöra för principer och användningsområden bakom de vanligaste mätmetoderna inom klinisk fysiologi, patientövervakning och klinisk mikrobiologi,
+    - praktiskt använda några medicintekniska mätsystem för att mäta fysiologiska signaler t.ex. temperatur, blodtryck, SpO2, EKG och EEG,
+    - värdera fördelar och nackdelar med olika mätsystem samt redogöra för dessas begränsningar,
+    - förklara innebörden av kvalitetssäkring vid mätningar och redogöra för begreppen mätosäkerhet och spårbarhet,
+    - redogöra för olika kalibreringsmetoder av medicinteknisk utrustning.
+  content: Biosignalernas uppkomst och betydelse. Metoder för att mäta temperatur, tryck, flöde och volym
+    för blod och andningsgaser. Fysiologiska givare. Egenskaper hos olika givare. Instrumentering i fysiologisk
+    mätteknik. Möjligheter, begränsningar och felkällor i olika metoder. Kvalitetssäkring inom medicinsk
+    mätteknik. Kalibreringsmetoder för medicinteknisk utrustning.
+  instruction: Föreläsningar, seminarium. Laborationer där klinisk medicinteknisk utrustning används för
+    mätning och bearbetning av fysiologiska signaler. Studiebesök på ackrediterat medicinskt laboratorium.
+  assessment: |-
+    Skriftlig tentamen (4 hp) samt skriftlig och muntlig redovisning av laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37937
+  sha256: 6af30f5bba720d8ed0174a05b93c5913723ff1bf3836a49bfa8d164a28862bbd
+  id: '37937'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.093
+      decision: review
+      reasons:
+      - score 0.093 < 0.85 (residual_ratio 0.571)

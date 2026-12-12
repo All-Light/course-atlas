@@ -1,0 +1,124 @@
+course: 1MA337
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Perspektiv på matematik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: kommunicera matematik både muntligt och skriftligt med personer av varierande grad av matematisk
+    kunskap
+- id: LO2
+  text: ge och bearbeta konstruktiv återkoppling på matematisk text och muntlig presentation
+- id: LO3
+  text: förklara den matematiska forskningens roll i samhället
+- id: LO4
+  text: analysera filosofiska och historiska förhållningssätt till matematik och matematikundervisning
+- id: LO5
+  text: reflektera över etiska aspekter av forskning inom matematik och tillämpningar av matematik i andra
+    ämnen
+modules:
+- name: Aktivt deltagande i seminarier
+  credits: 1.0
+- name: Projektarbete som redovisas skriftligt och muntligt
+  credits: 4.0
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - kommunicera matematik både muntligt och skriftligt med personer av varierande grad av matematisk kunskap,
+    - ge och bearbeta konstruktiv återkoppling på matematisk text och muntlig presentation,
+    - förklara den matematiska forskningens roll i samhället,
+    - analysera filosofiska och historiska förhållningssätt till matematik och matematikundervisning,
+    - reflektera över etiska aspekter av forskning inom matematik och tillämpningar av matematik i andra ämnen.
+  content: |-
+    Metoder för matematisk kommunikation och framställning. Metoder för att ge konstruktiv återkoppling på skriftliga och muntliga presentationer. Matematikens roll i olika aspekter av det moderna samhället. Etiska aspekter av matematik.
+
+    Projektarbete som kan involvera ämnen som t.ex.
+
+    - filosofiska aspekter av matematik, matematikens epistemologi och matematikundervisning,
+    - likheter och skillnader mellan naturvetenskap, tillämpad matematik och ren matematik,
+    - öppen källkod och kunskapskostnad,
+    - etiska aspekter av dataanalys, matematisk modellering, kryptografi eller finansiell matematik,
+    - felaktigheter i matematisk forskning, automatisk och interaktiv satsbevisning,
+    - mångfald bland matematiker.
+  instruction: I första hand projektarbete, men även föreläsningar och diskussionsseminarier.
+  assessment: |-
+    Aktivt deltagande i seminarier (1 hp). Projektarbete som redovisas skriftligt och muntligt (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45910
+  sha256: 1e5651ce44dcec010d9c6b36be3b375028faa040ded7d5716729f93990231d8e
+  id: '45910'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

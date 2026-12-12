@@ -1,0 +1,113 @@
+course: 1FA583
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Elektronstrukturberäkningar i praktiken
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Materialvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-07'
+learning_outcomes:
+- id: LO1
+  text: tillämpa och värdera olika täthetsfunktionalprogram (VASP, Quantum Espresso, ELK, RSPT, Gaussian)
+    vid nationella superdatorer
+- id: LO2
+  text: försvara val av beräkningsapproximation för en given frågeställning
+- id: LO3
+  text: tillämpa beräkningstekniker för att beräkna materialegenskaper i olika dimensioner (0D molekyler,
+    1D trådar, 2D ytor, 3D fasta kroppar) och värdera deras resultat
+- id: LO4
+  text: beräkna elastiska och magnetiska egenskaper (spin-spiraler, icke-kolinjär magnetism, anisotropier)
+- id: LO5
+  text: beräkna vibrations och optiska spektra med tidsberoende täthetsfunktionalteori
+modules:
+- name: Projektarbeten
+  credits: 4.0
+- name: Muntlig presentation
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap med Täthetsfunktionalteori, genomgången kurs. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Täthetsfunktionalteori
+          code: 1FA659
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap med Täthetsfunktionalteori, genomgången kurs.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa och värdera olika täthetsfunktionalprogram (VASP, Quantum Espresso, ELK, RSPT, Gaussian) vid nationella superdatorer
+    - försvara val av beräkningsapproximation för en given frågeställning
+    - tillämpa beräkningstekniker för att beräkna materialegenskaper i olika dimensioner (0D molekyler, 1D trådar, 2D ytor, 3D fasta kroppar) och värdera deras resultat
+    - beräkna elastiska och magnetiska egenskaper (spin-spiraler, icke-kolinjär magnetism, anisotropier)
+    - beräkna vibrations och optiska spektra med tidsberoende täthetsfunktionalteori
+  content: Hellmann-Feynman-kraft, bandstrukturer, elastiska konstanter, linjär och icke-kolinjär magnetism,
+    infraröd- och Raman-spektroskopi, tidsberoende täthetsfunktionalteori, optisk spektroskopi, magnetisk
+    anisotropi, LDA+ Hubbard-U, starkt korrelerade elektronsystem
+  instruction: Praktiska övningar och föreläsningar.
+  assessment: |-
+    Projektarbeten (4 hp) och muntlig presentation (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47820
+  sha256: 0e95d15b7d2377bf116b83288efb02385de6b4230c58a885a3f35e216239c55d
+  id: '47820'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.332
+      decision: review
+      reasons:
+      - score 0.332 < 0.85 (residual_ratio 0.412)

@@ -1,0 +1,109 @@
+course: 3FN218
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Farmakognosi B
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2022-08-25'
+prerequisites:
+  text: 60 hp kemi eller biologi eller receptarieexamen eller antagning till masterprogrammet i läkemedelsutveckling
+    eller antagning till masterprogrammet i läkemedelsanvändning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+        - kind: course
+          title: läkemedelsutveckling
+          code: 3FK229
+sections:
+  entry_requirements: 60 hp kemi eller biologi eller receptarieexamen eller antagning till masterprogrammet
+    i läkemedelsutveckling eller antagning till masterprogrammet i läkemedelsanvändning.
+  learning_outcomes: |-
+    Den studerande skall efter genomgången kurs:
+
+    * kunna redogöra för ämnet farmakognosi, dess innehåll och foci
+
+    * kunna förklara principerna för växters biosyntes
+
+    * kunna från biosyntes och kemisk struktur dela upp och karakterisera bioaktiva naturprodukter, särskilt från växter
+
+    * kunna värdera vetenskaplig farmakognostisk information från olika källor,
+
+    inklusive vetenskapliga publikationer, historiska källor, Internet och företagsinformation
+  content: |-
+    Kursen omfattar en serie läskursseminarier i farmakognosi integrerat med litteraturkursen, och ett självständigt litteraturarbete.
+
+    I denna kurs får vidare studenten särskilt träna på att:
+
+    * skriftligen sammanställa och presentera information i form av en uppsats
+
+    * från kurslitteraturen förbereda och skriftligen besvara seminariefrågor
+  instruction: |-
+    Kursen ges i form av en nätbaserad distanskurs på halvfart. Undervisningen förmedlas i form av seminarieuppgifter samt under litteraturarbetet genom enskild handledning av varje student.
+
+    Obligatoriska moment innefattar: Deltagande i läskursseminarier inklusive genomförande och skriftlig redovisning av instuderingsfrågor, samt litteraturarbete.
+  assessment: |-
+    För godkänd examination fordras att den studerande har fullgjort obligatoriska kursmoment (provkod). Komplettering av ej fullgjorda obligatoriska moment kan ske tidigast vid nästa kurstillfälle och då i mån av plats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: |-
+    Innehållet överlappar delvis med obligatoriska kurser inom apotekar- och receptarieprogrammen, varför den inte kan tillgodoräknas som valbar kurs inom något av programmen.
+
+    Ersätter och motsvarar 3FN008, Farmakognosi, fortsättningskurs B, 15.0 högskolepoäng.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47352
+  sha256: da61c9c6e8b05344874af574b269b6f82c60e23f2594bdebdf797fb2eb0fbb94
+  id: '47352'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kunna värdera vetenskaplig farmakognostisk information från
+        olika källor inklusi'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

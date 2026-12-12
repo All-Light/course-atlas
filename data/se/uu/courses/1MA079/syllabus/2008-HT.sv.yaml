@@ -1,0 +1,83 @@
+course: 1MA079
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Examensarbete C i matematik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-11-03'
+prerequisites:
+  text: 60 högskolepoäng i matematik varav minst 15 hp på C-nivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: på C-nivå
+sections:
+  entry_requirements: 60 högskolepoäng i matematik varav minst 15 hp på C-nivå.
+  learning_outcomes: För godkänt betyg på kursen skall studenten uppvisa förmåga att kunna planera, genomföra
+    och redovisa ett självständigt arbete i matematik inom givna tidsramar.
+  content: Det självständiga arbetet kan bestå i att studenten tillämpar sina kunskaper från tidigare
+    genomgångna kurser i matematik på något praktiskt eller teoretiskt problem. Det kan också bestå i
+    att studenten självständigt fördjupar och utvidgar sina tidigare vunna kunskaper genom att läsa in
+    sig på något för honom eller henne nytt område och redovisar detta i form av en sammanfattning av
+    områdets viktigare frågeställningar och resultat.
+  instruction: Undervisningen meddelas i form av handledning i grupp eller individuellt.
+  assessment: Det utförda examensarbetet redovisas i en skriftlig rapport som presenteras och diskuteras
+    vid ett seminarium.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18215
+  sha256: 9ea5ed3887d630ac93ff5753b7678877cb45912b9feaa93383c9b9f665bdcc31
+  id: '18215'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,102 @@
+course: 1MI077
+institution: uu
+lang: sv
+valid_from: 2016-HT
+variant: 2
+title: Produktutveckling II
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-04-21'
+learning_outcomes:
+- id: LO1
+  text: tillämpa relevanta metoder vid genomförandet av utvecklingsprocessen, från kundbehov/idé till
+    färdigt tillverkningsunderlag av produkten
+- id: LO2
+  text: angripa och lösa konstruktionsproblem på ett systematiskt sätt med hänsyn till såväl beställare
+    som produktionstekniska förutsättningar
+- id: LO3
+  text: lösa givna uppgifter som kräver självständigt förvärvande av ny kunskap
+- id: LO4
+  text: kravsätta ett komplext tillverkningsunderlag med måttsättning, toleranser samt form- och lägestoleranser
+modules:
+- name: Inlämningsuppgifter
+  credits: 5.0
+- name: Projektet
+  credits: 5.0
+prerequisites:
+  text: 90 hp inklusive Datorstödd konstruktion, Maskinelement och Produktutveckling I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+      - any_of:
+        - kind: course
+          title: Maskinelement
+          code: 1TE790
+sections:
+  entry_requirements: 90 hp inklusive Datorstödd konstruktion, Maskinelement och Produktutveckling I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa relevanta metoder vid genomförandet av utvecklingsprocessen, från kundbehov/idé till färdigt tillverkningsunderlag av produkten.
+    - angripa och lösa konstruktionsproblem på ett systematiskt sätt med hänsyn till såväl beställare som produktionstekniska förutsättningar,
+    - lösa givna uppgifter som kräver självständigt förvärvande av ny kunskap,
+    - kravsätta ett komplext tillverkningsunderlag med måttsättning, toleranser samt form- och lägestoleranser.
+  content: Kursen behandlar hela kedjan från kundbehov/idé till färdigutvecklad produk. Projektledning
+    av produktutvecklingsprojekt. Metoder och arbetssätt som stödjer kreativt tänkande och skapar en systematik
+    i produktutvecklingsarbetet. Färdighetsträning i tillämpad produktutveckling. Specifikationer för
+    produktkrav och testning av färdig produkt.
+  instruction: Föreläsningar, studiebesök, seminarier, inlämningsuppgifter och projektarbete.
+  assessment: Inlämningsuppgifter (5 hp). Projektet (5 hp) examineras genom seminarier och inlämnad dokumentation.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32909
+  sha256: ecc1a44cb1c035b6e335bfa4f6b7c203f89ddb54451897b2d772c576aabe0e4d
+  id: '32909'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

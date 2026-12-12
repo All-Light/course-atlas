@@ -1,0 +1,104 @@
+course: 5FR044
+institution: uu
+lang: sv
+valid_from: 2026-VT
+title: Praktisk franska
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Franska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-06-03'
+learning_outcomes:
+- id: LO1
+  text: på franska kommunicera muntligt i vardagliga och professionella situationer
+- id: LO2
+  text: hantera de vanligaste interaktionsmönstren i vardagliga och professionella situationer
+- id: LO3
+  text: formulera vardagliga och formella meddelanden och texter på korrekt franska
+- id: LO4
+  text: läsa och förstå olika typer av vardagliga och formella texter
+prerequisites:
+  text: Grundläggande behörighet och Franska fortsättning nivå 1 alternativt Franska 3 eller Introduktionskurs
+    i franska A11 och A12
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktionskurs i franska A11
+          code: 5FR000
+sections:
+  entry_requirements: Grundläggande behörighet och Franska fortsättning nivå 1 alternativt Franska 3 eller
+    Introduktionskurs i franska A11 och A12
+  learning_outcomes: |-
+    Kursen syftar till att utveckla studentens kommunikationsförmåga i vardagliga och professionella situationer.
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - på franska kommunicera muntligt i vardagliga och professionella situationer
+    - hantera de vanligaste interaktionsmönstren i vardagliga och professionella situationer
+    - formulera vardagliga och formella meddelanden och texter på korrekt franska
+    - läsa och förstå olika typer av vardagliga och formella texter.
+  content: Kommunikativa övningar i muntlig och skriftlig språkfärdighet med utgångspunkt i videoinspelningar
+    och facktexter.
+  instruction: Undervisningen sker på distans genom videokonferens. Studenten förväntas också regelbundet
+    ta del av information och material via lärplattformen Studium, där även uppgifter kopplade till kursen
+    lämnas in. Undervisningen består av regelbundna seminarier, föreläsningar samt muntliga och skriftliga
+    övningsmoment. Studentens egna lärandeaktiviteter är av avgörande vikt för arbetet på kursen. Undervisningsspråk
+    är franska och svenska.
+  assessment: |-
+    Kunskapskontroll sker genom löpande muntlig examination i form av aktivt seminariedeltagande, en individuell muntlig presentation samt löpande skriftlig examination i form av inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen tillsammans med Franska A1.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=52024
+  sha256: ae28b4b5665ab5215fe63199c5c4bac09475d5def1451a930204b596131e60f6
+  id: '52024'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

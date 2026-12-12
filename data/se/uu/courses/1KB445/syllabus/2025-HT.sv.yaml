@@ -1,0 +1,141 @@
+course: 1KB445
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Organisk kemi III
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-01-27'
+learning_outcomes:
+- id: LO1
+  text: kritiskt analysera och föreslå avancerade metoder för syntetiskt relevanta synteser
+- id: LO2
+  text: tillämpa mekanistiska och stereokemiska koncept för att förutsäga kemo-, regio- och stereoselektivtet
+    hos reaktioner
+- id: LO3
+  text: självständigt utföra avancerade organiska transformationer samt separera, rena och identifiera
+    reaktionsprodukter från dessa, med ett teknisk och vetenskapligt relevant arbetsflöde samt säkert
+    arbetssätt
+- id: LO4
+  text: genomföra riskbedömning och löpande dokumentation i laborationsjournal
+- id: LO5
+  text: muntligt och skriftligt redogöra för planerade och genomförda synteser
+modules:
+- name: Skriftligt prov
+  credits: 5.0
+- name: Laborationer inklusive muntiga försessioner, seminarier och skriftliga rapporter
+  credits: 5.0
+prerequisites:
+  text: 120 hp varav 60 hp kemi inklusive 15 hp organisk kemi. Genomgången Spektroskopi. Genomgången NMR-spektroskopi
+    I, som får läsas parallellt. Utöver detta krävs grundläggande kunskaper och färdigheter i laborativ
+    säkerhet. Dessa kommer att testas via intervju. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: organisk kemi
+      - any_of:
+        - kind: course
+          title: Spektroskopi
+          code: 1KB750
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: NMR-spektroskopi I
+          code: 1KB469
+          concurrent_ok: true
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 60 hp kemi inklusive 15 hp organisk kemi. Genomgången Spektroskopi.
+    Genomgången NMR-spektroskopi I, som får läsas parallellt. Utöver detta krävs grundläggande kunskaper
+    och färdigheter i laborativ säkerhet. Dessa kommer att testas via intervju. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - kritiskt analysera och föreslå avancerade metoder för syntetiskt relevanta synteser,
+    - tillämpa mekanistiska och stereokemiska koncept för att förutsäga kemo-, regio- och stereoselektivtet hos reaktioner,
+    - självständigt utföra avancerade organiska transformationer samt separera, rena och identifiera reaktionsprodukter från dessa, med ett teknisk och vetenskapligt relevant arbetsflöde samt säkert arbetssätt,
+    - genomföra riskbedömning och löpande dokumentation i laborationsjournal,
+    - muntligt och skriftligt redogöra för planerade och genomförda synteser.
+  content: Ett urval av syntetiskt relevanta reaktionsklasser och reaktionsmekanismer för dessa (till
+    exempel radikalcyklisering, 1,2-additioner, enolatadditioner och pericycliska reaktioner). Tillämpning
+    av mekanistiska koncept t.ex. övergångstillstånd (transition state), stereoelektronisk effekt, FMO
+    (Frontier Molecular Orbital)-teori och andra koncept för att förstå och förutsäga reaktionsvägar.
+    Problemlösningsövningar i seminarieform. Syntesmetodik med hantering av avancerad laboratorieutrustning
+    inklusive inerta (torra och/eller syrefria) betingelser. En- och flerstegssynteser samt upparbetning
+    och rening med etablerade metoder inklusive manuell kolonnkromatografi (flashkromatografi) och analys
+    av produkter med avseende på renhet och identitet, med hjälp av spektroskopiska och kromatografiska
+    tekniker. Löpande dokumentation (labjournal). Muntlig och/eller skriftlig presentation av förarbete
+    till laborationer och laborationers resultat. I anslutning till laborationerna behandlas risker och
+    skyddsfrågor.
+  instruction: Föreläsningar, seminarier och laborationer.
+  assessment: |-
+    Skriftligt prov (5 hp). Laborationer inklusive muntiga försessioner, seminarier och skriftliga rapporter (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51517
+  sha256: dab0ad54f478c71b5e35ba0289891e22e19def986be256d3f604a5bceb8be4ba
+  id: '51517'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.322
+      decision: review
+      reasons:
+      - score 0.322 < 0.85 (residual_ratio 0.419)

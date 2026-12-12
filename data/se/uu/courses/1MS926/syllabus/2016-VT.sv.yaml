@@ -1,0 +1,103 @@
+course: 1MS926
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Tillämpad statistik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+  - field: System i teknik och samhälle
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: använda de vanligast förekommande statistiska testen, förstå deras förutsättningar och begränsningar
+- id: LO2
+  text: formulera och välja lämplig testmetodik utifrån en given situation
+- id: LO3
+  text: använda de vanligaste skattningsmetoderna (t.ex. momentmetoden, eller maximum likelihood-metoden)
+- id: LO4
+  text: genomföra skattningar i regressionsmodeller och bedöma rimligheten hos en föreslagen modell
+- id: LO5
+  text: utvärdera resultat från statistisk programvara (t.ex. R)
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Kombinerat med inlämningsuppgifter under kursens gång
+  credits: 1.0
+prerequisites:
+  text: Sannolikhet och statistik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+sections:
+  entry_requirements: Sannolikhet och statistik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - använda de vanligast förekommande statistiska testen, förstå deras förutsättningar och begränsningar;
+    - formulera och välja lämplig testmetodik utifrån en given situation;
+    - använda de vanligaste skattningsmetoderna (t.ex. momentmetoden, eller maximum likelihood-metoden);
+    - genomföra skattningar i regressionsmodeller och bedöma rimligheten hos en föreslagen modell;
+    - utvärdera resultat från statistisk programvara (t.ex. R).
+  content: Statistisk hypotesprövning (tolkning med konfidensintervall, p-värden); skattningsmetodik (ML-
+    och MK-skattningar); icke-parametriska metoder; korrelationsanalys; multipel regression (skattning,
+    prediktion, diagnostik).
+  instruction: Föreläsningar, övningar, datorlaborationer. Gästföreläsning. Fördjupade fallstudier där
+    kursinnehållet tillämpas på problemställningar från teknik, naturvetenskap eller samhällsbyggnad.
+  assessment: Skriftligt prov vid kursens slut (4 hp) kombinerat med inlämningsuppgifter under kursens
+    gång (1 hp).
+  other_directives: Kursen kan inte medräknas i examen tillsammans med 1MS026 Tillämpad statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32701
+  sha256: 0bec9a6f24baf30844045f8cd5b65c4a66ceab99d584d38049f7710adc74dbce
+  id: '32701'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

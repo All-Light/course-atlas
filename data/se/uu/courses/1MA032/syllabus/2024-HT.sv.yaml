@@ -1,0 +1,144 @@
+course: 1MA032
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Ordinära differentialekvationer I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-03-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp och definitioner för differentialekvationer
+- id: LO2
+  text: använda exakta lösningsmetoder för linjära, homogena och inhomogena differentialekvationer
+- id: LO3
+  text: bestämma och klassificera jämviktspunkter
+- id: LO4
+  text: tillämpa elementära tekniker för potensserielösningar
+- id: LO5
+  text: redogöra för enkla numeriska lösningsmetoder samt behärska matematisk mjukvara för differentialekvationer
+- id: LO6
+  text: använda elementära lösningsmetoder för linjära system av differentialekvationer
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 5.0
+prerequisites:
+  text: 10 hp matematik. Linjär algebra II genomgången. Flervariabelanalys, Flervariabelanalys, allmän
+    kurs, Flervariabelanalys M eller Geometri och analys III genomgången. Flervariabelanalys, Flervariabelanalys,
+    allmän kurs, eller Flervariabelanalys M kan även läsas samtidigt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys, allmän kurs
+          code: 1MA017
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+          concurrent_ok: true
+        - kind: course
+          title: Geometri och analys III
+          code: 1MA212
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys, allmän kurs
+          code: 1MA017
+          concurrent_ok: true
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+          concurrent_ok: true
+sections:
+  entry_requirements: 10 hp matematik. Linjär algebra II genomgången. Flervariabelanalys, Flervariabelanalys,
+    allmän kurs, Flervariabelanalys M eller Geometri och analys III genomgången. Flervariabelanalys, Flervariabelanalys,
+    allmän kurs, eller Flervariabelanalys M kan även läsas samtidigt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande begrepp och definitioner för differentialekvationer;
+    - använda exakta lösningsmetoder för linjära, homogena och inhomogena differentialekvationer;
+    - bestämma och klassificera jämviktspunkter;
+    - tillämpa elementära tekniker för potensserielösningar;
+    - redogöra för enkla numeriska lösningsmetoder samt behärska matematisk mjukvara för differentialekvationer;
+    - använda elementära lösningsmetoder för linjära system av differentialekvationer.
+  content: n:te ordningens linjära differentialekvationer, exakta lösningsmetoder, existens- och entydighetssatser
+    för lösningar, potensserielösningar, system av differentialekvationer, icke-linjära system, klassificering
+    av jämviktspunkter, fasporträtt, numeriska lösningsmetoder.
+  instruction: Föreläsningar och räkneövningar. Problemlösning med Python.
+  assessment: |-
+    Skriftligt prov vid kursens slut (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50187
+  sha256: a8b6cda684fb75174656db4059c002bd8351548d63a7220e5fe970b13e6af7a4
+  id: '50187'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.847
+      decision: provisional
+      reasons:
+      - score 0.847 < 0.85 (residual_ratio 0.069)

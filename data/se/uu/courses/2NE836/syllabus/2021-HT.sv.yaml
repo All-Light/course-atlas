@@ -1,0 +1,99 @@
+course: 2NE836
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Hälsoekonomi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-03-05'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp I nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp I nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp I nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha en god förståelse av hälsoekonomisk
+    teori och dess empiriska applikationer. Hen ska kunna använda denna kunskap för att analysera hälsoekonomiska
+    frågeställningar
+  content: |-
+    Hälsa är en viktig aspekt av vårt välbefinnande: dels för att hälsa har ett värde i sig självt och dels för att hälsa är en förutsättning för många aktiviteter, exempelvis för att kunna delta på arbetsmarknaden. Individer spelar själva en viktig roll i produktionen av hälsa.
+
+    Hälsoekonomi handlar om att analysera hälsa och hälso- och sjukvården med ekonomisk teori och empiriska metoder. Bland de ämnen som tas upp kan nämnas följande:
+
+    - Hälsoekonomisk utvärdering
+    - Hälsoinvesteringar och individers produktion av hälsa
+    - Socioekonomiska determinanter för hälsa
+    - Marknadsmisslyckanden inom sjukvårdsförsäkringar
+    - Betydelsen av ersättningssystemens utformning
+    - Utbudsstyrd efterfråganEkonomisk epidemiologi
+  instruction: Undervisningen består främst av föreläsningar. Men undervisningen kommer även innehålla
+    moment med seminarier och studentpresentationer.
+  assessment: Examinationen kommer att bestå av en skriftlig tentamen, ett PM och studentpresentationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44754
+  sha256: 92e78e0acab890e6b615d15f965bc22bbac8ba95d90fb5b89af84ccbca47cac4
+  id: '44754'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

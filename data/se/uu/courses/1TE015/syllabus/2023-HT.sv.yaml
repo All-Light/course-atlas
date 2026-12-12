@@ -1,0 +1,141 @@
+course: 1TE015
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Mikro- och nanoteknik I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kvantteknologi
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-20'
+learning_outcomes:
+- id: LO1
+  text: definiera grundläggande begrepp inom mikro- och nanoteknik, samt aktuator- och sensorteknik
+- id: LO2
+  text: analysera hur olika fysikaliska fenomen skalar när dimensionerna krymper och hur detta påverkar
+    mikro- och nanosystem
+- id: LO3
+  text: analysera hur olika fysikaliska fenomen kan utnyttjas för sensor- och aktuatorfunktioner
+- id: LO4
+  text: argumentera för materialval inom mikro- och nanoteknik utifrån funktionella, produktionstekniska,
+    och ekonomiska faktorer
+- id: LO5
+  text: förklara tillvägagångssätt, och redogöra för möjligheter och begränsningar med de grundläggande
+    tillverkningstekniker som används inom mikro- och nanotekniken
+- id: LO6
+  text: förklara och argumentera för valet av olika mikro- och miniatyraktuatorer i olika tillämpningar
+- id: LO7
+  text: förklara och argumentera för valet av olika mikrosensorer i olika tillämpningar
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Studiebesök, aktivt deltagande i seminariet och laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive Halvledarelektronik, Fasta tillståndets fysik I eller
+    Fasta tillståndets fysik F, Materialkemi eller Introduktion till materialteknik. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Halvledarelektronik
+          code: 1TE039
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+        - kind: course
+          title: Fasta tillståndets fysik F
+          code: 1TM013
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive Halvledarelektronik, Fasta tillståndets
+    fysik I eller Fasta tillståndets fysik F, Materialkemi eller Introduktion till materialteknik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - definiera grundläggande begrepp inom mikro- och nanoteknik, samt aktuator- och sensorteknik,
+    - analysera hur olika fysikaliska fenomen skalar när dimensionerna krymper och hur detta påverkar mikro- och nanosystem,
+    - analysera hur olika fysikaliska fenomen kan utnyttjas för sensor- och aktuatorfunktioner,
+    - argumentera för materialval inom mikro- och nanoteknik utifrån funktionella, produktionstekniska, och ekonomiska faktorer,
+    - förklara tillvägagångssätt, och redogöra för möjligheter och begränsningar med de grundläggande tillverkningstekniker som används inom mikro- och nanotekniken,
+    - förklara och argumentera för valet av olika mikro- och miniatyraktuatorer i olika tillämpningar
+    - förklara och argumentera för valet av olika mikrosensorer i olika tillämpningar.
+  content: |-
+    Syftet med denna kurs är att introducera mikro- och nanoteknik utifrån tillämpning och konstruktion.
+
+    Skalning av fenomen och egenskaper när dimensionerna krymper. Materialegenskaper och funktion, framförallt rörande kisel. Grundtekniker såsom litografi, deponering, våt- och torretsning, bondning, och viktiga faktorer så som selektivitet, etshastighet och utbyte. Mikrosensorers och mikroaktuatorers funktion och tillämpning. Industriella och ekonomiska aspekter.
+  instruction: Föreläsningar, laborationer, seminarium och studiebesök.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Studiebesök, aktivt deltagande i seminariet och laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47634
+  sha256: cd6c25aaf01ebc988bdc3c81f4a5b44cbf080eecb7d769aaf7fafeb2f6e38805
+  id: '47634'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.538
+      decision: review
+      reasons:
+      - score 0.538 < 0.85 (residual_ratio 0.241)

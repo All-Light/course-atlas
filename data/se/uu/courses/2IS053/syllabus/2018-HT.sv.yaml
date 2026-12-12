@@ -1,0 +1,140 @@
+course: 2IS053
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: 'Informationssystem C: Internetbaserade system'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-10-26'
+learning_outcomes:
+- id: LO1
+  text: datorkommunikation i allmänhet
+- id: LO2
+  text: Internet i synnerhet och främst med avseende på World Wide Webbtjänsten (WWW)
+- id: LO3
+  text: olika slags klient/server-tjänster i samspel med WWW, t.ex. för åtkomst till databaser
+- id: LO4
+  text: underliggande tekniker för sociala medier och andra webbapplikationer
+- id: LO5
+  text: kunna bygga en modern databascentrerad webbapplikation
+- id: LO6
+  text: grundläggande metoder för exekvering ”server side” respektive ”client-side”
+- id: LO7
+  text: Internets framtida utveckling
+prerequisites:
+  text: 60 hp informationssystem eller motsvarande inklusive 7,5 hp databaser och 7,5 hp objektorienterad
+    programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: informationssystem
+        - kind: credits
+          min: 7.5
+          field: databaser
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 60 hp informationssystem eller motsvarande inklusive 7,5 hp databaser och 7,5 hp
+    objektorienterad programmering.
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna redogöra för
+
+    • datorkommunikation i allmänhet,
+
+    • Internet i synnerhet och främst med avseende på World Wide Webbtjänsten (WWW),
+
+    • olika slags klient/server-tjänster i samspel med WWW, t.ex. för åtkomst till databaser
+
+    • underliggande tekniker för sociala medier och andra webbapplikationer
+
+    Vad gäller färdigheter och förmåga förväntas studenten efter genomgången kurs
+
+    • kunna bygga en modern databascentrerad webbapplikation
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna utvärdera och förhålla sig till
+
+    • grundläggande metoder för exekvering ”server side” respektive ”client-side”,
+
+    • Internets framtida utveckling
+  content: |-
+    Nätverksprogrammering (socket API)
+
+    Datorkommunikation (protokoll och protokollstackar, signaler och komponenter)
+
+    Nätverkstekniker (LAN, WAN)
+
+    Internetworking (grundläggande begrepp, arkitektur, protokoll, IP adressering, vidarebefordran av datagram, framtida IP (IPv6), UDP, TCP, Internet routing)
+
+    World Wide Web (WWW), http-protokollet.
+
+    Server side executing (särskilt JSP, Servlets)
+
+    Client side executing (Javascript, Applet)
+
+    Databaskopplingar (särskilt JDBC)
+
+    XML, XSL
+
+    Säkerhet (Public Key Encryption, Certifikat)
+  instruction: Föreläsningar, laborationer
+  assessment: Tentamen
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35605
+  sha256: 6ec416203dc15f5fbc222571a0db0890065e89369fbc465107346d7e2e475712
+  id: '35605'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.726
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdigheter och förmåga förväntas studenten efter genomgången kurs'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.726 < 0.85 (unexplained_ratio 0.28)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

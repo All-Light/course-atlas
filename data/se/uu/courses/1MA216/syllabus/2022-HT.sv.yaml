@@ -1,0 +1,112 @@
+course: 1MA216
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Partiella differentialekvationer
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-15'
+learning_outcomes:
+- id: LO1
+  text: lösa icke-linjära ekvationer av första ordningen med karakteristikmetoden
+- id: LO2
+  text: redogöra för Sobolevrum, och de grundläggande egenskaper hos Sobolevfunktioner
+- id: LO3
+  text: redogöra för grundläggande egenskaper hos lösningar till Laplace ekvation, värmeledningsekvationen
+    och vågekvationen
+- id: LO4
+  text: redogöra för tillämpningarna av Sobolevrum inom regularitetsteorin för elliptiska patriella differentialekvationer
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Reell analys genomgången. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Reell analys genomgången. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - lösa icke-linjära ekvationer av första ordningen med karakteristikmetoden;
+    - redogöra för Sobolevrum, och de grundläggande egenskaper hos Sobolevfunktioner;
+    - redogöra för grundläggande egenskaper hos lösningar till Laplace ekvation, värmeledningsekvationen och vågekvationen;
+    - redogöra för tillämpningarna av Sobolevrum inom regularitetsteorin för elliptiska patriella differentialekvationer
+  content: Karakteristikmetoden och icke-linjära ekvationer av första ordningen. Distributioner och Sobolevrum,
+    utvidgnings- och spårsatser. Sobolevs olikheter och satser om kompakthet. Laplace-ekvationen. Värmeledningsekvationen.
+    Vågekvationen. Tillämpningar av Sobolevrum inom teorin för partiella differentialekvationen. Existens
+    och entydlighet av svaga lösningar till andra ordningens elliptiska ekvationer.
+  instruction: Föreläsningar.
+  assessment: |-
+    Inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Partiella differentialekvationer,
+    fortsättningskurs eller motsvarande.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45567
+  sha256: 2e44940bd541c282d5004841fb17c0680234eb19391892e76ff2fd8297a07c3f
+  id: '45567'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

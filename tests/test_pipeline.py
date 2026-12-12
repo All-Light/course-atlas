@@ -1,7 +1,7 @@
 """End-to-end routing: rules, validation, escalation to (stub) model tiers."""
 
 from atlas.config import RouterConfig
-from atlas.extract.document import HEADINGS, Document, Section
+from atlas.extract.document import HEADINGS, STRUCTURED, Document, Section
 from atlas.extract.fields import FieldResult
 from atlas.extract.llm import LLMError
 from atlas.extract.pipeline import Context, extract
@@ -119,3 +119,31 @@ def test_router_thresholds():
         decide(weak, structure=HEADINGS, section_score=1.0, tiers_left=0, cfg=cfg).action
         == Action.PROVISIONAL
     )
+
+
+def header_only(lang: str) -> Document:
+    """What uu.se serves for a syllabus nobody has translated: header facts only."""
+    doc = Document(lang=lang, structure=STRUCTURED)
+    doc.meta = {
+        "credits": "7.5 credits",
+        "valid_from": "Autumn 2024",
+        "grading": "Fail (U), Pass (G)",
+    }
+    doc.add(Section("entry_requirements", "General entry requirements and Mathematics 3c."))
+    return doc
+
+
+def test_an_untranslated_version_is_marked_untranslated_not_for_review():
+    record, decisions = extract(header_only("en"), ctx([], credits=7.5))
+    assert record["extraction"]["status"] == "untranslated"
+    assert decisions["learning_outcomes"].action == Action.ABSENT
+    assert decisions["modules"].action == Action.ABSENT
+    assert decisions["prerequisites"].action != Action.ABSENT, "its section is there: parse it"
+    assert record["credits"] == 7.5 and record["grading"] == "U-G"
+    assert "learning_outcomes" not in record or not record["learning_outcomes"]
+
+
+def test_a_source_language_version_without_body_still_needs_review():
+    record, decisions = extract(header_only("sv"), ctx([], credits=7.5))
+    assert record["extraction"]["status"] == "needs_review"
+    assert decisions["learning_outcomes"].action == Action.REVIEW

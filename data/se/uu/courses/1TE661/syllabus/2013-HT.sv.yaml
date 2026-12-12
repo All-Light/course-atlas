@@ -1,0 +1,107 @@
+course: 1TE661
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Signaler och system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande teori för tidsdiskreta och tidskontinuerliga signaler och system, samt
+    hur dessa samverkar i tids- och frekvensdomän
+- id: LO2
+  text: analysera och syntetisera enkla analoga system
+- id: LO3
+  text: analysera och syntetisera enkla digitala filter
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap, inklusive Transformmetoder, Elektronik I/Elkretsteori och elektronik
+    samt Beräkningsvetenskap I/Beräkningsvetenskap DV.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: elektronik
+          code: 1TM024
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap, inklusive Transformmetoder, Elektronik I/Elkretsteori
+    och elektronik samt Beräkningsvetenskap I/Beräkningsvetenskap DV.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för grundläggande teori för tidsdiskreta och tidskontinuerliga signaler och system, samt hur dessa samverkar i tids- och frekvensdomän,
+    - analysera och syntetisera enkla analoga system,
+    - analysera och syntetisera enkla digitala filter.
+  content: Fourier-, Laplace- och z-transformering av diskreta och kontinuerliga signaler och system.
+    Samplingsteoremet. Begreppen poler, nollställen och beloppsytor. Stabilitet och kausalitet. Analys
+    och syntes av analoga och digitala filter.Exempel på tillämpningar.
+  instruction: Föreläsningar,lektioner och inlämningsuppgifter.
+  assessment: Skriftlig tentamen vid kursens slut (4 hp) samt inlämningsuppgifter (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27842
+  sha256: 457fa3b96278aaf4c03a9a5c911d3893a0b69df5f259c6a72fec33a75e9c214c
+  id: '27842'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.669
+      decision: provisional
+      reasons:
+      - score 0.669 < 0.85 (residual_ratio 0.188)

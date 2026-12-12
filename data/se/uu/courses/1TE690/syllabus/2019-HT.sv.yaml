@@ -1,0 +1,117 @@
+course: 1TE690
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Elkraftteknisk mätteknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Energiteknik
+    progression: A1N
+  - field: Förnybar elproduktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: använda olika mättekniska metoder inom elkrafttekniken
+- id: LO2
+  text: planera och genomföra experimentell bestämning av relevanta elkrafttekniska storheter
+- id: LO3
+  text: tillämpa relevanta mätstandarder
+- id: LO4
+  text: analysera och presentera mätdata
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inkl. Elektronik, Elektroteknikens grunder III och Elkraftteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektronik
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inkl. Elektronik, Elektroteknikens grunder III
+    och Elkraftteknik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda olika mättekniska metoder inom elkrafttekniken,
+    - planera och genomföra experimentell bestämning av relevanta elkrafttekniska
+
+    storheter,
+    - tillämpa relevanta mätstandarder,
+    - analysera och presentera mätdata.
+  content: |-
+    Mätvärdesanalys och statistiska metoder inom ingenjörsvetenskap. Försöksplanering.
+
+    Bryggkopplingar - resistiva, kapacitiva , induktiva. Balanseringsmetoder - med och utan dator, nollmetoder. Faslåsta förstärkare, VCO, "Smarta" G(s)-kopplingar inom mättekniken.
+
+    Mätning av storheter under varierande temperatur och tryck - kompenseringar.
+
+    Mätning av stora växel- och likströmmar - olika kalibreringar och standarder, driftströmmar och felströmmar.
+
+    Mätning av höga växel- och likspänningar - olika kalibreringar och standarder, driftspänning och överspänningar. Mätningar av effekt (aktiv/reaktiv) och energi - standarder och kalibreringar, fasskift.
+
+    Mätteknik rörande isolationsmaterial, laddningar, e-fält, dipol-moment, tanDelta - standarder och kalibereringar. Mätteknik rörande ledarmaterial, resistivitet, konduktivitet och övergångsresistans, samt magnetiska material - magnetiska förluster av olika typer.
+  instruction: Laborationer med integrerade föreläsande moment.
+  assessment: |-
+    Laborationstentamen med skriftlig examination av teoretiska moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40302
+  sha256: e505b258e7291ca3bb177e2c6aeccc094afb4f2124f1af2b84c7448285bcc893
+  id: '40302'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

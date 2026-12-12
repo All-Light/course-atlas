@@ -1,0 +1,119 @@
+course: 1MD030
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Medicinsk informatik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Människa-datorinteraktion
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-04-27'
+learning_outcomes:
+- id: LO1
+  text: avgöra vilka problem inom hälsovårdspraktik som är lämpliga att angripa, inklusive etiska och
+    säkerhetsmässiga ställningstaganden, med datoriserade metoder för visualisering och analys
+- id: LO2
+  text: redogöra för hur arbete inom hälsovård kan stödjas genom datoriserade verktyg
+- id: LO3
+  text: välja och tillämpa ändamålsenliga metoder, t.ex. från bildanalys, för att angripa specifika problem
+    inom hälsovården
+- id: LO4
+  text: beskriva hur krav och behov hos olika intressenter inom hälsovården kan studeras och uppfyllas
+- id: LO5
+  text: beskriva utmaningarna i att designa system för avancerad analys och informationshantering för
+    hälsovården
+- id: LO6
+  text: redogöra för utmaningarna i att införa och använda system för avancerad analys och informationshantering
+    inom hälsovården
+modules:
+- name: Skriftliga duggor och inlämningsuppgifter
+  credits: 3.0
+- name: Muntlig och skriftlig redovisning av projektarbete
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 60 hp i naturvetenskap/teknik inkl. kurs på avancerad nivå i datoriserad bildanalys,
+    t.ex. 1TD396, alternativt kurs på avancerad nivå i människa-datorinteraktion.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp i naturvetenskap/teknik inkl
+      - any_of:
+        - kind: course
+          code: 1TD396
+    - all_of:
+      - any_of:
+        - kind: course
+          title: människa-datorinteraktion
+          code: 1MD016
+sections:
+  entry_requirements: 120 hp med 60 hp i naturvetenskap/teknik inkl. kurs på avancerad nivå i datoriserad
+    bildanalys, t.ex. 1TD396, alternativt kurs på avancerad nivå i människa-datorinteraktion.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - avgöra vilka problem inom hälsovårdspraktik som är lämpliga att angripa, inklusive etiska och säkerhetsmässiga ställningstaganden, med datoriserade metoder för visualisering och analys
+    - redogöra för hur arbete inom hälsovård kan stödjas genom datoriserade verktyg
+    - välja och tillämpa ändamålsenliga metoder, t.ex. från bildanalys, för att angripa specifika problem inom hälsovården
+    - beskriva hur krav och behov hos olika intressenter inom hälsovården kan studeras och uppfyllas
+    - beskriva utmaningarna i att designa system för avancerad analys och informationshantering för hälsovården
+    - redogöra för utmaningarna i att införa och använda system för avancerad analys och informationshantering inom hälsovården
+  content: Medicinsk dokumentering och elektroniska patientjournaler. Tekniker för bildinläsning, -analys
+    och -behandling. Medicinsk terminologi och standarder. Modellering, simulering och visualisering som
+    verktyg för diagnos och terapi. Medicinsk kunskapsrepresentation och beslutsstöd. Användargränssnitt
+    inom hälsovården. Telemedicin.
+  instruction: Föreläsningar. Gruppövningar. Gästföreläsningar. Studiebesök. Handledning av grupparbeten.
+  assessment: Skriftliga duggor och inlämningsuppgifter (3 hp). Muntlig och skriftlig redovisning av projektarbete
+    (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31142
+  sha256: 5459dd20b051f7caa6734200370b849f978a64bd3fbacb5b1fe6f0a19f0a1d3e
+  id: '31142'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.59
+      decision: review
+      reasons:
+      - score 0.59 < 0.85 (residual_ratio 0.24)

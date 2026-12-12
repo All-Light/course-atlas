@@ -1,0 +1,128 @@
+course: 5FR004
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Introduktionskurs i franska A12
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Franska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionen för moderna språk
+  'on': '2011-01-05'
+learning_outcomes:
+- id: LO1
+  text: ha utökat sina kunskaper i franskans grammatik, ordförråd och fraseologi
+- id: LO2
+  text: ha förvärvat en viss förmåga att kommunicera muntligt och skriftligt på franska
+- id: LO3
+  text: ha vissa kunskaper om Frankrikes kultur, litteratur och samhällsliv
+prerequisites:
+  text: Introduktionskurs i franska A11 alt. Fr steg 1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktionskurs i franska A11
+          code: 5FR000
+sections:
+  entry_requirements: Introduktionskurs i franska A11 alt. Fr steg 1.
+  learning_outcomes: |-
+    Utbildningen syftar till att fördjupa den muntliga och skriftliga språkfärdigheten i franska, ge en orientering om kultur och samhällsliv i Frankrike samt introducera litteraturstudiet.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha utökat sina kunskaper i franskans grammatik, ordförråd och fraseologi
+
+    - ha förvärvat en viss förmåga att kommunicera muntligt och skriftligt på
+
+    franska
+
+    - ha vissa kunskaper om Frankrikes kultur, litteratur och samhällsliv
+  content: |-
+    Kursen består av följande två delkurser:
+
+    Delkurs 1. Text med muntlig och skriftlig språkfärdighet 1 (7,5 hp)
+
+    Genomgång av den franska grammatikens grunder. Orientering om kultur och samhällsliv i Frankrike på basis av enklare texter. Övningar i grammatik, vokabulär och fraseologi.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha utvecklat sina kunskaper i franskans grammatik, ordförråd och
+
+    fraseologi
+
+    - ha kunskaper om Frankrikes kultur och samhällsliv
+
+    - ha en viss förmåga att uttrycka sig i tal och skrift
+
+    Delkurs 2. Text med muntlig och skriftlig språkfärdighet 2 (7,5 hp)
+
+    Fortsatt genomgång av den franska grammatikens grunder. Övningar i grammatik, vokabulär och fraseologi på basis av en enkel skönlitterär text.
+
+    Efter avslutad kurs ska studenten:
+
+    - ytterligare ha utvecklat sina kunskaper i franskans grammatik, ordförråd
+
+    och fraseologi
+
+    - kunna översätta enklare meningar till och från franska
+
+    - ytterligare ha utvecklat sin förmåga att uttrycka sig i tal och skrift
+
+    - ha förvärvat en viss kännedom om den franska litteraturen
+  instruction: Se ovan under Innehåll.
+  assessment: Examination sker skriftligt. Som betyg används något av uttrycken Väl godkänd, Godkänd eller
+    Underkänd. För att erhålla betyget Väl godkänd på hela kursen krävs normalt att detta betyg erhållits
+    på båda delkurserna.
+  other_directives: Kursen får ej medtas i examen tillsammans med baskurs Franska A, Fackspråklig kurs
+    i franska A 111 eller A 112, Franska A 211 eller EG-/EU-franska A 211.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22681
+  sha256: b300a7e68b95097612886014f693e8fb8942a6602d88adcbc3395144ce3cf0b5
+  id: '22681'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Text med muntlig och skriftlig språkfärdighet 1'''
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

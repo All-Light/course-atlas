@@ -1,0 +1,118 @@
+course: 1HY290
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Examensarbete E i vattenteknik
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Vattenteknik
+    progression: A2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: identifiera och formulera tekniska problem inom vattenteknikområdet
+- id: LO2
+  text: med ett vetenskapligt och ingenjörsmässigt förhållningssätt självständigt planera och genomföra
+    en uppgift inom givna tidsramar
+- id: LO3
+  text: söka, värdera och sammanställa information relevant för det valda problemet
+- id: LO4
+  text: visa på fördjupade kunskaper inom en avgränsad del av programmets verksamhetsområde
+- id: LO5
+  text: redogöra och argumentera för sina resultat på ett klart och korrekt språk, både muntligt och skriftligt
+    och för olika målgrupper
+- id: LO6
+  text: kommentera och ge konstruktiv kritik (opponera) på andra studenters arbeten
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp, samt därutöver kurser i vattenteknik om minst 30 hp på avancerad
+    nivå. För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp, samt därutöver kurser i vattenteknik om minst
+    30 hp på avancerad nivå. För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera och formulera tekniska problem inom vattenteknikområdet,
+    - med ett vetenskapligt och ingenjörsmässigt förhållningssätt självständigt planera och genomföra en uppgift inom givna tidsramar,
+    - söka, värdera och sammanställa information relevant för det valda problemet,
+    - visa på fördjupade kunskaper inom en avgränsad del av programmets verksamhetsområde,
+    - redogöra och argumentera för sina resultat på ett klart och korrekt språk, både muntligt och skriftligt och för olika målgrupper,
+    - kommentera och ge konstruktiv kritik (opponera) på andra studenters arbeten.
+  content: I examensarbetet ska studenten behandla och redovisa en uppgift som ska vara relevant för masterprogrammet
+    i vattenteknik. Uppgiften ska vara vald så att kunskaper från tidigare kurser kan tillämpas, men också
+    breddas och fördjupas genom att studenten får söka och tillgodogöra sig ny kunskap nödvändig för att
+    utföra arbetet. Omfångsmässigt ska uppgiften vara anpassad för att kunna lösas och redovisas inom
+    given tidsram.
+  instruction: Handledning ges individuellt eller i grupp.
+  assessment: |-
+    Muntlig och skriftlig redovisning av examensarbetet (se Övriga föreskrifter). Muntlig och skriftlig opposition på ett annat examensarbete (normalt inom samma program), alternativt en motsvarande uppgift definierad av examinator.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Riktlinjer och anvisningar för examensarbeten finns tillgängliga på www.teknat.uu.se.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45041
+  sha256: 4158eb64ce5bae464386b4fc55bb14a7aa2098090b68d6c89c137dc63c7f2bdd
+  id: '45041'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.491
+      decision: review
+      reasons:
+      - score 0.491 < 0.85 (residual_ratio 0.273)

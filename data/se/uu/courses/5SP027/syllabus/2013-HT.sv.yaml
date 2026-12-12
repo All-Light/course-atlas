@@ -1,0 +1,97 @@
+course: 5SP027
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Spanska D, språkvetenskap II
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Romanska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionen för moderna språk
+  'on': '2012-09-12'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för de inhämtade kunskaperna i en skriftlig PM på spanska
+- id: LO2
+  text: med handledaren på spanska kunna diskutera relevanta frågor och aspekter rörande det studerade
+    specialområdet
+prerequisites:
+  text: Uppfyllda krav för kandidatexamen med spanska som huvudområde alternativt 120 hp vari ska ingå
+    90 hp spanska inklusive självständigt arbete.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: vari ska ingå 90 hp spanska
+sections:
+  entry_requirements: Uppfyllda krav för kandidatexamen med spanska som huvudområde alternativt 120 hp
+    vari ska ingå 90 hp spanska inklusive självständigt arbete.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    - kunna redogöra för de inhämtade kunskaperna i en skriftlig PM på spanska
+
+    - med handledaren på spanska kunna diskutera relevanta frågor och aspekter rörande det studerade
+
+    specialområdet
+  content: |-
+    Orientering om olika språkvetenskapliga metoder. Studium av ett antal artiklar angående något
+
+    centralt problem inom spansk språkvetenskap.
+  instruction: Självständig läsning av litteratur vald efter samråd med examinator.
+  assessment: Skriftlig eller muntlig examination.
+  other_directives: Kursen kan inte medtas i examen om motsvarande delkurs lästs inom Spanska D1 eller
+    D2.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26160
+  sha256: bd124fe58672655efcbe9c3841442f82f2d1ea37469710f6b51e0fd0b3ae82ca
+  id: '26160'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

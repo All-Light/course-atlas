@@ -1,0 +1,91 @@
+course: 2NE831
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Finansiell teori
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-05-14'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp i nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Efter genomgången kurs förväntas studenten att självständigt kunna analysera problem
+    i finansiell ekonomi.
+  content: 'Kursen ger en fördjupad studie av de kvantitativa aspekterna av finansmarknaderna. Kursen
+    består av följande delar: den moderna portföljvalsteorin (MPT), olika varianter av kapitalmarknadsteorin
+    (CAPM), prissättningsmodeller för aktier och obligationer samt den effektiva marknadsteorin.'
+  instruction: Undervisningen består av föreläsningar.
+  assessment: Examinationen består av en skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42888
+  sha256: 8a710f48eb22a3a214cc30602f66d4d369343e1fc3f8719cd23c1c2ebf58c2a7
+  id: '42888'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

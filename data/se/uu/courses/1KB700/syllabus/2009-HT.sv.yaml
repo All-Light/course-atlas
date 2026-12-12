@@ -1,0 +1,109 @@
+course: 1KB700
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Kemisk fysik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Kemi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande teoretiska principer och modeller för kemisk reaktionsdynamik i gasfas
+    och lösningar
+- id: LO2
+  text: utföra beräkningar utifrån experimentella data och modeller
+- id: LO3
+  text: redogöra för grundläggande fotokemiska och fotofysikaliska principer och reaktioner, och utföra
+    enklare beräkningar
+- id: LO4
+  text: redogöra för principerna för fasta och molekylära solcellers funktion, och utföra enklare beräkningar
+    gällande dessa system
+- id: LO5
+  text: redogöra för funktionen hos grundläggande elektroniska byggelement och kretsar, utföra beräkningar
+    för dessa, samt koppla samman elektroniska enheter för att utföra enklare mät- och styrfunktioner
+    i fysikalisk-kemiska experiment
+prerequisites:
+  text: Kvantmekanik, kemisk bindning och spektroskopi, 10 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: spektroskopi
+          code: 1KB750
+          credits: 10.0
+sections:
+  entry_requirements: Kvantmekanik, kemisk bindning och spektroskopi, 10 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - redogöra för grundläggande teoretiska principer och modeller för kemisk reaktionsdynamik i gasfas och lösningar
+    - utföra beräkningar utifrån experimentella data och modeller
+    - redogöra för grundläggande fotokemiska och fotofysikaliska principer och reaktioner, och utföra enklare beräkningar
+    - redogöra för principerna för fasta och molekylära solcellers funktion, och utföra enklare beräkningar gällande dessa system
+    - redogöra för funktionen hos grundläggande elektroniska byggelement och kretsar, utföra beräkningar för dessa, samt koppla samman elektroniska enheter för att utföra enklare mät- och styrfunktioner i fysikalisk-kemiska experiment
+  content: |-
+    Kemisk reaktionsdynamik: kollisionsteori; aktiverat komplex; potentialytor, barriärer och övergångar; dissociation; reaktionsdynamik i lösning; bimolekylära diffusions-reaktionsmodeller; elektron- och energiöverföring; Exciterade tillstånd och grundläggande fotokemi; halvledare och solceller.
+
+    Lasrar i kemin, ultrasnabb dynamik. Optik. Elektroniska kretsar, tillämpad fysikalisk mätteknik, störkällor.
+  instruction: Föreläsningar, lektioner, demonstrationer och laborationer.
+  assessment: Skriftlig tentamen under kursens gång och/eller vid kursens slut (8 hp). Laborationer (2
+    p). Slutbetyget erhålles såsom en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15662
+  sha256: bd2e87b6aa26a82884383730cd6ea8674aec037f7df7165f4fda6c5d32fbb28c
+  id: '15662'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 8.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

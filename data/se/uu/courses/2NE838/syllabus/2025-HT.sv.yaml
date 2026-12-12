@@ -1,0 +1,116 @@
+course: 2NE838
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Makroekonomisk policy
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-02-04'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp i nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: |-
+    Kursens huvudsakliga mål är att förvärva metodologiska kunskaper som är relevanta för makroekonomisk analys. Specifikt är kursens mål att:
+
+    1.
+
+    Visa förståelse för och kunna härleda enkla allmänjämviktsmodeller för konjunkturcykeln.
+
+    2.
+
+    Simulera och tolka denna typ av modeller i Matlab/Dynare.
+
+    3.
+
+    Uppnå en förståelse för:
+
+    i. Vilka faktorer som driver kortsiktiga fluktuationer i inflation och produktion.
+
+    ii. Hur penning- och finanspolitik påverkar ekonomin.
+
+    4.
+
+    Kunna muntligen presentera ekonomiska analyser, såsom vetenskapliga artiklar, policyrapporter och resultat från ekonomiska modeller.
+  content: |-
+    Kursen består av olika teman. Exempel på dessa är:
+
+    - Konjunkturcykler
+    - Arbetslöshetsfluktuationer
+    - Stabiliseringspolitik med hjälp av penning- och finanspolitik
+  instruction: Kursen består av föreläsningar och studentpresentationer.
+  assessment: Examinationen består av studentpresentationer på föreläsningarna samt en skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51731
+  sha256: a78de1818e322a77c48e6f0b28c2487bbc29d5fc32b861ab95c78bd2d63616c0
+  id: '51731'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.766
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''Vilka faktorer som driver kortsiktiga fluktuationer i inflation
+        och produktion i'''
+      - 'unparsed line: 4.'
+      - 'unparsed line: Kunna muntligen presentera ekonomiska analyser, såsom vetenskapliga artiklar,
+        po'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

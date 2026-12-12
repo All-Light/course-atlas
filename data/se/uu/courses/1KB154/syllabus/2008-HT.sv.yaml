@@ -1,0 +1,115 @@
+course: 1KB154
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Tillämpad analys av komplexa prover
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-13'
+learning_outcomes:
+- id: LO1
+  text: utföra för en analytisk problemställningen relevant litteratursökning
+- id: LO2
+  text: välja, planera och utföra en fullständig analysprocedur för att besvara analytiska frågeställningar
+    med relevans för dagens forskning inom analytisk kemi
+- id: LO3
+  text: utvärdering av multivariata data
+- id: LO4
+  text: använda sig av metoder och medel för kontroll av kemiska analysers kvalitet
+- id: LO5
+  text: redovisa erhållna resultat muntligt på svenska och engelska i form av minisymposium
+- id: LO6
+  text: redovisa erhållna resultat skriftligt på engelska i form av vetenskaplig artikel och som poster
+- id: LO7
+  text: utföra laborationsarbete på ett vetenskapligt sätt med relevant dokumentation samt risk och säkerhetsbedömning
+prerequisites:
+  text: 120 hp med 60 p/90 hp kemi, Separation och masspektrometri, 15 hp eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 p/90 hp kemi
+      - any_of:
+        - kind: course
+          title: Separation och masspektrometri
+          code: 1KB153
+          credits: 15.0
+sections:
+  entry_requirements: 120 hp med 60 p/90 hp kemi, Separation och masspektrometri, 15 hp eller motsv.
+  learning_outcomes: |-
+    Den studerande skall efter genomgången kurs kunna
+
+    - utföra för en analytisk problemställningen relevant litteratursökning
+    - välja, planera och utföra en fullständig analysprocedur för att besvara analytiska frågeställningar med relevans för dagens forskning inom analytisk kemi
+    - utvärdering av multivariata data
+    - använda sig av metoder och medel för kontroll av kemiska analysers kvalitet
+    - redovisa erhållna resultat muntligt på svenska och engelska i form av minisymposium
+    - redovisa erhållna resultat skriftligt på engelska i form av vetenskaplig artikel och som poster
+    - utföra laborationsarbete på ett vetenskapligt sätt med relevant dokumentation samt risk och säkerhetsbedömning
+  content: 'Metodik och praktisk tillämpning av fullständiga analysförfaranden omfattande avancerade metoder
+    för: provtagning, upplösningsförfarande, extraktion, fraktionering, anrikning av komponenter ur sammansatta
+    prov, separationsmetoder, slutbestämning samt utvärdering av resultat. Analys av variationsbidrag
+    i resultat från olika källor med ANOVA. Utvärdering av resultat med multivariata metoder som PCA,
+    PLS. Vetenskaplig litteratur i analytisk kemi.'
+  instruction: |-
+    Undervisningen meddelas i form av föreläsningar, demonstrationer, projektinriktade laborationer individuellt och i grupp, seminarier, minisymposium och eventuellt studiebesök.
+
+    Kursstart, laborationer, projekt, seminarier, minisymposium och studiebesök är obligatoriska.
+  assessment: Prov anordnas under kursens gång och/eller vid slutet av kursen. För att kursen skall betygsättas
+    fordras att laborationsarbetet redovisats och godkänts. I kursen ingående laborationer och projekt
+    är poängsatta till 10 hp. Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet
+    och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15516
+  sha256: d40a3c16280bde357185738d5515c751207fe6caf273f48d95eaf4b23fd17df1
+  id: '15516'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 10.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

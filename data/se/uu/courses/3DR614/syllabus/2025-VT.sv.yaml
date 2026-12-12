@@ -1,0 +1,131 @@
+course: 3DR614
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Molekylär avbildning och nuklearmedicin
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Radiografi
+    progression: A1N
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2024-09-17'
+prerequisites:
+  text: Röntgensjuksköterskeexamen 180 hp/kandidatexamen 180 hp i radiografi, eller Biomedicinsk analytikerexamen
+    180 hp/kandidatexamen 180 hp i biomedicinsk laboratorievetenskap, eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: radiografi
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: biomedicinsk laboratorievetenskap
+    equivalent_ok: true
+sections:
+  entry_requirements: Röntgensjuksköterskeexamen 180 hp/kandidatexamen 180 hp i radiografi, eller Biomedicinsk
+    analytikerexamen 180 hp/kandidatexamen 180 hp i biomedicinsk laboratorievetenskap, eller motsvarande
+    kunskaper.
+  learning_outcomes: |-
+    Kunskap och förståelse
+
+    Efter kursen ska studenten kunna:
+
+    1. beskriva de tekniska och fysikaliska principerna hos nuklearmedicinska avbildningsmetoder
+    2. beskriva både grundläggande och avancerade nuklearmedicinska undersökningsmetoder och deras biologiska principer
+    3. beskriva olika nuklearmedicinska terapier och deras grundläggande fysikaliska och biologiska principer
+    4. beskriva grundläggande principer för beredning av radiofarmaka och produktion av PET-substanser
+    5. beskriva grundläggande principer och datainsamlingsmetoder vid dynamiska PET-undersökningar, tracerkinetik och användning av kvantitativ PET inom klinisk forskning och läkemedelsutveckling
+    6. beskriva strålskyddsprinciper gällande patienter, närstående och personal
+
+    Färdigheter och förmågor
+
+    Efter kursen ska studenten kunna:
+
+    1. i vetenskapliga publikationer inom området identifiera och kritiskt granska metoder för datainsamling.
+    2. sammanställa och kritiskt granska metodbeskrivningar för avancerade PET-undersökningar
+
+    Värderingsförmåga och förhållningssätt
+
+    Efter kursen ska studenten kunna:
+
+    1. beskriva den egna yrkesrollen och jämföra den med andra yrkesgruppers roll vid avancerade nuklearmedicinska undersökningar
+    2.
+
+    visa förmåga till ett professionellt förhållningssätt gentemot patienter och närstående i samband med den periradiografiska processen vid undersökningar inom nuklearmedicin
+  content: |-
+    Gammakamerans, PET/CT och PET/MR kamerans uppbyggnad, datainsamlingstekniker och bildrekonstruktion.
+
+    Nuklearmedicinska undersökningsmetoder inklusive PET.
+
+    Bildbearbetning och bildkvalitet.
+
+    Patientomhändertagande vid nuklearmedicinska undersökningar inklusive PET.
+
+    Patient- och personalstrålskydd vid nuklearmedicinska undersökningar inklusive PET.
+  instruction: Undervisningen ges i form av föreläsningar, laborationer, seminarier, studiebesök och fältstudier.
+    Undervisningen kan i vissa fall komma att förläggas till kvällar eller helger. Laborationer, seminarier,
+    studiebesök och fältstudier är obligatoriska moment. Undervisning på engelska kan förekomma.
+  assessment: |-
+    Examination sker genom enskild skriftlig tentamen, samt indviduell skriftlig rapport och presentation vid seminarium. För betyget godkänd krävs, förutom godkänd skriftlig tentamen, skriftlig rapport och presentation av rapporten, dessutom godkända obligatoriska moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50888
+  sha256: 197c401e5ea0c4849b108e306f49bd242211fc5f3bfd825061a527ffba3c525b
+  id: '50888'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.91
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''beskriva den egna yrkesrollen och jämföra den med andra yrkesgruppers
+        roll vid a'''
+      - 'unparsed line: Efter kursen ska studenten kunna:'
+      - 'unparsed line: Efter kursen ska studenten kunna:'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

@@ -1,0 +1,114 @@
+course: 5PL000
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Polska I
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Polska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2008-10-24'
+learning_outcomes:
+- id: LO1
+  text: vara förtrogen med allmän grammatisk terminologi
+- id: LO2
+  text: ha kunskap om grunderna - med både praktisk och teoretisk inriktning - i polska språket
+prerequisites:
+  text: Sv B/Sv2 B
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B
+  learning_outcomes: |-
+    Utbildningen syftar till att ge de första grunderna - med både praktisk och teoretisk inriktning - i polska språket.
+
+    Efter avslutad kurs ska studenten
+
+    - vara förtrogen med allmän grammatisk terminologi
+
+    - ha kunskap om grunderna - med både praktisk och teoretisk inriktning - i polska språket
+  content: |-
+    Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens självständiga lärandeaktiviteter är av avgörande vikt för måluppfyllelsen på kursen.
+
+    Kursen består av följande två delkurser:
+
+    Delkurs 1. Nybörjarkurs I, 7,5 hp
+
+    Delkursen innehåller den allmänna grammatikens grunder och grammatisk terminologi samt grunderna i den polska formläran och syntaxen jämte ett basordförråd med uttalsträning.
+
+    Efter avslutad delkurs ska studenten:
+
+    - känna till grunderna i den polska formläran
+
+    - kunna ett visst basordförråd
+
+    - ha ett acceptabelt uttal
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen och genom ett skriftligt slutprov.
+
+    Delkurs 2. Nybörjarkurs II, 7,5 hp
+
+    Delkursen innehåller en genomgång av polsk formlära och syntax.
+
+    Efter avslutad delkurs ska studenten:
+
+    - ha viss förmåga att översätta från svenska till polska och omvänt med inriktning på vardagsspråkets ordförråd
+
+    - ha någon förmåga att tala och uppfatta polska.
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen och genom ett skriftligt slutprov.
+  instruction: Se ovan under Innehåll.
+  assessment: Studenterna visar resultatet av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga (se under varje delkurs). Kursen betygssätts med någon
+    av betygsgraderna Väl godkänd, Godkänd eller Underkänd. För att erhålla betyget Väl godkänd på hela
+    kursen krävs att detta betyg erhållits på båda delkurserna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18110
+  sha256: 1d0160f8811b8829c7d808c19f8bd263172298451bdf5dbd23f4a92de83b9875
+  id: '18110'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Nybörjarkurs I'''
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

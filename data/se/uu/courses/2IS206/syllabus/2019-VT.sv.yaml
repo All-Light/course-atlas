@@ -1,0 +1,114 @@
+course: 2IS206
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Algoritmer och datastrukturer
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: Beskriva grundläggande datastrukturer och algoritmer
+- id: LO2
+  text: Beskriva algoritmiska typlösningar i relation till tidskomplexitet
+- id: LO3
+  text: Förklara generella principer för design och implementation av algoritmer
+- id: LO4
+  text: Utifrån problembeskrivningar implementera enklare algoritmer och använda lämpliga datastrukturer
+prerequisites:
+  text: Programmering, 7,5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmering
+          code: 1DL042
+          credits: 7.5
+sections:
+  entry_requirements: Programmering, 7,5 hp
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - Beskriva grundläggande datastrukturer och algoritmer
+    - Beskriva algoritmiska typlösningar i relation till tidskomplexitet
+    - Förklara generella principer för design och implementation av algoritmer
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - Utifrån problembeskrivningar implementera enklare algoritmer och använda lämpliga datastrukturer
+  content: |-
+    Kursen använder Java som programmeringsspråk och fokuserar på algoritmisk problemlösning och datastrukturer. Grundläggande datastrukturer såsom länkade listor och träd behandlas med fokus både på att förstå hur datastrukturerna är uppbyggda och på att använda dem. Vidare behandlas algoritmer såsom sorteringsalgoritmer och sökningar i träd. Här ligger fokus både på att förstå generella principer för algoritmer såsom divide and conquer och backtracking och på att kunna implementera egna algoritmer. Kursen behandlar algoritmers för- och nackdelar med avseende på grundläggande förståelse för tidskomplexitet.
+
+    Moment 1: Introduktion 2 hp
+
+    Momentet introducerar området med fokus på att implementera enklare algoritmer utifrån pseudokod tillsammans med datastrukturer från Javas standardklasser.
+
+    Moment 2: Problemlösning 2 hp
+
+    Momentet fördjupar förståelsen för hur algoritmer är en del av problemlösning vid programvaruutveckling med stöd av generella principer för design av algoritmer, såsom divide and conquer och backtracking.
+
+    Moment 3: Tillämpning 3,5 hp
+
+    Momentet fokuserar på analys, design och implementation av algoritmer utifrån generella problembeskrivningar.
+  instruction: Kursen ges i form av föreläsningar och övningar.
+  assessment: |-
+    Kursen examineras genom inlämningsuppgifter och skriftlig tentamen.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd krävs dessutom väl godkänt på skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+  other_directives: Kursen ges på Campus Gotland samt som distanskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38588
+  sha256: b10acb157d1b12f20b21af4def7d057a9b708b2b05f98cc2624fde43fc6b7665
+  id: '38588'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.807
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - score 0.807 < 0.85 (unexplained_ratio 0.179)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Introduktion'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

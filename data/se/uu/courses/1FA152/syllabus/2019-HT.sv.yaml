@@ -1,0 +1,100 @@
+course: 1FA152
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Dynamiska system och kaos
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: analysera komplexa dynamiska system som uppvisar kaotiskt beteende
+- id: LO2
+  text: beskriva tillämpningar av kursinnehållet inom olika vetenskapsområden
+prerequisites:
+  text: 120 hp inklusive Mekanik III (analytisk mekanik) eller motsvarande. Kunskap i Mathematica, Maple
+    eller MATLAB rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Mekanik III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: analytisk mekanik
+          code: 1FA163
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Mekanik III (analytisk mekanik) eller motsvarande. Kunskap i Mathematica,
+    Maple eller MATLAB rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - analysera komplexa dynamiska system som uppvisar kaotiskt beteende
+    - beskriva tillämpningar av kursinnehållet inom olika vetenskapsområden.
+  content: Exempel på dynamiska system i fysik, kemi och biologi. Banor, fixa och periodiska punkter.
+    Hamiltonianska och dissipativa system. Aspekter på ickelinjäritet. Bifurkation och övergång till kaos.
+    Kaos, Liapunov exponent, attraktorer och kritiska banor. Newtons metod. Fraktaler, Juliamängder och
+    Mandelbrotmängder. Olika tillämpningar.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut. Inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39765
+  sha256: 715f32f314ac7417638d91901950f1826e851fdbce9b83f0d37d8481f18e8135
+  id: '39765'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

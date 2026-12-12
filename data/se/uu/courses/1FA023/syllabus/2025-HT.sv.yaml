@@ -1,0 +1,122 @@
+course: 1FA023
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Introduktion till kvantdatorer och kvantprogrammering
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: beskriva fysiken som ligger till grund för kvantdatorer
+- id: LO2
+  text: diskutera de fysikaliska och tekniska principer som utgör skillnader mellan klassiska datoter
+    och kvantdatorer
+- id: LO3
+  text: beskriva typer av problem som lämpar sig för att lösas med kvantdatorer kontra problem som lika
+    väl kan lösas med klassisk datorhårdvara
+- id: LO4
+  text: beskriva de grundläggande byggstenarna i en kvantprocessorenhet (QPU)
+- id: LO5
+  text: implementera kvantalgoritmer i ett kvantprogrammeringsspråk
+- id: LO6
+  text: simulera kvantsystem på faktisk kvanthårdvara
+prerequisites:
+  text: Algebra och geometri eller Linjär algebra I. 5 hp programmering. Linjär algebra II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linjär algebra I
+          code: 1MA350
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Algebra och geometri eller Linjär algebra I. 5 hp programmering. Linjär algebra
+    II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva fysiken som ligger till grund för kvantdatorer.
+    - diskutera de fysikaliska och tekniska principer som utgör skillnader mellan klassiska datoter och kvantdatorer.
+    - beskriva typer av problem som lämpar sig för att lösas med kvantdatorer kontra problem som lika väl kan lösas med klassisk datorhårdvara.
+    - beskriva de grundläggande byggstenarna i en kvantprocessorenhet (QPU).
+    - implementera kvantalgoritmer i ett kvantprogrammeringsspråk.
+    - simulera kvantsystem på faktisk kvanthårdvara.
+  content: |-
+    - Översikt över teknik och fysik för kvantberäkningar: kvantmekaniska principer:
+
+    - sannolikhetstolkningen; väntevärden, operatorer och superposition.
+    - Tensorprodukt och sammanflätning (entanglement)
+
+    - Klassiska beräkningar kontra kvantberäkningar. Kvantbitar, kvantgrindar och kvantkretsar.
+    - Introduktion till kvantprogrammeringsspråk: grundläggande begrepp för programmering av en QPU, t.ex. beskrivning av qubits, kvanttillstånd och kvantoperationer.
+    - Skriva kvantalgoritmer: grundläggande kvantalgoritmer.
+    - QPU-primitiver och tillämpningar: viktiga kvantalgoritmer och verkliga tillämpningar, t.ex. kvantsökningsteknik.
+    - Simulering av kvantsystem: praktisk erfarenhet av kvantsimulatorer och felkorrigering.
+    - Exekvering av program på kvanthårdvara; introduktion till leverantörer av kvanthårdvara; förståelse för hur kvantprogram körs på faktisk kvanthårdvara.
+  instruction: Föreläsningar, lektioner, seminarium, laborationer.
+  assessment: Programmeringsuppgifter, skriftlig tentamen, projektredovisningar
+  other_directives: Kursen kan inte ingå i samma examen som 1FA019 Principer för kvantdatorer och kvantprogrammering
+    som är en mer avancerad kurs som även innefattar innehållet i denna kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51179
+  sha256: e11e0c5400cc79fad19f59b5f6b76c68df2e41bc88ae3f28eac5d93fb749b9e3
+  id: '51179'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

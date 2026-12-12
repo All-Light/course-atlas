@@ -1,0 +1,117 @@
+course: 1MA531
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Analytiska funktioner
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-12'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de grundläggande egenskaperna hos holomorfa och meromorfa funktioner
+- id: LO2
+  text: rekonstruera holoforma och meromorfa funktioner med angivna nollställen och singulariteter
+- id: LO3
+  text: redogöra för de grundläggande egenskaperna inom subharmoniska funktioner
+- id: LO4
+  text: redogöra för begreppen analytisk fortsättning och monodromi, samt använda dessa i konkreta situationer
+- id: LO5
+  text: redogöra för begreppet Riemannyta och överlagringsrum
+- id: LO6
+  text: konstruera Riemannytor till flervärda funktioner
+prerequisites:
+  text: 120 hp matematik inklusive Komplex analys och Reell analys. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Komplex analys
+          code: 1MA022
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp matematik inklusive Komplex analys och Reell analys. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de grundläggande egenskaperna hos holomorfa och meromorfa funktioner;
+    - rekonstruera holoforma och meromorfa funktioner med angivna nollställen och singulariteter;
+    - redogöra för de grundläggande egenskaperna inom subharmoniska funktioner;
+    - redogöra för begreppen analytisk fortsättning och monodromi, samt använda dessa i konkreta situationer;
+    - redogöra för begreppet Riemannyta och överlagringsrum;
+    - konstruera Riemannytor till flervärda funktioner;
+  content: Rummet av holomorfa funktioner. Subharmoniska funktioner. Meromorfa funktioner. Weierstrass
+    faktoriseringssats. Mittag-Lefflers sats för meromorfa funktioner. Gammafunktionen. Riemanns zetafunktion..
+    Jensens formel. Nollställesfördelning för hela funktioner. Analytisk fortsättning. Monodromisatsen.
+    Riemanns avbildningssats, Överlagringsrum och Riemannytor. Holomorfa avbildningar och Picards satser.
+    Något om elliptiska funktioner.
+  instruction: Föreläsningar.
+  assessment: |-
+    Inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38956
+  sha256: 91b1fc0e130525c652696027fa092ace96c44d3a53f4378eb538fffe2e41620f
+  id: '38956'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

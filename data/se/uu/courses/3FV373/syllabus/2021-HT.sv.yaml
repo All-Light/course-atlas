@@ -1,0 +1,139 @@
+course: 3FV373
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Examensarbete i folkhälsovetenskap
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Folkhälsovetenskap
+    progression: A1E
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2021-01-19'
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp. Därutöver krävs 30 hp folkhälsovetenskap på avancerad nivå
+    inklusive 7,5 hp vetenskaplig metod. De 7,5 hp i vetenskaplig metod ska innehålla både kvantitativ
+    och kvalitativ metod.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: folkhälsovetenskap på avancerad nivå
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: vetenskaplig metod
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: vetenskaplig metod ska innehålla både kvantitativ
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp. Därutöver krävs 30 hp folkhälsovetenskap på
+    avancerad nivå inklusive 7,5 hp vetenskaplig metod. De 7,5 hp i vetenskaplig metod ska innehålla både
+    kvantitativ och kvalitativ metod.
+  learning_outcomes: |-
+    Under kursen skall studenten utveckla fördjupade kunskaper inom folkhälsovetenskap samt utifrån kunskaper i vetenskaplig metodik självständigt genomföra ett examensarbete på avancerad nivå. Efter avslutad kurs skall studenten kunna:
+
+    Kunskap och förståelse
+
+    visa fördjupad kunskap inom inriktningens kunskapsområde
+
+    visa fördjupad kunskap om tillämpning av ett vetenskapligt arbetssätt
+
+    visa fördjupade kunskaper om folkhälsovetenskapliga teorier och begrepp som utgör vetenskaplig grund för inriktningens kunskapsområde
+
+    Färdighet och förmåga
+
+    planera och formulera sökfrågor, genomföra sökstrategier baserade på god begreppsanalys inom ämnesområdet och därefter välja lämpliga informationsresurser
+
+    kritiskt granska, analysera och värdera nationella och internationella forskningsresultat samt presentera och diskutera vetenskapliga studier inom ämnesområdet
+
+    planera och genomföra ett självständigt arbete på inom inriktningens kunskapsområde
+
+    rapportera det självständiga arbetet på ett vetenskapligt sätt, skriftligt och muntligt
+
+    reflektera över legala och etiska begränsningar vid användning av olika typer av forskningsdata
+
+    kritiskt granska eget och andras självständiga arbeten
+
+    Värderingsförmåga och förhållningssätt
+
+    reflektera över och värdera vetenskapliga arbetens betydelse för ämnesområdet folkhälsovetenskap
+
+    värdera och diskutera egna forskningsresultat i relation till annan relevant forskning inom folkhälsovetenskap, inklusive teorier och begrepp
+  content: |-
+    - Utarbetande av projektplan
+    - Genomförande och författande av ett självständigt examensarbete
+    - Respondent och opponentskap
+  instruction: Enskilt arbete stöds genom handledning, gruppdiskussioner och seminarier. Vid ett antal
+    seminarier diskuteras arbetet tillsammans med andra studenter. Vid seminarierna deltar också en senior
+    seminariehandledare.
+  assessment: |-
+    Examination sker i form av muntliga och skriftliga redovisningar av projektplan och examensarbete samt deltagande i obligatoriska moment.
+
+    Studenten skall med godkänt resultat:
+
+    - utarbeta en projektplan för examensarbete
+    - utföra ett självständigt examensarbete
+    - som respondent försvara sitt examensarbete samt presentera detta som poster eller muntlig presentation
+    - som opponent kritiskt granska annan students examensarbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: |-
+    Du ska registrera din uppsats i det Digitala Vetenskapliga Arkivet (DiVA), antingen för publicering och arkivering eller endast arkivering. Detta måste göras för att registrering av avslutad kurs kan ske.
+
+    Kursen ersätter 3FV295 Examensarbete i folkhälsovetenskap.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44080
+  sha256: e3d8bf4681771223608ccd2c31260b0fc122ab7a31ea8a05ce7c7d0bc8407b9a
+  id: '44080'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.797
+      decision: provisional
+      reasons:
+      - score 0.797 < 0.85 (residual_ratio 0.069)

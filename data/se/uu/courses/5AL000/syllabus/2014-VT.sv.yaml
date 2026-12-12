@@ -1,0 +1,120 @@
+course: 5AL000
+institution: uu
+lang: sv
+valid_from: 2014-VT
+title: Albanska A1
+credits: 15.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-12-04'
+learning_outcomes:
+- id: LO1
+  text: vara förtrogen med allmän grammatisk terminologi
+- id: LO2
+  text: ha kunskap om grunderna med både praktisk och teoretisk inriktning i albanska språket
+- id: LO3
+  text: självständigt kunna söka information om det studerade ämnet med hjälp av olika medier
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Utbildningen syftar till att ge de första grunderna med både praktisk och teoretisk inriktning i albanska språket.
+
+    Efter avslutad kurs ska studenten:
+
+    • vara förtrogen med allmän grammatisk terminologi
+
+    • ha kunskap om grunderna med både praktisk och teoretisk inriktning i albanska språket
+
+    • självständigt kunna söka information om det studerade ämnet med hjälp av olika medier
+  content: |-
+    Kursen består av följande två delkurser:
+
+    Delkurs 1. Nybörjarkurs I, 7,5 hp
+
+    Delkursen innehåller den allmänna grammatikens grunder och grammatisk terminologi samt grunderna i den albanska formläran och syntaxen jämte ett basordförråd med uttalsträning.
+
+    Efter avslutad delkurs ska studenten:
+
+    • känna till grunderna i den albanska formläran och syntaxen
+
+    • kunna ett visst basordförråd
+
+    • ha ett acceptabelt uttal
+
+    Examination sker genom skriftliga inlämningsuppgifter, ett skriftligt prov i albanskans alfabet och uttal (1 hp) samt en sluttentamen (6,5 hp).
+
+    Delkurs 2. Nybörjarkurs II, 7,5 hp
+
+    Delkursen innehåller en genomgång av albansk formlära och syntax.
+
+    Efter avslutad delkurs ska studenten:
+
+    • ha viss förmåga att översätta från svenska till albanska och omvänt med inriktning på vardagsspråkets ordförråd
+
+    • ha någon förmåga att tala och uppfatta albanska.
+
+    Kunskapskontroll sker genom skriftliga inlämningsuppgifter samt en sluttentamen.
+  instruction: Albanska A 1 är en distanskurs. De studerande arbetar individuellt. Kunskapskontroll och
+    handledning sker via elektronisk kommunikation. Tillgång till en Internetansluten dator är därför
+    en förutsättning.
+  assessment: |-
+    Studenterna visar resultaten av sitt lärande genom en kombination av examinationsmoment.
+
+    Betygsgrundande kunskapskontroll sker fortlöpande i samband med undervisningen. I händelse av frånvaro som överstiger 20% av undervisningstiden skall studenten kompensera sin frånvaro genom att lämna in hemuppgifter som bestäms av läraren. Kursen avslutas med ett skriftligt slutprov.
+  other_directives: Kursen är en breddningskurs och kan inte utgöra huvud- eller biområde i en kandidatexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29246
+  sha256: 5190cabf7f72a5833859fe5999a2655452b7793fec207ae9303f3c49371426f5
+  id: '29246'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Nybörjarkurs I'''
+      - 'modules_sum_to_credits: 22.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

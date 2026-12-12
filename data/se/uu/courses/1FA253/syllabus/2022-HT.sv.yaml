@@ -1,0 +1,123 @@
+course: 1FA253
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Fluidmekanik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: beskriva variabler och grundläggande samband inom fluidmekanik
+- id: LO2
+  text: definiera och beskriva potentialströmning och virvelströmning för ideala och viskösa fluider
+- id: LO3
+  text: beskriva strömningen runt symmetriska kroppar och bestämma de uppkomna drag- och lyftkrafterna
+- id: LO4
+  text: beskriva övergången från laminär till turbulent strömning och beräkna egenskaper hos gränsskiktet
+    både vid laminär och turbulent strömning
+- id: LO5
+  text: använda dimensionsanalys för att kvalitativt beskriva strömning
+- id: LO6
+  text: beskriva de utmärkade dragen av vågfenomen i olika fluider och bestämma egenskaperna av yt- och
+    interna gravitationsvågor
+- id: LO7
+  text: definiera och beräkna stabilitet hos strömmande fluider
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Datorlaborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp med Fysikens matematiska metoder, Beräkningsvetenskap II eller motsvarande. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Fysikens matematiska metoder
+          code: 1FA121
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp med Fysikens matematiska metoder, Beräkningsvetenskap II eller motsvarande.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - beskriva variabler och grundläggande samband inom fluidmekanik
+    - definiera och beskriva potentialströmning och virvelströmning för ideala och viskösa fluider
+    - beskriva strömningen runt symmetriska kroppar och bestämma de uppkomna drag- och lyftkrafterna
+    - beskriva övergången från laminär till turbulent strömning och beräkna egenskaper hos gränsskiktet både vid laminär och turbulent strömning
+    - använda dimensionsanalys för att kvalitativt beskriva strömning
+    - beskriva de utmärkade dragen av vågfenomen i olika fluider och bestämma egenskaperna av yt- och interna gravitationsvågor
+    - definiera och beräkna stabilitet hos strömmande fluider
+  content: Nyckelbegrepp och lagar inom fluidmekaniken. De grundläggande ekvationerna inom fluidmekaniken
+    för ideala och viskösa flöden. Inkompressibla flöden. Hydrostatisk jämvikt och stabilitet. Helmholtz
+    och Kelvins virvelsatser. Potentialströmning och komplex strömningspotential. Strömning runt cylindrar
+    och sfärer. Tvådimensionell vingteori. Analys av viskös strömning. Gränsskikt. Dimensionsanalys och
+    jämförelse med experimentella data. Typiska Reynoldstal för laminär och turbulent strömning. Grundläggande
+    turbulensteori. Ytvågor och interna vågor i fluider. Strömningsstabilitet. Kelvin-Helmholtz och Rayleigh-Taylor
+    instabilitet. Numerisk programvara inom strömningsläran.
+  instruction: Föreläsningar, gästföreläsning, lektioner och datorlaborationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (4 hp). Datorlaborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44949
+  sha256: c6337121122f2b6f53ef53597edc8423634324750a67f18147ea24c4f53019eb
+  id: '44949'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

@@ -1,0 +1,89 @@
+course: 5MU035
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Editionsteknik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-02-12'
+prerequisites:
+  text: Grundläggande behörighet samt grundläggande kunskaper i notläsning
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet samt grundläggande kunskaper i notläsning
+  learning_outcomes: Efter genomgången kurs skall studenten behärska grunderna i musikalisk editionsteknik
+    och moderna notationskonventioner och kunna förbereda en kritisk utgåva av musik från perioden 1600
+    - 1900.
+  content: |-
+    I kursen ingår följande inslag:
+
+    - översikt över några tongivande utgåvor och de synsätt som legat till grund för olika utgåvor av äldre musik
+
+    - genomgång av moderna notationsskonventioner
+
+    - genomgång av historiska notationskonventioner, 1600-1900, och problem vid överföringen till modern notskrift
+
+    - textkritisk metod: urval och värdering av källor; utformning av editionsprinciper och kritisk kommentar
+
+    - praktiska övningar med att förbereda utgåvor av äldre verk
+  instruction: Webbaserad undervisning med inläsning av lektioner och kurslitteratur samt praktiska övningsuppgifter.
+  assessment: |-
+    Inlämning av självständigt utförda editionsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39349
+  sha256: 21e09498b0fa7d891753a40ab8d80fc550fcd11eb887090715f1539ceeb123ec
+  id: '39349'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

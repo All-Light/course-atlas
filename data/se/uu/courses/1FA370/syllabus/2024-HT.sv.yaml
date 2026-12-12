@@ -1,0 +1,121 @@
+course: 1FA370
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Tillämpad djupinlärning i fysik och teknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för koncept inom djup maskininlärning (deep learning)
+- id: LO2
+  text: tillämpa djup maskininlärning för att lösa typiska problem inom fysik och teknik
+- id: LO3
+  text: designa och optimera nätverksarkitekturer för olika problem inom fysik eller teknik
+- id: LO4
+  text: jämföra resultat från djupinlärningsmodeller med experimentella data
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap med Introduktion till beräkningsvetenskap (F) och Linjär algebra
+    II. Kvantfysik/Kvantfysik F skall vara genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+        - kind: course
+          title: Kvantfysik F
+          code: 1FA535
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap med Introduktion till beräkningsvetenskap (F)
+    och Linjär algebra II. Kvantfysik/Kvantfysik F skall vara genomgången. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för koncept inom djup maskininlärning (deep learning)
+    - tillämpa djup maskininlärning för att lösa typiska problem inom fysik och teknik
+    - designa och optimera nätverksarkitekturer för olika problem inom fysik eller teknik
+    - jämföra resultat från djupinlärningsmodeller med experimentella data
+  content: Grundläggande djup maskininlärning. Generalisering, regularisering och validering. Optimering
+    och hyperparameterinställning. Konvolutionella neurala nätverk. Klassificering och regression. Visualisering
+    och avancerade metoder för datorseende. Autokodare. Generativa modeller, variationella autokodare,
+    generativa motståndarnätverk (generative adversarial networks). Tillämpningar inom fysik och teknik,
+    t.ex. bildigenkänning, analys av tidsseriedata, pulshöjdsanalysator, realtids-lågeffekts-på enheten-beräkningar
+    (tillämpningar inom IoT). Praktiska erfarenheter av att använda TensorFlow via Keras Python-gränssnitt.
+    Metoder för att verifiera förutsägelser från neurala nätverk, t.ex. genom oberoende experimentell
+    data från en laboratorieuppställning.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49539
+  sha256: f04a5a30415e817c4aa52dd75c626b40e9445a368a587a701b9faf80e24c9e36
+  id: '49539'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.629
+      decision: provisional
+      reasons:
+      - score 0.629 < 0.85 (residual_ratio 0.214)

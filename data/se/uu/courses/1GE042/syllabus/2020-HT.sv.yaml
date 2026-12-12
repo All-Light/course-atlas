@@ -1,0 +1,120 @@
+course: 1GE042
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Geomorfologi och jordens ytprocesser
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-09-26'
+learning_outcomes:
+- id: LO1
+  text: beskriva de exogena och endogena processerna i landskapet, deras betydelse för landformers utveckling,
+    samt särskilja de mekanismer som kontrollerar dessa processer
+- id: LO2
+  text: utvärdera hur variationer i klimat, tektonik och miljö påverkar utvecklingen av landformer
+- id: LO3
+  text: bedöma hur olika skalor i tid och rum påverkar geomorfologiska processer
+- id: LO4
+  text: förklara och tillämpa geomorfologiska metoder som används i forskningen idag
+prerequisites:
+  text: 120 hp med 90 hp geovetenskap alternativt teknik eller fysik. Dynamiska geosystem, 10 hp, eller
+    Klimatvariationer, 5 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp geovetenskap alternativt teknik
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Dynamiska geosystem
+          unresolved: true
+          credits: 10.0
+        - kind: course
+          title: Klimatvariationer
+          code: 1ME404
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 90 hp geovetenskap alternativt teknik eller fysik. Dynamiska geosystem,
+    10 hp, eller Klimatvariationer, 5 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - beskriva de exogena och endogena processerna i landskapet, deras betydelse för landformers utveckling, samt särskilja de mekanismer som kontrollerar dessa processer
+    - utvärdera hur variationer i klimat, tektonik och miljö påverkar utvecklingen av landformer
+    - bedöma hur olika skalor i tid och rum påverkar geomorfologiska processer
+    - förklara och tillämpa geomorfologiska metoder som används i forskningen idag
+  content: Under kursen behandlas olika aspekter inom geomorfologi och jordens ytprocesser såsom; grundläggande
+    principer; landformers utveckling i olika rums- och tidsperspektiv; exogena och endogena processer
+    och deras växelverkan som formar landskapet; geomorfologiska forskningsmetoder; denudation och långsiktig
+    landskapsutveckling. Kursen behandlar olika geomorfologiska sammanhang såsom fluvial-, kust-, aeolian
+    och periglacial sammanhang och samspelet mellan dessa och klimat. Kursen innehåller fält- och laboratoriemetoder
+    som är relevanta för geomorfologi.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier, uppsatsskrivande, övningar och
+    exkursion.
+  assessment: |-
+    Examinationen är uppdelad på en skriftlig tentamen 5 hp, deltagande i exkursioner, övningar och seminarier 2 hp samt uppsats 3 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  transitional: Exkursionen är förenad med rese- och boendekostnader för studenten.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41774
+  sha256: 9934046396e3cc66e8389ee2908354a9a47e577d874c0af9b90720fc539b35a8
+  id: '41774'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.574
+      decision: review
+      reasons:
+      - score 0.574 < 0.85 (residual_ratio 0.217)

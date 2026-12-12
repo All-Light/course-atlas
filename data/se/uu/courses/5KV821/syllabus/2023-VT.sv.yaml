@@ -1,0 +1,79 @@
+course: 5KV821
+institution: uu
+lang: sv
+valid_from: 2023-VT
+title: Japans konst, arkitektur och visuella kultur
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Konstvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-11-22'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: Efter genomgången kurs ska studenterna ha grundläggande kunskaper om Japans konst,
+    arkitektur och visuella kultur och kunna beskriva, analysera och tolka japanska bilder och byggnader.
+  content: Kursen ger en översikt av den japanska konstens och arkitekturens historia från tidiga shintohelgedomar
+    och buddistiska tempel till dagens visuella konstformer och populärkulturella fenomen som manga och
+    anime.
+  instruction: Undervisningen sker i form av nätbaserade seminarier.
+  assessment: |-
+    Examination sker i form av skriftlig uppgift samt genom deltagande i övningar och seminarier. Som betyg på kursen används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i examen med annan kurs, vars innehåll helt eller delvis överensstämmer
+    med innehållet i denna kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46342
+  sha256: a442062c16ba44afc0e6d79bb100157a8a1897c23c55bdb5171c8faf52ce305f
+  id: '46342'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

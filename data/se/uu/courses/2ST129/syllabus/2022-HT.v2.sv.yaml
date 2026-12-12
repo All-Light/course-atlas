@@ -1,0 +1,120 @@
+course: 2ST129
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Maskininlärning
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-10-14'
+learning_outcomes:
+- id: LO1
+  text: vara väl förtrogen med ett stort antal maskininlärningsmodeller
+- id: LO2
+  text: kunna använda metoder för att utvärdera och förbättra prediktiva modeller
+- id: LO3
+  text: kunna beskriva och diskutera etiska aspekter på big data och black box-modeller
+- id: LO4
+  text: kunna hantera stora data
+- id: LO5
+  text: kunna träna och använda maskininlärningsmodeller i programspråket R
+- id: LO6
+  text: kunna träna och använda neurala nätverk med Keras/Tensorflow
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik", alternativt 120 hp inklusive 60 hp statistik samt 30 hp matematik
+    och/eller datavetenskap. 7,5 hp programmering i R, Python eller Julia.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik"
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik", alternativt 120 hp inklusive 60 hp statistik
+    samt 30 hp matematik och/eller datavetenskap. 7,5 hp programmering i R, Python eller Julia.
+  learning_outcomes: |-
+    En student som gått utbildningen skall:
+
+    - vara väl förtrogen med ett stort antal maskininlärningsmodeller
+    - kunna använda metoder för att utvärdera och förbättra prediktiva modeller
+    - kunna beskriva och diskutera etiska aspekter på big data och black box-modeller
+    - kunna hantera stora data
+    - kunna träna och använda maskininlärningsmodeller i programspråket R
+    - kunna träna och använda neurala nätverk med Keras/Tensorflow
+  content: |-
+    Regulariserad regression, närmsta-grannar-metoder, beslutsträd, ensemblemodeller, bagging, out-of-sample-utvärdering, hantering av stora datamängder, etiska frågor kring big data och
+
+    prediktiva modeller, metoder för genomskinlig maskininlärning, samt neurala nätverk: arkitekturer, gradient descent, generativa modeller, regularisering och adversarial examples.
+  instruction: Undervisning ges i form av föreläsningar, datorövningar och/eller seminarier.
+  assessment: Examinationen sker genom redovisning skriftligt och/eller muntligt av obligatoriska inlämningsuppgifter.
+  other_directives: Kursen ingår i masterprogrammet i Statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48079
+  sha256: 56ffa051aadceadc7942dca22c78aecd7ab96ccc25c5a1265aafd2a1b2b9dd31
+  id: '48079'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.745
+      decision: provisional
+      reasons:
+      - score 0.745 < 0.85 (residual_ratio 0.136)

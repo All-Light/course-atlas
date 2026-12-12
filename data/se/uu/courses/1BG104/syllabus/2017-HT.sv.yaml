@@ -1,0 +1,126 @@
+course: 1BG104
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Kvantitativ biologi
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-04-27'
+learning_outcomes:
+- id: LO1
+  text: tillämpa matematik och statistik för att beskriva och lösa biologiska problem
+- id: LO2
+  text: formulera, värdera och analysera biologiska modeller
+- id: LO3
+  text: redovisa resultat och slutsatser såväl muntligt som skriftligt
+modules:
+- name: Aktivt deltagande på seminarier, muntlig presentation av grupparbete och skriftliga prov
+  credits: 5.0
+prerequisites:
+  text: 30 hp kemi samt Organismernas evolution och mångfald, 10 hp, Biologens kompetenser och det vetenskapliga
+    arbetssättet, 5 hp, Molekylärbiologi och genetik, 10 hp, och Mikrobiologi med infektionsbiologi, 5
+    hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Organismernas evolution och mångfald
+          code: 1BG100
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Biologens kompetenser och det vetenskapliga arbetssättet
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Molekylärbiologi och genetik
+          code: 1BG113
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Mikrobiologi
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: 30 hp kemi samt Organismernas evolution och mångfald, 10 hp, Biologens kompetenser
+    och det vetenskapliga arbetssättet, 5 hp, Molekylärbiologi och genetik, 10 hp, och Mikrobiologi med
+    infektionsbiologi, 5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - tillämpa matematik och statistik för att beskriva och lösa biologiska problem
+    - formulera, värdera och analysera biologiska modeller
+    - redovisa resultat och slutsatser såväl muntligt som skriftligt.
+  content: Samband mellan organismers massa och volym, kroppsarea och volym samt metabolisk hastighet
+    och kroppsstorlek. Fyllotaxi och gyllene snittet. Deterministisk och stokastisk populationsdynamik
+    för en art i diskret respektive kontinuerlig tid. Dynamik i strukturerade populationer. Predator-bytemodeller.
+    Biokemisk kinetik och cellcykeln. Beskriva och analysera biologisk variation med statistiska modeller.
+    Utifrån biologiska problemställningar välja metoder för hypotesprövning, samt att göra biologiskt
+    adekvata tolkningar av resultat därav.
+  instruction: Undervisningen sker i form av föreläsningar, datorbaserade laborationers, seminarier och
+    grupparbeten. Deltagande i samtliga seminarier och grupparbeten är obligatoriskt.
+  assessment: Kursen examineras genom aktivt deltagande på seminarier, muntlig presentation av grupparbete
+    och skriftliga prov (5 hp).
+  other_directives: Kursen schemaläggs i kombination med kursen 1MA003 Matematik och statistik för biologer
+    NV1, 10 hp. Kurserna ges parallellt under studieperioden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34729
+  sha256: 54bd69e429bc8cf1d5aba1bc763f23698cbac1b95c1d582719c410fc378e54d8
+  id: '34729'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.787
+      decision: provisional
+      reasons:
+      - score 0.787 < 0.85 (residual_ratio 0.042)

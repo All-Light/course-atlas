@@ -1,0 +1,128 @@
+course: 1MA148
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Tillämpad matematik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: lösa typiska problem inom de områden som kursen behandlar
+- id: LO2
+  text: analysera och kvalitativt beskriva uppförandet hos lösningar till dynamiska system och differentialekvationer
+- id: LO3
+  text: ge matematiska formuleringar av de mest relevanta problemen i tillämpad matematik som behandlas
+    i kursen
+prerequisites:
+  text: 120 hp varav 30 hp matematik. Linjär algebra II genomgången. Flervariabelanalys eller Flervariabelanalys
+    M genomgången. Ordinära differentialekvationer I eller Transformmetoder genomgången. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Ordinära differentialekvationer I
+          code: 1MA032
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 30 hp matematik. Linjär algebra II genomgången. Flervariabelanalys
+    eller Flervariabelanalys M genomgången. Ordinära differentialekvationer I eller Transformmetoder genomgången.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - lösa typiska problem inom de områden som kursen behandlar;
+    - analysera och kvalitativt beskriva uppförandet hos lösningar till dynamiska system och differentialekvationer;
+    - ge matematiska formuleringar av de mest relevanta problemen i tillämpad matematik som behandlas i kursen.
+  content: |-
+    Kursen ger en introduktion till ett antal moderna metoder och tekniker i tillämpad matematik via exempel hämtade från tillämpade ämnesområden. Den består av följande moment:
+
+    - Dynamiska system;
+    - Störningsmetoder;
+    - Varationskalkyl;
+    - Introduktion till teorin för partiella differentialekvationer;
+    - Sturm-Liouville problem och egenfunktionsutvecklingar;
+    - Integralekvationer.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45563
+  sha256: 848fe02c6a16442cd8a43367fcc66060fd7bbf1ede12c700aaef5db0c620c917
+  id: '45563'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

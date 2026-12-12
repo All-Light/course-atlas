@@ -1,0 +1,101 @@
+course: 5HE501
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: 'Hebreiska: breddningskurs i semitiskt tillvalsspråk'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitiska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-12-20'
+prerequisites:
+  text: Kandidatexamen med ett språkvetenskapligt ämne som huvudområde. Dessutom krävs kunskaper i svenska
+    och engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen med ett språkvetenskapligt ämne som huvudområde. Dessutom krävs kunskaper
+    i svenska och engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    Avseende delkurs 1: Klassisk hebreisk grammatik och text i ett semitiskt perspektiv
+
+    Genomföra en kontrastiv beskrivning av hebreiskans morfologi eller syntax mot bakgrunden av andra centralsemitiska språk, samt
+
+    det som anges i målbeskrivningen för delkursen Grundkurs i hebreiska inom Hebreiska A1
+
+    Avseende delkurs 2: Bibelhebreiska
+
+    Det som anges i målbeskrivningen för delkursen Bibelhebreiska, 15 hp, inom Hebreiska A1
+  content: |-
+    Delkurs 1: Klassisk hebreisk grammatik och text i ett semitiskt perspektiv, 5 hp
+
+    Delkurs 2: Bibelhebreiska, 10 hp
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: |-
+    De komparativa momenten examineras i form av en fördjupningsuppgift om 5-10 sidor, som företrädesvis behandlar ett eller flera särdrag i hebreiskans språkstruktur i ett semitiskt perspektiv. I övrigt sker examination i enlighet med vad som anges för Bibelhebreiska I (5HE104), Bibelhebreiska II (5HE106) och Bibelhebreiska III (5HE107). För VG på hela kursen, krävs VG på minst 10 hp av kurserna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41082
+  sha256: 4952b4d919afebe63ea0e8f5ba63fa6ba8ec12364ed7ec2574365a9b8fdf570e
+  id: '41082'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 10.0 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.23
+      decision: review
+      reasons:
+      - score 0.23 < 0.85 (residual_ratio 0.48)

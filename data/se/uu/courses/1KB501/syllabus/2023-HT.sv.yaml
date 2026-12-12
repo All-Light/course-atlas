@@ -1,0 +1,122 @@
+course: 1KB501
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kvantmekanik och kemisk bindning I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kemi
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för kvantmekanikens grundläggande principer och begrepp
+- id: LO2
+  text: lösa Schrödingerekvationen för modellsystem av betydelse inom molekylfysik och kemi
+- id: LO3
+  text: beskriva kemisk bindning kvantmekaniskt med hjälp av molekylorbitalteori
+- id: LO4
+  text: ge exempel på kvantmekaniska tillämpningar inom teknik och samhälle
+modules:
+- name: Skriftligt prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+  credits: 4.0
+- name: Laborationerna motsvarar
+  credits: 1.0
+prerequisites:
+  text: 5 hp kemi. Envariabelanalys. Linjär algebra och geometri eller Algebra och geometri. Kurser i
+    flervariabelanalys 5 hp och mekanik 5 hp ska vara genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: flervariabelanalys
+          code: 1MA016
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: mekanik
+          code: 1FA104
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: ska vara genomgångna
+sections:
+  entry_requirements: 5 hp kemi. Envariabelanalys. Linjär algebra och geometri eller Algebra och geometri.
+    Kurser i flervariabelanalys 5 hp och mekanik 5 hp ska vara genomgångna.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för kvantmekanikens grundläggande principer och begrepp.
+    - lösa Schrödingerekvationen för modellsystem av betydelse inom molekylfysik och kemi.
+    - beskriva kemisk bindning kvantmekaniskt med hjälp av molekylorbitalteori.
+    - ge exempel på kvantmekaniska tillämpningar inom teknik och samhälle.
+  content: Kvantmekaniken relevans inom kemin. Kvantmekanikens formalism. Våg-partikeldualism. Schrödingerekvationen,
+    vågfunktioner och sannolikhetstolkningen. Heisenbergs osäkerhetsrelation. Partikel i låda. Molekylvibrationer
+    och den harmoniska oscillatorn. Rörelsemängdsmoment och spinn. Väteatomen. Atomorbitaler. Det periodiska
+    systemet. Störningsteori och variationsmetoden. Atomära egenskaper. Hartree-Fock-metoden. Spinn-bankoppling.
+    Termsymboler. Hunds regler. Born-Oppenheimer-approximationen. Molekylorbitaler. Diatomära molekyler.
+    Kvantmekanikens tillämpning i näringsliv och samhälle.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftligt prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar 4 hp. Laborationerna motsvarar 1 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47885
+  sha256: 530b14b2961ef35cc6e8e2e0bf9f432a12ae85bb2db69cdb6dd6572f882e3d20
+  id: '47885'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

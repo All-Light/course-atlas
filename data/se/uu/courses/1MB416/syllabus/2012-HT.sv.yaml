@@ -1,0 +1,120 @@
+course: 1MB416
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Kunskapsbaserade system inom bioinformatik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-04-27'
+learning_outcomes:
+- id: LO1
+  text: använda och beskriva definitioner och matematisk notation för information - och beslutssystem,
+    rough sets samt regelsystem
+- id: LO2
+  text: använda andra metoder för maskininlärning såsom klustring och beslutsträd, samt sätta dessa i
+    relation till regelbaserade metoder
+- id: LO3
+  text: tillämpa kunskaper inom regelsystem och Monte Carlo-baserade egenskapsselektion för att formulera
+    och lösa klassifikationsproblem inom livsvetenskaperna
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Projekt
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive Bioinformatisk metodik, Sannolikhet och statistik, Programmeringsteknik II och
+    Databasteknik I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          code: 1DL301
+sections:
+  entry_requirements: 120 hp inklusive Bioinformatisk metodik, Sannolikhet och statistik, Programmeringsteknik
+    II och Databasteknik I.
+  learning_outcomes: |-
+    Kursen syftar till att ge kunskap och förståelse för hur logik-baserade metoder kan användas för att stödja konstruktion av kunskapsbaserade system inom livsvetenskaperna med utgång i stora mängder av data såsom t.ex. genexpressions-, molekylära interaktions-, annotationsdata och kombinationer av kliniska och genomiska data. Kursen skall skapa en fördjupad förståelse för hur avancerade lärande system kan användas för att lösa bioinformatiska problem.
+
+    Efter godkänd kurs skall studenten kunna
+
+    - använda och beskriva definitioner och matematisk notation för information - och beslutssystem, rough sets samt regelsystem
+    - använda andra metoder för maskininlärning såsom klustring och beslutsträd, samt sätta dessa i relation till regelbaserade metoder
+    - tillämpa kunskaper inom regelsystem och Monte Carlo-baserade egenskapsselektion för att formulera och lösa klassifikationsproblem inom livsvetenskaperna
+  content: 'Introduktion till booleska funktioner. Transformation och förenkling av booleska uttryck.
+    Information, beslutsystem och rough sets. Egenskaper och dess syntes och urval. Träning och validering
+    av modeller. Statiska egenskaper av modeller. Exempel av tillämpningar inom livsvetenskaperna inkluderar:
+    klassificering med hjälp av expressionsdata, prediktering av genfunktion från expressionstidsprofiler
+    och genomiska databaser, modellering av transkriptionsmekanismer, ligandreceptor bindningar, drogresistens,
+    prediktering av proteinfunktion från struktur och modellering med hjälp av kliniska och genomiska
+    data. Föreläsningarna varvas med datorlaborationer med verkliga och syntetiska data. Ontologier. Pubmed.
+    Maskininlärning: klustring, rough sets och beslutsträd, Monte Carlo-baserad egenskapsselektion, statistisk
+    modellgiltighet och signifikans.'
+  instruction: Föreläsningar, datorövningar, projekt och inlämningsuppgifter.
+  assessment: Skriftligt prov vid kursens slut (3 hp). Inlämningsuppgifter (1 hp) och projekt (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25257
+  sha256: 3c85eda5a4ef903f573a8db7b5cb8d5f6571086bed69ff8fb479f2a333f2538f
+  id: '25257'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

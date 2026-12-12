@@ -1,0 +1,106 @@
+course: 1FA006
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Avancerad tillämpad djupinlärning inom fysik och teknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: skapa och designa olika avancerade neurala nätverksarkitekurer inom Keras och PyTorch skräddarsydda
+    för problem inom fysik och teknik
+- id: LO2
+  text: läsa, förstå och hantera komplexa datamängder och förbereda dessa för att träna neurala nätverk
+- id: LO3
+  text: identifiera vilka djupinlärningsverktyg som är lämpliga för olika specifika problem och tillämpa
+    dessa verktyg för att lösa problemen på ett ändamålsenligt sätt
+prerequisites:
+  text: 120 hp inom naturvetenskap/teknik. Tillämpad djupinlärning inom fysik och teknik. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: course
+          title: djupinlärning
+          code: 1RT720
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom naturvetenskap/teknik. Tillämpad djupinlärning inom fysik och teknik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter avklarad kurs skall studenten kunna
+
+    - skapa och designa olika avancerade neurala nätverksarkitekurer inom Keras och PyTorch skräddarsydda för problem inom fysik och teknik
+    - läsa, förstå och hantera komplexa datamängder och förbereda dessa för att träna neurala nätverk
+    - identifiera vilka djupinlärningsverktyg som är lämpliga för olika specifika problem och tillämpa dessa verktyg för att lösa problemen på ett ändamålsenligt sätt
+  content: Avancerade djupa inlärningsarkitekturer och begrepp såsom Grafiska Neurala Nätverk, Transformer,
+    Generativa modeller (GANs och diffusions-modeller), Normaliseringsflöden, osäkerhetsprognoser, kvantiserade
+    nätverk, stora språkmodeller och text-till-bild. Tolkningsbarhet, etik och hållbarhet inom djup inlärning.
+    Praktiska färdigheter i att använda vanliga djupinlärningsbibliotek och verktyg (TensorFlow/KERAS,
+    PyTorch, JAX, scikit-learn, tensorboard, dataladdare och datapipelines). Alla ämnen kommer att studeras
+    med exempel från toppmodern forskning inom fysik och teknik.
+  instruction: Föreläsningar och övningstillfällen
+  assessment: Inlämningsuppgifter
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49839
+  sha256: ca58ca43f901155ef211ef3e31cb7e8df6cd43e2e4b4f8c67987d2f17d9d5e13
+  id: '49839'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.397
+      decision: review
+      reasons:
+      - score 0.397 < 0.85 (residual_ratio 0.368)

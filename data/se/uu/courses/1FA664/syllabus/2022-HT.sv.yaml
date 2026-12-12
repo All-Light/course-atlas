@@ -1,0 +1,114 @@
+course: 1FA664
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Fotonik och kvantoptik I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kvantteknologi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Genomgångna kurser Kvantmekanik och Fasta tillståndets fysik
+    I/F. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Genomgångna kurser Kvantmekanik och Fasta tillståndets
+    fysik I/F. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    ● identifiera och beskriva kvantoptiska fenomen i olika system,
+
+    ● bygga fysikaliska modeller av kvantoptiska fenomen,
+
+    ● undersöka kvantoptiska fenomen kvalitativt och kvantitativt,
+
+    ● tillämpa principerna och metoderna för kvantoptik och fotonik för att analysera växelverkan mellan fotoner och materia,
+
+    ● ge exempel på tillämpningar av kvantoptik och fotonik samt förklara de underliggande begreppen,
+
+    ● lösa problem inom fotonik och kvantoptik både skriftligt och muntligt.
+  content: Ljus som vågor, strålar och fotoner. Kvantisering av fri strålning och Hamiltonianen för kvantiserad
+    strålning. Enfotonvågpaket. Spontan parametrisk nedkonvertering. Tillämpningar såsom detektorer och
+    ljuskällor. Rörelsemängd och rörelsemängdsmoment för strålning. Grundtillståndet för kvantstrålning,
+    vakuumfluktuationer, Casimir effekten. Singelmode och multimode kvantstrålning. Klämda tillstånd och
+    sammanflätade polarisationstillstånd hos fotoner. Kvantinformation.
+  instruction: Föreläsningar, datorsimuleringar, laborationer, lektionsövningar
+  assessment: |-
+    Skriftliga inlämningsuppgifter och problemlösningsseminarier.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45988
+  sha256: 9396c6d121d4aacfe9f461cb54da28871239c1eebc9dfdc46c190f7f7a1c6395
+  id: '45988'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

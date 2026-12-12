@@ -1,0 +1,108 @@
+course: 1GE100
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: GIS och fjärranalys
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grunderna i geografisk information system (GIS) och närliggande områden som geodesi
+    och fjärranalys
+- id: LO2
+  text: välja ut och samla in både primära och sekundära rumsliga data för användning i GIS
+- id: LO3
+  text: hantera och analysera digitala data i raster- och vektorformat
+- id: LO4
+  text: beskriva hur vanligt förekommande analysmetoder fungerar
+- id: LO5
+  text: skapa och presentera ett GIS projekt
+modules:
+- name: Examinationen är uppdelad på en skriftlig tentamen
+  credits: 6.0
+- name: Övningar
+  credits: 2.0
+- name: Ett projektarbete
+  credits: 2.0
+prerequisites:
+  text: 30 hp geovetenskap, teknik/naturvetenskap eller geografi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+sections:
+  entry_requirements: 30 hp geovetenskap, teknik/naturvetenskap eller geografi.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grunderna i geografisk information system (GIS) och närliggande områden som geodesi och fjärranalys
+    - välja ut och samla in både primära och sekundära rumsliga data för användning i GIS
+    - hantera och analysera digitala data i raster- och vektorformat
+    - beskriva hur vanligt förekommande analysmetoder fungerar
+    - skapa och presentera ett GIS projekt.
+  content: 'Under kursen behandlas olika aspekter inom geoinformatik såsom; Koordinatsystem och projektioner;
+    rumsliga datamodeller och deras uppbyggnad; geografisk databasteknik; dataförsörjning för geografiska
+    informationssystem: digitala kartor, digitalisering, och inmätning med geodetiska instrument; grundläggande
+    kartografisk metodologi; grundläggande geodesi; grundläggande fjärranalys; tematisk klassificering
+    av multispektral data.'
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och övningar. Kursen innehåller
+    också ett problemorienterat projektarbete som utförs i grupper. På kursen förekommer ämnesintegrerad
+    kommunikationsträning med återkoppling och självvärdering.
+  assessment: |-
+    Examinationen är uppdelad på en skriftlig tentamen 6 hp samt övningar 2 hp och ett projektarbete 2 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46272
+  sha256: 7bf4dba726faa35081c62963e812974b97a9db2f4d0b1d951f60d9c5963badae
+  id: '46272'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

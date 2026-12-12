@@ -1,0 +1,105 @@
+course: 4PE063
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Barn- och ungdomshistoria
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Barn- och ungdomsvetenskap
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-11-16'
+learning_outcomes:
+- id: LO1
+  text: förstå hur samhällets förändring bidragit till förändrade levnadsförhållanden för och förändrad
+    syn på barn och unga
+- id: LO2
+  text: visa förtrogenhet med specifika metoder inom barn- och ungdomshistoria
+- id: LO3
+  text: visa förtrogenhet med teoretiska perspektiv inom barn- och ungdomshistoria
+- id: LO4
+  text: genomföra vetenskaplig analys med utgångspunkt i historiskt källmaterial, teori och metoder med
+    relevans för barn- och ungdomshistoria
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp. Dessutom krävs kunskaper i svenska och engelska motsvarande
+    vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp. Dessutom krävs kunskaper i svenska och engelska
+    motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Kursen ger en fördjupad bild av såväl barn och ungdomars levnadsförhållanden genom historien som den förändrade synen på barndom och ungdomstid. Syftet är att studenten ska tillägna sig en förstående för hur den historiska utvecklingen bidragit till dessa förändringar.
+
+    Kursen ger även fördjupade kunskaper inom metodologiska och teoretiska perspektiv inom barn- och ungdomshistoria. I kursen ingår analys av historiska källmaterial.
+
+    Efter genomförd kurs skall studenten kunna
+
+    - förstå hur samhällets förändring bidragit till förändrade levnadsförhållanden för och förändrad syn på barn och unga
+    - visa förtrogenhet med specifika metoder inom barn- och ungdomshistoria
+    - visa förtrogenhet med teoretiska perspektiv inom barn- och ungdomshistoria
+    - genomföra vetenskaplig analys med utgångspunkt i historiskt källmaterial, teori och metoder med relevans för barn- och ungdomshistoria
+  content: |-
+    - Barndomens och ungdomens föränderlighet
+    - Källmaterial och metoder i historiska studier av barn och unga
+    - Teoretiska perspektiv på historiska studier av barn och unga
+    - Analys av historiska källmaterial relevanta för barn- och ungdomshistoria
+  instruction: Föreläsningar och seminarier.
+  assessment: Kursen examineras skriftligt. Om särskilda skäl finns får examinator göra undantag från
+    det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan
+    t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50081
+  sha256: 22cfb22a8be12e4ba6884703c8b02a4e9b627b29ae485323839f732fb56bb8b3
+  id: '50081'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.4
+      decision: review
+      reasons:
+      - score 0.4 < 0.85 (residual_ratio 0.333)

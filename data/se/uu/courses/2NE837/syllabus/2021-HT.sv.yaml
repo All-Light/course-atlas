@@ -1,0 +1,103 @@
+course: 2NE837
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Avancerad offentlig ekonomi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2020-12-01'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp I nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp I nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp I nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: |-
+    Efter avslutad kurs förväntas studenten kunna:
+
+    Teoretiskt analysera, förklara and självständigt härleda centrala resultat inom offentlig ekonomi
+
+    Identifiera relevanta empiriska metoder och datamängder för att besvara viktiga frågor inom offentlig ekonomi
+
+    Visa på förmåga att läsa och förstå forskningsartiklar i offentlig ekonomi och diskutera dessa i lärosalenTillämpa kunskaperna som förvärvats i kursen på verkliga ekonomiska problem och genom att kombinera teori och empiri utvärdera argument som förekommer i den offentliga debatten.
+  content: |-
+    Syftet med denna kurs är att diskutera den optimala utformningen av skatter och socialförsäkringar. Teoretiska modeller kombineras med empiriska analyser. Kursen belyser avvägningen mellan å ena sidan skatters skadliga effekter på ekonomin, och å andra sidan skatters nödvändiga roll att finansiera den offentliga sektorns åtaganden och åstadkomma en rättvis inkomstfördelning. Innehållet sträcker sig från grundläggande teorifrågor till aktuella frågor på den politiska agendan i Sverige och andra länder.
+
+    I kursen analyseras bland annat:
+
+    - Fördelningen av inkomster och förmögenhet
+    - Utformningen av skatter och offentlig politik
+    - Beteendeförändringar till följd av ekonomisk politik
+    - Interna och externa effekter, beteendeekonomi
+    - Aktuella frågor och nya rön inom offentlig ekonomi
+  instruction: Undervisning kommer huvudsakligen ske genom föreläsningar, seminarier och räkneövningar.
+  assessment: Kursen examineras genom obligatoriska räkneövningar, seminarier och ett PM. Kursen betygssätts
+    baserat på en helhetsbedömning av kursens olika delar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44476
+  sha256: 91e549b77cb2f013c7bd85bbf945ec8a3eb12defc6a3fb25b23fdd2b48c074af
+  id: '44476'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

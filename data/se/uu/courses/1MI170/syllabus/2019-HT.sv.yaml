@@ -1,0 +1,105 @@
+course: 1MI170
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Hållfasthetslära med FEM
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beräkna huvudspänningar, huvudtöjningar samt huvudriktningar vid ett tre-dimensionellt spänningstillstånd
+- id: LO2
+  text: använda effektivspänning enligt von Mises och enligt Tresca för dimensionering mot plasticitet
+    och brott
+- id: LO3
+  text: identifiera, angripa och lösa hållfasthetstekniska problem från skilda delar av hållfasthetsläran
+    med stöd av FEM-beräkningsprogram
+- id: LO4
+  text: bedöma rimligheten av resultat simulerat med FEM-beräkningsprogram
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 30 hp, inklusive grundkurs i hållfasthetslära.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: hållfasthetslära
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+sections:
+  entry_requirements: 30 hp, inklusive grundkurs i hållfasthetslära.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beräkna huvudspänningar, huvudtöjningar samt huvudriktningar vid ett tre-dimensionellt spänningstillstånd
+    - använda effektivspänning enligt von Mises och enligt Tresca för dimensionering mot plasticitet och brott,
+    - identifiera, angripa och lösa hållfasthetstekniska problem från skilda delar av hållfasthetsläran med stöd av FEM-beräkningsprogram,
+    - bedöma rimligheten av resultat simulerat med FEM-beräkningsprogram.
+  content: 'Två- och tredimensionella spännings- och deformationstillstånd: Hookes generaliserade lag:
+    elastisk energi. Hållfasthets- och dimensioneringskriterier. FEM-beräkningar.'
+  instruction: Föreläsningar, lektioner och FEM-laborationer.
+  assessment: |-
+    Skriftligt prov (3 hp) samt inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40487
+  sha256: 9677917cd7c0220916bb78078254de6b517553cb83bbf61a5ef9da90de7235d0
+  id: '40487'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.2)

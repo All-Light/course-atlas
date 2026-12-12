@@ -1,0 +1,106 @@
+course: 5MU137
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Musikteori 2
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2008-10-20'
+learning_outcomes:
+- id: LO1
+  text: på en mycket elementär nivå kunna instrumentera för orkester
+- id: LO2
+  text: kunna förstå och använda stegbeteckningar och generalbasbeteckningar
+- id: LO3
+  text: kunna skriva ut ett generalbasackompanjemang efter generalbasnotation
+- id: LO4
+  text: kunna transkribera en melodi, bas och ackord från klingande musikexempel (durmolltonalmusik)
+- id: LO5
+  text: kunna genomföra elementära Schenkeranalyser
+prerequisites:
+  text: Musikteori 1 eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikteori 1
+          code: 5MU026
+    equivalent_ok: true
+sections:
+  entry_requirements: Musikteori 1 eller motsvarande kunskaper.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten
+
+    - på en mycket elementär nivå kunna instrumentera för orkester,
+
+    - kunna förstå och använda stegbeteckningar och generalbasbeteckningar,
+
+    - kunna skriva ut ett generalbasackompanjemang efter generalbasnotation,
+
+    - kunna transkribera en melodi, bas och ackord från klingande musikexempel (durmolltonalmusik)
+
+    - kunna genomföra elementära Schenkeranalyser,
+  content: |-
+    Moment 1: Generalbassats 3 högskolepoäng
+
+    Moment 2: Gehörsträning (transkription) 2 högskolepoäng
+
+    Moment 3: Stegbeteckningar 2 högskolepoäng
+
+    Moment 4. Instrumentationens grunder 2 högskolepoäng
+
+    Moment 5: En introduktion till Schenkeranalysen 6 högskolepoäng
+  instruction: Undervisningen är helt webbaserad. Viss personlig handledning kan ges. Man kan läsa kursen
+    helt på distans.
+  assessment: I denna kurs tillämpas löpande examination i form av inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15411
+  sha256: 74efcf01c2646afb79e461b2af7cd538580fb732cfa1f5a2e2cf1d514e38ce4b
+  id: '15411'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Generalbassats'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

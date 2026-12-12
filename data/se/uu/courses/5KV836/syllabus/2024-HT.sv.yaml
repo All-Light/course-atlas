@@ -1,0 +1,93 @@
+course: 5KV836
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Landskapsbildens historia
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Konstvetenskap
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-10-23'
+prerequisites:
+  text: 120 hp, varav minst 90 hp inom ett historisk-filosofiskt, samhällsvetenskapligt eller tekniskt-
+    naturvetenskapligt huvudområde.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: ett historisk-filosofiskt
+sections:
+  entry_requirements: 120 hp, varav minst 90 hp inom ett historisk-filosofiskt, samhällsvetenskapligt
+    eller tekniskt- naturvetenskapligt huvudområde.
+  learning_outcomes: Efter avslutad kurs ska studenten kunna redogöra för vad som utmärker västerländska
+    landskapsbilder under olika perioder från medeltiden fram till idag. Studenten ska vidare kunna sätta
+    landskapsbilderna i relation till samtida behov och föreställningar inom kultur och samhälle.
+  content: Kursen tar sin utgångspunkt i den västerländska landskapsbildens uppkomst i sen medeltid och
+    följer sedan dess fortsatta utveckling fram till våra dagar. Kursen behandlar vidare hur övergripande
+    samhälleliga och kulturella fenomen som urbanisering, modernitet och skapandet av nationalstater inverkat
+    på uppfattningen av landskap och på landskapsbilder. Landskapsbilden som fenomen problematiseras och
+    sätts i relation till växlande användningar.
+  instruction: Kursen ges som nätbaserad utbildning. Undervisningen meddelas i form av chattseminarier
+    och introducerande texter och anvisningar. Annan kontakt med läraren, till exempel via telefon, mail
+    eller forum kan också förekomma i mån av behov.
+  assessment: |-
+    Skriftlig tentamen. Som betyg på kursen används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i examen med annan kurs, vars innehåll helt eller delvis överensstämmer
+    med innehållet i denna kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49760
+  sha256: 548fc13c1a0ffb7f740d78a685f220a58cca9a48033e80d03f8bdd476febf0ad
+  id: '49760'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

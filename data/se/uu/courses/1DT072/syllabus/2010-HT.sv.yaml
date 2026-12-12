@@ -1,0 +1,97 @@
+course: 1DT072
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Säkra datorsystem I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för betydelsen av grundläggande begrepp såsom t.ex. identifiering, äkthet, åtkomstkontroll
+    och informationsflödeskontroll, för säkerheten i datorsystem samt förklara grundläggande teorier och
+    principer för dessa
+- id: LO2
+  text: förklara några teoretiska modeller för säkerhet
+- id: LO3
+  text: identifiera styrkor och svagheter i säkerheten för datorsystem
+prerequisites:
+  text: 120 hp inklusive minst 30 hp i datavetenskap inklusive operativsystem och matematik 20 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+sections:
+  entry_requirements: 120 hp inklusive minst 30 hp i datavetenskap inklusive operativsystem och matematik
+    20 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för betydelsen av grundläggande begrepp såsom t.ex. identifiering, äkthet, åtkomstkontroll och informationsflödeskontroll, för säkerheten i datorsystem samt förklara grundläggande teorier och principer för dessa
+    - förklara några teoretiska modeller för säkerhet
+    - identifiera styrkor och svagheter i säkerheten för datorsystem
+  content: Tekniska aspekter på datasäkerhet. Grundläggande principer och teoretiska modeller för säkerhet,
+    som identifiering, äkthet, åtkomstkontroll och informationsflödeskontroll.
+  instruction: Föreläsningar, seminarier, laborationer, uppgifter.
+  assessment: Kursen examineras kontinuerligt genom muntlig och skriftlig redovisning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20298
+  sha256: ed0b78e43ae9053698786fe0df36e7e8fbdfe2d0e80c94153d5321b3be9cdc1d
+  id: '20298'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

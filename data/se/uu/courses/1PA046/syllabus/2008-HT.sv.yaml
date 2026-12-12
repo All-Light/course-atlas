@@ -1,0 +1,89 @@
+course: 1PA046
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Dinosauriernas tidsålder
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-04-16'
+learning_outcomes:
+- id: LO1
+  text: nyckelhändelser i jordens och livets utveckling, framförallt under dinosauriernas tidsålder
+- id: LO2
+  text: för de grundläggande geologiska och biologiska händelser som styrt denna utveckling
+- id: LO3
+  text: diversitetsförändringar och massutdöenden under dinosauriernas tidsålder
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Efter kursen ska studenten kunna förstå och redogöra för
+
+    - nyckelhändelser i jordens och livets utveckling, framförallt under dinosauriernas tidsålder
+    - för de grundläggande geologiska och biologiska händelser som styrt denna utveckling
+    - diversitetsförändringar och massutdöenden under dinosauriernas tidsålder
+  content: En introduktion till jordens och livets utveckling, med tonvikt på dinosauriernas tidsålder.
+    Moderna teorier om dinosauriernas ursprung, utveckling och död och andra samtida ryggradsdjur presenteras
+    med Nordens största samling av dinosaurier som utgångspunkt.
+  instruction: |-
+    På kvällskursen ges undervisningen i form av lektionsundervisning och övningar varav 3 är obligatoriska.
+
+    Distanskursen omfattar totalt 3 obligatoriska helgträffar.
+  assessment: På kvällskursen anordnas skriftlig tentamen motsvarande 7,5 hp efter kursens slut. På distanskursen
+    ges hemtenta (uppsats) motsvarande 7,5 hp
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15446
+  sha256: 2961855b682f11189b4cebbec87bb85c5fadb22d9e4fed3dd83117549f253fe2
+  id: '15446'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

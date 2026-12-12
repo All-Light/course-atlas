@@ -1,0 +1,113 @@
+course: 1MD041
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: Digitala bildalstrande system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: redogöra för fysik och teknik hos moderna avbildningstekniker
+- id: LO2
+  text: beskriva grundläggande principer för provhantering i relation till olika avbildningssystem
+- id: LO3
+  text: resonera kring och analysera möjligheter och begränsningar gällande upplösning i tid, rum och
+    spektralt för olika avbildningstekniker
+- id: LO4
+  text: redogöra för olika avbildningsteknikers påverkan på det avbildade provet samt resonera om vilka
+    effekter detta kan ha på bilden och efterföljande tolkning och analys
+- id: LO5
+  text: bedöma och diskutera lämplighet för kombinationer av olika metoder för bildanalys och maskininlärning
+    med olika bildalstrande metoder
+prerequisites:
+  text: 120 hp. Genomgången Introduktion till bildanalys eller genomgången Datoriserad bildanalys. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Introduktion till bildanalys
+          code: 1MD110
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Genomgången Introduktion till bildanalys eller genomgången Datoriserad bildanalys.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna;
+
+    - redogöra för fysik och teknik hos moderna avbildningstekniker,
+    - beskriva grundläggande principer för provhantering i relation till olika avbildningssystem,
+    - resonera kring och analysera möjligheter och begränsningar gällande upplösning i tid, rum och spektralt för olika avbildningstekniker,
+    - redogöra för olika avbildningsteknikers påverkan på det avbildade provet samt resonera om vilka effekter detta kan ha på bilden och efterföljande tolkning och analys,
+    - bedöma och diskutera lämplighet för kombinationer av olika metoder för bildanalys och maskininlärning med olika bildalstrande metoder.
+  content: Kursen presenterar på ett enhetligt sätt en mängd olika avbildingstekniker som har utvecklats
+    under de senaste deccenierna. Möjligheter och begränsningar hos dessa belyses och jämförs. Tekniker
+    som ingår i kursen omfattar olika typer av sensorer, multispektral avbildning, mikroskopi (ljus, elektron),
+    samt medicinska bildgivande system (MR, CT, PET, US).
+  instruction: Föreläsningar av experter inom de olika bildgivande systemen. Projekt där studenterna förbereder
+    och ger en miniföreläsning om egen vald avbildningsteknik.
+  assessment: |-
+    Skriftlig tentamen och muntlig projektpresentation.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskildstudent examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetetssamordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med kursen 1MD130 Digitala bilalstrande
+    system
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49477
+  sha256: 8a984aaa8c076dd81a21347e1ad3877bcefb87fc6a1025988d0ef069c1f97180
+  id: '49477'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

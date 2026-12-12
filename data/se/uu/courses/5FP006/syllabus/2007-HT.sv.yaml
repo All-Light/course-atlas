@@ -1,0 +1,84 @@
+course: 5FP006
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Praktisk filosofi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Sv B/Sv2 B, Hi A, Sh A
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B, Hi A, Sh A
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    kunna ge en överblick över centrala frågeställningar, metodproblem och begreppsbildningar inom den praktiska filosofin,
+
+    ha grundläggande kunskaper om värdeteori, normativa system och deras tillämpningar,
+
+    kunna analysera och kritiskt granska centrala normativa och värdemässiga frågor,
+
+    kunna ge en systematisk behandling av vissa problem inom moralfilosofi,
+
+    ha grundläggande kunskaper om relionsfilosofi och estetik.
+  content: 'Kursen består av följande delar: Etik, 7,5 hp; Argumentationsanalys, 3 hp; Värdeteori, 6 hp;
+    Samhällsfilosofi, 7,5 hp; Religionsfilosofi, 3 hp; Estetik, 3 hp.'
+  instruction: Undervisning sker i form av föreläsningar och seminarier.
+  assessment: Varje del av kursen examineras separat genom en traditionell salsskrivning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13170
+  sha256: 2a3a573230edd292b38d1d5a97c4e4d8f242de7c94fbb222d051b85858a6971e
+  id: '13170'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av följande delar: Etik'''
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

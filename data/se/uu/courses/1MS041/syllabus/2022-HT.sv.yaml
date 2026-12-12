@@ -1,0 +1,154 @@
+course: 1MS041
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Introduktion till dataanalys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-22'
+learning_outcomes:
+- id: LO1
+  text: hitta offentligt tillgängliga datamängder och utvärdera deras användbarhet för givna ändamål
+- id: LO2
+  text: behandla data och transformera den för analys
+- id: LO3
+  text: använda vanliga metoder för klustring och dimensionsreduktion för att utforska datamängder och
+    argumentera på matematiska grunder för metodernas relevans för datamängden och ändamålet i fråga
+- id: LO4
+  text: välja bland vanligt förekommande probabilistiska modeller för analys av datamängder
+- id: LO5
+  text: vid val av modell ta hänsyn till begränsningar i beräkningskapacitet
+- id: LO6
+  text: utvärdera pålitligheten av en lösning genom att tillämpa lämpliga teoretiska principer
+- id: LO7
+  text: genomgående ta hänsyn till aspekter inom etik, juridik och integritet
+- id: LO8
+  text: presentera slutsatserna av en analys/slutprodukten skriftligt på ett tillgängligt sätt
+modules:
+- name: Skriftligt prov
+  credits: 7.5
+- name: Skriftlig redovisning av laborationer och inlämningsuppgifter
+  credits: 2.5
+prerequisites:
+  text: 120 hp inklusive 80 hp datavetenskap och matematik, varav minst 15 hp datavetenskap inklusive
+    programmering, och minst 30 hp matematik inklusive sannolikhet och statistik, linjär algebra och envariabelanalys.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 80 hp datavetenskap och matematik, varav minst 15 hp datavetenskap
+    inklusive programmering, och minst 30 hp matematik inklusive sannolikhet och statistik, linjär algebra
+    och envariabelanalys. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - hitta offentligt tillgängliga datamängder och utvärdera deras användbarhet för givna ändamål;
+    - behandla data och transformera den för analys;
+    - använda vanliga metoder för klustring och dimensionsreduktion för att utforska datamängder och argumentera på matematiska grunder för metodernas relevans för datamängden och ändamålet i fråga;
+    - välja bland vanligt förekommande probabilistiska modeller för analys av datamängder;
+    - vid val av modell ta hänsyn till begränsningar i beräkningskapacitet;
+    - utvärdera pålitligheten av en lösning genom att tillämpa lämpliga teoretiska principer;
+    - genomgående ta hänsyn till aspekter inom etik, juridik och integritet;
+    - presentera slutsatserna av en analys/slutprodukten skriftligt på ett tillgängligt sätt.
+  content: 'Vanliga sannolikhetsteoretiska modeller och relaterade inferensprinciper, såsom regression/klassifikation,
+    hypotesprövning, matrisifyllning; typiska tillämpningar inom data science, såsom prediktion, rekommendation,
+    A/B-test, samt vanliga algoritmer för deras implementation; modellering av beroende i underliggande
+    sannolikhetsfördelningar som uppstår från temporal-, spatial- och nätverksstruktur; elementär data-behandling
+    (ELT/Extract-Load-Transform): transformation/rengöring av data för senare behandling genom att kombinera
+    data från olika källor och genom att använda dimensionsreduktions- och klustringsmetoder; användning
+    av visualisering för undersökande dataanalys (Exploratory Data Analysis) och för att kommunicera resultat;
+    juridiska och etiska aspekter gällande inhämtning, behandlig och förvaring av data, fallstudier med
+    hjälp av verklig data som involverar relevant databehandling, modellering och inferens.'
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftligt prov (7,5 hp) samt skriftlig redovisning av laborationer och inlämningsuppgifter (2,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45579
+  sha256: 5aa71fce5c3bf9fcab25ae32a439fedd01a1d190b19909836321ee6396e7f0da
+  id: '45579'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.632
+      decision: provisional
+      reasons:
+      - score 0.632 < 0.85 (residual_ratio 0.212)

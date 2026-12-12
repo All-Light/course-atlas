@@ -1,0 +1,99 @@
+course: 2ST116
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Masteruppsats i statistik
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2012-06-08'
+learning_outcomes:
+- id: LO1
+  text: kunna formulera ett statistiskt problem
+- id: LO2
+  text: kunna självständigt fördjupa sig inom ett statistiskt problemområde
+- id: LO3
+  text: i skriftlig form kunna redogöra för problemformulering, metod och resultat
+- id: LO4
+  text: att vid en opposition aktivt försvara och diskutera uppsatsen
+- id: LO5
+  text: kunna opponera på någon annans uppsats
+prerequisites:
+  text: Antagen till masterprogrammet i statistik. Minst 60 hp i statistik på avancerad nivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistik på avancerad nivå
+sections:
+  entry_requirements: Antagen till masterprogrammet i statistik. Minst 60 hp i statistik på avancerad
+    nivå.
+  learning_outcomes: |-
+    En student som gått utbildningen skall
+
+    • kunna formulera ett statistiskt problem
+
+    • kunna självständigt fördjupa sig inom ett statistiskt problemområde
+
+    • i skriftlig form kunna redogöra för problemformulering, metod och resultat
+
+    • att vid en opposition aktivt försvara och diskutera uppsatsen
+
+    • kunna opponera på någon annans uppsats
+  content: I det självständiga arbetet skall deltagarna hitta, avgränsa och undersöka ett eller flera
+    statistiska problem. Detta innebär problematisering, diskussioner om metod- och modellval, eventuell
+    datainsamling, muntlig och skriftlig presentation
+  instruction: Undervisning ges i form av föreläsningar
+  assessment: 'Examinationen sker dels genom försvar av uppsatsen dels opponering på annans uppsats. De
+    betyg som ges på en kurs är: icke godkänd, godkänd respektive väl godkänd'
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25675
+  sha256: ccfa3eaa46c4df19354fad343ff85f0827bf430f472a9b2d19e6dd5aa384f587
+  id: '25675'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

@@ -1,0 +1,140 @@
+course: 2IS062
+institution: uu
+lang: sv
+valid_from: 2019-HT
+variant: 2
+title: 'Informationssystem C: Objektorienterad programmering II'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-01-24'
+learning_outcomes:
+- id: LO1
+  text: förklara centrala begrepp inom händelsedriven programmering
+- id: LO2
+  text: förklara hur designmönster används för att tilldela ansvar till mjukvaruobjekt
+- id: LO3
+  text: förklara avancerade objektorienterade tekniker
+- id: LO4
+  text: utveckla avancerade objektorienterade program
+- id: LO5
+  text: tillämpa händelsedriven programmering vid objektorienterad programmering
+- id: LO6
+  text: tillämpa designmönster inom programutveckling
+- id: LO7
+  text: tillämpa Object Relational Mapping (ORM)
+- id: LO8
+  text: utvärdera ansvarsfördelande designmönsters tillämplighet i en given domän
+- id: LO9
+  text: bedöma olika programmeringsparadigmers lämplighet vid programutveckling
+- id: LO10
+  text: utvärdera mjukvaruobjekts beroendeförhållanden och utnyttja injektion av beroenden (s.k. dependency
+    injection)
+prerequisites:
+  text: 52,5 hp informationssystem eller motsvarande inklusive 7,5 hp objektorienterad programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: informationssystem
+        - kind: course
+          title: programmering
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 52,5 hp informationssystem eller motsvarande inklusive 7,5 hp objektorienterad programmering.
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    * förklara centrala begrepp inom händelsedriven programmering,
+
+    * förklara hur designmönster används för att tilldela ansvar till mjukvaruobjekt,
+
+    * förklara avancerade objektorienterade tekniker.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    * utveckla avancerade objektorienterade program,
+
+    * tillämpa händelsedriven programmering vid objektorienterad programmering,
+
+    * tillämpa designmönster inom programutveckling.
+
+    * tillämpa Object Relational Mapping (ORM).
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    * utvärdera ansvarsfördelande designmönsters tillämplighet i en given domän,
+
+    * bedöma olika programmeringsparadigmers lämplighet vid programutveckling,
+
+    * utvärdera mjukvaruobjekts beroendeförhållanden och utnyttja injektion av beroenden (s.k. dependency injection).
+  content: Kursens bygger vidare på kursen Objektorienterad Programmering I (OOP I) och fokuserar på mer
+    avancerade objektorienterade koncept såsom händelsedriven programmering, abstrahering med hjälp av
+    tekniken ORM (object relational mapping) och generiska datatyper. Kursen inleds med en återkoppling
+    till OOP I och de grundläggande objektorienterade koncept som behandlas där och övergår sedan till
+    tillämpning av händelsedriven programmering och generiska datatyper. Vidare diskuteras abstraktionsnivåer
+    och mjukvaruberoenden, exempelvis genom tillämpningar av information hiding genom interfaces och designmönstret
+    dependency injection. Därtill avhandlas objektorienterad modellering och design med särskild vikt
+    på designmönster för ansvarsfördelning mellan mjukvaruobjekt (General Responsibility Assignment Software
+    Pattens, GRASP).
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Kursen examineras genom inlämningsuppgifter och tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39715
+  sha256: 5bb229f2870ea67b10ca3f0543cec29f36db8251c77fa2851bd10953e5787c43
+  id: '39715'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.795
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.795 < 0.85 (unexplained_ratio 0.194)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

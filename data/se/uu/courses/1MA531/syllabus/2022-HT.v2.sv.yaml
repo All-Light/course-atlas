@@ -1,0 +1,126 @@
+course: 1MA531
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Analytiska funktioner
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-02-02'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de grundläggande egenskaperna hos holomorfa och meromorfa funktioner
+- id: LO2
+  text: rekonstruera holoforma och meromorfa funktioner med angivna nollställen och singulariteter
+- id: LO3
+  text: redogöra för de grundläggande egenskaperna inom subharmoniska funktioner
+- id: LO4
+  text: redogöra för begreppen analytisk fortsättning och monodromi, samt använda dessa i konkreta situationer
+- id: LO5
+  text: redogöra för begreppet Riemannyta och överlagringsrum
+- id: LO6
+  text: konstruera Riemannytor till flervärda funktioner
+modules:
+- name: Inlämningsuppgifter
+  credits: 8.0
+- name: Skriftligt projektarbete
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Reell analys och Komplex analys genomgångna. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+      - any_of:
+        - kind: course
+          title: Komplex analys
+          code: 1MA022
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Reell analys och Komplex analys genomgångna. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de grundläggande egenskaperna hos holomorfa och meromorfa funktioner,
+    - rekonstruera holoforma och meromorfa funktioner med angivna nollställen och singulariteter,
+    - redogöra för de grundläggande egenskaperna inom subharmoniska funktioner,
+    - redogöra för begreppen analytisk fortsättning och monodromi, samt använda dessa i konkreta situationer,
+    - redogöra för begreppet Riemannyta och överlagringsrum,
+    - konstruera Riemannytor till flervärda funktioner.
+  content: Rummet av holomorfa funktioner. Subharmoniska funktioner. Meromorfa funktioner. Weierstrass
+    faktoriseringssats. Mittag-Lefflers sats för meromorfa funktioner. Gammafunktionen. Riemanns zetafunktion.
+    Jensens formel. Nollställesfördelning för hela funktioner. Analytisk fortsättning. Monodromisatsen.
+    Riemanns avbildningssats. Överlagringsrum och Riemannytor. Holomorfa avbildningar och Picards satser.
+    Något om elliptiska funktioner.
+  instruction: Föreläsningar.
+  assessment: |-
+    Inlämningsuppgifter (8hp) och skriftligt projektarbete (2hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46829
+  sha256: 39a0e16ffb9bb7756fd2a3d1993a45c80b391292261369c22d753e523ae63942
+  id: '46829'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.634
+      decision: provisional
+      reasons:
+      - score 0.634 < 0.85 (residual_ratio 0.211)

@@ -1,0 +1,117 @@
+course: 1MA347
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Gymnasiets matematik från en högre ståndpunkt
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2024-09-06'
+learning_outcomes:
+- id: LO1
+  text: lösa gymnasiematematiska problem samt resonera om problemen och deras lösningar med utgångspunkt
+    från studentens kunskaper i högre matematik
+- id: LO2
+  text: resonera om matematik på ett vetenskapligt sätt
+- id: LO3
+  text: resonera kring avvägningar mellan matematisk precision och pedagogisk lämplighet
+- id: LO4
+  text: planera lektioner i matematik utifrån matematiken som vetenskap
+- id: LO5
+  text: initiera och föra reflekterande samtal om matematik
+- id: LO6
+  text: identifiera behov av yttre kunskap i matematikundervisningen
+modules:
+- name: Skriftliga inlämningsuppgifter i samband med dessa
+  credits: 2.0
+- name: Skriftligt prov vid kursens slut
+  credits: 3.0
+prerequisites:
+  text: Introduktion till matematikstudier, ämneslärare, Envariabelanalys, Linjär algebra och geometri
+    I och Algebra I genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till matematikstudier, ämneslärare
+          code: 1MA517
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Introduktion till matematikstudier, ämneslärare, Envariabelanalys, Linjär algebra
+    och geometri I och Algebra I genomgångna.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten kunna:
+
+    - lösa gymnasiematematiska problem samt resonera om problemen och deras lösningar med utgångspunkt från studentens kunskaper i högre matematik;
+    - resonera om matematik på ett vetenskapligt sätt;
+    - resonera kring avvägningar mellan matematisk precision och pedagogisk lämplighet;
+    - planera lektioner i matematik utifrån matematiken som vetenskap;
+    - initiera och föra reflekterande samtal om matematik;
+    - identifiera behov av yttre kunskap i matematikundervisningen.
+  content: |-
+    Baserat på gymnasiematematik och de matematikkurser som läses under årskurs 1, knyter kursen samman 5 teman, nämligen:
+
+    - Matematikens språk och uppbyggnad och dess relevans för gymnasieundervisning. Axiom och deduktion. Definitioner, satser och bevis och deras roll i skol- respektive universitetsmatematik.
+    - Förhållandet mellan matematiska objekt och verkligheten: De olika talmängderna och deras relation till taluppfattning och talens användning, axiomatiska definitioner som abstraktioner från observerade fenomen eller tidigare studerade strukturer.
+    - Konvention och korrekthet i matematiken: Vilka konventioner bygger det matematiska språket på, vilka uttryckssätt är en fråga om konvention? Hur reflekterar man kring sådana konventioner i gymnasieundervisningen, och hur hanterar man skillnaden mellan rätt/fel och konvention i mötet med eleverna?
+    - Matematiska och sociomatematiska normer: Vilka normer finns kring hur vi interagerar i matematiska sammanhang? Hur hänger dessa normer ihop med matematikens uppbyggnad och hur påverkas undervisningen av dem?
+    - Horisontkunskap: Vilken roll spelar ämneskunskap utöver gymnasienivå då gymnasiematematik skall undervisas? Hur kan kunskaper i högre matematik användas för att fatta pedagogiska beslut i gymnasieundervisningen?
+  instruction: Under kursens gång kommer kursens teman behandlas på föreläsningar och i seminarier. Varje
+    tema introduceras på en föreläsning, diskuteras under ett diskussionsseminarium, och sammanfattas
+    under en föreläsning. Mellan varje pass ges hemuppgifter som förberedelser till nästa pass. Kursen
+    avslutas med ett skriftligt prov som berör hela kursen.
+  assessment: Aktivt deltagande i seminarierna. Skriftliga inlämningsuppgifter i samband med dessa (2
+    hp). Skriftligt prov vid kursens slut (3 hp). Betyget baseras på en sammanvägning av dessa moment.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50316
+  sha256: 7492369998cdfd59ade5188c435451d198757d14482cff00d5b26841a3f90b70
+  id: '50316'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

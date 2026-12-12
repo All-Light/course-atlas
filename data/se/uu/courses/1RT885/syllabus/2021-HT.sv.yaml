@@ -1,0 +1,136 @@
+course: 1RT885
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Systemidentifiering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-02-04'
+learning_outcomes:
+- id: LO1
+  text: beskriva de olika stegen som ingår då mätdata används för att skatta en modell, från utformning
+    av identifieringsexperiment till modellvalidering
+- id: LO2
+  text: analysera olika systemidentifieringsmetoder med hjälp av statistiska metoder
+- id: LO3
+  text: beskriva och motivera grundläggande egenskaper hos klassiska identifieringsmetoder
+- id: LO4
+  text: visa praktiska färdigheter vid användning av tillgängliga verktyg och mjukvara
+- id: LO5
+  text: resonera kring kopplingar till relaterade forskningsområden
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Laborationer
+  credits: 1.0
+- name: Miniprojekt
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive Linjär algebra II, Sannolikhet och statistik, Signaler och system samt Reglerteknik
+    II eller Signalbehandling. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Signaler och system
+          code: 1TE661
+      - any_of:
+        - kind: course
+          title: Reglerteknik II
+          code: 1RT495
+        - kind: course
+          title: Signalbehandling
+          code: 1TE651
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Linjär algebra II, Sannolikhet och statistik, Signaler och system
+    samt Reglerteknik II eller Signalbehandling. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de olika stegen som ingår då mätdata används för att skatta en modell, från utformning av identifieringsexperiment till modellvalidering,
+    - analysera olika systemidentifieringsmetoder med hjälp av statistiska metoder,
+    - beskriva och motivera grundläggande egenskaper hos klassiska identifieringsmetoder,
+    - visa praktiska färdigheter vid användning av tillgängliga verktyg och mjukvara,
+    - resonera kring kopplingar till relaterade forskningsområden.
+  content: Exempel på modeller för system och signaler. Korrelation- och spektralanalys. Linjär regression,
+    minsta kvadratmetoden och prediktionsfelsmetoder. Black box- och grey box-modellering. Modellvalidering
+    och praktiska aspekter. Möjligheter och begränsningar med empirisk modellering. Rekursiva identifieringsmetoder
+    och tillämpningar. Orientering kring icke-linjär modellering och närliggande forskningsområden (t.ex.
+    maskininlärning).
+  instruction: Föreläsningar, lektioner, miniprojekt och laborationer.
+  assessment: |-
+    Skriftligt prov (3 hp), laborationer (1 hp) samt miniprojekt (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen har till stor del överlappande innehåll med kurserna Systemidentifiering (1RT875),
+    Systemidentifiering (1RT880), samt Empirisk modellering (1RT890) och kan inte tillgodoräknas i en
+    examen tillsammans med någon av dessa.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44425
+  sha256: 4e2a9b4ee0f79701b10b608c3fee17339a1a33e9106f0ba3c414c9b03e34e3ff
+  id: '44425'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - score 0.71 < 0.85 (residual_ratio 0.16)

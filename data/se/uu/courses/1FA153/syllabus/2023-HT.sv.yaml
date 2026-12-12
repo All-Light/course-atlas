@@ -1,0 +1,109 @@
+course: 1FA153
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Geometriska metoder i teoretisk fysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-13'
+learning_outcomes:
+- id: LO1
+  text: analysera och lösa grundläggande topologiska problem (t.ex. enkla homotopi-, homologi- och kohomologiberäkningar)
+- id: LO2
+  text: utföra grundläggande manipulationer av konnektioner och karakteristikklasser på fiberknippen
+- id: LO3
+  text: använda de geometriska verktyg som är vanliga inom modern kvantfältteori och inom strängteori
+- id: LO4
+  text: redogöra för geometrin som används för att beskriva gaugeteorier
+- id: LO5
+  text: diskutera tillämpningar av topologi i olika fysikaliska problem
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive genomgången kurs i Fysikens matematiska metoder II.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Fysikens matematiska metoder II
+          code: 1FA155
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive genomgången kurs i Fysikens matematiska
+    metoder II. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - analysera och lösa grundläggande topologiska problem (t.ex. enkla homotopi-, homologi- och kohomologiberäkningar)
+    - utföra grundläggande manipulationer av konnektioner och karakteristikklasser på fiberknippen
+    - använda de geometriska verktyg som är vanliga inom modern kvantfältteori och inom strängteori
+    - redogöra för geometrin som används för att beskriva gaugeteorier
+    - diskutera tillämpningar av topologi i olika fysikaliska problem
+  content: Topologi, glatta mångfalder, Liegrupper, homotopi, homologi, kohomologi, principal- och vektorknippen,
+    konnektioner på fiberknippen, karakeristikklasser och deras användning inom fysiken, Yang-Millsteori
+    samt mer avancerade ämnen anpassade efter studenternas intressen.
+  instruction: Föreläsningar och lektionsövningar ("flipped classroom" kan användas delvis).
+  assessment: |-
+    Inlämningsuppgifter under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen ges i samläsning med forskarutbildningen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47829
+  sha256: 8d35b17ef610da8c86220ff6e5b54b0905ee7a8f5356271529142360b38b3f93
+  id: '47829'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

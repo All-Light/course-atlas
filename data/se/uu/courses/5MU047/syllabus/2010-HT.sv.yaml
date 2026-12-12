@@ -1,0 +1,74 @@
+course: 5MU047
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Allmän musiklära
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G
+decision:
+  by: Institutionsstyrelsen vid institutionen för musikvetenskap
+  'on': '2010-08-31'
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1)
+  learning_outcomes: Efter genomgången kurs förväntas studenterna ha kännedom om den traditionella notskriften,
+    tonnamn, intervall, ackord, tonarter, rytmer och taktarter samt grundläggande musikterminologi.
+  content: 'Webbaserade övningar i allmän musiklära: notskriftens grunder, intervall, ackord, tonarter,
+    rytmer och taktarter samt övningar i den grundläggande musikteoretiska terminologin.'
+  instruction: Kursen är helt webbaserad.
+  assessment: Inlämning av examinerande uppgifter via webbplattformen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21853
+  sha256: fe486ff2fc69f273be3191b9e944a124351af4fe78320796735d8acd40d31438
+  id: '21853'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

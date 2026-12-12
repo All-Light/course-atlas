@@ -1,0 +1,114 @@
+course: 3FX208
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Toxikologi
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2016-05-26'
+prerequisites:
+  text: 30 hp biovetenskap (t.ex. biokemi, cellbiologi, fysiologi, farmakologi, molekylärbiologi, mikrobiologi)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: biovetenskap
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+      - any_of:
+        - kind: course
+          title: mikrobiologi
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+sections:
+  entry_requirements: 30 hp biovetenskap (t.ex. biokemi, cellbiologi, fysiologi, farmakologi, molekylärbiologi,
+    mikrobiologi)
+  learning_outcomes: Efter kursen skall studenterna känna till olika verkningsmekanismer bakom läkemedels
+    och andra kemikaliers potentiella allmäntoxiska, carcinogena, teratogena och reproduktionstoxikologiska
+    effekter. Studenterna skall även ha god kännedom om hur toxikologisk riskbedömning och säkerhetsvärdering
+    går till i praktiken och kunna utnyttja denna kunskap för att bedöma rapporterade kliniska biverkningar
+    och miljörelaterade hälsorisker hos människa. Efter avslutad kurs skall den studerande ha fått en
+    allmän kunskap om tillämpad toxikologi.
+  content: 'Kursen kommer huvudsakligen att behandla grundläggande toxikologi och toxikologisk riskbedömning/säkerhetsvärdering.
+    Följande moment kommer då att ingå: Toxikologiska grundbegrepp; Toxikologiska aspekter på absorption,
+    distribution och metabolism; Mekanismer för läkemedels och andra kemiska substansers ogynnsamma verkan
+    i större organsystem; Genetisk toxikologi; Kemisk carcinogenes; Reproduktionstoxicitet; Embryotoxicitet/teratogenicitet;
+    Immunotoxicitet; Toxikologisk riskbedömning/säkerhetsvärdering.'
+  instruction: |-
+    Undervisning sker i form av föreläsningar och seminarier.
+
+    Obligatoriska moment: Kursstart, deltagande i seminarier och fördjupningsarbete samt redovisning.
+  assessment: Prov (individuell skriftlig examination) sker i slutet av kursen. För godkänd kurs krävs,
+    förutom godkänt prov (provkod), godkänt resultat på obligatoriska moment (provkod). Möjlighet att
+    komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast
+    i mån av plats. Varje student har rätt till sammanlagt sex provtillfällen, dvs. ett prov och fem omprov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33370
+  sha256: c1a300c1bd897f0f3518826eb071ba8ebca9056e98adb2a074b98a6b988ad080
+  id: '33370'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.2)

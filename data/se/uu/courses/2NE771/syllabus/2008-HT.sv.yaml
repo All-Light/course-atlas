@@ -1,0 +1,73 @@
+course: 2NE771
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: 'Nationalekonomi C: Arbetsmarknadsekonomi'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Nationalekonomi
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2007-09-27'
+prerequisites:
+  text: Nationalekonomi A och B 40 poäng/60 högskolepoäng. Statistik 10 poäng/15 högskolepoäng.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+        - kind: credits
+          min: 15.0
+sections:
+  entry_requirements: Nationalekonomi A och B 40 poäng/60 högskolepoäng. Statistik 10 poäng/15 högskolepoäng.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11486
+  sha256: 8c622da288f3de4f93c22a52a6a1b39b91a08da8a7b730842abecb1dc31a0f8e
+  id: '11486'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

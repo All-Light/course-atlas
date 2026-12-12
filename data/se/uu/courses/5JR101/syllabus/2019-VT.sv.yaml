@@ -1,0 +1,111 @@
+course: 5JR101
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Persiska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Iranska språk
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-03-11'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten minst kunna:
+
+    Avseende delkurs 1: se Persisk grammatik (5PE112).
+
+    Avseende delkurs 2: se Muntlig och skriftlig språkfärdighet i persiska (5PE114).
+
+    Avseende delkurs 3, se Persiska texter (5PE113)
+
+    Avseende delkurs 4: se Den iranska kultursfärens historia (5JR000)
+  content: 'Kursen syftar till att ge en grundläggande färdighet i den moderna nypersiska grammatiken
+    och en viss färdighet i det talade och skrivna högspråket, samt ge en orientering om iransk kultur.
+    Kursen består av fyra delkurser: Persisk grammatik (7,5 hp), Muntlig och skriftlig språkfärdighet
+    i persiska (7,5 hp), Persiska texter (7,5 hp) och Den iranska kultursfärens historia (7,5 hp). Kursen
+    syftar också till att förbättra generiska färdigheter, som att skriva koherent akademisk text på god
+    svenska samt utveckla studentens kritiska tänkande.'
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: |-
+    Se kursplanen för respektive delkurs
+
+    Delkurs 1: Grammatik och texter
+
+    Examination sker i form av salsskrivning.
+
+    Delkurs 2: Muntlig och skriftlig språkfärdighet A
+
+    Examinationen sker i form av salsskrivning och muntligt slutprov
+
+    Delkurs 3: Persiska texter
+
+    Examination sker i form av salsskrivning.
+
+    Delkurs 4: Den Iranska kultursfärens historia (7,5 hp)
+
+    Examinationen sker i form av hemtentamen
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: |-
+    Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom annan kurs som ingår i examen.
+
+    Kursen ersätter den tidigare kursen Iranska språk A och kan inte tas med i examen tillsammans med denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38066
+  sha256: 6748f50c6354343d7631643896804b1f103754eeb1ae6e95e1ac355924318781
+  id: '38066'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 7.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

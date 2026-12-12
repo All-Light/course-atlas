@@ -1,0 +1,115 @@
+course: 1KB154
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Tillämpad analys av komplexa prover
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+modules:
+- name: Skriftligt prov
+  credits: 5.0
+- name: I kursen ingående laborationer och projekt är poängsatta till
+  credits: 10.0
+prerequisites:
+  text: 120 hp med 90 hp kemi. Separation och masspektrometri, 15 hp, eller motsvarande. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp kemi
+      - any_of:
+        - kind: course
+          title: Separation och masspektrometri
+          code: 1KB153
+          credits: 15.0
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp med 90 hp kemi. Separation och masspektrometri, 15 hp, eller motsvarande.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara och jämföra olika provtagnings- och provberedningsmetoder
+    - utföra relevant litteratursökning för en analytisk problemställningen
+    - välja, planera och utföra en fullständig analysprocedur för att besvara analytiska frågeställningar med relevans för dagens forskning inom analytisk kemi
+    - utvärdera multivariata data
+    - redovisa erhållna resultat muntligt på svenska/engelska
+    - redovisa erhållna resultat skriftligt på engelska i form av vetenskaplig artikel och som poster
+    - utföra laborationsarbete på ett vetenskapligt sätt med relevant dokumentation samt risk och
+
+    säkerhetsbedömning
+  content: 'Metodik och praktisk tillämpning av fullständiga analysförfaranden omfattande avancerade metoder
+    för: provtagning, upplösningsförfarande, extraktion, fraktionering, anrikning av komponenter ur sammansatta
+    prov, separationsmetoder, slutbestämning samt utvärdering av resultat. Analys av variationsbidrag
+    i resultat från olika källor med ANOVA. Utvärdering av resultat med multivariata metoder som PCA,
+    PLS. Vetenskaplig litteratur i analytisk kemi.'
+  instruction: |-
+    Undervisningen meddelas i form av föreläsningar, projektinriktade laborationer individuellt och i grupp, seminarier, minisymposium och eventuellt studiebesök.
+
+    Laborationer, projekt, seminarier, minisymposium och eventuellt studiebesök är obligatoriska.
+  assessment: |-
+    Skriftligt prov (5 hp) anordnas under kursens gång och/eller vid slutet av kursen. Dessutom fordras att laborationsarbetet med projekt redovisats muntligt i form av ett minisymposium och skriftligt i form av en vetenskaplig artikel och en poster. I kursen ingående laborationer och projekt är poängsatta till 10 hp. Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38170
+  sha256: 35cdbe4e381142676d58af0a4ff54d32e9fd90ac4ca891489d58cbb91d4d0595
+  id: '38170'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''utföra laborationsarbete på ett vetenskapligt sätt med relevant
+        dokumentation sa'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.634
+      decision: provisional
+      reasons:
+      - score 0.634 < 0.85 (residual_ratio 0.211)

@@ -1,0 +1,81 @@
+course: 5MU041
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Renässanspolyfoni 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen vid institutionen för musikvetenskap
+  'on': '2010-11-16'
+prerequisites:
+  text: Musikteori 1 eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikteori 1
+          code: 5MU026
+    equivalent_ok: true
+sections:
+  entry_requirements: Musikteori 1 eller motsvarande
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten:
+
+    kunna komponera tvåstämmiga kontrapunktiska stycken i olika 1500-talsstilar,
+
+    ha en grundläggande repertoarkännedom inom 1500-talets vokalpolyfoni
+  content: Grundläggande kurs i kontrapunkt i olika 1500-talsstilar
+  instruction: Undervisningen är webbaserad. Viss personlig handledning kan ges. Kursen kan läsas helt
+    på distans. Kurslitteratur är Peter Schuberts 'Modal Counterpoint, Renaissance Style', 2a utg. (OUP,
+    2008).
+  assessment: I denna kurs tillämpas löpande examination i form av inlämningsuppgifter och övningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21733
+  sha256: e25fb074c2e2597c93370d7dd77c7ce9ffa457ef5ed3dbf43992f9112f73a94c
+  id: '21733'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,115 @@
+course: 1TE726
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Analys av eldistributionsnät
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Förnybar elproduktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: utföra beräkningar på obalanserade system
+- id: LO2
+  text: beskriva och kritiskt analysera distributionsnätets uppbyggnad och funktion, standarder och elkvalitet
+- id: LO3
+  text: utföra en grundläggande dimensionering av ett eldistributionsnät utifrån centrala designparametrar
+- id: LO4
+  text: beskriva och diskutera statistiska metoder för att ta fram lastprofiler och lastprognoser samt
+    för att analysera tillförlighet
+- id: LO5
+  text: utföra en systemanalys av ett distributionsnät med olika beräkningsprogram såsom exempelvis Matpower,
+    openDSS eller PSS/E
+modules:
+- name: Skriftlig redovisning av projekt
+  credits: 3.0
+- name: Datalaborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Elkraftteknik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Elkraftteknik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - utföra beräkningar på obalanserade system,
+    - beskriva och kritiskt analysera distributionsnätets uppbyggnad och funktion, standarder och elkvalitet,
+    - utföra en grundläggande dimensionering av ett eldistributionsnät utifrån centrala designparametrar,
+    - beskriva och diskutera statistiska metoder för att ta fram lastprofiler och lastprognoser samt för att analysera tillförlighet,
+    - utföra en systemanalys av ett distributionsnät med olika beräkningsprogram såsom exempelvis Matpower, openDSS eller PSS/E.
+  content: Obalanserade laster, distributionssystem, lastmodellering, lastprognoser, skydd, selektivitet,
+    standarder, elkvalitet, spänningsstabilisering och integration av förnybara energikällor. Systemanalys
+    av ett distributionsnät med olika beräkningsprogram såsom exempelvis Matpower, openDSS eller PSS/E.
+  instruction: Föreläsningar, datalaborationer och handledning av projekt.
+  assessment: |-
+    Skriftlig redovisning av projekt (3 hp). Datalaborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45090
+  sha256: b14369332c5c760cbc5a7cd2dafade1040d894401b17f83d2c426bfefde6077e
+  id: '45090'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

@@ -1,0 +1,131 @@
+course: 3FB034
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Big data i biovetenskap
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-05-10'
+learning_outcomes:
+- id: LO1
+  text: förklara teorier och metoder relevanta för hantering och analys av stora datamängder inom biovetenskapliga
+    tillämpningar
+- id: LO2
+  text: använda moderna system för hantering och analys av stora datamängder inom biovetenskapliga tillämpningar
+- id: LO3
+  text: analysera egenskaper hos dataintensiva biovetenskapliga tillämpningar och använda analysen till
+    att föreslå lämpliga strategier för att hantera tillämpningen
+- id: LO4
+  text: kritiskt analysera, diskutera och presentera lösningar skriftligt och muntligt
+prerequisites:
+  text: 120 hp inklusive (1) 15 hp datavetenskap, varav 5 hp programmering, och 15 biologi; eller (2)
+    15 hp inom Masterprogram i bioinformatik, varav 5 hp programmering. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: bioinformatik
+          code: 3MR103
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive (1) 15 hp datavetenskap, varav 5 hp programmering, och 15 biologi;
+    eller (2) 15 hp inom Masterprogram i bioinformatik, varav 5 hp programmering. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - förklara teorier och metoder relevanta för hantering och analys av stora datamängder inom biovetenskapliga tillämpningar
+    - använda moderna system för hantering och analys av stora datamängder inom biovetenskapliga tillämpningar;
+    - analysera egenskaper hos dataintensiva biovetenskapliga tillämpningar och använda analysen till att föreslå lämpliga strategier för att hantera tillämpningen;
+    - kritiskt analysera, diskutera och presentera lösningar skriftligt och muntligt.
+  content: Metodik vid biovetenskapliga tillämpningar där begrepp och metoder inom storskalig datahantering
+    används. Processning av biovetenskapliga data med programmeringsmodellen MapReduce, exempelvis Apache
+    Spark, batchsystem på beräkningskluster, reproducerbar dataanalys med hjälp av workflowsystem, analys
+    med mjukvarucontainers och mikrotjänstbaserade ramverk exempelvis Kubernetes. Användning av storskaliga
+    lagringssystem och virtualiserade miljöer. Biovetenskapliga problemställningar med storskaliga data
+    inom exempelvis genomik, proteomik, metabolomik, cellbiologi, läkemedelsutveckling och AI/maskininlärning.
+  instruction: |-
+    Föreläsningar, gästföreläsningar, laborationer, seminarier och grupphandledning.
+
+    Laborationer och seminarier är obligatoriska.
+  assessment: |-
+    Skriftlig tentamen. Muntlig och skriftlig redovisning av inlämningsuppgifter. Aktivt deltagande i seminarier och laborationer.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1TD065 Big data i biovetenskap.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44880
+  sha256: abbe14753151cb5cb495ae2d026cb777447aaafe21ce97c6c42e06419cee5288
+  id: '44880'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

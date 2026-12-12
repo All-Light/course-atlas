@@ -1,0 +1,108 @@
+course: 2ST065
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Sannolikhetslära och inferensteori I
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-01-24'
+learning_outcomes:
+- id: LO1
+  text: ha fått tillräckliga kunskaper i såväl sannolikhetslära som i allmänna principer för inferens
+    för att kunna förstå och tillämpa statistiska metoder
+- id: LO2
+  text: ha förvärvat en viss förmåga att förstå och självständigt kunna använda de teoretiska begrepp,
+    som förekommer i den grundläggande teorin för tillämpade statistiska metoder
+- id: LO3
+  text: ha kunskaper om hur statistiska metoder kan utvärderas med hjälp av datorsimuleringar
+- id: LO4
+  text: ha kunskaper om de matematiska metoder som används i teoretisk statistik
+- id: LO5
+  text: kunna bedöma om förutsättningarna för en statistisk metod är uppfyllda
+prerequisites:
+  text: Statistik A, 30 högskolepoäng eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Statistik A, 30 högskolepoäng eller motsvarande
+  learning_outcomes: |-
+    En student som gått kursen skall
+
+    - ha fått tillräckliga kunskaper i såväl sannolikhetslära som i allmänna principer för inferens för att kunna förstå och tillämpa statistiska metoder.
+
+    - ha förvärvat en viss förmåga att förstå och självständigt kunna använda de teoretiska begrepp, som förekommer i den grundläggande teorin för tillämpade statistiska metoder
+
+    - ha kunskaper om hur statistiska metoder kan utvärderas med hjälp av datorsimuleringar
+
+    - ha kunskaper om de matematiska metoder som används i teoretisk statistik
+
+    - kunna bedöma om förutsättningarna för en statistisk metod är uppfyllda
+  content: |-
+    Matematiska grunder: Gränsvärdesbegreppet. Derivering och integrering.
+
+    Sannolikhetslära: Diskreta och kontinuerliga slumpvariabler. Förväntan och variansoperatorn. Linjära kombinationer av slumpvariabler. Bivariata fördelningar. Den betingade fördelningen och marginalfördelningen. Betingad förväntan och varians. Samplingsfördelningar och centrala gränsvärdessatsen.
+
+    Inferensteori: Punkt- och intervallestimation. Maximumlikelihood-metoden och andra estimationsmetoder. Estimatorers egenskaper: förväntningsriktighet, konsistens, relativ effektivitet. Hypotesprövning. Styrkefunktionen.
+  instruction: Undervisning ges i form av föreläsningar med 6-10 timmar per vecka.
+  assessment: 'Examinationen sker dels genom ett skriftligt prov i slutet av kursen och dels genom redovisning
+    skriftligt och muntligt av ett antal obligatoriska inlämningsuppgifter, så kallade laborationer. De
+    betyg som kan ges på en kurs är: icke godkänd, godkänd respektive väl godkänd.'
+  other_directives: |-
+    Kursen kan ingå i Ekonomprogrammet, Finsamprogrammet, Politices magisterprogrammet och Samhällsvetarprogrammet. Kursen är obligatorisk i Finsamprogrammet med finansiell inriktning.
+
+    Kursen kan också läsas som fristående kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12121
+  sha256: 3d6612804e0d495c8d95b98ecaa2b0280ed7fd2365ba917e792fb27785868c3b
+  id: '12121'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

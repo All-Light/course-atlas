@@ -1,0 +1,147 @@
+course: 1TG240
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Hållbar utveckling, CSR och livscykelanalys
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Industriell teknik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för globala hållbarhetsutmaningar, särskilt utifrån de tre dimensionerna ekologisk, social
+    och ekonomisk hållbarhet
+- id: LO2
+  text: redogöra för FN:s globala hållbarhetsmål
+- id: LO3
+  text: redogöra för och resonera kring företagens roll i samhället och hur företagen kan arbeta med hållbar
+    utveckling
+- id: LO4
+  text: beskriva vanligt förekommande standarder inom hållbarhet med betoning på GRI (Global Reporting
+    Initiative)
+- id: LO5
+  text: beskriva hur arbetssätt från kvalitetsutveckling kan användas för att förstärka organisationers
+    interna arbete med hållbar utveckling
+- id: LO6
+  text: redogöra för principerna för, och genomföra, en förenklad livscykelanalys
+- id: LO7
+  text: redogöra för hållbart och etiskt ledarskap
+modules:
+- name: Hållbar utveckling
+  credits: 3.0
+- name: CSR
+  credits: 3.5
+- name: Livscykelanalys
+  credits: 3.5
+prerequisites:
+  text: |-
+    Alternativ 1: Genomgångna kurser Introduktion till ledarskap - kvalitet - förbättring samt Kvalitetsteknik 10 hp.
+
+    Alternativ 2: Genomgångna kurser Introduktion till industriell utveckling, Introduktion till kvalitetsteknik för ingenjörer samt Processledning och ledningssystem
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till ledarskap - kvalitet - förbättring
+          code: 1TG284
+      - any_of:
+        - kind: course
+          title: Kvalitetsteknik
+          candidates:
+          - 1TG243
+          - 1TG285
+          - 1TS336
+          credits: 10.0
+    - all_of:
+      - any_of:
+        - kind: course
+          title: kvalitetsteknik
+          candidates:
+          - 1TG243
+          - 1TG285
+          - 1TS336
+sections:
+  entry_requirements: |-
+    Alternativ 1: Genomgångna kurser Introduktion till ledarskap - kvalitet - förbättring samt Kvalitetsteknik 10 hp.
+
+    Alternativ 2: Genomgångna kurser Introduktion till industriell utveckling, Introduktion till kvalitetsteknik för ingenjörer samt Processledning och ledningssystem
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för globala hållbarhetsutmaningar, särskilt utifrån de tre dimensionerna ekologisk, social och ekonomisk hållbarhet,
+    - redogöra för FN:s globala hållbarhetsmål,
+    - redogöra för och resonera kring företagens roll i samhället och hur företagen kan arbeta med hållbar utveckling,
+    - beskriva vanligt förekommande standarder inom hållbarhet med betoning på GRI (Global Reporting Initiative),
+    - beskriva hur arbetssätt från kvalitetsutveckling kan användas för att förstärka organisationers interna arbete med hållbar utveckling,
+    - redogöra för principerna för, och genomföra, en förenklad livscykelanalys,
+    - redogöra för hållbart och etiskt ledarskap.
+  content: Drivkrafter för hållbar utveckling och hur de relateras till organisationers ansvar. FN:s globala
+    hållbarhetsmål. Olika angreppssätt för ökad hållbarhet hos organisationer. Hållbar utveckling belyses
+    och diskuteras utifrån miljömässiga, ekonomiska och sociala dimensioner. Hållbarhetsrapportering och
+    GRI:s standarder. Företagens roll i samhället och hur de kan bedriva systematiskt arbete för hållbar
+    utveckling. Synergier mellan kvalitetsutveckling och företagens hållbarhetsarbete. Hållbart ledarskap,
+    etiskt ledarskap och etiska perspektiv, inklusive begreppen konsonans och maximalistisk etik. Grunder
+    i livscykelanalys.
+  instruction: Föreläsningar, workshops, seminarier samt övningar enskilt och i grupp.
+  assessment: |-
+    Aktivt deltagande vid seminarium samt skriftliga och muntliga uppgifter utförda individuellt och i grupp. Examinationen sker momentvis genom följande moment:
+
+    Moment 1: Hållbar utveckling (3 hp)
+
+    Moment 2: CSR (3,5 hp)
+
+    Moment 3: Livscykelanalys (3,5 hp)
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49501
+  sha256: 22f3ae6e4f67cef0585e68d5a1c79180a85d1a6a48f9637270b97543ead1357a
+  id: '49501'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.294
+      decision: review
+      reasons:
+      - score 0.294 < 0.85 (residual_ratio 0.37)

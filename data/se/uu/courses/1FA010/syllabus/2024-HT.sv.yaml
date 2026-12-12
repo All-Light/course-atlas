@@ -1,0 +1,120 @@
+course: 1FA010
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Avancerad kärnfysik med modern dataanalys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: använda symmetrier, bevarandelagar och kinematiska villkor för att förklara hadron- och kärnfysikaliska
+    processer
+- id: LO2
+  text: redogöra för olika experimentella metoder som ger information om kärnor och hadroners egenskaper
+- id: LO3
+  text: beräkna vanliga kärnfysikaliska storheter och processer
+- id: LO4
+  text: redogöra för hur kärnans struktur byggs upp som ett mångpartikelsystem av växelverkande nukleoner
+- id: LO5
+  text: sammanfatta exiterade kärnors och hadronresonansers egenskaper och sönderfall
+- id: LO6
+  text: genomföra en kärnfysiklaboration samt redovisa denna på ett analytiskt sätt
+modules:
+- name: Skriftlig tentamen
+  credits: 7.0
+- name: För godkännande fordras även godkänd laborationskurs samt godkända inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap med Kärnfysik. Kvantmekanik ska vara genomgången. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap med Kärnfysik. Kvantmekanik ska vara genomgången.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - använda symmetrier, bevarandelagar och kinematiska villkor för att förklara hadron- och kärnfysikaliska processer
+    - redogöra för olika experimentella metoder som ger information om kärnor och hadroners egenskaper
+    - beräkna vanliga kärnfysikaliska storheter och processer
+    - redogöra för hur kärnans struktur byggs upp som ett mångpartikelsystem av växelverkande nukleoner
+    - sammanfatta exiterade kärnors och hadronresonansers egenskaper och sönderfall
+    - genomföra en kärnfysiklaboration samt redovisa denna på ett analytiskt sätt.
+  content: |-
+    Kursen ger fördjupade kunskaper om kärnfysikens huvudområden, kärnstruktur och hadronfysik, samt en viss träning i att genomföra experiment och tillhörande dataanalys.
+
+    Atomkärnans egenskaper. Nukleon-nukleonväxelverkan, spridning, kärnmodeller, stark och elektromagnetisk växelverkan. Optiska modeller, resonansspridning och kärnreaktioner, samt beräkning av tvärsnitt för vissa processer. Produktion och sönderfall av nukleon- och meson-resonanser. Hadroners kvarkstruktur. Symmetriegenskaper i hadronsprocesser. Fission. Kärnastrofysik.
+
+    Laboration: Gammaspektroskopiska studier av exciterade energinivåer.
+  instruction: Föreläsningar,lektioner, laboration.
+  assessment: |-
+    Skriftlig tentamen (7 hp) vid kursens slut med problem och räkneuppgifter. För godkännande fordras även godkänd laborationskurs samt godkända inlämningsuppgifter (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49616
+  sha256: abb63009f7fc5574455d70374884825685f863232cbf8b692485008e463fa452
+  id: '49616'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

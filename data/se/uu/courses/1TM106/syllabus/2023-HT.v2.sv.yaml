@@ -1,0 +1,141 @@
+course: 1TM106
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Additiv tillverkning i metalliska och keramiska material
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: beskriva principerna för vanliga additiva tillverkningstekniker för tillverkning i metaller och
+    keramiska material
+- id: LO2
+  text: beskriva vilka möjligheter och begränsningar olika additiva tillverkningstekniker har
+- id: LO3
+  text: beskriva hur tillverkningstekniken påverkar materialen i de skrivna komponenterna och hur detta
+    påverkar komponenternas egenskaper
+- id: LO4
+  text: föreslå lämplig additiv tillverkningsteknik för ett visst material för en specifik applikation
+- id: LO5
+  text: föreslå lämpliga råmaterial för given additiv tillverkningsteknik
+- id: LO6
+  text: beskriva och utföra normala moment inom additiv tillverkning av metalliska och keramiska komponenter
+modules:
+- name: Skriftlig tentamen
+  credits: 5.0
+- name: Projektarbete
+  credits: 3.0
+- name: Laborationsrapport
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap varav 10 hp på avancerad nivå. Materialkemi för additiv tillverkning,
+    eller Materialkemi 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+      - any_of:
+        - kind: course
+          title: additiv tillverkning
+          candidates:
+          - 1TM009
+          - 1TM120
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap varav 10 hp på avancerad nivå. Materialkemi för
+    additiv tillverkning, eller Materialkemi 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva principerna för vanliga additiva tillverkningstekniker för tillverkning i metaller och keramiska material,
+    - beskriva vilka möjligheter och begränsningar olika additiva tillverkningstekniker har,
+    - beskriva hur tillverkningstekniken påverkar materialen i de skrivna komponenterna och hur detta påverkar komponenternas egenskaper,
+    - föreslå lämplig additiv tillverkningsteknik för ett visst material för en specifik applikation,
+    - föreslå lämpliga råmaterial för given additiv tillverkningsteknik,
+    - beskriva och utföra normala moment inom additiv tillverkning av metalliska och keramiska komponenter.
+  content: Olika tekniker för additiv tillverkning av metaller och keramer. Processtegen från val av råvaror
+    till beredning, design, skrivning och efterbehandling. Metoder för karakterisering av skrivna komponenter.
+    Additiv tillverkning som komplement till eller ersättning av konventionell produktionsteknik. Additiv
+    tillverkning i praktiken.
+  instruction: Föreläsningar, projektarbete och laboration.
+  assessment: |-
+    Skriftlig tentamen (5 hp). Projektarbete (3 hp). Laborationsrapport (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48468
+  sha256: 4abb55e41f22d9b3ebc8bb66c41ad753af68bfc01a9860e1ddb757d6472962ae
+  id: '48468'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.2)

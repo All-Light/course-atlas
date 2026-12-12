@@ -1,0 +1,124 @@
+course: 1FA347
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Partikelfysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: kategorisera partiklar och partikelreaktioner i termer av kvanttal och växelverkan samt rita enkla
+    reaktionsdiagram
+- id: LO2
+  text: redogöra för ingredienserna i partikelfysikens standardmodell
+- id: LO3
+  text: redogöra för hur experimentella data tolkas i termer av grundläggande egenskaper hos kvarkar,
+    leptoner och kraftförmedlare
+- id: LO4
+  text: beräkna reaktioner och sönderfall med relativistisk kinematik
+- id: LO5
+  text: använda begreppet invariant massa för att bestämma partikelproduktion
+- id: LO6
+  text: beskriva partikelfysikens tekniska förutsättningar och teknologiöverföring till samhället
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: För godkänd kurs fordras även godkänd projektpresentation
+  credits: 1.0
+prerequisites:
+  text: |-
+    120 hp med grundläggande kunskaper i kvantmekanik (kurs i kvantfysik).
+
+    Kurs i kärnfysik rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: course
+          title: kärnfysik
+          code: 1FA346
+sections:
+  entry_requirements: |-
+    120 hp med grundläggande kunskaper i kvantmekanik (kurs i kvantfysik).
+
+    Kurs i kärnfysik rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - kategorisera partiklar och partikelreaktioner i termer av kvanttal och växelverkan samt rita enkla reaktionsdiagram
+    - redogöra för ingredienserna i partikelfysikens standardmodell
+    - redogöra för hur experimentella data tolkas i termer av grundläggande egenskaper hos kvarkar, leptoner och kraftförmedlare
+    - beräkna reaktioner och sönderfall med relativistisk kinematik
+    - använda begreppet invariant massa för att bestämma partikelproduktion
+    - beskriva partikelfysikens tekniska förutsättningar och teknologiöverföring till samhället
+  content: |-
+    Översikt över modern partikelfysik med tonvikt på fundamentala begrepp och processer:
+
+    En introduktion till partikelfysikens standardmodell. Antipartiklar. Symmetrier och bevarandelagar samt deras betydelse i partikelfysik. Hadron-hadron växelverkan. Kvarkmodellen inkl. spektroskopi. Kvantkromodynamik (QCD). Elektromagnetisk växelverkan - formfaktorer.
+
+    Partonmodellen och djupt oelastisk spridning - strukturfunktioner. Svag växelverkan inkl. beta sönderfall och Cabibbo-Kobayashi-Maskawa mixing. Förenad elektrosvag växelverkan, W, Z och Higgs partikeln. Bortom standardmodellen: förening av stark och elektrosvag växelverkan, supersymmetri, neutrinooscillationer mm.
+
+    Orientering om teknik för partikelacceleration och partikeldetektion. Diskussion av innovation, industrisamarbete samt kunskaps- och teknologiöverföring till övriga samhället, liksom aspekter av samarbete inom stora internationella konstellationer.
+  instruction: Föreläsningar, lektioner, studentpresentationer av miniprojekt med fördjupning i ett partikelfysikområde.
+    Gästföreläsning.
+  assessment: Skriftlig tentamen vid kursens slut (4 hp). För godkänd kurs fordras även godkänd projektpresentation
+    (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19666
+  sha256: b0d9f3bb011f050f52cd2a78fb1764e4993d133b7f5e6a7c05edf0f5fb05cdbc
+  id: '19666'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

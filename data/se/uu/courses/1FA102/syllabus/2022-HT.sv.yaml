@@ -1,0 +1,123 @@
+course: 1FA102
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Mekanik II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-11-11'
+learning_outcomes:
+- id: LO1
+  text: redogöra för fundamentala storheter för stela kroppars kinematik och dynamik
+- id: LO2
+  text: beskriva och tillämpa teorin för stela kroppars mekanik, bestående av relationer mellan de fundamentala
+    storheterna utgående från Eulers lagar
+- id: LO3
+  text: beskriva och tillämpa teorin för svängningsrörelse och mekaniska vågor
+- id: LO4
+  text: analysera fysikaliska förlopp och diskutera tekniska tillämpningar genom att med relevanta idealiseringar
+    ställa upp en mekanisk modell och med matematiska metoder analysera modeller för olika föremåls plana
+    rörelse
+- id: LO5
+  text: visa analytisk problemlösningsförmåga vid mekaniska och tekniska tillämpningar samt kunna bedöma
+    resultatens rimlighet
+- id: LO6
+  text: kunna genomföra fysikaliska experiment samt muntligt och skriftligt förklara och försvara resultaten
+modules:
+- name: Skriftlig tentamen vid kursens slut samt frivillig skriftlig kontinuerlig examination som kan
+    ersätta delar av tentamen
+  credits: 4.0
+- name: Laborationer med muntliga och skriftliga redovisningar
+  credits: 1.0
+prerequisites:
+  text: Algebra och geometri, Mekanik baskurs ska vara genomgångna. Flervariabelanalys, allmän kurs, kan
+    läsas samtidigt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys, allmän kurs
+          code: 1MA017
+          concurrent_ok: true
+sections:
+  entry_requirements: Algebra och geometri, Mekanik baskurs ska vara genomgångna. Flervariabelanalys,
+    allmän kurs, kan läsas samtidigt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för fundamentala storheter för stela kroppars kinematik och dynamik
+    - beskriva och tillämpa teorin för stela kroppars mekanik, bestående av relationer mellan de fundamentala storheterna utgående från Eulers lagar
+    - beskriva och tillämpa teorin för svängningsrörelse och mekaniska vågor
+    - analysera fysikaliska förlopp och diskutera tekniska tillämpningar genom att med relevanta idealiseringar ställa upp en mekanisk modell och med matematiska metoder analysera modeller för olika föremåls plana rörelse
+    - visa analytisk problemlösningsförmåga vid mekaniska och tekniska tillämpningar samt kunna bedöma resultatens rimlighet
+    - kunna genomföra fysikaliska experiment samt muntligt och skriftligt förklara och försvara resultaten.
+  content: Stela kroppars kinematik och dynamik, plan rörelse. Kraft, rörelsemängd, impuls, kraftmoment,
+    rörelsemängdsmoment, impulsmoment, tröghetsmoment. Eulers lagar för translation och plan rotationsrörelse.
+    Arbete och energi. Stöt. Statik för stela kroppar. Svängningsrörelse. Begränsningar hos stelkroppsapproximationen,
+    elasticitet, mekaniska vågor. Enkla maskinelement, till exempel växlar och kopplingar. Modeller för
+    föremåls rörelse med tillämpningar. Experimentellt arbete, laborationer, muntlig och skriftlig presentation.
+  instruction: Föreläsningar, lektionsövningar och laborationer. Gästföreläsning eller studiebesök.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut samt frivillig skriftlig kontinuerlig examination som kan ersätta delar av tentamen (4 hp). Laborationer med muntliga och skriftliga redovisningar (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45992
+  sha256: fa509d0f5c65c47600300d6996f7239a8e29896d0fdda444033ebd11b2a9d30e
+  id: '45992'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

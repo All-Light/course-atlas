@@ -1,0 +1,120 @@
+course: 1DL210
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Algoritmer och datastrukturer I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-19'
+learning_outcomes:
+- id: LO1
+  text: analysera körtiden för en (enkel) algoritm/program i relation till indatats storlek, i bästa,
+    sämsta, och genomsnittliga fall
+- id: LO2
+  text: 'besvara frågor för att utvärdera algoritm/program: vad händer med körtiden om indata blir dubbelt
+    så stor? Vilka algoritmer/program ska man välja bland olika alternativ för samma specifikation? Med
+    vilka datastrukturer ska man implementera en algoritm, med tanke på operationerna (lägga till, ändra,
+    ta bort, söka, sortera) på datat. Spelar det någon roll (för stora indata) att byta ut en del av algoritmen/programmet
+    mot ett annat?'
+- id: LO3
+  text: i detalj ange antaganden som ligger till grund för denna analys
+- id: LO4
+  text: analysera körtiden för operationerna (lägga till, ändra, ta bort, söka, sortera) för vanliga datastrukturer
+    (listor, arrayer, köer, prioritetsköer, stackar, träd, och heaps)
+- id: LO5
+  text: förklara fördelar och nackdelar med "giriga algoritmer" (som gör lokalt optimala val utan att
+    ångra sig) för optimeringsproblem som generellt kräver för lång körtid för vanliga indata
+modules:
+- name: Skriftligt prov
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: Programkonstruktion 1DL200 eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 1DL200
+          unresolved: true
+    equivalent_ok: true
+sections:
+  entry_requirements: Programkonstruktion 1DL200 eller motsvarande
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - analysera körtiden för en (enkel) algoritm/program i relation till indatats storlek, i bästa, sämsta, och genomsnittliga fall,
+    - besvara frågor för att utvärdera algoritm/program: vad händer med körtiden om indata blir dubbelt så stor? Vilka algoritmer/program ska man välja bland olika alternativ för samma specifikation? Med vilka datastrukturer ska man implementera en algoritm, med tanke på operationerna (lägga till, ändra, ta bort, söka, sortera) på datat. Spelar det någon roll (för stora indata) att byta ut en del av algoritmen/programmet mot ett annat?
+    - i detalj ange antaganden som ligger till grund för denna analys.
+    - analysera körtiden för operationerna (lägga till, ändra, ta bort, söka, sortera) för vanliga datastrukturer (listor, arrayer, köer, prioritetsköer, stackar, träd, och heaps).
+    - förklara fördelar och nackdelar med "giriga algoritmer" (som gör lokalt optimala val utan att ångra sig) för optimeringsproblem som generellt kräver för lång körtid för vanliga indata.
+  content: |-
+    Matematiska grunder: asymptotisk notation,
+
+    summationer, rekursionsformler.
+
+    Datastrukturer: stackar, köer, träd, prioritetsköer, "heaps". Sökmetoder: binära sökträd, balanserade sökträd, hashtabeller.
+
+    Sorteringsmetoder. Enkla grafalgoritmer och "giriga algoritmer". Implementering i ett funktionellt språk (ML).
+  instruction: |-
+    Föreläsningar, lektioner, laborationer och
+
+    obligatoriska inlämningsuppgifter.
+  assessment: Skriftligt prov (4 hp) samt inlämningsuppgifter (1 hp).
+  other_directives: |-
+    Kursen kan inte räknas in i examen med Programkonstruktion II (1IT022) eller
+
+    Datastrukturer MN1 (1DL009, 1TD191, 1MB026).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12013
+  sha256: 633e99ff53414e1e8165e088a47f314f624d554095ff6d61d43405ce2fad4820
+  id: '12013'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

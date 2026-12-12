@@ -1,0 +1,139 @@
+course: 1FA591
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Mätteknik för energisystem
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-09-27'
+learning_outcomes:
+- id: LO1
+  text: utforma och utföra experiment för att besvara energisystemrelaterade frågeställningar
+- id: LO2
+  text: använda mekaniska, termodynamiska och elektriska mätinstrumenten samt bestämma deras mätosäkerhet
+- id: LO3
+  text: diskutera behovet av olika typer av mätningar inom energisektorn och relatera till hur mätosäkerhet
+    och systemkrav sätter randvillkor för val av mätteknik
+- id: LO4
+  text: koppla elektronikkretsar för signalmätningar från olika givare
+- id: LO5
+  text: planera och utvärdera experiment utifrån uppskattade osäkerhetskällor och olika sätt att mäta
+- id: LO6
+  text: utföra datoriserade mätningar och analysera data med hjälp av statistik
+- id: LO7
+  text: kritiskt jämföra olika resultat med hänsyn till mätosäkerhet och experimentella osäkerhetskällor
+- id: LO8
+  text: granska och opponera på en teknisk rapport
+modules:
+- name: Laborativ examination med mät- och datoruppgifter
+  credits: 4.0
+- name: Laborationsrapporter samt inlämningsuppgifter, skriftlig och muntlig granskning av en teknisk
+    rapport
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap med dataanalys, Grundläggande
+    matematisk statistik, Elkraftteknik och Teknisk termodynamik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: course
+          title: Teknisk termodynamik
+          code: 1FA527
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap med dataanalys,
+    Grundläggande matematisk statistik, Elkraftteknik och Teknisk termodynamik. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - utforma och utföra experiment för att besvara energisystemrelaterade frågeställningar
+    - använda mekaniska, termodynamiska och elektriska mätinstrumenten samt bestämma deras mätosäkerhet
+    - diskutera behovet av olika typer av mätningar inom energisektorn och relatera till hur mätosäkerhet och systemkrav sätter randvillkor för val av mätteknik
+    - koppla elektronikkretsar för signalmätningar från olika givare
+    - planera och utvärdera experiment utifrån uppskattade osäkerhetskällor och olika sätt att mäta
+    - utföra datoriserade mätningar och analysera data med hjälp av statistik
+    - kritiskt jämföra olika resultat med hänsyn till mätosäkerhet och experimentella osäkerhetskällor
+    - granska och opponera på en teknisk rapport
+  content: Utformning av experiment från design till rapportering. Mätosäkerhetsbegreppet och mätvärdesbehandling
+    med hjälp av statistik (medelvärde, mätosäkerhetsberäkningar, minsta kvadratanpassningar, diagramritning)
+    och dator (t.ex. MATLAB). Elektriska mätinstrument (digital multimeter, oscilloskop, funktionsgenerator,
+    effektmätare) och grundbegrepp (ström, spänning, resistans/impedans, frekvens, pulser, filter). Termodynamiska
+    mätinstrument (t.ex. flödes-, temperatur-, tryckmätare). Mekaniska mätinstrument (t.ex. vridmomentmätare,
+    kraftmätare, drag- och tryckmätare). Elektriska givare och grundläggande elektronikkomponenter med
+    kopplingsövningar utifrån ett givet schema. Instrumentstyrning och mätdatainsamling med dator (MATLAB,
+    LabVIEW).
+  instruction: Föreläsningar, lektionsövningar i laboratoriet och laborationer.
+  assessment: |-
+    Laborativ examination med mät- och datoruppgifter (4hp). Laborationsrapporter samt inlämningsuppgifter, skriftlig och muntlig granskning av en teknisk rapport (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47840
+  sha256: 1bed743b4f55592cf5cff5d64c3b039216822c5014068982134dadaed5e5b22c
+  id: '47840'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

@@ -1,0 +1,124 @@
+course: 1KB550
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Kemisk bindning med beräkningskemi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva viktiga fysikaliska modeller inom teoretisk kemi och beräkningskemi
+- id: LO2
+  text: utföra olika typer av datorberäkningar relevanta för kemiska problemställningar och kritiskt analysera
+    de beräknade molekylära egenskaperna
+- id: LO3
+  text: utföra databassökningar relaterade till molekylers struktur
+- id: LO4
+  text: jämföra och redogöra för teori och modeller med anknytning till kvantmekaniska och statistisk-mekaniska
+    beräkningsmodeller som används inom molekylmodellering
+- id: LO5
+  text: föreslå och motivera val av lämplig beräkningsmetod för att studera struktur, bindning och dynamik
+    inom olika områden av kemin
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+  credits: 4.0
+- name: Laborationerna tillsammans med övriga obligatoriska moment motsvarar
+  credits: 6.0
+prerequisites:
+  text: 120 hp med 60 hp kemi. Kvantmekanik, kemisk bindning och spektroskopi, 10 hp, rekommenderas. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp kemi
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: spektroskopi
+          code: 1KB750
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 60 hp kemi. Kvantmekanik, kemisk bindning och spektroskopi, 10 hp, rekommenderas.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kursen ska studenten kunna:
+
+    - beskriva viktiga fysikaliska modeller inom teoretisk kemi och beräkningskemi.
+    - utföra olika typer av datorberäkningar relevanta för kemiska problemställningar och kritiskt analysera de beräknade molekylära egenskaperna.
+    - utföra databassökningar relaterade till molekylers struktur.
+    - jämföra och redogöra för teori och modeller med anknytning till kvantmekaniska och statistisk-mekaniska beräkningsmodeller som används inom molekylmodellering.
+    - föreslå och motivera val av lämplig beräkningsmetod för att studera struktur, bindning och dynamik inom olika områden av kemin
+  content: Kemisk bindning. Intra- och intermolekylär växelverkan. Analys av elektronstruktur och elektrontäthet.
+    Molekylorbital- och valensbindningsteori. Kvantmekaniska beräkningsmetoder (Hartree-Fock, DFT, kraftfältsmetoder
+    och grundläggande Hückelteori. Grundläggande statistisk, mekanik och Monte Carlo-metoder. Molekyldynamik.
+    Modellering av molekylers struktur. Data mining av molekylär struktur.
+  instruction: Föreläsningar, lektioner och laborationer. Deltagande i laborationer och övningar är obligatoriskt.
+  assessment: |-
+    Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar 4 hp. Laborationerna tillsammans med övriga obligatoriska moment motsvarar 6 hp. För godkänt slutbetyg krävs att alla delmoment bedömts godkända. Slutbetyget erhålls såsom en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38227
+  sha256: b4102175d78fbf4d9b645abb7044ce58336bbe21ba5bcc8827cfa1d61316a871
+  id: '38227'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

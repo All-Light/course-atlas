@@ -1,0 +1,106 @@
+course: 1KB467
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Aktuella trender i kemin
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-19'
+learning_outcomes:
+- id: LO1
+  text: redogöra för aktuella trender inom kemisk forskning, speciellt avseende vald specialisering inom
+    masterprogrammet
+- id: LO2
+  text: självständigt utföra informationssökning i relevanta databaser
+- id: LO3
+  text: sammanfatta och kritiskt analysera vetenskapliga artiklar med särskild hänsyn till vetenskapliga
+    metoder och frågeställningar
+- id: LO4
+  text: diskutera vetenskaplig etik och samhälleliga effekter av kemisk forskning och utveckling
+- id: LO5
+  text: bedöma och värdera olika typer av argument och informationskällor med relevans för programmet
+    med medvetenhet om deras möjligheter och begränsningar
+prerequisites:
+  text: 120 hp med 60 hp kemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp kemi
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 60 hp kemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för aktuella trender inom kemisk forskning, speciellt avseende vald specialisering inom masterprogrammet
+    - självständigt utföra informationssökning i relevanta databaser
+    - sammanfatta och kritiskt analysera vetenskapliga artiklar med särskild hänsyn till vetenskapliga metoder och frågeställningar
+    - diskutera vetenskaplig etik och samhälleliga effekter av kemisk forskning och utveckling
+    - bedöma och värdera olika typer av argument och informationskällor med relevans för programmet med medvetenhet om deras möjligheter och begränsningar
+  content: Val av och sökning i vetenskapliga databaser; genomgång av olika områden av aktuell kemisk
+    forskning, dels gemensamt för alla men även i mindre grupper beroende på vald inriktning. dokumentation
+    av vetenskapliga resultat. Problematik kring plagiat. Lika villkor avseende samtliga diskrimineringsgrunder.
+  instruction: Föreläsningar och seminarier. Obligatorisk närvaro på både föreläsningar och seminarier.
+  assessment: |-
+    Skriftliga sammanfattningar av givna seminarier och under kursen presenterade forskningsområden.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39120
+  sha256: 6f4ff0a406c95e947a0af7f04d3cbd4eedc0dc74a2a8877c657a82e1afa05abc
+  id: '39120'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

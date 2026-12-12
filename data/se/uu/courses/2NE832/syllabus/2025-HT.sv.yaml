@@ -1,0 +1,93 @@
+course: 2NE832
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Arbetsmarknadsekonomi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-02-04'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp i nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Efter att ha genomgått kursen förväntas studenten att självständigt kunna analysera
+    problem av intresse för olika delområden inom arbetsmarknadsekonomi, samt ha en god kunskap om den
+    befintliga empiriska evidensen. Dessa kunskaper ämnar hjälpa studenten att självständigt identifiera
+    och utveckla sitt eget forskningsintresse.
+  content: 'Kursen täcker klassiska ämnen inom arbetsmarknadsekonomi: modeller för lönebildning (humankapital,
+    diskriminering, selektion, och kompenserande lönevariation); finansiella marknader i humankapitalinvesteringar;
+    externa effekter av högre utbildning; minimilöner; och jobbpolarisering. Inom varje delområde går
+    vi igenom mätproblematik; fakta och trender i viktiga ekonomiska variabler, och den senaste, samlade
+    empiriska evidensen.'
+  instruction: Undervisningen ges i form av föreläsningar
+  assessment: Kursen examineras genom skriftlig tentamen, seminarier och ett PM.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51746
+  sha256: 05e11b9385eca153aeeae2037c82944f6cd5bb9313f74e75886269c58698bfa4
+  id: '51746'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

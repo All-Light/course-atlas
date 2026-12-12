@@ -1,0 +1,128 @@
+course: 1TE766
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Kraftelektronik II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: analysera och konstruera isolerade DC-DC-omvandlare och redogöra för deras styrning/reglering
+- id: LO2
+  text: analysera och konstruera switchade DC-AC spänningsomvandlare
+- id: LO3
+  text: analysera övertoner för olika pulsbreddsmodulering (PWM) switch-tekniker
+- id: LO4
+  text: redogöra för olika topologier för flerstegsväxelriktare
+- id: LO5
+  text: analysera resonanta omvandlare
+- id: LO6
+  text: uppskatta förluster i kraftelektroniska komponenter och dimensionera kylfläns
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Redovisning av laborationer
+  credits: 2.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap, varav 10 hp på avancerad nivå. Genomgången Kraftelektronik
+    I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Kraftelektronik I
+          code: 1TE765
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap, varav 10 hp på avancerad nivå. Genomgången Kraftelektronik
+    I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera och konstruera isolerade DC-DC-omvandlare och redogöra för deras styrning/reglering,
+    - analysera och konstruera switchade DC-AC spänningsomvandlare,
+    - analysera övertoner för olika pulsbreddsmodulering (PWM) switch-tekniker,
+    - redogöra för olika topologier för flerstegsväxelriktare,
+    - analysera resonanta omvandlare,
+    - uppskatta förluster i kraftelektroniska komponenter och dimensionera kylfläns.
+  content: 'DC-DC-omvandlare: Flyback, Forward och Fullbryggs-omvandlartopologier, funktionella principer,
+    vågformsanalys, simuleringsstudier, styrning. DC-AC-omvandlare: Introduktion av olika omriktartyper,
+    spänningsstyv (VSI), och strömstyv (CSI), halv- och fullbryggs VSI topologier, unipolär och bipolär
+    PWM schema, övertonsanalys för olika PWM switchtekniker. Flerstegsväxelriktare: Användningsområden,
+    topologier, karaktäristik för olika typer, diode-clamped-typ och kaskad-typ, principer och tillämpningar.
+    Resonanta omvandlare: topologier, karaktäristik för spänningslös och strömlös switching. Thermal management:
+    förluster i komponenter och dimensionering av kylfänser.'
+  instruction: Föreläsningar, lektioner, datorsimuleringar och laborationer.
+  assessment: |-
+    Skriftlig tentamen (3 hp) samt redovisning av laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45097
+  sha256: f07a37d6fe7498560ea2502eb4e7014b1d15d4a6d62879c071a88dc61e73fd5c
+  id: '45097'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

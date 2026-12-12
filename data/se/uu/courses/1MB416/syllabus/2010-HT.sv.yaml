@@ -1,0 +1,115 @@
+course: 1MB416
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Kunskapsbaserade system inom bioinformatik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-16'
+learning_outcomes:
+- id: LO1
+  text: tillämpa beräkningsmetoder och modeller för problemlösning inom livsvetenskaperna baserade på
+    heuristisk sökning, kunskapsrepresentation, logisk analys och maskininlärning
+- id: LO2
+  text: självständigt extrahera data ur biologiska databaser och datasamlingar med hjälp av metoder och
+    modeller inom AI
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Projekt
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive Bioinformatisk metodik, Sannolikhet och statistik, Programmeringsteknik II och
+    Databasteknik I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          code: 1DL301
+sections:
+  entry_requirements: 120 hp inklusive Bioinformatisk metodik, Sannolikhet och statistik, Programmeringsteknik
+    II och Databasteknik I.
+  learning_outcomes: |-
+    Kursen skall ge kunskap om metoder och modeller inom artificiell intelligens (AI) för tillämpning inom utvalda problemställningar inom livsvetenskaperna. Kursen skall ge träning i att konstruera och tillämpa datorprogram baserade på sådana metoder och modeller med betoning på breda tillämpningar för analys av genom, transkriptom och metabolom.
+
+    Efter godkänd kurs skall studenten kunna
+
+    - tillämpa beräkningsmetoder och modeller för problemlösning inom livsvetenskaperna baserade på heuristisk sökning, kunskapsrepresentation, logisk analys och maskininlärning.
+    - självständigt extrahera data ur biologiska databaser och datasamlingar med hjälp av metoder och modeller inom AI.
+  content: 'Sökning och heuristisk sökning, introduktion till logik och automatiserade resoneringstekniker,
+    kunskapsrepresentation. Ontologier. Grammatikor och naturlig språkbearbetning. Begränsningssystem.
+    Maskinlärning: klustring, rough sets och beslutsträd, Monte Carlo-baserad egenskapsselektion, statistiskt
+    modellgiltighet och signifikans. Avancerade nätverkssystem. AI- tillämpningar inom livsvetenskapliga
+    problemställningar: förutsägelse av genfunktion med hjälp av transkriptomdata, modellering av proteinegenskaper,
+    modellering av ligand-receptorinteraktioner, drug target discovery, användning av strukturerade datasamlingar
+    (ontologier) för resonemang om biologiska objekt och processer, automatiserad utvinning av information
+    från fritext (vetenskapliga publikationer).'
+  instruction: Föreläsningar, datorövningar, projekt och inlämningsuppgifter.
+  assessment: Skriftligt prov vid kursens slut (3 hp). Inlämningsuppgifter (1 hp) och projekt (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20982
+  sha256: 7eb9848ffb20d49e7c819e841e50db3c436e56973d5185cc4c89ec238c81b62f
+  id: '20982'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

@@ -1,0 +1,106 @@
+course: 1DL311
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Semantik för programmeringsspråk
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara och tillämpa formella semantiska beskrivningar av programspråk och andra formella språk,
+    speciellt i operationell semantik
+- id: LO2
+  text: konstruera enkla semantiska beskrivningar i operationell semantik
+- id: LO3
+  text: tillämpa metoder för att visa grundläggande egenskaper hos semantiska beskrivningar
+prerequisites:
+  text: 60 hp matematik och datavetenskap inklusive Algebra, Logik och bevisteknik, en fortsättningskurs
+    i programmering, programmering i minst ett funktionellt och minst ett imperativt språk.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 60 hp matematik och datavetenskap inklusive Algebra, Logik och bevisteknik, en fortsättningskurs
+    i programmering, programmering i minst ett funktionellt och minst ett imperativt språk.
+  learning_outcomes: |-
+    Syftet med semantiska beskrivningar är att ge en exakt definition av innebörden av ett programmeringsspråk utan oklarheter eller tvetydigheter. Detta är till nytta vid konstruktion av program som skall använda andra program som data, t.ex. kompilatorer, men även av programmerare för referensändamål.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara och tillämpa formella semantiska beskrivningar av programspråk och andra formella språk, speciellt i operationell semantik.
+    - konstruera enkla semantiska beskrivningar i operationell semantik.
+    - tillämpa metoder för att visa grundläggande egenskaper hos semantiska beskrivningar.
+  content: Användning av formell semantik. Orientering om semantiska metoder (operationell, axiomatisk,
+    denotationell). Egenskaper hos semantiska beskrivningar. Kompositionalitet och strukturell induktion.
+    Strukturell operationell semantik. Naturlig semantik. Tekniker för beskrivning av programspråkskonstruktioner
+    i operationell semantik. Tillämpning av operationell semantik.
+  instruction: Föreläsningar, lektioner och seminarier. Laborationer kan förekomma.
+  assessment: |-
+    Kursen examineras kontinuerligt genom muntliga och skriftliga redovisningar samt deltagande i seminarier.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej tillgodoräknas i examen tillsammans med kursen Semantik och principer
+    för programmeringsspråk (2AD514, 2AD516).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39203
+  sha256: c67bf40299b38f01f5328de3e08e4a8c838bfe8c38d0c6e50a76c78b15e2c828
+  id: '39203'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

@@ -1,0 +1,114 @@
+course: 1DL590
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Parallella algoritmer och datastrukturer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: förklara och utforma algoritmer för hantering av enkla datastrukturer såsom mängder, stackar och
+    köer för parallell beräkning
+- id: LO2
+  text: formulera och resonera om korrektheten av algoritmer och datastrukturer vid förekomst av parallella
+    trådar
+- id: LO3
+  text: använda och implementera grundläggande parallella algoritmer
+prerequisites:
+  text: 120 hp varav 60 hp datavetenskap inklusive genomgången Introduktion till parallellprogrammering.
+    Funktionell programmering rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Introduktion till parallellprogrammering
+          code: 1DL530
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 60 hp datavetenskap inklusive genomgången Introduktion till parallellprogrammering.
+    Funktionell programmering rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara och utforma algoritmer för hantering av enkla datastrukturer såsom mängder, stackar och köer för parallell beräkning;
+    - formulera och resonera om korrektheten av algoritmer och datastrukturer vid förekomst av parallella trådar;
+    - använda och implementera grundläggande parallella algoritmer.
+  content: |-
+    De flesta datorprogram fungerar numera på parallella plattformar, t.ex. multicore-arkitekturer, distribuerade databaser och geografiskt distribuerade servrar. Detta innebär att existerande algoritmer och datastrukturer måste utvidgas så att de kan hantera parallella trådar. Denna kurs går igenom hur detta görs för grundläggande datastrukturer, t.ex. mängder , stackar och köer. Algoritmer som manipulerar sådana datastrukturer såsom algoritmer för insättning, radering, sökning och sortering. Resonemang kring korrektheten och effektiviteten hos dessa algoritmer.
+
+    Sekventiell konsistens, lineariserbarhet, synkroniseringsmekanismer, optimistiska algoritmer, lata algoritmer, låsfria algoritmer, ABA-problemet, atomära operationer.
+  instruction: Föreläsningar, laborationer, handledning.
+  assessment: |-
+    Muntlig och skriftlig redovisning av uppgifter. Skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47978
+  sha256: 5a312308e7dd243304d63c0515f254622c3e948cee62148acf480efde9d4f532
+  id: '47978'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

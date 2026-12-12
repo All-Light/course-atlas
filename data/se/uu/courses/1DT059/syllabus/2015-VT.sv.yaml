@@ -1,0 +1,108 @@
+course: 1DT059
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Modellbaserad utveckling av inbyggd programvara
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-04-27'
+learning_outcomes:
+- id: LO1
+  text: tillämpa modellbaserad konstruktion och analys av inbyggda system, särskilt deras programvara
+- id: LO2
+  text: använda befintliga tekniker och verktyg t.ex. Simulink och MATLAB för att utveckla inbyggd programvara
+- id: LO3
+  text: arbeta i konstruktörsteam genom utvecklingsprocessen från systemspecifikation till prototyp och
+    systemimplementering
+- id: LO4
+  text: planera ett öppet projekt, så att det kan genomföras inom givna ramar
+modules:
+- name: Muntlig tentamen och skriftliga inlämningsuppgifter
+  credits: 7.0
+- name: Laborationer och demonstration av projektuppgift
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur, Operativsystem och Realtidssystem.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Realtidssystem
+          code: 1DT004
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur, Operativsystem och Realtidssystem.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa modellbaserad konstruktion och analys av inbyggda system, särskilt deras programvara.
+    - använda befintliga tekniker och verktyg t.ex. Simulink och MATLAB för att utveckla inbyggd programvara.
+    - arbeta i konstruktörsteam genom utvecklingsprocessen från systemspecifikation till prototyp och systemimplementering.
+    - planera ett öppet projekt, så att det kan genomföras inom givna ramar.
+  content: Beräkningsmodeller för parallella system, heterogena inbyggda system, prototyping inklusive
+    modellkonstruktion och kodgenerering, inventering av konstruktionsmöjligheter, simulering, verifiering
+    och testning av inbyggda system, UML-diagram och användning av Simulink.
+  instruction: Föreläsningar, lektioner, inlämningsuppgifter, laborationer och projekt
+  assessment: Muntlig tentamen och skriftliga inlämningsuppgifter (7 hp). Laborationer och demonstration
+    av projektuppgift (3 hp)
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31377
+  sha256: c9b7c7f512e09f59a1ac8ca94b261244766ae786bb90f49a6e6289d2258426b5
+  id: '31377'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

@@ -1,0 +1,135 @@
+course: 1TD062
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Högprestandaprogrammering
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: översätta beräkningsalgoritmer till effektiv C-kod för moderna datorarkitekturer
+- id: LO2
+  text: använda verktyg för prestandaoptimering och felsökning
+- id: LO3
+  text: föreslå och implementera effektiva prestandaoptimeringar
+- id: LO4
+  text: identifiera de faktorer som begränsar parallellismen i ett program eller algoritm
+- id: LO5
+  text: skriftligt redovisa prestandaanalys på ett klart och tydligt sätt
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap II, en fortsättningskurs i programmering
+    samt 30 hp matematik. Beräkningsvetenskap II får bytas ut mot Numeriska metoder och simulering 5 hp,
+    Beräkningsvetenskap, bryggningskurs, 5 hp eller Beräkningsvetenskap och analys, 10 hp. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Numeriska metoder och simulering
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+        - kind: course
+          title: Beräkningsvetenskap och analys
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap II, en fortsättningskurs
+    i programmering samt 30 hp matematik. Beräkningsvetenskap II får bytas ut mot Numeriska metoder och
+    simulering 5 hp, Beräkningsvetenskap, bryggningskurs, 5 hp eller Beräkningsvetenskap och analys, 10
+    hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - översätta beräkningsalgoritmer till effektiv C-kod för moderna datorarkitekturer;
+    - använda verktyg för prestandaoptimering och felsökning;
+    - föreslå och implementera effektiva prestandaoptimeringar;
+    - identifiera de faktorer som begränsar parallellismen i ett program eller algoritm;
+    - skriftligt redovisa prestandaanalys på ett klart och tydligt sätt.
+  content: Programmering i C/C++ i Linux/Unix. Parallellprogrammering med OpenMP och Pthreads. Task-baserad
+    programmering. Hjälpmedel och metoder för problemlösning, programutveckling, felsökning och prestandaanalys.
+    Olika typer av datorarkitekturer och minnessystem. Effektiv implementering av numeriska metoder på
+    moderna datorarkitekturer. Tillämpningar hämtade från olika vetenskapsområden.
+  instruction: Föreläsningar, laborationer, inlämningsuppgifter och projektuppgifter.
+  assessment: Inlämnings- och projektuppgifter som redovisas skriftligt och muntligt.
+  other_directives: Kursen kan ej räknas i examen tillsammans med någon av kurserna 1DL560 Programmering
+    av effektiva parallella program och 1TD351 Högprestandaberäkningar och programmering, 1TD480 Programmering
+    av parallelldatorer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38722
+  sha256: 557cec0837f1fc4950354a0fce26be1569e00f9ebebb836c3445d4f6e0cd0945
+  id: '38722'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.471
+      decision: review
+      reasons:
+      - score 0.471 < 0.85 (residual_ratio 0.286)

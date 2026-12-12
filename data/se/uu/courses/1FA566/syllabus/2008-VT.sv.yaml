@@ -1,0 +1,79 @@
+course: 1FA566
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Fördjupningskurs i fysik - projektkurs
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-05-08'
+prerequisites:
+  text: 120 hp varav 75 hp i fysik
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: fysik
+sections:
+  entry_requirements: 120 hp varav 75 hp i fysik
+  learning_outcomes: Studenten skall genom ett inriktningsspecifikt arbete kunna visa hur tidigare kunskaper
+    inom fysikämnet kombineras för att konstruera och utvärdera experimentella mätningar och/eller teoretiska
+    beräkningar/simuleringar samt kunna kommunicera sina resultat skriftligt och muntligt.
+  content: Kursinnehåll specificeras i samråd med programsamordnare och studievägledare med hänvisning
+    till en viss inriktning i masterprogrammet i fysik.
+  instruction: Självstudier och projektarbete.
+  assessment: Skriftlig och muntlig examination av projektet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15347
+  sha256: 5d4451d666d4477ceffd1aa9a941432ac7df0fc8dcb70097bf39dba1d0e26065
+  id: '15347'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

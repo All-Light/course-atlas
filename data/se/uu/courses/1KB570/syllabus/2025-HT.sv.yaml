@@ -1,0 +1,134 @@
+course: 1KB570
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Försöksplanering, datahantering och statistisk analys för materialvetare
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-18'
+learning_outcomes:
+- id: LO1
+  text: konstruera och utvärdera försöksplaner för fullständiga och reducerade tvånivåers faktorförsök
+- id: LO2
+  text: konstruera modeller för processers utfall och validera dessa
+- id: LO3
+  text: redogöra för olika metoders fördelar, nackdelar, risker och begränsningar för att bedöma om och
+    när de statistiska metoderna är tillämpbara
+- id: LO4
+  text: använda statistisk programvara för planering, bearbetning och analys av multivariat data från
+    olika källor
+- id: LO5
+  text: välja lämpliga verktyg utifrån en undersöknings syfte, samt given datamängd och dess komplexitet,
+    och tillämpa dem för sammanställning, bearbetning, analys och presentation genom skriftlig och muntlig
+    framställan
+modules:
+- name: Skriftliga prov
+  credits: 3.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive 15 hp matematik, samt Programmeringsteknik I, eller
+    Introduktion till energilagring, eller Introduktion till materialvetenskap 10 hp. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+        - kind: course
+          title: Introduktion till energilagring
+          code: 1KB744
+        - kind: course
+          title: Introduktion till materialvetenskap
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive 15 hp matematik, samt Programmeringsteknik
+    I, eller Introduktion till energilagring, eller Introduktion till materialvetenskap 10 hp. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - konstruera och utvärdera försöksplaner för fullständiga och reducerade tvånivåers faktorförsök,
+    - konstruera modeller för processers utfall och validera dessa,
+    - redogöra för olika metoders fördelar, nackdelar, risker och begränsningar för att bedöma om och när de statistiska metoderna är tillämpbara,
+    - använda statistisk programvara för planering, bearbetning och analys av multivariat data från olika källor,
+    - välja lämpliga verktyg utifrån en undersöknings syfte, samt given datamängd och dess komplexitet, och tillämpa dem för sammanställning, bearbetning, analys och presentation genom skriftlig och muntlig framställan.
+  content: 'Teori och praktik i experimentdesign och försöksplanering, datahantering, samt tillämpad statistik.
+    Exemplen på områden som behandlas är: grundläggande statistik och statistiska tester, hypotesprovning,
+    konfidensintervall, linjär regression, metoder för multivariat analys såsom principalkomponentanalys
+    (PCA) och projektion till latenta strukturer (PLS), faktorförsök, screening och optimering, variansanalys
+    (ANOVA) och försöksplanering (DOE), samt molntjänster, databaser och datahantering.'
+  instruction: Föreläsningar, seminarier och datalaborationer.
+  assessment: |-
+    Skriftliga prov (3 hp) samt laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51103
+  sha256: 212cbe73492cd3f50b3a05429dd13296840bf953f09ff3426a030b5b3d9c6efc
+  id: '51103'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.686
+      decision: provisional
+      reasons:
+      - score 0.686 < 0.85 (residual_ratio 0.143)

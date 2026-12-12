@@ -1,0 +1,125 @@
+course: 3FB221
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Introduktionskurs i programmering i Python och R inom biovetenskap
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2018-05-24'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för och använda grundläggande programmeringsprinciper
+- id: LO2
+  text: Konstruera och exekvera grundläggande Pythonprogram och R-program
+- id: LO3
+  text: Utveckla och implementera grundläggande algorithmer i Python och R
+- id: LO4
+  text: Använda externa Pythonbibliotek och R-paket
+- id: LO5
+  text: Använd R för statistiska beräkningar
+- id: LO6
+  text: Visualisera data och resultat av statistiska beräkningar med hjälp av olika grafiska R-paket
+modules:
+- name: För godkänd kurs krävs, förutom godkänt skriftligt prov
+  credits: 0.5
+- name: Godkänt resultat på projektarbete för Python
+  credits: 3.0
+- name: R
+  credits: 4.0
+prerequisites:
+  text: |-
+    För studenter inom:
+
+    -Masterprogram i läkemedelsmodellering: antagen och följt tidigare kurser inom programmet
+
+    -Övrig utbildning: 120 hp inom teknik, naturvetenskap eller farmaci
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik
+sections:
+  entry_requirements: |-
+    För studenter inom:
+
+    -Masterprogram i läkemedelsmodellering: antagen och följt tidigare kurser inom programmet
+
+    -Övrig utbildning: 120 hp inom teknik, naturvetenskap eller farmaci
+  learning_outcomes: |-
+    Den studerande ska efter avslutad kurs kunna:
+
+    - Redogöra för och använda grundläggande programmeringsprinciper
+    - Konstruera och exekvera grundläggande Pythonprogram och R-program
+    - Utveckla och implementera grundläggande algorithmer i Python och R
+    - Använda externa Pythonbibliotek och R-paket
+    - Använd R för statistiska beräkningar
+    - Visualisera data och resultat av statistiska beräkningar med hjälp av olika grafiska R-paket
+  content: |-
+    Kursen är uppdelad i två delar. Under de första två veckorna ligger fokus på Pythonprogrammering och de resterande tre veckorna ligger fokus på R-programmering.
+
+    Pythondelen av kursen ger en generell introduktion till programmering där studenten introduceras till programmeringskoncept och får praktisera dessa med hjälp av programmeringsspråket Python. Fokus ligger på att etablera ett datorbaserat tankesätt och studenten får lära sig och praktisera att skriva små program för att lösa praktiska problem. Kursen involverar också en del där studenten får lära sig att använda programmeringskod skriven av andra programmerare i sina egna program.
+
+    I R-delen av kursen kommer undervisningen att fokusera på att ge studenten de verktyg som behövs för dataanalys, specifikt för stora dataset. Studenten kommer lära sig att dela upp stora dataset i mindre, mer hanterbara delar och använda kvalitativa och kvantitativa redskap för att summera och visualisera den information som datasetet innehåller. Förmågan att kommunicera resultat kommer att betonas. Olika dataset kommer användas i de olika uppgifterna under kursen gång för att exponera studenten för olika typer av data. Kursen omfattar praktiska uppgifter såsom att läsa in data i R, använda R-paket, skriva egna R-funktioner, felsökning och hur man organiserar och kommenterar R-kod. Uppgifterna kommer även att omfatta statistisk dataanalys.
+  instruction: |-
+    Undervisningen kommer att ske som föreläsningar, datorlaborationer och projektarbete.
+
+    Projektarbete är obligatoriska uppgifter som ska lösas och examineras individuellt.
+
+    Närvaro på kursintroduktion är obligatorisk.
+  assessment: |-
+    Skriftligt prov sker i slutet av kursen. För godkänd kurs krävs, förutom godkänt skriftligt prov ( 0,5 hp), godkänt resultat på projektarbete för Python (3 hp) och R (4 hp) samt godkänt på obligatoriska moment. Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats. Varje student har rätt till sammanlagt 6 provtillfällen, dvs. ett prov och 5 omprov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Ersätter och motsvarar 3FB617.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37452
+  sha256: ac10044469f49af215177474f3f9e4c7abec7c6c331e3cc6e50d2cbfdc4901f2
+  id: '37452'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.164
+      decision: review
+      reasons:
+      - score 0.164 < 0.85 (residual_ratio 0.524)

@@ -1,0 +1,128 @@
+course: 1TD389
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Vetenskaplig visualisering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva dataflödet i ett visualiseringssystem
+- id: LO2
+  text: redogöra för metoder som transformerar data och information till visuella representationer
+- id: LO3
+  text: använda och programmera avancerad programvara för varierande visualiseringstekniker
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Laborationer och inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive Programmeringsteknik, 5 hp, och Beräkningsvetenskap II. Beräkningsvetenskap II
+    kan bytas ut mot Numeriska metoder och simulering, 5 hp, Beräkningsvetenskap, bryggningskurs, 5 hp,
+    eller Beräkningsvetenskap och analys, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Numeriska metoder och simulering
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+        - kind: course
+          title: Beräkningsvetenskap och analys
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Programmeringsteknik, 5 hp, och Beräkningsvetenskap II. Beräkningsvetenskap
+    II kan bytas ut mot Numeriska metoder och simulering, 5 hp, Beräkningsvetenskap, bryggningskurs, 5
+    hp, eller Beräkningsvetenskap och analys, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva dataflödet i ett visualiseringssystem,
+    - redogöra för metoder som transformerar data och information till visuella representationer,
+    - använda och programmera avancerad programvara för varierande visualiseringstekniker.
+  content: |-
+    Visualiseringens olika steg. Datarepresentation och visualisering av skalärer. Vektor- och tensor-visualisering. Flerdimensionell visualisering. Stereorepresentation. Aspekter på perception i visualisering. Informationsvisualisering. Olika återgivningstekniker för visualisering av volymdata, t ex så kallad 'splatting' och genom iso-ytor.
+
+    I kursen ingår olika projekt där programvara för avancerad visualisering används.
+  instruction: Föreläsningar, laborationer och obligatoriska inlämningsuppgifter.
+  assessment: |-
+    Skriftligt prov (2 hp) samt laborationer och inlämningsuppgifter (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38796
+  sha256: 3b2984c500ebf9714deabe605a4d80967be1002f6b110ff6cf802f0ef0a453de
+  id: '38796'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.379
+      decision: review
+      reasons:
+      - score 0.379 < 0.85 (residual_ratio 0.314)

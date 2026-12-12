@@ -1,0 +1,127 @@
+course: 2IS062
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: 'Informationssystem C: Objektorienterad programmering II'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-02-08'
+learning_outcomes:
+- id: LO1
+  text: Förklara centrala begrepp inom objektorienterad modellering och design
+- id: LO2
+  text: Avancerade objektorienterade programmeringstekniker
+- id: LO3
+  text: Självständigt utveckla avancerade objektorienterade program
+- id: LO4
+  text: Förstå och tillämpa event-driven programmering vid objektorienterad programmering
+- id: LO5
+  text: Tillämpa design patterns vid programutveckling
+- id: LO6
+  text: Behärska .NET-plattformens centrala delar
+- id: LO7
+  text: Utvärdera olika programmeringsteknikers lämplighet vid programutveckling
+prerequisites:
+  text: 52,5 hp informationssystem eller motsvarande inklusive 7,5 hp objektorienterad programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: informationssystem
+        - kind: course
+          title: programmering
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 52,5 hp informationssystem eller motsvarande inklusive 7,5 hp objektorienterad programmering.
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    • Förklara centrala begrepp inom objektorienterad modellering och design.
+
+    • Avancerade objektorienterade programmeringstekniker.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    • Självständigt utveckla avancerade objektorienterade program.
+
+    • Förstå och tillämpa event-driven programmering vid objektorienterad programmering.
+
+    • Tillämpa design patterns vid programutveckling.
+
+    • Behärska .NET-plattformens centrala delar.
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    • Utvärdera olika programmeringsteknikers lämplighet vid programutveckling.
+  content: |-
+    • Programmeringstekniker som delegater, events, lambdauttryck m.m.
+
+    • Nya tekniker inom .NET plattformen, exempelvis LINQ för effektiv utsökning av datamängder.
+
+    • Objektorienterad modellering och design, design patterns.
+
+    • Strukturerad felhantering i program.
+
+    • Fördjupning beträffande generiska datatyper och interfaces.
+  instruction: Föreläsningar, lektioner, laborationer och projektarbete.
+  assessment: |-
+    Kursen examineras genom laborationer, skriftlig tentamen samt projektarbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35559
+  sha256: 8fc267f13ba5073907c45b59296e5d5b4349aa93269ee5e04eb3efbeaf351a51
+  id: '35559'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.745
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.745 < 0.85 (unexplained_ratio 0.257)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

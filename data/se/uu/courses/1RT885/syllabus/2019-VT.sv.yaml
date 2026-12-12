@@ -1,0 +1,142 @@
+course: 1RT885
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Systemidentifiering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva de olika stegen som ingår då mätdata används för att skatta en modell, från utformning
+    av identifieringsexperiment till modellvalidering
+- id: LO2
+  text: redogöra för och tillämpa de stokastiska begrepp som används vid analys av systemidentifieringsmetoder
+    och de modeller som erhålls, samt förklara praktisk användning av olika identifieringsmetoder och
+    modellstrukturer
+- id: LO3
+  text: beskriva och motivera grundläggande egenskaper hos identifieringsmetoder såsom minsta-kvadratmetoden
+    och prediktionfelsmetoden, samt beskriva principerna bakom rekursiv identifiering och dess användningsområden
+- id: LO4
+  text: hitta och tillämpa tekniker för identifiering av flervariabla system som tillståndsrepresentationer
+- id: LO5
+  text: visa praktiska färdigheter vid användning av tillgängliga verktyg och programvaror, samt resonera
+    om hur man i praktiska tillämpningar väljer identifieringsmetod och modellstruktur
+- id: LO6
+  text: resonera kring kopplingar till relaterade forskningsområden
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Laborationer
+  credits: 1.0
+- name: Miniprojekt
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive Linjär algebra II, Sannolikhet och statistik, Signaler och system samt Reglerteknik
+    II eller Signalbehandling. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Signaler och system
+          code: 1TE661
+      - any_of:
+        - kind: course
+          title: Reglerteknik II
+          code: 1RT495
+        - kind: course
+          title: Signalbehandling
+          code: 1TE651
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Linjär algebra II, Sannolikhet och statistik, Signaler och system
+    samt Reglerteknik II eller Signalbehandling. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de olika stegen som ingår då mätdata används för att skatta en modell, från utformning av identifieringsexperiment till modellvalidering
+    - redogöra för och tillämpa de stokastiska begrepp som används vid analys av systemidentifieringsmetoder och de modeller som erhålls, samt förklara praktisk användning av olika identifieringsmetoder och modellstrukturer
+    - beskriva och motivera grundläggande egenskaper hos identifieringsmetoder såsom minsta-kvadratmetoden och prediktionfelsmetoden, samt beskriva principerna bakom rekursiv identifiering och dess användningsområden
+    - hitta och tillämpa tekniker för identifiering av flervariabla system som tillståndsrepresentationer
+    - visa praktiska färdigheter vid användning av tillgängliga verktyg och programvaror, samt resonera om hur man i praktiska tillämpningar väljer identifieringsmetod och modellstruktur
+    - resonera kring kopplingar till relaterade forskningsområden
+  content: |-
+    Systemidentifieringsproblemet - hur man går från data till modell. Modellstrukturer och insignaler. Minsta-kvadrat- och prediktionsfelsansatserna. Det stokastiska ramverket. Modellvalidering och praktiska aspekter. Rekursiva identifieringsmetoder och tillämpningar (t.ex. adaptiv reglering). Tillståndsrepresentationen. Identifiering av flervariabla (MIMO) system. Orientering om närliggande forskningsområden (t.ex. maskininlärning).
+
+    Den genomgångna teorin tillämpas i ett miniprojekt baserat på realistiska fallstudier.
+  instruction: Föreläsningar, laborationer, miniprojekt, gästföreläsning.
+  assessment: |-
+    Skriftligt prov (3 hp), laborationer (1 hp) samt miniprojekt (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen har till stor del överlappande innehåll med kurserna Systemidentifiering (1RT875),
+    Systemidentifiering (1RT880), samt Empirisk modellering (1RT890) och kan inte tillgodoräknas i en
+    examen tillsammans med någon av dessa.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38786
+  sha256: c675e94a642a3d6be97e42484f5bc435659d1ee02e8d0cd20d6c143950564fda
+  id: '38786'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - score 0.71 < 0.85 (residual_ratio 0.16)

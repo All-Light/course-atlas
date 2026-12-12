@@ -1,0 +1,92 @@
+course: 1BG025
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Floristik och faunistik L
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: Utbildningsvetenskapliga fakultetsnämnden
+  'on': '2011-11-16'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Efter kursen ska studenten
+
+    -kunna identifiera och beskriva vanliga ryggradsdjur, insekter och andra ryggradslösa djur i nordisk fauna med exempel på beteende, anpassning till miljön (autekologi) och förökning (reproduktionsstrategier)
+
+    -kunna identifiera och beskriva nordiska kärlväxter, mossor och lavar med exempel på anpassning till miljön (autekologi) och förökning och spridning (reproduktionsstrategier, t.ex. pollinationsmodeller)
+
+    -kunna använda bestämningslitteratur utifrån kunskaper om växters och djurs form och uppbyggnad (morfologi)
+
+    -kunna tillämpa grundläggande metodik för inventering av växter och djur
+
+    -ha grundläggande kunskaper om arternas förekomst i naturliga ekosystem (växt- och djursamhällen)
+  content: Kursen består av delkurserna faunistik respektive floristik som till vissa delar är integrerade
+    men tenteras separat. Undervisningen sker till stor del i samband med exkursioner i fält och museistudier
+    med integrerad lektions- och gruppundervisning samt övningar i användning av bestämningslitteratur.
+    Alla exkursioner och övriga moment i kursen är obligatoriska. Kursen är förlagd till sommartid (juni
+    och juli).
+  instruction: Undervisningen sker till stor del i samband med exkursioner i fält och museistudier med
+    integrerad lektions- och gruppundervisning samt övningar i användning av bestämningslitteratur.
+  assessment: Examinationen sker i form av separat tentamina för floristiska och faunistiska moment som
+    motsvarar 3,75 hp vardera, såsom artkunskap, familjekunskap och färdighet i artbestämning med bestämningslitteratur.
+  other_directives: Kan ej samtidigt tillgodoräknas med Floristik och faunistik 10 hp (1BG106) med mer
+    än 2,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24184
+  sha256: a1912da7d3ccfb0e6dcb149fe761a063935cbef59f2d4b96b30ebfda0c6d0bd4
+  id: '24184'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 3.75 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

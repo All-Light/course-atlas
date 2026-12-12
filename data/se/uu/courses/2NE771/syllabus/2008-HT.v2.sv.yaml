@@ -1,0 +1,109 @@
+course: 2NE771
+institution: uu
+lang: sv
+valid_from: 2008-HT
+variant: 2
+title: 'Nationalekonomi C: Arbetsmarknadsekonomi'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Nationalekonomi
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Berit Levin
+  'on': '2007-09-27'
+learning_outcomes:
+- id: LO1
+  text: förklara verbalt, grafiskt och matematiskt grundläggande arbetsmarknadsteori
+- id: LO2
+  text: analysera konsekvenser av olika typer av offentlig politik för arbetsmarknaden
+- id: LO3
+  text: tillämpa arbetsmarknadsteorin på svensk arbetsmarknad
+prerequisites:
+  text: Nationalekonomi A och B 40 poäng/60 högskolepoäng. Statistik 10 poäng/15 högskolepoäng.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+        - kind: credits
+          min: 15.0
+sections:
+  entry_requirements: Nationalekonomi A och B 40 poäng/60 högskolepoäng. Statistik 10 poäng/15 högskolepoäng.
+  learning_outcomes: |-
+    Kursens mål är att presentera grundläggande arbetsmarknadsteori med empiriska tillämpningar för svensk arbetsmarknad.
+
+    Efter genomgången kurs förväntas studenten kunna:
+
+    - förklara verbalt, grafiskt och matematiskt grundläggande arbetsmarknadsteori
+
+    - analysera konsekvenser av olika typer av offentlig politik för arbetsmarknaden
+
+    - tillämpa arbetsmarknadsteorin på svensk arbetsmarknad.
+  content: |-
+    Arbetsmarknadens funktionssätt är centralt för människors levnadsvillkor. Löner, anställningsvillkor, sysselsättning och arbetslöshet bestäms i ett komplicerat samspel mellan individer, företag, organisationer och offentliga myndigheter. Arbetsmarknadsekonomi är det område inom nationalekonomi där detta samspel studeras.
+
+    Kursen presenterar modern arbetsmarknadsteori och visar hur denna kan tillämpas på svensk arbetsmarknad. Bland moment som tas upp kan nämnas följande:
+
+    - Arbetskraftsdeltagande och arbetad tid
+
+    - Efterfrågan på arbetskraft
+
+    - Löneskillnader, bl.a. humankapitalteori och diskrimineringsteori
+
+    - Efterfrågan på utbildning
+
+    - Arbetskraftens rörlighet
+
+    - Fackföreningar
+
+    - Arbetslöshet och arbetsmarknadspolitik
+  instruction: Undervisningen består av föreläsningar
+  assessment: Examinationen består av en skriftlig tentamen på kurslitteraturen. Betygsgraderna är väl
+    godkänd, godkänd eller underkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15142
+  sha256: 310218690be6c6392fb1f603f841b7c716bcbcc252fb3d1b85746de47ac3b299
+  id: '15142'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

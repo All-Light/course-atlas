@@ -1,0 +1,84 @@
+course: 1TG262
+institution: uu
+lang: sv
+valid_from: 2015-HT
+variant: 2
+title: Ledarskap och coachning
+credits: 5.0
+level:
+  cycle: first
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-02-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för skillnaden mellan coach, mentor och handledare
+- id: LO2
+  text: beskriva hur coachning och handledning kan tillämpas enskilt och i grupp
+- id: LO3
+  text: identifiera och analysera olika lär- och ledarstilar
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för skillnaden mellan coach, mentor och handledare,
+    - beskriva hur coachning och handledning kan tillämpas enskilt och i grupp
+    - identifiera och analysera olika lär- och ledarstilar.
+  content: |-
+    Coachning, mentorskap och handledning samt skillnaderna mellan begreppen och hur de kan tillämpas samt deras koppling till ledarskapet och chefens roll. Inlärningsstilar kartläggs och analyseras.
+
+    Ansvar och roller kring handledning och coachning (arbetsgivaransvar och individansvar).
+  instruction: Föreläsningar, självrättande test, chat och diskussionsgrupper.
+  assessment: Skriftliga inlämningsuppgifter och aktivt deltagande i seminarier.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31138
+  sha256: d5255f6e8e4adfbd2cfbe5942c9319c97a289abe81543c70fb5fdd23b76f6eb4
+  id: '31138'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

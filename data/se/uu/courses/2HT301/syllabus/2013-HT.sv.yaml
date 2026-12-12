@@ -1,0 +1,113 @@
+course: 2HT301
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Textilvetenskap A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2012-10-24'
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1)
+  learning_outcomes: Efter genomgången kurs skall den studerande ha grundläggande kunskaper om nordisk
+    textilhistoria från förhistorisk tid till nutid, samt viss kunskap om västerländsk och utomeuropeisk
+    textilhistoria. Den studerande ska kunna placera in textila företeelser i ett teknik- och kulturhistoriskt
+    sammanhang, samt på ett elementärt plan med utgångspunkt i teoretiska och hantverkstekniska kunskaper
+    kunna bestämma, analysera, förklara och tolka textila föremål och företeelser i deras samhälleliga
+    kontext. Den studerande ska också kunna använda ämnesspecifik terminologi och ha grundläggande kunskaper
+    om hur ett textilt föremålsmaterial ska hanteras och förvaras.
+  content: |-
+    Kursen behandlar det textilhistoriska förloppet i Norden från förhistorisk tid till nutid, parallellt med detta presenteras exempel på västerländska och utomeuropeiska textilyttringar. I kursen ingår hantverkstekniska moment vilka syftar till att ge en bas för dokumentation och analys av textila föremål och tekniker, samt praktiska övningar i att bestämma, analysera, förklara och tolka textila föremål och företeelser. Under kursen diskuteras textila föremål, framställningsprocesser och kulturhistoriska sammanhang. Kursen ger en grundläggande orientering inom ämnet och utgör en bas för den som vill läsa Textilvetenskap B. Den kan också fungera som ett komplement till andra kulturhistoriska och historiska ämnen.
+
+    Delkurs 1. Vävkonsten i teori och praktik, 12 hp
+
+    Delkurs 2. Grundläggande textilhistoria, 12 hp
+
+    Delkurs 3. Broderikonsten i teori och praktik, 6 hp
+  instruction: Undervisningen består av föreläsningar, praktiska övningar, seminarier och studiebesök.
+    Obligatorisk närvaro på föreläsningar, praktiska övningar och seminarier.
+  assessment: Examination på delkurs 1-3 sker genom skriftliga prov och praktiska hantverksövningar. Samtliga
+    delkurser, liksom kursen som helhet, bedöms med betygen Väl godkänd, Godkänd eller Underkänd.
+  other_directives: Vid delkursernas start skall betygssättande lärare/kursansvarig lärare ge anvisningar
+    för hur obligatoriska moment skall tas igen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26509
+  sha256: c2d1e747d68522f3ac88eb0e07a3659314e4e013099fb7cdbf275fa8f555f96b
+  id: '26509'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Vävkonsten i teori och praktik'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

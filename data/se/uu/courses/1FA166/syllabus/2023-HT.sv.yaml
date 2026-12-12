@@ -1,0 +1,112 @@
+course: 1FA166
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Avancerad kvantfältteori
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: utarbeta Feynmanreglerna för gaugeteorier med hjälp av vägintegraler
+- id: LO2
+  text: redogöra för uppkomsten av anomalier och beräkna dessa i några exempel
+- id: LO3
+  text: redogöra för Higgsmekanismen och spontant symmetribrott
+- id: LO4
+  text: BRST-formalismen och i exempel analysera hur den speglar gaugeinvariansen i kvantteorin
+- id: LO5
+  text: redogöra för grunderna för supersymmetri och supersymmetrisk kvantfältteori med tillämpningar
+- id: LO6
+  text: analysera problem med kvantisering av gravitationen
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Introduktion till kvantfältteori med tillämpningar, genomgången
+    kurs. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: kvantfältteori med tillämpningar
+          code: 1FA011
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Introduktion till kvantfältteori med tillämpningar,
+    genomgången kurs. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - utarbeta Feynmanreglerna för gaugeteorier med hjälp av vägintegraler
+    - redogöra för uppkomsten av anomalier och beräkna dessa i några exempel
+    - redogöra för Higgsmekanismen och spontant symmetribrott
+    - BRST-formalismen och i exempel analysera hur den speglar gaugeinvariansen i kvantteorin
+    - redogöra för grunderna för supersymmetri och supersymmetrisk kvantfältteori med tillämpningar
+    - analysera problem med kvantisering av gravitationen.
+  content: Kursen ger den nödvändiga bakgrunden för att kunna läsa forskningsartiklar i kvantfältteori.
+    Begrepp inom avancerad kvantfältteori som vägintegralkvantisering av gaugeteorier, renormeringsgruppen,
+    regularisering, BRST-kvantisering, Higgs-mekanism, spontant symmetribrott, anomalier och introduktion
+    till supersymmetri.
+  instruction: Föreläsningar.
+  assessment: |-
+    Inlämningsuppgifter med skriftlig och muntlig redovisning.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48084
+  sha256: 54c1c09a0c295d41ff7c8a8294b45c1cc839460f266a47db7179b6a11c3ac2de
+  id: '48084'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

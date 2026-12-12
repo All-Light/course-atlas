@@ -1,0 +1,94 @@
+course: 2NE822
+institution: uu
+lang: sv
+valid_from: 2021-VT
+title: Tillämpad ekonometri
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-05-14'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp i nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Målet med kursen är att studenter ska lära sig metoder för att kunna bedriva empirisk
+    nationalekonomisk forskning. Efter kursen ska studenterna ha en avancerad förståelse för begreppet
+    kausalitet inom kvantitativ forskning, och ha förmåga att jämföra, implementera och tolka olika ekonometriska
+    metoder med syfte att skatta kausala effekter.
+  content: Kursen tar upp multivariata regressionsmodeller, icke-linjära regressionsmodeller, paneldata,
+    instrumentvariabelanalys, "regression discontinuity designs", samt skillnader mellan experimentella
+    och kvasi-experimentella metoder. Kursen kommer också ta upp sätt att tackla ekonometriska problem
+    i tillämpad forskning, som till exempel bortfall, alternativa utfall, icke-slumpmässiga urval och
+    extremvärden. Kursen kommer även ta upp olika ekonometriska och statistiska approacher, som till exempel
+    det potentiella utfallsramverket, reducerad form-skattning och strukturell estimering. Kursen är datorintensiv
+    och kommer använda statistikprogrammet STATA.
+  assessment: Tentamen
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42839
+  sha256: 3c480a11a433009f1368420ebc582c389d012bdc197ad79a136c6196d554ac78
+  id: '42839'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

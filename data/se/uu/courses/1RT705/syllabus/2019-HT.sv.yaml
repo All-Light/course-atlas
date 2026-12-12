@@ -1,0 +1,132 @@
+course: 1RT705
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Avancerad probabilistisk maskininlärning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+  - field: Matematik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-03-07'
+learning_outcomes:
+- id: LO1
+  text: diskutera och avgöra om ett ingenjörsmässigt relevant problem går att formulera som ett övervakat
+    (supervised) eller oövervakat (unsupervised) maskinlärningsproblem, och i så fall göra denna formulering
+- id: LO2
+  text: redogöra för likheter och skillnader (såväl praktiska som teoretiska) mellan probabilistiska och
+    "klassiska" maskininlärningsmetoder
+- id: LO3
+  text: visa förtrogenhet med och argumentera för ett probabilistiskt angreppssätt, samt kunna tolka och
+    förklara resultat från probabilistiska maskininlärningsmetoder
+- id: LO4
+  text: härleda, analysera, implementera och använda de probabilistiska metoder som ingår i kursen
+- id: LO5
+  text: analysera, implementera och använda metoder för icke-linjär dimensionsreduktion
+prerequisites:
+  text: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys, Statistisk maskininlärning,
+    en kurs i flervariabelanalys och en kurs i grundläggande programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Statistisk maskininlärning
+          code: 1RT700
+      - any_of:
+        - kind: course
+          title: flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys,
+    Statistisk maskininlärning, en kurs i flervariabelanalys och en kurs i grundläggande programmering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - diskutera och avgöra om ett ingenjörsmässigt relevant problem går att formulera som ett övervakat (supervised) eller oövervakat (unsupervised) maskinlärningsproblem, och i så fall göra denna formulering.
+    - redogöra för likheter och skillnader (såväl praktiska som teoretiska) mellan probabilistiska och "klassiska" maskininlärningsmetoder.
+    - visa förtrogenhet med och argumentera för ett probabilistiskt angreppssätt, samt kunna tolka och förklara resultat från probabilistiska maskininlärningsmetoder.
+    - härleda, analysera, implementera och använda de probabilistiska metoder som ingår i kursen.
+    - analysera, implementera och använda metoder för icke-linjär dimensionsreduktion.
+  content: 'Detta är en fortsättningskurs i maskininlärning med fokus på moderna probabilistiska/Bayesianska
+    metoder: Bayesiansk linjär regression, Bayesianska nätverk, latenta variabel-modeller och Gaussprocesser,
+    samt metoder för att göra exakt och approximativ inferens i dessa modeller. Kursen innehåller även
+    erforderlig sannolikhetsteori samt metoder för dimensionalitetsreduktion av data.'
+  instruction: Föreläsningar, lektioner (både med och utan dator), laboration, återkoppling på skriftliga
+    uppgifter.
+  assessment: |-
+    Muntligt prov samt muntlig och skriftlig redovisning av uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37636
+  sha256: c3c50167dd810fd4364fd3164dfc6879838331f7cbae86792323c86c7c144ff4
+  id: '37636'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

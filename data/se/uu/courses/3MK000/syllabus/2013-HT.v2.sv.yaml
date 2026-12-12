@@ -1,0 +1,152 @@
+course: 3MK000
+institution: uu
+lang: sv
+valid_from: 2013-HT
+variant: 2
+title: Mikrobiologi och immunologi
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Infektionsbiologi
+    progression: A1F
+  - field: Medicinsk vetenskap
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2013-08-29'
+prerequisites:
+  text: |-
+    180 hp inom biologi, (bio-) medicin, bioteknologi, farmaci, farmaceutisk biovetenskap, (farmaceutisk)kemi, medicinsk vetenskap, agronomi, husdjursvetenskap, veterinärmedicin eller internationell utbildning som ger relevant kunskap inom cellbiologi, genetik, biokemi och molekylärbiologi.
+
+    Kunskaper i engelska motsvarande Engelska B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: biologi
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: genetik
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: school_course
+          name: Engelska B
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    180 hp inom biologi, (bio-) medicin, bioteknologi, farmaci, farmaceutisk biovetenskap, (farmaceutisk)kemi, medicinsk vetenskap, agronomi, husdjursvetenskap, veterinärmedicin eller internationell utbildning som ger relevant kunskap inom cellbiologi, genetik, biokemi och molekylärbiologi.
+
+    Kunskaper i engelska motsvarande Engelska B
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna ingående redogöra för och förklara principer bakom
+
+    klassificering, struktur och funktion hos medicinskt relevanta mikrober
+
+    funktionen hos medfött och förvärvat immunsystemets i organismens försvar mot infekterande mikrober
+
+    mikrobiella strategier för att undkomma värdens immunförsvar
+
+    infektionscykeln för ett antal medicinskt viktiga virus och bakterier
+
+    molekylära interaktionerna mellan växter och deras patogener
+
+    växters försvar mot infektioner
+
+    mikrobgenomens uppbyggnad, evolution och funktion
+
+    virulensfaktorers funktion, reglering, föränderlighet och spridning
+
+    mikrobiella strategier för att reglera värdcellens biosyntetiska maskineri
+
+    användning av virusvektorer i gen- och cancerterpi
+
+    viktiga mikrobiella transmissionsvägarna och hur dessa kan förhindras
+
+    Studenten skall med den teoretiska kunskapen som bas
+
+    självständigt kunna sammanställa fakta och att dra slutsatser av vetenskapliga texter
+
+    kritiskt analysera metoder och tolka resultat, samt diskutera dessa såväl muntligt som skriftligt
+
+    och dessutom ha förvärvat
+
+    ingående kunskap om experimentella strategier och vetenskapliga frågeställningar som används för att studera mikrobiella processer på molekylär nivå
+
+    kännedom och praktisk laborativ erfarenhet av de molekylärbiologiska och genetiska tekniker som används inom den infektionsbiologiska forskningen
+
+    förståelse för hur vetenskapliga undersökningar planeras och genomförs och värderas, hur etiska regler tillämpas och hur forskning och forskningsresultat kommuniceras till samhället
+  content: Kursen består av de tre delvis integrerade delmomenten, immunologi, bakteriologi och virologi.
+    Kursen utgör den första inom masterprogrammet i infektionsbiologi och syftar till att ge fördjupade
+    kunskaper om struktur och funktion hos sjukdomsframkallande virus och bakterier med tonvikt på de
+    molekylära mekanismer som styr patogenes. Värdorganismernas försvarsmekanismer mot mikrober diskuteras
+    ingående liksom mikrobernas möjligheter att undkomma immunförsvarets attack. Fokus läggs särskilt
+    på ett antal viktiga humanpatogena virus och bakterier. Genom praktiska moment ges förståelse för
+    och kunskap om experimentella tekniker för att studera mikrober och deras interaktion med värdcellen.
+    I kursen ingår dessutom en föreläsningsserie som ges för flera medicinska masterprogram och som behandlar
+    ett antal gemensamma vetenskapsrelaterade frågeställningar.
+  instruction: |-
+    Undervisningen består av föreläsningar, samt obligatoriska seminarier och laborativa övningar. Föreläsningarna har en stark förankring i pågående forskning inom det infektionsbiologiska området. Praktiska övningar utförs delvis på forskningslaboratorier tillsammans med forskarstuderande som en del av pågående forskningsprojekt.
+
+    Undervisningen ges på engelska.
+  assessment: |-
+    Examinationen omfattar skriftliga deltentamina i bakteriologi resp. virologi (provkod), seminarium med skriftliga redovisningar, samt laborationsövningar med laborationsrapporter. För godkänd kurs krävs godkänt resultat på samtliga obligatoriska moment samt godkända resultat vid samtliga deltentamina.
+
+    Möjlighet att komplettera icke godkänd laborationskurs kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28421
+  sha256: 2490204eef3cd7eb491355753bed120d2be64f36148be35a61592206cfe7712c
+  id: '28421'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.6)

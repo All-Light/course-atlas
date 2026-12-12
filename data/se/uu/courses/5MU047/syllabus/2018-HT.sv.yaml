@@ -1,0 +1,78 @@
+course: 5MU047
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Allmän musiklära
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-02-12'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: Efter genomgången kurs förväntas studenterna ha kännedom om den traditionella notskriften,
+    tonnamn, intervall, ackord, tonarter, rytmer och taktarter samt grundläggande musikterminologi.
+  content: 'Webbaserade övningar i allmän musiklära: notskriftens grunder, intervall, ackord, tonarter,
+    rytmer och taktarter samt övningar i den grundläggande musikteoretiska terminologin.'
+  instruction: Kursen är helt webbaserad.
+  assessment: |-
+    Inlämning av examinerande uppgifter via webbplattformen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  transitional: Behörig att söka kursen är inte den som läst kursen Allmän musiklära 5MU037 då kursinnehållet
+    är detsamma.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36195
+  sha256: 48931800bd770b56959519566b6c8dea37257594e8590f5dabd355b9d2e69581
+  id: '36195'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

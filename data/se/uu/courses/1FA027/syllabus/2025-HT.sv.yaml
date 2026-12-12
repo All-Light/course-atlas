@@ -1,0 +1,122 @@
+course: 1FA027
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Energiproduktion och -lagring med väte
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Materialvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: analysera för vätecykelns beståndsdelar och fördelar och nackdelar med denna
+- id: LO2
+  text: jämföra olika experimentella metoder som ger information om strukur, komposition och kemisk struktur
+    hos väte i material
+- id: LO3
+  text: analysera processer och beräkna relevanta storheter för väte i material
+- id: LO4
+  text: karakterisera materialegenskaper hos material relevanta för väteekonomin
+- id: LO5
+  text: reflektera kring fördelar och nackdelar med väteekonomin
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Kurserna Introduktion till materialvetenskap (10 hp), Kemisk
+    bindning i molekyler och material och Introduktion till materialsyntes och karakterisering ska vara
+    genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: materialsyntes och karakterisering
+          code: 1KB280
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Kurserna Introduktion till materialvetenskap
+    (10 hp), Kemisk bindning i molekyler och material och Introduktion till materialsyntes och karakterisering
+    ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera för vätecykelns beståndsdelar och fördelar och nackdelar med denna,
+    - jämföra olika experimentella metoder som ger information om strukur, komposition och kemisk struktur hos väte i material,
+    - analysera processer och beräkna relevanta storheter för väte i material,
+    - karakterisera materialegenskaper hos material relevanta för väteekonomin,
+    - reflektera kring fördelar och nackdelar med väteekonomin.
+  content: |-
+    Kursen ger grundläggande kunskaper om vätecyckelns huvudområden, vilket innefattar produktion, energilagring, och användning i bränsleceller.
+
+    Vätemolekylens uppbyggnad och dissociationsenergi, hållbar väteproduktion med spjälkning och cellbiologiska metoder och effektivitetsbegränsningar av dessa, vätelagring i metaller och andra ämnen, entalpi, entropi Gibbs energi, och isotermer, elektrokemiska reaktioner i spälkning och brännsleceller, vätecyckeln, lifscykelanalys, elektronisk bindning av väte, mätmetoder
+  instruction: Föreläsningar, lektioner och inlämningsuppgifter
+  assessment: |-
+    Skriftlig tentamen (3 hp) och inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51009
+  sha256: 61aceb6f6bc8b8ed7bc65d3045b1cc9ea64c0629f866cd92f01242f971f7829d
+  id: '51009'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.359
+      decision: review
+      reasons:
+      - score 0.359 < 0.85 (residual_ratio 0.394)

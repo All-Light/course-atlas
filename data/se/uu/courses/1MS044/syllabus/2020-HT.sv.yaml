@@ -1,0 +1,121 @@
+course: 1MS044
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Statistisk riskanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-27'
+learning_outcomes:
+- id: LO1
+  text: använda Bayesiansk metodik för att uppskatta felintensiteter och risker samt utvärdera resultatet
+- id: LO2
+  text: formulera modeller där Poissonprocessen i rum och tid används vid modellering av sällsynta händelser
+    och därmed relaterade risker
+- id: LO3
+  text: använda grundläggande metodik för statistisk analys av extremvärden
+- id: LO4
+  text: välja lämplig statistisk metodik för probabilistisk riskanalys inom sociotekniska tillämpningsområden
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Inlämningsuppgifter under kursens gång
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive (1) Tillämpad statistik eller (2) Sannolikhetsteori I och Inferensteori I. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Tillämpad statistik
+          code: 1MS926
+        - kind: course
+          title: Sannolikhetsteori I
+          code: 1MS034
+      - any_of:
+        - kind: course
+          title: Inferensteori I
+          code: 1MS035
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive (1) Tillämpad statistik eller (2) Sannolikhetsteori I och Inferensteori
+    I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda Bayesiansk metodik för att uppskatta felintensiteter och risker samt utvärdera resultatet;
+    - formulera modeller där Poissonprocessen i rum och tid används vid modellering av sällsynta händelser och därmed relaterade risker;
+    - använda grundläggande metodik för statistisk analys av extremvärden;
+    - välja lämplig statistisk metodik för probabilistisk riskanalys inom sociotekniska tillämpningsområden.
+  content: Betingade fördelningar, Bayesianska metoder för uppskattning av felintensiteter och risker;
+    Poissonprocessen och Poisson-regression; extremvärdesanalys. Tillämpningar inom t.ex. kraft- och tillverkningsindustri,
+    miljöteknik, medicin och samhällsplanering.
+  instruction: Föreläsningar, övningar, datorlaborationer. Gästföreläsning. Fallstudier.
+  assessment: |-
+    Skriftligt prov vid kursens slut (4 hp) och inlämningsuppgifter under kursens gång (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med någon av kurserna 1MS040 och
+    1MS027.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41890
+  sha256: 606880007284858e9c7b014ace526278e1594776174551d5b1649e0c33237890
+  id: '41890'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.634
+      decision: provisional
+      reasons:
+      - score 0.634 < 0.85 (residual_ratio 0.211)

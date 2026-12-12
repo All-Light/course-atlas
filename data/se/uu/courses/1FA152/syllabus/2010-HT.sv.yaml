@@ -1,0 +1,97 @@
+course: 1FA152
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Dynamiska system och kaos
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: analysera komplexa dynamiska system som uppvisar kaotiskt beteende
+- id: LO2
+  text: beskriva dess tillämpningar inom olika vetenskapsområden
+prerequisites:
+  text: 120 hp inklusive Mekanik III (analytisk mekanik) eller motsvarande. Kunskap i Mathematica, Maple
+    eller MATLAB rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Mekanik III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: analytisk mekanik
+          code: 1FA163
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Mekanik III (analytisk mekanik) eller motsvarande. Kunskap i Mathematica,
+    Maple eller MATLAB rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - analysera komplexa dynamiska system som uppvisar kaotiskt beteende
+    - beskriva dess tillämpningar inom olika vetenskapsområden.
+  content: Exempel på dynamiska system i fysik, kemi och biologi. Banor, fixa och periodiska punkter.
+    Hamiltonianska och dissipativa system. Aspekter på ickelinjäritet. Bifurkation och övergång till kaos.
+    Kaos, Liapunov exponent, attraktorer och kritiska banor. Newtons metod. Fraktaler, Juliamängder och
+    Mandelbrotmängder. Olika tillämpningar.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftlig tentamen vid kursens slut.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19691
+  sha256: 81b90e2f60bc51fc2c4dee96a81517ac81062a6d27142da6054ae4a53645666e
+  id: '19691'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

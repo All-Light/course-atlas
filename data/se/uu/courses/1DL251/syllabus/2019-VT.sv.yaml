@@ -1,0 +1,119 @@
+course: 1DL251
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Metoder och projektledning för mjukvaruutveckling
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: :redogöra för projektledarens huvudsakliga uppgifter och grundläggande begrepp inom mjukvaruprojekt
+- id: LO2
+  text: planera mjukvaruprojekt, inklusive riskhantering och kvalitetssäkring
+- id: LO3
+  text: redogöra för grundläggande koncept och principer inom mjukvaruutvecklingsprocessens delar, t ex
+    för kravhantering, systemdesign, programvaruimplementation, testning och underhåll, och för hur dessa
+    bidrar till processen
+- id: LO4
+  text: utvärdera och jämföra olika mjukvaruprocesser, systemmodeller och arkitekturdesigner samt bedöma
+    deras lämplighet i en given kontext
+- id: LO5
+  text: förklara, utifrån gruppdynamisk teori, hur projektledarens agerande kan påverka projektets framgång
+- id: LO6
+  text: presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig
+    färdighet
+prerequisites:
+  text: 120 hp varav 40 hp datavetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: datavetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 40 hp datavetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - :redogöra för projektledarens huvudsakliga uppgifter och grundläggande begrepp inom mjukvaruprojekt
+    - planera mjukvaruprojekt, inklusive riskhantering och kvalitetssäkring
+    - redogöra för grundläggande koncept och principer inom mjukvaruutvecklingsprocessens delar, t ex för kravhantering, systemdesign, programvaruimplementation, testning och underhåll, och för hur dessa bidrar till processen
+    - utvärdera och jämföra olika mjukvaruprocesser, systemmodeller och arkitekturdesigner samt bedöma deras lämplighet i en given kontext
+    - förklara, utifrån gruppdynamisk teori, hur projektledarens agerande kan påverka projektets framgång
+    - presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig färdighet.
+  content: Kravdefinition och kravspecifikation, prototyper, formell specifiering, designmetoder, tillförlitlighet
+    och säkerhet, validering och verifiering, systemunderhåll, återanvändning, projektplanering, kvalitetssäkring.
+    Projektledarperspektiv på programvaruutvecklingsprocessen, gruppdynamik, riskhantering.
+  instruction: Föreläsningar och gästföreläsningar.
+  assessment: |-
+    Skriftligt prov. Muntlig och skriftlig redovisning av uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med 1DL250 Programvaruteknik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38749
+  sha256: fa306261d655ed642a0688a6170d499092f3d77ae06798597eae4611815b6084
+  id: '38749'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

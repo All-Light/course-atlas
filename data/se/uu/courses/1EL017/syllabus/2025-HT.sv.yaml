@@ -1,0 +1,139 @@
+course: 1EL017
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Batterisystemteknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Batteriteknik
+    progression: A1F
+  - field: Elektroteknik
+    progression: A1F
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: relatera egenskaper, prestanda och livslängd för batterisystem till hur dessa är uppbyggda från
+    individuella battericeller till -moduler och -pack
+- id: LO2
+  text: identifiera utmaningar och föreslå strategier för hur batterier kan integreras i större system
+    med säker, effektiv och pålitlig drift
+- id: LO3
+  text: planera och analysera kompletta system för elektrokemisk energilagring där batterier integreras
+    med elektronisk styrning och andra hjälpsystem för avsett användningsområde
+- id: LO4
+  text: diskutera och motivera användningen av olika algoritmer samt tillämpa tekniker för kontroll och
+    styrning av batterisystem för optimal prestanda och livslängd
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Antingen (1) genomgångna Batterier och lagring och Kraftelektronik/Kraftelektronik
+    I; eller (2) genomgången Återuppladdningsbara batterier; eller (3) Reglerteknik I och genomgången
+    Batterier och lagring. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Batterier och lagring
+          code: 1KB274
+      - any_of:
+        - kind: course
+          title: Kraftelektronik
+          code: 1TE300
+        - kind: course
+          title: Kraftelektronik I
+          code: 1TE765
+      - any_of:
+        - kind: course
+          title: Återuppladdningsbara batterier
+          code: 1KB738
+      - any_of:
+        - kind: course
+          title: Reglerteknik I
+          code: 1RT490
+      - any_of:
+        - kind: course
+          title: Batterier och lagring
+          code: 1KB274
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Antingen (1) genomgångna Batterier och lagring
+    och Kraftelektronik/Kraftelektronik I; eller (2) genomgången Återuppladdningsbara batterier; eller
+    (3) Reglerteknik I och genomgången Batterier och lagring. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - relatera egenskaper, prestanda och livslängd för batterisystem till hur dessa är uppbyggda från individuella battericeller till -moduler och -pack,
+    - identifiera utmaningar och föreslå strategier för hur batterier kan integreras i större system med säker, effektiv och pålitlig drift,
+    - planera och analysera kompletta system för elektrokemisk energilagring där batterier integreras med elektronisk styrning och andra hjälpsystem för avsett användningsområde,
+    - diskutera och motivera användningen av olika algoritmer samt tillämpa tekniker för kontroll och styrning av batterisystem för optimal prestanda och livslängd.
+  content: Konstruktion av batteripack av batterimoduler och enskilda celler utifrån elektriska, kemiska
+    och mekaniska perspektiv. Temperaturreglering av batteripack. batteripack. Skattning av hälsotillstånd
+    (SoH) och laddningsnivå (SoC). Algoritmer för batteristyrning. Mekanismer för degradering av SoH.
+    Anpassning till olika användningsområden och användningsscenarierinklusive integrering i funktionella
+    system. Optimering av laddning. Genomförande av komplexa uppgifter i tvärfunktionella grupper.
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Skriftlig tentamen, samt skriftlig och muntlig redovisning av inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51005
+  sha256: 6e053917ce9a6ac8daf7a64ccf5abaad0e7bf6ab39adbef9c1d7d72ff7f4aab9
+  id: '51005'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.729
+      decision: provisional
+      reasons:
+      - score 0.729 < 0.85 (residual_ratio 0.147)

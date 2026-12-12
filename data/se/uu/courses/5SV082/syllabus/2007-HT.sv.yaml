@@ -1,0 +1,77 @@
+course: 5SV082
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Ortnamn och personnamn
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Svenska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-01-18'
+prerequisites:
+  text: Sv B/Sv2B
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2B
+  learning_outcomes: Kursen syftar till att ge grundläggande kunskaper om svenska ortnamn och personnamn
+    och deras bildning alltifrån äldsta tid. Kursen skall vidare ge kännedom om de viktigaste facktidskrifterna,
+    om ortnamns- och personnamnspublikationer samt om källmaterial i ortnamns- och personnamnsarkiv.
+  content: Undervisning ges i form av föreläsningar och övningar. Deltagande i exkursion, om sådan anordnas.
+    Studiebesök i ortnamns- och personnamnsarkiv.
+  assessment: |-
+    Skriftligt eller muntligt prov vid kursens slut.
+
+    Som betyg används något av uttrycken väl godkänd, godkänd eller underkänd.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första. En student som underkänts i visst prov tre gånger har efter hänvändelse till prefekten möjlighet att på egen begäran byta examinator eller examinationsform.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10840
+  sha256: 45e6d7b1d24bdf6c10334ca3a12756790467462059072969df640683d8cc381d
+  id: '10840'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

@@ -1,0 +1,126 @@
+course: 2ST111
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Tidsserieekonometri
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-10-14'
+learning_outcomes:
+- id: LO1
+  text: ha en gedigen kunskap om grundläggande teman i modern tidsserieanalys
+- id: LO2
+  text: känna till och kunna använda begrepp och notation som ofta används i tidsserieanalys
+- id: LO3
+  text: känna till och kunna använda olika sannolikhetsteoretiska resultat för seriellt beroende observationer
+- id: LO4
+  text: känna till olika metoder för att estimera tidsseriemodeller
+- id: LO5
+  text: kunna välja lämplig modell och estimationsmetod för en given tidsserie
+- id: LO6
+  text: kunna tolka resultaten av en genomförd modellanpassning
+- id: LO7
+  text: vara medveten om begränsningar och eventuella felkällor i analysen
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik, alternativt 120 hp inklusive 60 hp statistik samt 30 hp matematik
+    och/eller datavetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik, alternativt 120 hp inklusive 60 hp statistik samt
+    30 hp matematik och/eller datavetenskap.
+  learning_outcomes: |-
+    Mål
+
+    Kursen är en introduktion till tidsserieekonometri på avancerad nivå och behandlar grundläggande teman i modern tidsserieanalys. En student som gått kursen skall:
+
+    * ha en gedigen kunskap om grundläggande teman i modern tidsserieanalys
+
+    * känna till och kunna använda begrepp och notation som ofta används i tidsserieanalys
+
+    * känna till och kunna använda olika sannolikhetsteoretiska resultat för seriellt beroende observationer
+
+    * känna till olika metoder för att estimera tidsseriemodeller
+
+    * kunna välja lämplig modell och estimationsmetod för en given tidsserie
+
+    * kunna tolka resultaten av en genomförd modellanpassning
+
+    * vara medveten om begränsningar och eventuella felkällor i analysen
+  content: 'Differensekvationer. Vitt brus, stationäritet och ergodicitet. Stationära ARMA processer:
+    Box-Jenkins metod. Prediktion: Wold''s teorem, test för prediktiv noggrannhet. Vektor autoregressiva
+    modeller. Maximum likelihood-estimering. Asymptotisk teori för seriellt beroende vektor autoregressiva
+    processer. Bayesiansk analys. Kalman-filtret: state-spacerepresentation. Modeller för icke-stationära
+    tidsserier: enhetsrotsteori. Kointegration.'
+  instruction: Undervisning ges i form av föreläsningar och övningstillfällen.
+  assessment: 'Examinationen sker genom ett skriftligt prov i slutet av kursen samt obligatoriska inlämningsuppgifter.
+    De betyg som kan fås på kursen är: icke godkänd, godkänd respektive väl godkänd.'
+  other_directives: Kursen ingår i masterprogrammet i statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48076
+  sha256: 3233ecec1ed44fe238dc6310f5ffd04987837b81c69ab8833b14f10bde0753f9
+  id: '48076'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.85
+      decision: accept

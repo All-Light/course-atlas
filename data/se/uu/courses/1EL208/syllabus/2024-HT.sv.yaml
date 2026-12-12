@@ -1,0 +1,132 @@
+course: 1EL208
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: 'Spårbunden elektrisk trafik: tåg och spårvagnar'
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-02'
+learning_outcomes:
+- id: LO1
+  text: beskriva huvudkomponenterna och deras funktion i ett elektriskt järnvägssystem, inklusive spåret,
+    rullande materiel, utrustning ombord, strömavtagare och rälsåterledning
+- id: LO2
+  text: göra kvantitativa bedömningar för begränsningarna när det gäller hastighet, lutning, spårradier,
+    m.m. för tåg, tunnelbanor och spårvagnar med hänsyn till dynamiska modeller
+- id: LO3
+  text: beräkna acceleration, bromskraft, energiförbrukning och förluster för tåg och spårvagnar
+- id: LO4
+  text: redogöra för järnvägssäkerhetsystem och dess signalsystem
+- id: LO5
+  text: 'elförsörjning av elektriska järnvägar: komponenter från elkraftssystem till fordon'
+- id: LO6
+  text: redogöra för olika elektriska driftsystem och deras komponenter, samt analysera vilka spänningsnivåer
+    och frekvens används i olika tåg, tunnelbanor och spårvagnar
+prerequisites:
+  text: 140 hp inom teknik/naturvetenskap, varav 20 hp i elektroteknik på avancerad nivå. Elektriska framdrivningssystem
+    och Batterier och lagring. Kraftelektronik II och Design av elektriska motorer ska vara genomgångna.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 140.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: elektroteknik på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Elektriska framdrivningssystem
+          code: 1TE692
+      - any_of:
+        - kind: course
+          title: Batterier och lagring
+          code: 1KB274
+      - any_of:
+        - kind: course
+          title: Kraftelektronik II
+          code: 1TE766
+      - any_of:
+        - kind: course
+          title: Design av elektriska motorer
+          code: 1EL204
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 140 hp inom teknik/naturvetenskap, varav 20 hp i elektroteknik på avancerad nivå.
+    Elektriska framdrivningssystem och Batterier och lagring. Kraftelektronik II och Design av elektriska
+    motorer ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva huvudkomponenterna och deras funktion i ett elektriskt järnvägssystem, inklusive spåret, rullande materiel, utrustning ombord, strömavtagare och rälsåterledning,
+    - göra kvantitativa bedömningar för begränsningarna när det gäller hastighet, lutning, spårradier, m.m. för tåg, tunnelbanor och spårvagnar med hänsyn till dynamiska modeller,
+    - beräkna acceleration, bromskraft, energiförbrukning och förluster för tåg och spårvagnar,
+    - redogöra för järnvägssäkerhetsystem och dess signalsystem,
+    - elförsörjning av elektriska järnvägar: komponenter från elkraftssystem till fordon,
+    - redogöra för olika elektriska driftsystem och deras komponenter, samt analysera vilka spänningsnivåer och frekvens används i olika tåg, tunnelbanor och spårvagnar.
+  content: 'Komponenter i en elektrisk järnväg, både infrastruktur och fordon. Spårfordons dynamik och
+    krafter mellan hjul och bana. Effektbehov. Drag- och bromskraft. Elförsörjning av järnvägar: komponenter
+    från elkraftsystem till fordon. Säkerhet och introduktion till signalsystem.'
+  instruction: Föreläsningar, seminarier, handledning av projekt.
+  assessment: |-
+    Skriftlig tentamen. Muntlig redovisning av projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49517
+  sha256: 57b2d957536fb1ae98af728f8601aad2ceb012e68a2ec898b87d72a236174216
+  id: '49517'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

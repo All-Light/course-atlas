@@ -1,0 +1,102 @@
+course: 1TE607
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Hållfasthetslära
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-04-16'
+learning_outcomes:
+- id: LO1
+  text: behandla plana kraftsystem analytiskt och grafiskt
+- id: LO2
+  text: analysera plana statiskt bestämbara fackverk, balkar och stavar och bestämma snittstorheter vid
+    varje tvärsnitt
+- id: LO3
+  text: bestämma normalspänning för axiellt belastade stänger, normal och skjuvspänningar för böjbelastade
+    balkar, skjuvspänning för vridbelastade stavar
+- id: LO4
+  text: formulera elastiska linjens differentialekvation samt beräkna balkars utböjningar och ändrotationer
+    utgående från denna samt från kraftmetoden och elementarfall
+- id: LO5
+  text: formulera Eulers fyra knäckfall samt dimensionera pelare mot knäckning
+modules:
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Skriftligt teoriprov
+  credits: 9.0
+prerequisites:
+  text: Linjär algebra och Envariabelanalys ska vara genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Linjär algebra och Envariabelanalys ska vara genomgångna.
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna
+
+    - behandla plana kraftsystem analytiskt och grafiskt
+    - analysera plana statiskt bestämbara fackverk, balkar och stavar och bestämma snittstorheter vid varje tvärsnitt
+    - bestämma normalspänning för axiellt belastade stänger, normal och skjuvspänningar för böjbelastade balkar, skjuvspänning för vridbelastade stavar
+    - formulera elastiska linjens differentialekvation samt beräkna balkars utböjningar och ändrotationer utgående från denna samt från kraftmetoden och elementarfall
+    - formulera Eulers fyra knäckfall samt dimensionera pelare mot knäckning
+  content: |-
+    *Statik:* Kraftsystem och jämviktsvillkor. Fackverk. Snitstorheter i statiskt bestämda stänger och balkar.
+
+    *Hållfasthetslära*: Enkla homogena spänningstillstånd vid enaxlig belastning som dragning, böjning, och vridning. Materialmodeller för linjärt elastiskt, termoelastiskt och elastiskt-idealplastiskt material. Elastiskt instabilitet, Eulers knäckningsfall.
+  instruction: Föreläsningar med räkneövningar samt inlämningsuppgifter.
+  assessment: Inlämningsuppgifter (1 hp) samt skriftligt teoriprov (9 hp) i slutet av kursen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27686
+  sha256: 208a251a6d4355e98de6d61021ed21236028f4f86128b6b942916b855a040b4a
+  id: '27686'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

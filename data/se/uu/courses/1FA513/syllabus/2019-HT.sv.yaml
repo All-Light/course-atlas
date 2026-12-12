@@ -1,0 +1,114 @@
+course: 1FA513
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Mätteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: utforma och utföra fysikaliska experiment för att ge svar på en problemställning
+- id: LO2
+  text: hantera de vanligaste mekaniska och elektriska mätinstrumenten
+- id: LO3
+  text: koppla upp grundläggande elektronikkretsar utifrån ett givet schema
+- id: LO4
+  text: planera och utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformning av
+    mätningar
+- id: LO5
+  text: programmera grundläggande datoriserade mätningar och analysera data med MATLAB, Excel eller motsvarande
+    programmerings- och beräkningsverktyg
+- id: LO6
+  text: grunderna i skriftlig presentationsteknik och kunna argumentera för sina experimentella observationer
+prerequisites:
+  text: Linjär algebra och geometri I, Envariabelanalys, Beräkningsvetenskap I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Linjär algebra och geometri I, Envariabelanalys, Beräkningsvetenskap I.
+  learning_outcomes: |-
+    Kursen skall förbereda för fortsatta laborativa studier i fysikämnen.
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - utforma och utföra fysikaliska experiment för att ge svar på en problemställning
+    - hantera de vanligaste mekaniska och elektriska mätinstrumenten
+    - koppla upp grundläggande elektronikkretsar utifrån ett givet schema
+    - planera och utvärdera experiment utifrån uppskattade osäkerhetskällor och olika utformning av mätningar
+    - programmera grundläggande datoriserade mätningar och analysera data med MATLAB, Excel eller motsvarande programmerings- och beräkningsverktyg
+    - grunderna i skriftlig presentationsteknik och kunna argumentera för sina experimentella observationer.
+  content: |-
+    - Utformning av fysikaliska experiment från design till rapportering.
+    - Mätosäkerhetsbegreppet och mätvärdesbehandling (medelvärde, mätosäkerhetsberäkningar, minsta kvadratanpassningar, diagramritning) med dator (MATLAB, Excel).
+    - Elektriska mätinstrument (digitalmultimeter, oscilloskop, funktionsgenerator) och grundbegrepp (ström, spänning, resistans/impedans, frekvens, pulser, filter).
+    - Elektriska givare och grundläggande elektronikkomponenter med kopplingsövningar utifrån ett givet schema.
+    - Instrumentstyrning och mätdatainsamling med dator (MATLAB).
+
+    Kursens inriktning och innehåll är huvudsakligen laborativt med många praktiska övningar. Kursen använder moment från Beräkningsvetenskap II (icke linjära ekv-sys, optimering) och Sannolikhet och statistik (normalfördelning) men ur ett användarperspektiv. För bakomliggande teori hänvisas till senare kurser.
+  instruction: Föreläsningar men främst lektionsövningar i laboratoriet och laborationer.
+  assessment: |-
+    För godkänd kurs (betyg 3) fordras först att laborationsrapporter och obligatoriska inlämningsuppgifter inlämnats inom utsatt tid och godkänts. Därefter ges en laborativ examination med mät- och datoruppgifter. För godkänt måste då en obligatorisk mätuppgift klaras medan högre betyg beror på graden av måluppfyllelse i övriga uppgifter.
+
+    Sista inlämningsdag för laborationsrapporter och obligatoriska inlämningsuppgifter bestäms av kursansvarig lärare vid kursens början i samband med kursens startkonferens. Nya laborationstillfällen anordnas 1-2 veckor före schemalagda omtentamenstillfällen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Flervariabelanalys (partiella derivator) bör ha lästs eller åtminstone läsas samtidigt
+    med denna kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39836
+  sha256: 4b67da4f6f945bf6bc78dbaaaf090a9b1f8100f5739e5753b9a0109aaaf4e883
+  id: '39836'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

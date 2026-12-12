@@ -1,0 +1,128 @@
+course: 1DL450
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Avancerad funktionell programmering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: skriva program i Haskell, Erlang och Lisp
+- id: LO2
+  text: använda högre ordningens funktioner, och fortsättningar (continuations)
+- id: LO3
+  text: använda lat evaluering och oändliga datastrukturer i Haskell
+- id: LO4
+  text: använda Erlangs processbegrepp och lösa programmeringsuppgifter i Erlang genom att organisera
+    dem som system av kommunicerande processer
+- id: LO5
+  text: skriva program som interpreterar, transformerar och analyserar Lisp-program i Lisp, samt förstå
+    och använda Lisps macro-begrepp
+- id: LO6
+  text: genomföra och presentera ett större projekt i något av programspråken Haskell, Erlang eller Lisp
+modules:
+- name: Redovisning
+  credits: 3.0
+- name: Tentamen
+  credits: 2.0
+prerequisites:
+  text: 120 hp, varav minst 40 hp i datavetenskap och 20 hp i matematik. Programmeringsteknik II och Funktionell
+    Programmering I, alternativt Programkonstruktion, eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Funktionell Programmering I
+          code: 1DL330
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp, varav minst 40 hp i datavetenskap och 20 hp i matematik. Programmeringsteknik
+    II och Funktionell Programmering I, alternativt Programkonstruktion, eller motsvarande.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - skriva program i Haskell, Erlang och Lisp,
+    - använda högre ordningens funktioner, och fortsättningar (continuations),
+    - använda lat evaluering och oändliga datastrukturer i Haskell,
+    - använda Erlangs processbegrepp och lösa programmeringsuppgifter i Erlang genom att organisera dem som system av kommunicerande processer,
+    - skriva program som interpreterar, transformerar och analyserar Lisp-program i Lisp, samt förstå och använda Lisps macro-begrepp,
+    - genomföra och presentera ett större projekt i något av programspråken Haskell, Erlang eller Lisp.
+  content: Programspråken Haskell, Erlang och Lisp. Högre ordningens funktioner, fortsättningar, lat evaluering
+    i Haskell, kommunicerande process i Erlang, program som data (metaprogrammering, aspektprogrammering)
+    i Lisp.
+  instruction: |-
+    Föreläsningar, mindre uppgifter, projektarbete.
+
+    I inledande föreläsningar presenteras de tre programspråken (eller paradigmna).
+
+    Studenterna genomför mindre uppgifter i alla programspråk, samt ett större projekt i ett av språken.
+
+    Läraren föreslår lämpliga projektuppgifter, men studenterna kan komma med egna förslag. Grupper om 1-4 studenter tillåts.
+  assessment: |-
+    - Redovisning (3 hp) Varje projekt ska redovisas och demonstreras i slutet av kursen. Redovisningen sker inför andra studenter. Varje student håller en egen redovisning, som betygsätts. I detta moment ingår även opposition på en redovisning.
+    - Tentamen (2 hp) Tentamen tar upp den övergripande delen av kursen. I detta avsnitt ingår även mindre obligatoriska uppgifter om de olika programspråken som presenteras på kursen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20422
+  sha256: ce87964503d635f143f4522fa099c1cf08e5d64d6108ea67204b24ada4db8b52
+  id: '20422'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.875
+      decision: accept

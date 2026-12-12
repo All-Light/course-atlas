@@ -1,0 +1,111 @@
+course: 1TE024
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Material i energisystem I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-20'
+learning_outcomes:
+- id: LO1
+  text: analysera och göra materialval utifrån ett systemtänkande
+- id: LO2
+  text: redogöra för specifika förutsättningar för materialval inom olika grenar av energisektorn
+- id: LO3
+  text: redogöra för kända materialproblemområden och deras lösningar inom olika branscher av energisektorn
+- id: LO4
+  text: utföra materialval i aspekter av underhåll, miljö, hälsa och slutförvar
+modules:
+- name: Godkända seminarier
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 4.0
+prerequisites:
+  text: 120 hp inklusive Material i tekniska system eller introduktion till materialteknik. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Material i tekniska system eller introduktion till materialteknik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera och göra materialval utifrån ett systemtänkande
+    - redogöra för specifika förutsättningar för materialval inom olika grenar av energisektorn
+    - redogöra för kända materialproblemområden och deras lösningar inom olika branscher av energisektorn
+    - utföra materialval i aspekter av underhåll, miljö, hälsa och slutförvar.
+  content: Materiallösningar inom olika energirelaterade industrisegment, t.ex. vattenkraft, kärnkraft,
+    vindkraft, förbränningssystem, bränsleceller, batterier, energieffektivisering och energiöverföringar.
+    Underhållsaspekter, miljö- och hälsoeffekter och slutförvar diskuteras.
+  instruction: Undervisningen ges i form av föreläsningar och seminarier.
+  assessment: |-
+    Godkända seminarier (1 hp) och skriftlig tentamen (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46084
+  sha256: 61fcfd0b537dbdbaa2923104e1c49bf3e28c3b691cfd1eacc7d43f8fdfef3c3a
+  id: '46084'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.161
+      decision: review
+      reasons:
+      - score 0.161 < 0.85 (residual_ratio 0.526)

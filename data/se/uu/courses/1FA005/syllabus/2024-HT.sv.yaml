@@ -1,0 +1,103 @@
+course: 1FA005
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Projektarbete i biofysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biofysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: använda tidigare kunskaper inom biofysikämnet för att planera ett projekt inom en självvald del
+    av biofysiken
+- id: LO2
+  text: grundligt undersöka en vetenskaplig frågeställning genom att konstruera och utvärdera exempelvis
+    experimentella mätningar, teoretiska resonemang och/eller beräkningar
+- id: LO3
+  text: söka, kritiskt tolka och sammanställa relevant vetenskaplig litteratur
+- id: LO4
+  text: kommunicera resultatet av projektet skriftligt och muntligt
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp med 90 hp fysik, biologi eller kemi. För antagning krävs av
+    institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp fysik
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp med 90 hp fysik, biologi eller kemi. För antagning
+    krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - använda tidigare kunskaper inom biofysikämnet för att planera ett projekt inom en självvald del av biofysiken
+    - grundligt undersöka en vetenskaplig frågeställning genom att konstruera och utvärdera exempelvis experimentella mätningar, teoretiska resonemang och/eller beräkningar
+    - söka, kritiskt tolka och sammanställa relevant vetenskaplig litteratur
+    - kommunicera resultatet av projektet skriftligt och muntligt.
+  content: Kursinnehåll specificeras i en enskild projektplan i samråd med handledare och godkänns av
+    kursansvarig.
+  instruction: Självstudier och projektarbete. I detta kan ingå att inhämta kunskaper från andra ämnens
+    kurser.
+  assessment: |-
+    Skriftlig och muntlig redovisning av projektet.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49613
+  sha256: 00f24aa12c2470248da0d779bde97927cf8d32798ba7cd353ff0cd3dac6aae89
+  id: '49613'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

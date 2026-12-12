@@ -1,0 +1,101 @@
+course: 5RY026
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Ordens makt - maktens ord. Språk och retorik i Ryssland
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Slaviska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-31'
+learning_outcomes:
+- id: LO1
+  text: ha förmåga att kritiskt analysera olika typer av diskurs
+- id: LO2
+  text: kunna identifiera olika retoriska strategier
+- id: LO3
+  text: kunna använda sig av grundläggande retoriska strategier i tal och skrift
+prerequisites:
+  text: 120 hp inklusive minst 105 hp ryska. Dessutom krävs kunskaper i svenska motsvarande vad som krävs
+    för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 105.0
+          field: ryska
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive minst 105 hp ryska. Dessutom krävs kunskaper i svenska motsvarande
+    vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    - ha förmåga att kritiskt analysera olika typer av diskurs
+
+    - kunna identifiera olika retoriska strategier
+
+    - kunna använda sig av grundläggande retoriska strategier i tal och skrift.
+  content: Kursen syftar till att ge grundläggande insikter i instrumentell språkanvändning i den ryska
+    kontexten och belyser områden som språk och ideologi, sovjetspråkets karaktäristiska drag och utveckling,
+    språkpolitik och språknormering, den postsovjetiska massmediala offentligheten och konsumtionssamhällets
+    retoriska landskap.
+  instruction: Kursen ges i form av föreläsningar och seminarier.
+  assessment: |-
+    Kunskapskontroll sker genom ett skriftligt och muntligt slutprov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43296
+  sha256: a92df20fb7472f2659f9f112b78ffc461bf43ef5939d040ba8112b6142b14624
+  id: '43296'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

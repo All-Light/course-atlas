@@ -1,0 +1,137 @@
+course: 1RT490
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Reglerteknik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-08-07'
+learning_outcomes:
+- id: LO1
+  text: definiera grundläggande reglertekniska begrepp
+- id: LO2
+  text: beräkna samband mellan modeller av linjära dynamiska system i form av differentialekvationer,
+    tillståndsbeskrivningar, transientsvar, överföringsfunktioner och frekvenssvar
+- id: LO3
+  text: analysera linjära system med avseende på stabilitet, stationära egenskaper, styrbarhet och observerbarhet
+    samt snabbhet och dämpning
+- id: LO4
+  text: utvärdera återkopplade linjära system med avseende på stabilitet respektive känslighet och robusthet
+    gentemot modellfel och störningar
+- id: LO5
+  text: tolka och använda grafiska metoder och verktyg som blockdiagram, rotort, Bodediagram och Nyquistdiagram
+- id: LO6
+  text: redogöra för hur enkla regulatorer (PID-regulatorer, lead-lagkompensering, tillståndsåterkoppling)
+    och regulatorstrukturer (framkoppling och kaskadreglering) fungerar
+- id: LO7
+  text: utforma enkla regulatorer utifrån givna specifikationer
+- id: LO8
+  text: utforma en observatör för skattning av tillstånd i en tillståndsmodell samt redogöra för hur den
+    fungerar
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Skriftlig och muntlig redovisning av processlaborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp naturvetenskap/teknik inklusive Envariabelanalys, Linjär algebra II och Transformmetoder.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+sections:
+  entry_requirements: 60 hp naturvetenskap/teknik inklusive Envariabelanalys, Linjär algebra II och Transformmetoder.
+  learning_outcomes: |-
+    För godkänd kurs ska studenten kunna
+
+    - definiera grundläggande reglertekniska begrepp
+    - beräkna samband mellan modeller av linjära dynamiska system i form av differentialekvationer, tillståndsbeskrivningar, transientsvar, överföringsfunktioner och frekvenssvar
+    - analysera linjära system med avseende på stabilitet, stationära egenskaper, styrbarhet och observerbarhet samt snabbhet och dämpning
+    - utvärdera återkopplade linjära system med avseende på stabilitet respektive känslighet och robusthet gentemot modellfel och störningar
+    - tolka och använda grafiska metoder och verktyg som blockdiagram, rotort, Bodediagram och Nyquistdiagram
+    - redogöra för hur enkla regulatorer (PID-regulatorer, lead-lagkompensering, tillståndsåterkoppling) och regulatorstrukturer (framkoppling och kaskadreglering) fungerar
+    - utforma enkla regulatorer utifrån givna specifikationer
+    - utforma en observatör för skattning av tillstånd i en tillståndsmodell samt redogöra för hur den fungerar
+  content: |-
+    Modellering och matematisk beskrivning av linjära dynamiska system i tids- och frekvensdomänen:
+
+    impulssvar, stegsvar, överföringsfunktion, Bode- och Nyquist-diagram, tillståndsbeskrivning. Skattning av tillstånd med observatör. Stabilitetsanalysmetoder inklusive Nyquistkriteriet.
+
+    Reglerstrategier:
+
+    PID-regulatorn, kompensering med hjälp av Bodediagram och tillståndsåterkoppling. Känslighet och robusthet. Kravspecifikationer och syntes av reglersystem.
+
+    Laborationer: Processlaborationer och datorlaborationer. I samtliga laborationer används MATLAB.
+  instruction: Föreläsningar, lektioner och laborationer. Gästföreläsning.
+  assessment: Skriftligt prov vid kursens slut (4 hp), samt skriftlig och muntlig redovisning av processlaborationer
+    (1 hp).
+  other_directives: Denna kurs ersätter kurserna Reglerteknik 6 hp (1RT491), Reglerteknik 4,5 hp (1TV231),
+    Reglerteknik 4,5 hp (1MB290), Reglerteknik 6 hp (1TT491), Reglerteknik EI1 7,5 hp (1EI014), Styr-
+    och reglerteknik MI1 7,5 hp (1MI044) samt Återkopplade system och reglerteknik (1TS150), och kan inte
+    räknas in i examen tillsammans med någon av dessa. Kan ej heller räknas in i examen tillsammans med
+    Datorbaserad styrning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25124
+  sha256: f6a7500a66c1bf4be5a461b8a4bc6f32c7279dfeae33d59e2647c91c8730cea1
+  id: '25124'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,98 @@
+course: 1FA565
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Fördjupningskurs i fysik - projektkurs
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-10'
+learning_outcomes:
+- id: LO1
+  text: använda tidigare kunskaper inom fysikämnet för att planera ett projekt inom en självvald del av
+    fysiken
+- id: LO2
+  text: grundligt undersöka en vetenskaplig frågeställning genom att konstruera och utvärdera exempelvis
+    experimentella mätningar, teoretiska resonemang och/eller beräkningar
+- id: LO3
+  text: söka, kritiskt tolka och sammanställa relevant vetenskaplig litteratur
+- id: LO4
+  text: kommunicera resultatet av projektet skriftligt och muntligt
+prerequisites:
+  text: 120 hp varav 75 hp fysik. För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: fysik
+sections:
+  entry_requirements: 120 hp varav 75 hp fysik. För antagning krävs av institutionen godkänd projektplan.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - använda tidigare kunskaper inom fysikämnet för att planera ett projekt inom en självvald del av fysiken
+    - grundligt undersöka en vetenskaplig frågeställning genom att konstruera och utvärdera exempelvis experimentella mätningar, teoretiska resonemang och/eller beräkningar
+    - söka, kritiskt tolka och sammanställa relevant vetenskaplig litteratur
+    - kommunicera resultatet av projektet skriftligt och muntligt
+  content: Kursinnehåll specificeras i samråd med programsamordnare och studievägledare med hänvisning
+    till en viss inriktning i masterprogrammet i fysik.
+  instruction: Självstudier och projektarbete. I detta kan ingå att inhämta kunskaper från andra ämnens
+    kurser.
+  assessment: |-
+    Skriftlig och muntlig examination av projektet utförd av programsamordnare och ämnesrepresentant.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42656
+  sha256: 6905a241b4ba4a46889a7c60c9d0c6076b1794f4ccb2df0489be45235390dc0e
+  id: '42656'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

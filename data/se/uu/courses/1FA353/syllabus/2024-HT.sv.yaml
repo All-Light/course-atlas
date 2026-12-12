@@ -1,0 +1,104 @@
+course: 1FA353
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Symmetri och gruppteori
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-08'
+learning_outcomes:
+- id: LO1
+  text: tillämpa symmetriöverväganden och analysera både diskreta och kontinuerliga symmetrier hos fysikaliska
+    system med gruppteoretiska verktyg
+- id: LO2
+  text: applicera representationsteori och genomföra uppdelning i irreducibla representationer samt applicera
+    detta på fysikaliska system
+- id: LO3
+  text: genomföra beräkningar med Liegrupper och Liealgebror och deras representationer
+modules:
+- name: Inlämningsuppgifter
+  credits: 4.0
+- name: Muntlig examination
+  credits: 1.0
+prerequisites:
+  text: 120 hp med Kvantfysik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med Kvantfysik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - tillämpa symmetriöverväganden och analysera både diskreta och kontinuerliga symmetrier hos fysikaliska system med gruppteoretiska verktyg
+    - applicera representationsteori och genomföra uppdelning i irreducibla representationer samt applicera detta på fysikaliska system
+    - genomföra beräkningar med Liegrupper och Liealgebror och deras representationer
+  content: Kursen ger en allmän inledning till beskrivningen av symmetriegenskaper hos fysikaliska system.
+    Gruppteori och representationsteori med tillämpningar inom fysiken. Gruppteori i kvantmekaniken. Liegrupper
+    och Liealgebror med tillämpningar. Unitära och ortogonala grupper. Tensorrepresentationer och Youngtablåer.
+  instruction: Föreläsningar och lektioner.
+  assessment: |-
+    Inlämningsuppgifter (4 hp). Muntlig examination (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49880
+  sha256: b5d33ec5ddeeeb1008273d4ac68b49b839cce14e154463b55bd112897b0885ac
+  id: '49880'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

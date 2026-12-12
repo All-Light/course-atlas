@@ -1,0 +1,72 @@
+course: 5NS333
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Litteracitet ur ett andraspråksperspektiv
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Svenska
+    progression: A1N
+  - field: Svenska som andraspråk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-01-12'
+prerequisites:
+  text: 90 hp i ett språkvetenskapligt ämne
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: ett språkvetenskapligt ämne
+sections:
+  entry_requirements: 90 hp i ett språkvetenskapligt ämne
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34193
+  sha256: 03e77bf80a49a9c60de06d63a524e552542bd7e651c90232c73648d05516f6e7
+  id: '34193'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

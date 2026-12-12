@@ -1,0 +1,133 @@
+course: 5LV203
+institution: uu
+lang: sv
+valid_from: 2014-VT
+title: Litteraturvetenskap C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Litteraturvetenskap
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-05-19'
+learning_outcomes:
+- id: LO1
+  text: ha fått fördjupade kunskaper i litteraturvetenskaplig metodik samt kunna se vilka komplikationer
+    som uppstår när ett visst ämne utforskas djupare
+- id: LO2
+  text: ha vidgat och fördjupat sitt litteraturstudium samt ha fått vidare inblick i litteraturvetenskaplig
+    forskning
+- id: LO3
+  text: ha utökat sina kunskaper om ämnets teoriområden
+- id: LO4
+  text: ha förvärvat förmåga att identifiera, presentera och analysera en frågeställning samt bidra med
+    ny litteraturvetenskaplig kunskap
+- id: LO5
+  text: ha stärkt sin kompetens att kritiskt granska andras forskningsrön samt försvara och motivera egna
+    resultat
+- id: LO6
+  text: ytterligare ha utvecklat förmågan att uttrycka sig i tal och skrift
+- id: LO7
+  text: ha uppövat förmågan att självständigt författa en litteraturvetenskaplig uppsats
+prerequisites:
+  text: Litteraturvetenskap A och B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Litteraturvetenskap A
+          code: 5LV310
+sections:
+  entry_requirements: Litteraturvetenskap A och B
+  learning_outcomes: |-
+    Kursens syfte är att den studerande skall förvärva fördjupade kunskaper i litteraturvetenskaplig teori och metod samt inom ett självständigt valt ämnesområde för en C-uppsats. I jämförelse med tidigare kurser ställs här högre krav på vetenskaplighet vad gäller teoretisk medvetenhet, metodisk säkerhet samt självständig och avancerad problemdiskussion.
+
+    Efter genomgången kurs förväntas den studerande
+
+    • ha fått fördjupade kunskaper i litteraturvetenskaplig metodik samt kunna se vilka komplikationer som uppstår när ett visst ämne utforskas djupare
+
+    • ha vidgat och fördjupat sitt litteraturstudium samt ha fått vidare inblick i litteraturvetenskaplig forskning
+
+    • ha utökat sina kunskaper om ämnets teoriområden
+
+    • ha förvärvat förmåga att identifiera, presentera och analysera en frågeställning samt bidra med ny litteraturvetenskaplig kunskap
+
+    • ha stärkt sin kompetens att kritiskt granska andras forskningsrön samt försvara och motivera egna resultat
+
+    • ytterligare ha utvecklat förmågan att uttrycka sig i tal och skrift
+
+    • ha uppövat förmågan att självständigt författa en litteraturvetenskaplig uppsats.
+
+    ANSTÄLLNINGSBARHET
+
+    Kursen ger meriter som i kombination med andra ämnen kan leda till anställning inom såväl grundläggande som högre utbildning, i departement och statlig förvaltning samt inom kultur- och mediesektorn.
+  content: C-terminens uppsatskurs är integrerad med en fördjupad kurs i teori och metod. Den studerande
+    väljer ämne för en ca 25 sidor lång uppsats (15 hp). Dessutom erbjuds en kurs (7,5 hp) om ett tema,
+    en epok, en genre eller ett forskningsfält.
+  instruction: |-
+    Delkurs 1-2
+
+    Undervisningen sker i form av föreläsningar och/eller seminarier och/eller som eget arbete, individuellt eller i grupp.
+
+    Uppsatskurs
+
+    Genom deltagande i seminarier där det egna uppsatsarbetet förbereds, stöds och granskas, förvärvar den studerande gedigen metodisk och bibliografisk färdighet. Den vetenskapliga förmågan tränas ytterligare genom att den studerande genomför ett opponentuppdrag. Den studerande äger rätt till handledning under ordinarie kurstid.
+  assessment: |-
+    Valfri delkurs: Muntlig eller skriftlig tentamen. På undervisningskurs dessutom genom aktivt deltagande på seminarier samt eventuell övrig i kursen ålagd aktivitet.
+
+    Uppsatskurs: Uppsatsen examineras av annan lärare än handledaren, efter att examinator inhämtat handledarens omdöme. Dessutom krävs aktivt deltagande på metodövningar och seminarier samt genomförandet av ett oppositionsuppdrag.
+
+    Såväl delkurser som uppsatskurs bedöms med betygen VG, G och U.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29908
+  sha256: 5adb818486bbf6ec06ae832e46c20dc118fa31cb9331e5537a0ae63cb4f42411
+  id: '29908'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.818
+      decision: provisional
+      reasons:
+      - 'unparsed line: ANSTÄLLNINGSBARHET'
+      - 'unparsed line: Kursen ger meriter som i kombination med andra ämnen kan leda till anställning
+        i'
+      - score 0.818 < 0.85 (unexplained_ratio 0.165)
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Den studerande väljer ämne för en ca 25 sidor lång uppsats'''
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,133 @@
+course: 1DL530
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Introduktion till parallellprogrammering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara centrala begrepp inom parallellprogrammering
+- id: LO2
+  text: skriva och modifiera program som använder trådar och lås för att utnyttja parallellism i delade
+    minnen
+- id: LO3
+  text: redogöra för vanliga problem vid shared memory-programmering samt hur synkronisering kan användas
+    för att undvika dessa
+- id: LO4
+  text: implementera lösningar till grundläggande synkroniseringsproblem
+- id: LO5
+  text: redogöra för olika konsistensmodeller och använda dessa för att diskutera korrekthet hos parallella
+    program
+- id: LO6
+  text: identifiera möjligheter till parallellism i sekvensiella algoritmer och utnyttja dessa för att
+    göra sekvensiella implementationer parallella
+prerequisites:
+  text: 120 hp varav 20 hp datavetenskap inklusive en fortsättningskurs i programmering i ett imperativt
+    och objektorienterat språk och Algoritmer och datastrukturer I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer I
+          code: 1DL210
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 20 hp datavetenskap inklusive en fortsättningskurs i programmering
+    i ett imperativt och objektorienterat språk och Algoritmer och datastrukturer I. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara centrala begrepp inom parallellprogrammering
+    - skriva och modifiera program som använder trådar och lås för att utnyttja parallellism i delade minnen
+    - redogöra för vanliga problem vid shared memory-programmering samt hur synkronisering kan användas för att undvika dessa
+    - implementera lösningar till grundläggande synkroniseringsproblem
+    - redogöra för olika konsistensmodeller och använda dessa för att diskutera korrekthet hos parallella program
+    - identifiera möjligheter till parallellism i sekvensiella algoritmer och utnyttja dessa för att göra sekvensiella implementationer parallella.
+  content: Grundläggande begrepp inom concurrecy och parallellprogrammering, t ex uppsnabbning och parallell
+    avmattning, Amdahls lag, Flynns taxonomi, instruktionsparallellism, dataoberoende. "Shared-memory
+    concurrency" baserad på trådar och lås samt hur det används i språk som C++. Problem som kan uppkomma
+    i samband med samtidighet, t.ex. synkronisering, icke-determinism, data race, dödläge, fairness. Synkroniseringsproblem,
+    t.ex. producer-consumer, och tekniker för att lösa dessa. Konsistensmodeller som linearizability ochsekvesiell
+    konsistens. Fork/join-ramverk. Task- och dataparallellism.
+  instruction: Föreläsningar, laborationer.
+  assessment: |-
+    Muntlig och skriftlig examination av uppgifter. Skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1DL540 Programspråksabstraktioner för
+    parallelprogrammering, 10hp, eller 1DT096 Operativsystem och processorienterad programmering.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38737
+  sha256: 59944fcb2fd7e145ec314ec8bd7d13dab99b3e6db7beca18883714061c4389be
+  id: '38737'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.536
+      decision: review
+      reasons:
+      - score 0.536 < 0.85 (residual_ratio 0.276)

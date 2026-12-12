@@ -1,0 +1,112 @@
+course: 1FA453
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Programmering i Python med tillämpningar inom fysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande komponenter i ett Python-program
+- id: LO2
+  text: använda centrala Python-bibliotek
+- id: LO3
+  text: implementera numeriska algoritmer i Python
+- id: LO4
+  text: använda Python för att lösa beräkningsproblem från olika fysikområden
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap med Kvantfysik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap med Kvantfysik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande komponenter i ett Python-program
+    - använda centrala Python-bibliotek
+    - implementera numeriska algoritmer i Python
+    - använda Python för att lösa beräkningsproblem från olika fysikområden
+  content: |-
+    Kursen ger en introduktion till programmering med Python och programmeringsrelaterad lösningsmetodik.
+
+    Introduktion till Python: installation, Anaconda3, Python3, NumPy, SciPy, Spyder
+
+    Komponenter av Python: variabler (integers, floats, strings, Booleans, complex).
+
+    Behållare (containers): lists, dictionaries, sets, tuples, arrays. Operatorer. Input/output: open, read, write, append, print. Programstruktur: indrag (indentation), if, while, for, else, try. Funktioner: def, parametrar, keywords, docstrings, return.
+
+    Programmering: Grundläggande programmeringstänkande. Numerisk integration. Lösning av icke-linjära ekvationer. Approximation av data. Minsta kvadratapproximation. Konvergensanalys och optimering.
+
+    Lösningsmetodik: uppdelning av problem i delproblem, implementering i Python, debugging. Centrala exempel på tillämpningar hämtas från fysikens huvudområden, t ex klassisk mekanik, elektrodynamik, termodynamik och kvantfysik.
+  instruction: Föreläsningar och datorlaborationer.
+  assessment: |-
+    Datorlaborationer och inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44976
+  sha256: 20b3b3d640a7a8f75eee87127e54218141efb93c8c46446d0061d6e0d90cc588
+  id: '44976'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

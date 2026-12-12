@@ -1,0 +1,125 @@
+course: 5PL001
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Polska II
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Polska
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2006-12-07'
+learning_outcomes:
+- id: LO1
+  text: ha ökade praktiska och teoretiska kunskaper om det polska språket
+- id: LO2
+  text: ha viss kännedom om polsk litteratur och polska realia
+prerequisites:
+  text: Polska I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Polska I
+          code: 5PL000
+sections:
+  entry_requirements: Polska I.
+  learning_outcomes: |-
+    Utbildningen syftar till att ge ökade praktiska och teoretiska kunskaper om det polska språket och viss kännedom om polsk litteratur och polsk realia.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha ökade praktiska och teoretiska kunskaper om det polska språket
+
+    - ha viss kännedom om polsk litteratur och polska realia
+  content: |-
+    Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens självständiga lärandeaktiviteter är av avgörande vikt för måluppfyllelsen på kursen.
+
+    Kursen består av följande tre delkurser:
+
+    Delkurs 1. Skriftlig och muntlig språkfärdighet, 7,5 hp
+
+    Delkursen innehåller moment för träning av den polska formläran och syntaxen.
+
+    Efter avslutad delkurs ska studenten:
+
+    - kunna översätta från svenska till polska och omvänt med inriktning främst på vardagsspråkets ordförråd
+
+    - kunna i ökad utsträckning tala och uppfatta polska.
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen (muntlig språkfärdighet) och genom ett skriftligt slutprov (skriftlig språkfärdighet).
+
+    Delkurs 2. Text, 3 hp
+
+    Delkursen innehåller genomgång av texter. I textkursen ingår 30 normalsidor polsk skön- och facklitteratur efter fastställd lista.
+
+    Efter avslutad delkurs ska studenten:
+
+    - ha en viss kännedom om polsk litteratur
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen eller genom skriftligt alternativt muntligt slutprov.
+
+    Delkurs 3. Realia, 4,5 hp
+
+    Delkursen innehåller en grundläggande genomgång av Polens historia, politiska förhållanden och geografi samt av slaviska folk och språk.
+
+    Efter avslutad delkurs ska studenten:
+
+    - ha grundläggande kännedom om Polens historia, politiska förhållanden och geografi
+
+    - ha viss kännedom om slaviska folk och språk
+
+    Kunskapskontroll sker genom ett skriftligt slutprov.
+  instruction: Se ovan under Innehåll.
+  assessment: Studenterna visar resultatet av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga (se under varje delkurs). Kursen betygssätts med någon
+    av betygsgraderna Väl godkänd, Godkänd eller Underkänd. För att erhålla betyget Väl godkänd på hela
+    kursen krävs att detta betyg erhållits på båda delkurserna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11105
+  sha256: 8fad3d3bfc246dcb621e91791a398121bdd1691ea349b1d4a380a6ccf93925cc
+  id: '11105'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Skriftlig och muntlig språkfärdighet'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,96 @@
+course: 1SV037
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Kvantfältteori
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-11-26'
+prerequisites:
+  text: 120 hp inkl. Kvantmekanik (1FA352). Relativistisk kvantmekanik rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: inkl
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+sections:
+  entry_requirements: 120 hp inkl. Kvantmekanik (1FA352). Relativistisk kvantmekanik rekommenderas.
+  learning_outcomes: Efter fullgjord kurs skall studenten behärska de matematiska verktyg som användes
+    för att beskriva system av identiska partiklar och processer där sådana partiklar skapas eller förintas;
+    skall förstå sambandet mellan symmetrier och rörelsekonstanter, skall kunna skriva ner uttrycken för
+    spridningsamplituden i störningsteori och kunna beräkna denna i lägsta ordning, skall också kunna
+    beräkna bredder för enkla sönderfall, och skall ha en uppfattning om renormeringsbegreppet.
+  content: 'Andrakvantisering. Skapelse- och förintelseoperatorer för Bose- och Fermipartiklar. Fältoperatorer.
+    Observabler. S-matrisen. Störningsteori och Feynmandiagram. Renormering. Tillämpningar: koherenta
+    tillstånd, växelverkan mellan fotoner och icke-relativistiska elektroner. Kvantelektrodynamik. Svaga
+    och elektromagnetiska sönderfall.'
+  instruction: Föreläsningar och lektionsövningar.
+  assessment: Inlämningsuppgifter under kursens gång. Betyget på kursen beror på kvaliteten på de inlämnade
+    lösningarna. För betyget 5 krävs att studenten på egen hand lyckats lösa uppgifterna och därvid visat
+    god teoriförståelse. Om lösningarna visar på luckor i förståelsen ges betyget 4. Om studenten behöver
+    avsevärd hjälp för att lösa uppgifterna kan betyget 3 erhållas.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22346
+  sha256: 9a0ca68f9e87d23381e1d4ba2e52265bbe492212ee073eec9d48e252ebdc5c13
+  id: '22346'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

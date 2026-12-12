@@ -1,0 +1,124 @@
+course: 1MB449
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Fysikalisk molekylärbiologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biofysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: formulera kvantitativa dynamiska modeller av biokemiska reaktionsscheman
+- id: LO2
+  text: redogöra för fysikaliska principer som ligger bakom hastighet och noggrannhet i enzymatiska processer
+- id: LO3
+  text: simulera stokastiska och deterministiska reaktionsmodeller
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Laborationer och inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom civilingenjörsprogrammet i molekylär bioteknik inklusive Transformmetoder, Sannolikhet
+    och statistik, Kemisk termodynamik och Mikrobiologi. Genomgången Beräkningsvetenskap II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: civilingenjörsprogrammet i molekylär bioteknik
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Kemisk termodynamik
+          code: 1KB300
+      - any_of:
+        - kind: course
+          title: Mikrobiologi
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+sections:
+  entry_requirements: 120 hp inom civilingenjörsprogrammet i molekylär bioteknik inklusive Transformmetoder,
+    Sannolikhet och statistik, Kemisk termodynamik och Mikrobiologi. Genomgången Beräkningsvetenskap II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - formulera kvantitativa dynamiska modeller av biokemiska reaktionsscheman
+    - redogöra för fysikaliska principer som ligger bakom hastighet och noggrannhet i enzymatiska processer
+    - simulera stokastiska och deterministiska reaktionsmodeller.
+  content: |-
+    Reaktionskinetik och enzymkinetik: Reaktions- och diffusionskontroll, enzymkatalys, relaxationskinetik, separation av tidsskalor.
+
+    Irreversibel termodynamik: Energidissipation, noggrannhetoch korrekturläsning i kemiska reaktioner.
+
+    Icke-linjär deterministisk systemanalys: Fasrumsanalys, bifurkationsteori. Stabilitet och oscillationer i biologiska reglersystem.
+
+    Mesoskopisk kinetik: Stokastiska kemiska processer, beskrivning av stokastiska biologiska system med masterekvationen.
+
+    Reaktions-diffusionsmodeller: Beskrivning av rumsberoende kinetik med både partiella differentialekvationer och reaktions-diffusions-masterekvationer.
+
+    I kursen ingår programmeringsinlämningsuppgifter i MATLAB som behandlar några utvalda kontrollsystem, och illustrerar skillnaden mellan stokastisk och deterministisk analys. Dessutom ingår ett våtlabstillfälle där något exempel från kursen studeras med hjälp av fluorescensmikroskopi.
+  instruction: Föreläsningar, lektioner, laborationer och inlämningsuppgifter.
+  assessment: Skriftligt prov (3 hp), laborationer och inlämningsuppgifter (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33778
+  sha256: c3d6ec3271b98840d0d4fa8e0c673049a75d88279583cfb62a8f5ca8c365dc2e
+  id: '33778'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.817
+      decision: provisional
+      reasons:
+      - score 0.817 < 0.85 (residual_ratio 0.056)

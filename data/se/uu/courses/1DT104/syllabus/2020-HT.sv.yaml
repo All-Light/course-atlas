@@ -1,0 +1,122 @@
+course: 1DT104
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Projekt i datorsystem
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-20'
+learning_outcomes:
+- id: LO1
+  text: planera och genomföra ett projektarbete inom området datorsystem i en mindre grupp inom givna
+    tidsramar
+- id: LO2
+  text: analysera en öppen problemställning, formulera delproblem, samt hitta och välja lösningar till
+    dessa
+- id: LO3
+  text: självständigt söka, värdera och använda vetenskaplig och teknisk information för att uppnå projektmålen
+- id: LO4
+  text: demonstrera en fungerande lösning till en komplex uppgift, samt visa att denna uppfyller given
+    specifikation
+- id: LO5
+  text: skriftligt och muntligt redovisa förutsättningar, argumentera för vald lösningsmetod samt presentera
+    resultat
+prerequisites:
+  text: 150 hp datavetenskap/teknik, varav minst 30 hp på avancerad nivå inom datavetenskap. En fortsättningskurs
+    i programmering och en grundkurs i datakommunikation måste ingå. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: datavetenskap/teknik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå inom datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 150 hp datavetenskap/teknik, varav minst 30 hp på avancerad nivå inom datavetenskap.
+    En fortsättningskurs i programmering och en grundkurs i datakommunikation måste ingå. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - planera och genomföra ett projektarbete inom området datorsystem i en mindre grupp inom givna tidsramar,
+    - analysera en öppen problemställning, formulera delproblem, samt hitta och välja lösningar till dessa,
+    - självständigt söka, värdera och använda vetenskaplig och teknisk information för att uppnå projektmålen,
+    - demonstrera en fungerande lösning till en komplex uppgift, samt visa att denna uppfyller given specifikation,
+    - skriftligt och muntligt redovisa förutsättningar, argumentera för vald lösningsmetod samt presentera resultat.
+  content: Kursen börjar med en introduktion av nyckelområden som är relaterade till projektuppgiften
+    och fortsätter med en grupparbets- och planeringsfas. Själva projektet påbörjas sedan och kommer att
+    presenteras både internt och externt i slutet av kursen.
+  instruction: Föreläsningar, projektarbete, handledning.
+  assessment: |-
+    Redovisning i form av en skriftlig rapport samt muntligt i seminarieform. Rapporten bedöms, förutom från teknisk/vetenskaplig synvinkel även språkmässigt och strukturellt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Får ej räknas in i examen tillsammans med Projekt DV (1DT062,1DT054) eller Projekt
+    IT (1IT170, 1DT021, 1DT065), 30hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43175
+  sha256: 3976cf4503ca47b151d9deff67b694ca3a20f329e22bed8899ca0987d8ab4572
+  id: '43175'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.515
+      decision: review
+      reasons:
+      - score 0.515 < 0.85 (residual_ratio 0.29)

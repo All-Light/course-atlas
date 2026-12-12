@@ -1,0 +1,111 @@
+course: 1FA665
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Andra generationens kvantteknologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kvantteknologi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: förklara och använda centrala kvantteknologiska begrepp
+- id: LO2
+  text: analysera specifika kvantkretsar
+- id: LO3
+  text: jämföra olika fysikaliska realiseringar av kvantbitteknologier
+- id: LO4
+  text: redogöra för och utvärdera möjliga tillämpningar av kvantteknologier
+- id: LO5
+  text: muntligt beskriva och reflektera över en utvald realisering av en kvantteknologi
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Kvantmekanik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Kvantmekanik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara och använda centrala kvantteknologiska begrepp,
+    - analysera specifika kvantkretsar,
+    - jämföra olika fysikaliska realiseringar av kvantbitteknologier,
+    - redogöra för och utvärdera möjliga tillämpningar av kvantteknologier,
+    - muntligt beskriva och reflektera över en utvald realisering av en kvantteknologi.
+  content: 'Kvantgrindar, kretsmodellen. Kvantalgoritmer: Deutsch algoritm, Grovers sökalgoritm. Fysikaliska
+    realiseringar av kvantteknologier: Supraledande kvantbitar, jonfällor, kärnmagnetisk resonans (NMR),
+    nitrogen vacancy (NV) center i diamant, topologiska kvantbitar. Teknologiska tillämpningar: primtalsfaktorisering,
+    kvantmetrologi, kvantsensorer.'
+  instruction: Föreläsningar, lektionsövningar, seminarier och gästföreläsningar.
+  assessment: Skriftlig tentamen, projekt med muntlig presentation om en experimentell realisering av
+    en kvantteknologi.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45978
+  sha256: e8d648721c4f935b72313563d8697726a7293b38ac87f4410c1fe9391991f3e4
+  id: '45978'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

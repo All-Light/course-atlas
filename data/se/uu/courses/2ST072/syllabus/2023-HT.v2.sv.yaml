@@ -1,0 +1,113 @@
+course: 2ST072
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Statistiska metoder för analys av överlevnadsdata
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-03-02'
+learning_outcomes:
+- id: LO1
+  text: ha grundläggande kunskap om de väsentligaste metoderna för analys av överlevnadsdata
+- id: LO2
+  text: kunna använda dessa metoder med data från medicin och andra tillämpningsområden
+- id: LO3
+  text: kunna tillgodogöra sig innehållet i vetenskapliga artiklar som baseras på överlevnadsdata
+- id: LO4
+  text: ha förmåga att såväl i muntlig som skriftlig form redovisa resultat av genomförda analyser baserade
+    på metoder för överlevnadsdata
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik, alternativt 120 hp inklusive 60 hp statistik samt 30 hp matematik
+    och/eller datavetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik, alternativt 120 hp inklusive 60 hp statistik samt
+    30 hp matematik och/eller datavetenskap.
+  learning_outcomes: |-
+    **En student som gått kursen skall**
+
+    - ha grundläggande kunskap om de väsentligaste metoderna för analys av överlevnadsdata,
+
+    - kunna använda dessa metoder med data från medicin och andra tillämpningsområden,
+
+    - kunna tillgodogöra sig innehållet i vetenskapliga artiklar som baseras på överlevnadsdata,
+
+    - ha förmåga att såväl i muntlig som skriftlig form redovisa resultat av genomförda analyser baserade på metoder för överlevnadsdata.
+  content: 'Censurering och trunkering. Hazard- och överlevnadsfunktion, kumulativ incidens. Estimation
+    av överlevnadsfunktionen: Kaplan-Meier-metoden, Nelson-Aalen-metoden. Metoder för jämförelse av två
+    eller flera överlevnadskurvor. Analys av sambandet mellan förklarande variabler och överlevnadstid
+    (regression): Icke-parametriska metoder (speciellt Cox PH-modell), parametriska modeller. Metoder
+    för att hantera konkurrerande risker.'
+  instruction: Undervisning ges i form av föreläsningar, datorövningar och/eller seminarier.
+  assessment: Examinationen sker dels genom ett skriftligt prov i slutet av kursen och/eller genom redovisning
+    skriftligt och muntligt av obligatoriska inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48913
+  sha256: 1da3ff60ce465eb7db16fc2ee31be4380fb12f901d7bd7f3d3359b49b229f07b
+  id: '48913'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.85
+      decision: accept

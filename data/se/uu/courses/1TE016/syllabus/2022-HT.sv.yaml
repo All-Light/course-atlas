@@ -1,0 +1,118 @@
+course: 1TE016
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Tunnfilmsteknik I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+  - field: Materialteknik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: diskutera skillnader och likheter mellan vakuumbaserade deponeringstekniker för tunna filmer
+- id: LO2
+  text: bedöma och använda modeller för kärnbildning och filmtillväxt
+- id: LO3
+  text: värdera samband mellan deponeringsteknik, filmernas struktur och deras egenskaper
+- id: LO4
+  text: diskutera vanliga tillämpningsområden för tunna filmer
+- id: LO5
+  text: motivera val av deponeringsteknik för olika tillämpningar
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap, inklusive genomgången kurs i Materialanalys. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap, inklusive genomgången kurs i Materialanalys.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - diskutera skillnader och likheter mellan vakuumbaserade deponeringstekniker för tunna filmer,
+    - bedöma och använda modeller för kärnbildning och filmtillväxt,
+    - värdera samband mellan deponeringsteknik, filmernas struktur och deras egenskaper,
+    - diskutera vanliga tillämpningsområden för tunna filmer,
+    - motivera val av deponeringsteknik för olika tillämpningar.
+  content: Deponering med olika PVD-processer som förångning, sputtring och plätering samt olika varianter
+    av kemiska beläggningsmetoder (CVD och ALD). Användning av plasmaprocesser för tillväxt av tunna filmer.
+    Fundamentala kemiska och fysikala processer inom området tunnfilmsteknik. Substratytans betydelse
+    för filmtillväxt och olika metoder för att tillgodose kraven på substratytan såsom plasmaetsning och
+    kemomekanisk polering. Modeller för kärnbildning och filmtillväxt. Morfologi och textur och deras
+    inverkan på filmernas egenskaper. Tillämpningar för olika tunnfilmsmaterial och deponeringsmetoder.
+  instruction: Föreläsningar, seminarier och demonstrationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (4 hp). Laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45109
+  sha256: 17426b37e6df69465338b0734fc86ca2e9e861ccd006209717f60c0bc201a057
+  id: '45109'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

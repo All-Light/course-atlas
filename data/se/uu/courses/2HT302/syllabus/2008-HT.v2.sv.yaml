@@ -1,0 +1,103 @@
+course: 2HT302
+institution: uu
+lang: sv
+valid_from: 2008-HT
+variant: 2
+title: Textilvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Konstvetenskapliga institutionens styrelse
+  'on': '2008-01-29'
+prerequisites:
+  text: Textilvetenskap A eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Textilvetenskap A
+          code: 2HT301
+    equivalent_ok: true
+sections:
+  entry_requirements: Textilvetenskap A eller motsvarande.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande
+
+    - ha fördjupade kunskaper om det textilhistoriska förloppet i Norden och övriga världen
+
+    - ha grundläggande kunskaper om det dräkthistoriska förloppet i Norden och övriga världen
+
+    - kunna uppvisa fördjupad förmåga att bestämma, analysera, förklara och tolka textila föremål/företeelser i deras samhälleliga kontext
+
+    - ha grundläggande kunskaper om källkritik och textilvetenskaplig metod samt
+
+    kunna författa en textilvetenskaplig text.
+  content: |-
+    Moment 1. Textilhistoria, 10,5 hp
+
+    Moment 2. Grundläggande dräkthistoria, 9 hp
+
+    Moment 3. Metod och källkritik, 3 hp
+
+    Moment 4. Uppsats, 7,5 hp
+  instruction: Undervisningen består av föreläsningar, praktiska övningar, analysseminarier, studiebesök
+    och handledning. I undervisningen ingår muntliga och skriftliga övningar.
+  assessment: På moment 1 – 3 sker redovisningen genom examinatorium och muntlig redovisning. Moment 4
+    utgörs av uppsatsskrivning. Här ska den studerande arbeta med problemformulering, materialinsamling,
+    bearbetning och skriftlig presentation enligt anvisningar. Som betyg används Väl godkänd, Godkänd
+    eller Underkänd.
+  other_directives: Vid kursstart skall betygssättande lärare/kursansvarig lärare informera om vilken
+    undervisning som kräver obligatorisk närvaro. Samtidigt skall kursansvarig lärare presentera former
+    för närvarokontroll och anvisningar för hur obligatoriska moment skall tas igen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=16455
+  sha256: c5907b107c0c6774110f8e08831a55df9ae31285e9e7e8d922a37540da61a391
+  id: '16455'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''ha grundläggande kunskaper om källkritik och textilvetenskaplig
+        metod kunna förf'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Textilhistoria'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

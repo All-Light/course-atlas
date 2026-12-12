@@ -1,0 +1,119 @@
+course: 5NS229
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Nordiska språk B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Svenska
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-09-07'
+learning_outcomes:
+- id: LO1
+  text: visa fördjupad kännedom om språksituationen i Norden
+  category: knowledge
+- id: LO2
+  text: visa fördjupade kunskaper om de nordiska språkens struktur, variation och historiska utveckling
+  category: knowledge
+- id: LO3
+  text: läsa och tolka texter från olika skeden i de nordiska språkens historia
+  category: skills
+- id: LO4
+  text: producera akademiska texter, såväl muntliga som skriftliga, på god svenska
+  category: skills
+- id: LO5
+  text: visa stor medvetenhet om språkförhållanden i Norden
+  category: judgement
+- id: LO6
+  text: visa fördjupad medvetenhet om språklig variation i samhället samt förståelse för språkpolitiska
+    frågor
+  category: judgement
+prerequisites:
+  text: Minst 22,5 hp från Nordiska språk A eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Nordiska språk A
+          code: 5NS310
+    equivalent_ok: true
+sections:
+  entry_requirements: Minst 22,5 hp från Nordiska språk A eller motsvarande
+  learning_outcomes: |-
+    **Kunskap och förståelse:**
+
+    - visa fördjupad kännedom om språksituationen i Norden
+    - visa fördjupade kunskaper om de nordiska språkens struktur, variation och historiska utveckling
+
+    **
+
+    Färdighet och förmåga:**
+
+    - läsa och tolka texter från olika skeden i de nordiska språkens historia
+    - producera akademiska texter, såväl muntliga som skriftliga, på god svenska
+
+    **
+
+    Värderingsförmåga och förhållningssätt:**
+
+    - visa stor medvetenhet om språkförhållanden i Norden
+    - visa fördjupad medvetenhet om språklig variation i samhället samt förståelse för språkpolitiska frågor
+  instruction: Undervisningen sker i form av föreläsningar, lektioner, seminarie- och gruppövningar. Obligatoriska
+    moment och skrivuppgifter förekommer.
+  assessment: |-
+    Kursen examineras genom seminarier samt genomförande av muntliga och skriftliga uppgifter och prov. I alla skriftliga och muntliga arbeten bedöms studentens förmåga att uttrycka sig korrekt och funktionellt, anpassat till situation och genre.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första. En student som underkänts i visst prov två gånger har efter hänvändelse till prefekten möjlighet att på egen begäran byta examinator eller i vissa fall examinationsform.
+
+    För betyget Väl godkänd på hela kursen krävs betyget Väl godkänd på minst 22,5 hp.
+  other_directives: Goda kunskaper i svenska krävs för att klara kursen. Kontakta studievägledaren vid
+    osäkerhet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32157
+  sha256: 607d820386aec93ed4a2ee080811933cc511f934892fdf062320207c3ba570b9
+  id: '32157'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.944
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

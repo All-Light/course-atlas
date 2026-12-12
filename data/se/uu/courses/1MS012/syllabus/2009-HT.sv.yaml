@@ -1,0 +1,116 @@
+course: 1MS012
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Markovprocesser
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-04-20'
+learning_outcomes:
+- id: LO1
+  text: ha allmän kännedom om teorin för stokastiska processer, särskilt Markovproceser, och en grund
+    att använda Markovprocesser inom en rad tillämpningsområden
+- id: LO2
+  text: ha förtrogenhet med Markovkedjor i diskret och kontinuerlig tid avseende tillståndsdiagram, rekurrens
+    och transiens, klassificering av tillstånd, periodicitet, irreducibilitet, mm, och kunna utföra beräkningar
+    med övergångssannolikheter och övergångsintensiteter
+- id: LO3
+  text: kunna redogöra för existens och entydighet av stationära och asymptotiska fördelningar för Markovkedjor
+    och i förekommande fall beräkna sådana som lösningar till en balansekvation
+- id: LO4
+  text: kunna beräkna absorptionssannolikheter och förväntad tid till absorption för Markovkedjor genom
+    att använda principen om att betinga på första hoppet
+- id: LO5
+  text: för olika tillämpningssituationer ha förmåga att ansätta en lämplig Markovmodell och göra lämpliga
+    beräkningar, speciellt modellering med födelse-dödsprocesser
+- id: LO6
+  text: ha kännedom om Markovprocesser med kontinuerligt tillståndsrum, speciellt inledande kunskaper
+    om Brownsk rörelse och diffusionsprocesser, samt ha viss förståelse för kopplingen mellan teorin för
+    Markovprocesser och differentialekvationer
+- id: LO7
+  text: ha kunskaper om någon generell Markovmetod, exempelvis Markov Chain Monte Carlo
+prerequisites:
+  text: 120 högskolepoäng med Inferensteori, alternativt med Sannolikhet och statistik och Stokastisk
+    modellering
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med Inferensteori
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+sections:
+  entry_requirements: 120 högskolepoäng med Inferensteori, alternativt med Sannolikhet och statistik och
+    Stokastisk modellering
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - ha allmän kännedom om teorin för stokastiska processer, särskilt Markovproceser, och en grund att använda Markovprocesser inom en rad tillämpningsområden;
+    - ha förtrogenhet med Markovkedjor i diskret och kontinuerlig tid avseende tillståndsdiagram, rekurrens och transiens, klassificering av tillstånd, periodicitet, irreducibilitet, mm, och kunna utföra beräkningar med övergångssannolikheter och övergångsintensiteter;
+    - kunna redogöra för existens och entydighet av stationära och asymptotiska fördelningar för Markovkedjor och i förekommande fall beräkna sådana som lösningar till en balansekvation;
+    - kunna beräkna absorptionssannolikheter och förväntad tid till absorption för Markovkedjor genom att använda principen om att betinga på första hoppet;
+    - för olika tillämpningssituationer ha förmåga att ansätta en lämplig Markovmodell och göra lämpliga beräkningar, speciellt modellering med födelse-dödsprocesser;
+    - ha kännedom om Markovprocesser med kontinuerligt tillståndsrum, speciellt inledande kunskaper om Brownsk rörelse och diffusionsprocesser, samt ha viss förståelse för kopplingen mellan teorin för Markovprocesser och differentialekvationer;
+    - ha kunskaper om någon generell Markovmetod, exempelvis Markov Chain Monte Carlo.
+  content: Markovegenskapen, Chapman-Kolmogorovs relation, klassificering av Markovprocesser, övergångssannolikheter.
+    Övergångsintensiteter, framåt- och bakåtekvationer. Stationär och asymptotisk fördelning. Konvergens
+    av Markovkedjor. Födelse-dödsprocesser. Absorptionssannolikhet, absorptionstid. Brownsk rörelse och
+    diffusion, geometrisk Brownsk rörelse. Generella Markovmodeller. Tillämpningar av Markovkedjor.
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: Skriftligt prov och eventuellt muntligt prov vid kursens slut eventuellt kombinerat med
+    inlämningsuppgifter och projekt under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18940
+  sha256: 3099bf94a5e601e3dc232d620a38e4d9770e9a595ed32bd1ae0206026177ea71
+  id: '18940'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

@@ -1,0 +1,115 @@
+course: 5FP006
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Praktisk filosofi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2012-10-17'
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1)
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    kunna använda de begrepp och distinktioner som är nödvändiga för att kritiskt granska och ta ställning till argument
+
+    kunna läsa och förstå text som innehåller någon grad av formalisering av argument
+
+    kunna redogöra för några centrala praktisk-filosofiska problem
+
+    kunna analysera och kritiskt granska centrala normativa och värdemässiga frågor
+
+    kunna ge en systematisk behandling av vissa problem inom moralfilosofi
+
+    ha grundläggande kunskaper om värdeteori, normativa system och deras tillämpningar
+
+    kunna redogöra för huvuddragen i modern politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter
+  content: 'Kursen består av följande delar: Kritiskt tänkande 7,5 hp, Etik 7,5 hp, Värdeteori och metafysik
+    7,5 hp och politisk filosofi 7,5 hp'
+  instruction: Undervisning sker i form av föreläsningar och seminarier.
+  assessment: Varje del av kursen examineras separat genom en traditionell salsskrivning.
+  other_directives: Studenter som tidigare läst delkursen Kritiskt tänkande (eller motsvarande) inom Teoretisk
+    filosofi A ska istället för delkursen Kritiskt tänkande läsa delkursen Uppsatskurs 7,5 hp som ges
+    i form av en läskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26538
+  sha256: b0c6b908153360b1af066045c93093d7e5160ed4f40dbc42065360f45e8a0c8f
+  id: '26538'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av följande delar: Kritiskt tänkande'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

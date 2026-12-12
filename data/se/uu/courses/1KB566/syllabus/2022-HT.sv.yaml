@@ -1,0 +1,154 @@
+course: 1KB566
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Elektroniska och atomistiska simuleringsmetoder för material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+  - field: Materialvetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-22'
+prerequisites:
+  text: 120 hp varav 100 hp inom teknik/naturvetenskap. 20 hp matematik. 75 hp inom kemi och/eller fysik.
+    Därtill ska ett av följande alternativ vara uppfyllt 1) fasta tillståndets fysik, 5 hp, eller fasta
+    tillståndets kemi, 5 hp, samt Kvantmekanik och kemisk bindning I, 5 hp, eller 2) genomgångna kurser
+    inom 30 hp materialvetenskap, eller 3) genomgångna kurser i Introduktion till energilagring, 5 hp,
+    och Materialkemi för batterier, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 100.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: kemi
+      - any_of:
+        - kind: credits
+          min: 5.0
+        - kind: course
+          title: fasta tillståndets kemi
+          code: 1KB211
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Kvantmekanik och kemisk bindning I
+          code: 1KB501
+          credits: 5.0
+        - kind: credits
+          min: 30.0
+          field: materialvetenskap
+        - kind: course
+          title: Introduktion till energilagring
+          code: 1KB744
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 100 hp inom teknik/naturvetenskap. 20 hp matematik. 75 hp inom kemi
+    och/eller fysik. Därtill ska ett av följande alternativ vara uppfyllt 1) fasta tillståndets fysik,
+    5 hp, eller fasta tillståndets kemi, 5 hp, samt Kvantmekanik och kemisk bindning I, 5 hp, eller 2)
+    genomgångna kurser inom 30 hp materialvetenskap, eller 3) genomgångna kurser i Introduktion till energilagring,
+    5 hp, och Materialkemi för batterier, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    ▪ identifiera och förklara de viktigaste likheterna och skillnaderna mellan elektroniska simuleringsmetoder.
+
+    ▪ identifiera och förklara de viktigaste likheterna och skillnaderna mellan atomistiska simuleringsmetoder.
+
+    ▪ förklara hur man kan länka och koppla elektroniska och atomistiska simuleringsmetoder i ett multiskal "workflow".
+
+    ▪ diskutera och bedöma tillämpligheten för de olika beräkningsmetoderna för att lösa material relaterade problem för ordnade och oordnade bulkmaterial, med och utan defekter.
+
+    ▪ Beskriva och tillämpa metoder för beräkna elektroniska och mekaniska egenskaper hos material.
+  content: Elekroniska och atomistiska simuleringsmetoder (Hartree-Fock, Density functional theory, Semi-empirical
+    methods, embedded atom model, kraft fält och maskininlärda potentialer). Strukturel och elektronisk
+    karaktärisering. Multiskal modelering (elektroniska → atomistiska → continuum modeler) för material.
+  instruction: Föreläsningar, hemuppgift, datorlaboration.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut motsvarande 3 hp, godkänd hemuppgift 1 hp samt godkänd laborationskurs , 2 hp. Slutbetyget är en sammanvägning från resultatet i samtliga obligatoriska moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45945
+  sha256: 25a4d8bcebb2a6bb0cc42fb8498cb3a9622ac9c94517aa64e50552a289bde2ad
+  id: '45945'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 3.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.627
+      decision: provisional
+      reasons:
+      - score 0.627 < 0.85 (residual_ratio 0.182)

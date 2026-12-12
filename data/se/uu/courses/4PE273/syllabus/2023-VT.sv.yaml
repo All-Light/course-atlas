@@ -1,0 +1,119 @@
+course: 4PE273
+institution: uu
+lang: sv
+valid_from: 2023-VT
+title: Estetiskt lärande i förskolan
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2022-09-02'
+learning_outcomes:
+- id: LO1
+  text: använda bildspråkliga uttrycksformer som verktyg för lärande och kommunikation
+- id: LO2
+  text: använda pedagogiskt drama som verktyg för lärande och kommunikation
+- id: LO3
+  text: använda musik, sång och rörelse som verktyg för lärande och kommunikation
+- id: LO4
+  text: redogöra för och motivera didaktiska och metodiska val inom estetiska uttrycksformer i relation
+    till barns lärande och utveckling
+prerequisites:
+  text: 'Inom Förskollärarprogrammet: Lärande och utveckling'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: program
+          name: Förskollärarprogrammet
+sections:
+  entry_requirements: 'Inom Förskollärarprogrammet: Lärande och utveckling'
+  learning_outcomes: |-
+    Kursens syfte är att studenten ska utveckla insikt i estetiska lärprocesser och genom lärande i helheter utveckla didaktiska och metodiska färdigheter i relation till barns lärande och kommunikation, i och genom uttrycksformerna bild, pedagogiskt drama samt musik.
+
+    Efter avslutad kurs ska studenten kunna
+
+    - använda bildspråkliga uttrycksformer som verktyg för lärande och kommunikation
+    - använda pedagogiskt drama som verktyg för lärande och kommunikation
+    - använda musik, sång och rörelse som verktyg för lärande och kommunikation
+    - redogöra för och motivera didaktiska och metodiska val inom estetiska uttrycksformer i relation till barns lärande och utveckling.
+  content: |-
+    Kursen består av tre delkurser.
+
+    Estetiskt lärande bild, 5 hp:
+
+    - Bilden som språk: bildspråkliga uttryck och bildanalys.
+    - Två- och tredimensionell gestaltning med olika bildtekniker och verktyg, även digitala.
+    - Förskollärarens roll i bildverksamhet.
+    - Lärande i och genom kreativa och kommunikativa processer.
+
+    Estetiskt lärande drama, 5 hp:
+
+    - Drama, improvisation och gestaltning.
+    - Pedagogiskt drama och barns sociala utveckling.
+    - Förskollärarens roll i dramaverksamhet.
+    - Lärande i och genom kreativa och kommunikativa processer.
+
+    Estetiskt lärande musik, 5 hp:
+
+    - Röst, spel och repertoar.
+    - Musiken i lärande i förskolan.
+    - Förskollärarens roll i musikverksamhet.
+    - Lärande i och genom kreativa och kommunikativa processer.
+  instruction: Undervisningen genomförs i form av föreläsningar och obligatoriska seminarier och workshops.
+  assessment: |-
+    Examination sker i muntliga, skriftliga, visuella och gestaltande former.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte tas med i examen tillsammans med 4PE028 Estetiskt lärande i förskolan
+    30 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47569
+  sha256: 57599891162e7b0dcc6f196d0b72da05b6b36920378e636c548fc30c1c54e02e
+  id: '47569'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Estetiskt lärande bild'''
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

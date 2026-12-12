@@ -1,0 +1,120 @@
+course: 2IS226
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: Arkitektur och designmönster
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-11-24'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för grundläggande designprinciper, arkitekturlösningar och designmönster inklusive deras
+    möjligheter och begränsningar
+- id: LO2
+  text: Tillämpa designprinciper på arkitektur- och systemnivå
+- id: LO3
+  text: Använda designmönster för att skapa objektorienterade program som är enkla att underhålla och
+    testa
+- id: LO4
+  text: Värdera system- och arkitekturdesign med utgångspunkt från designprinciper
+prerequisites:
+  text: 30 hp programvaruteknik eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: programvaruteknik
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp programvaruteknik eller motsvarande
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenterna efter genomgången kurs kunna:
+
+    • Redogöra för grundläggande designprinciper, arkitekturlösningar och designmönster inklusive deras möjligheter och begränsningar
+
+    Vad gäller färdigheter och förmågor förväntas studenten efter genomgången kurs kunna:
+
+    • Tillämpa designprinciper på arkitektur- och systemnivå
+
+    • Använda designmönster för att skapa objektorienterade program som är enkla att underhålla och testa
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    • Värdera system- och arkitekturdesign med utgångspunkt från designprinciper
+  content: |-
+    Systemutveckling sker ofta i en befintlig informationsinfrastruktur. En central designfråga är därmed hur olika system skall interagera med varandra. I kursen studeras två nivåer av systemdesign: 1) Arkitekturnivån, som behandlar design av interaktion mellan system. 2) Systemnivån, som behandlar goda egenskaper i ett systems inre design. Kursen behandlar även designprinciper som kan tillämpas på såväl arkitektur- som systemnivå.
+
+    Moment 1: Designmönster, 3 hp
+
+    Momentet behandlar hur man skapar objektorienterade program som är enkla att underhålla och testa genom att studera designprinciper såsom Single responsibility principle, Open-closed principle och Dependency inversion principle som vi tillämpar genom vanligt förekommande designmönster såsom State, Observer och Command.
+
+    Moment 2: Arkitektur, 2 hp
+
+    Momentet behandlar hur system och delsystem kan designas för att kunna interagera med varandra och samtidigt vara enkla att underhålla och testa. Vi bygger vidare på de generella designprinciperna och tittar närmare på olika typer av mjukvaruarkitekturer med särskilt fokus på Service Oriented Architecture (SOA).
+
+    Moment 3: Tillämpning, 2,5 hp
+
+    Momentet tillämpar och fördjupar hur generella designprinciper kan användas vid design på system- och/eller arkitekturnivå.
+  instruction: Kursen ges i form av föreläsningar och övningsuppgifter.
+  assessment: |-
+    Momenten examineras genom inlämningsuppgifter.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd krävs dessutom väl godkänt på minst två av momenten.
+  other_directives: Kursen ges på Campus Gotland samt som distanskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33845
+  sha256: 9cca3bded8877a7b7be12788d422464c79db2fb49daa5404c117bbbec11ce24c
+  id: '33845'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.717
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdigheter och förmågor förväntas studenten efter genomgången kurs
+        k'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.717 < 0.85 (unexplained_ratio 0.292)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Designmönster'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

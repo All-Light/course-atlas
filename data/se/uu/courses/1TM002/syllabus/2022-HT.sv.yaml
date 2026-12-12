@@ -1,0 +1,125 @@
+course: 1TM002
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Magnetiska material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: göra kvalitativa analyser av olika material utifrån deras magnetiska egenskaper samt förklara
+    samband mellan magnetiska egenskaper och utbytesväxelverkan, magnetisk anisotropi och materialdefekter
+- id: LO2
+  text: förklara de grundläggande principerna för utbytesväxelverkan, magnetisk anisotropi, magnetostriktion
+    och utföra beräkningar utifrån dessa principer
+- id: LO3
+  text: redogöra för hur olika typer av magnetiska egenskaper beror av material, temperatur och storlek
+- id: LO4
+  text: skilja mellan egenskaperna hos hård- och mjukmagnetiska material och hur dessa egenskaper används
+    för olika tillämpningar
+- id: LO5
+  text: redogöra för användningsområden för magnetiska material
+- id: LO6
+  text: bedöma betydelse, möjligheter och begränsningar av magnetiska material i i tillämpningar som gäller
+    magnetiska minnen och spinntronik
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Laboration och skriftlig projektuppgift
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Fasta tillståndets fysik I ska vara genomgången. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Fasta tillståndets fysik I ska vara genomgången.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - göra kvalitativa analyser av olika material utifrån deras magnetiska egenskaper samt förklara samband mellan magnetiska egenskaper och utbytesväxelverkan, magnetisk anisotropi och materialdefekter,
+    - förklara de grundläggande principerna för utbytesväxelverkan, magnetisk anisotropi, magnetostriktion och utföra beräkningar utifrån dessa principer,
+    - redogöra för hur olika typer av magnetiska egenskaper beror av material, temperatur och storlek,
+    - skilja mellan egenskaperna hos hård- och mjukmagnetiska material och hur dessa egenskaper används för olika tillämpningar,
+    - redogöra för användningsområden för magnetiska material,
+    - bedöma betydelse, möjligheter och begränsningar av magnetiska material i i tillämpningar som gäller magnetiska minnen och spinntronik.
+  content: Ferro- och ferrimagnetiska material. Magnetisk utbytesväxelverkan och magnetisk anisotropi.
+    Magnetiska domäner och domänväggar. Material-, temperatur- och storleksberoende fenomen beskrivs från
+    bulk till nanometerstorlek. Användningsområden för mjuk- och hårdmagnetiska material. Magnetisk informationslagring,
+    magnetoresistans i magnetoresistans i tunnfilmsstrukturer, sensorer och minneselement i datorer.
+  instruction: Föreläsningar, mindre projekt i grupp, laboration och räkneövningar.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (4 hp) samt laboration och skriftlig projektuppgift (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45755
+  sha256: 54ae3312a1d2a5713ea49aa990e4591e40981a5a6fc9c121f479b885ca5797af
+  id: '45755'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

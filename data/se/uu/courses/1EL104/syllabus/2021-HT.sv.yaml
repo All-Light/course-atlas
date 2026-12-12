@@ -1,0 +1,111 @@
+course: 1EL104
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Elektriska drivlinor
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-02'
+learning_outcomes:
+- id: LO1
+  text: beskriva och dimensionera de olika delarna av en elektrisk drivlina
+- id: LO2
+  text: beräkna ett fordons energi- och effektbehov
+- id: LO3
+  text: förklara hur en synkronmotor fungerar, och hur den kan styras
+- id: LO4
+  text: förklara hur ett antal industriella sensorer fungerar
+- id: LO5
+  text: använda en enkapseldator för mätning och styrning av kraftelektronik
+modules:
+- name: Skriftig tentamen
+  credits: 3.0
+- name: Skriftlig projektrapport
+  credits: 1.0
+- name: Demonstration av projektuppgifter
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap. Genomgången kurs Kraftelektronik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kraftelektronik
+          code: 1TE300
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap. Genomgången kurs Kraftelektronik.
+  learning_outcomes: |-
+    Denna kurs behandlar de olika komponenterna i elektriska drivlinor. Kursen fokuserar på energilagring, elmotorns uppbyggnad och styrning, samt sensorer.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva och dimensionera de olika delarna av en elektrisk drivlina,
+    - beräkna ett fordons energi- och effektbehov,
+    - förklara hur en synkronmotor fungerar, och hur den kan styras,
+    - förklara hur ett antal industriella sensorer fungerar,
+    - använda en enkapseldator för mätning och styrning av kraftelektronik.
+  content: Översikt över den elektriska drivlinans komponenter och deras funktion. Hur den totala mängden
+    energi ett elektriskt fordon behöver lagra beräknas. Hur mycket effekt som dess motor måste kunna
+    utverka beräknas. Funktion och styrning av (permanentmagnetiserade) synkronmotorer. PWM (Pulse Width
+    Modulation) samt styrning av kraftelektronik med hjälp av enkapseldatorer. Industriella sensorer för
+    mätning av rotationshastighet, ström och magnetfält, samt analog till digitalomvandling.
+  instruction: Föreläsningar, laborationer och projekthandledning.
+  assessment: |-
+    Skriftig tentamen (3 hp), skriftlig projektrapport (1 hp) samt demonstration av projektuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44098
+  sha256: 74f38c72c8d8752ab195ba62eb39ea7f8b5d417b30d0b06c5d613f4ce248e30c
+  id: '44098'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

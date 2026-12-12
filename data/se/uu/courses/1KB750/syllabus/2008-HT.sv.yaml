@@ -1,0 +1,117 @@
+course: 1KB750
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Spektroskopi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: redogöra för etablerade spektroskopiska metoder och deras tillämpbarhet
+- id: LO2
+  text: välja och använda lämplig spektroskopisk metod för att lösa problem relaterade till kemiska föreningars
+    struktur
+- id: LO3
+  text: självständigt bestämma kemiska föreningars renhet och koncentration med hjälp av lämplig spektroskopisk
+    metod
+- id: LO4
+  text: välja och värdera lämplig spektroskopisk metod för att studera molekylers växelverkan
+- id: LO5
+  text: kritiskt tolka mätresultat framtagna med de spektroskopiska metoder som diskuteras i kursen
+- id: LO6
+  text: tillämpa symmetri för att klassificera och analysera spektra
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+  credits: 6.0
+- name: Laborationerna motsvarar
+  credits: 4.0
+prerequisites:
+  text: 120 hp med 40 p/60 hp kemi, eller motsv. Kvantmekanik, kemisk bindning och spektroskopi, 10 hp
+    eller motsv. rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 40 p/60 hp kemi
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: spektroskopi
+          code: 1KB750
+          credits: 10.0
+sections:
+  entry_requirements: 120 hp med 40 p/60 hp kemi, eller motsv. Kvantmekanik, kemisk bindning och spektroskopi,
+    10 hp eller motsv. rekommenderas.
+  learning_outcomes: |-
+    Efter kursen skall den studerande kunna
+
+    - redogöra för etablerade spektroskopiska metoder och deras tillämpbarhet
+    - välja och använda lämplig spektroskopisk metod för att lösa problem relaterade till kemiska föreningars struktur
+    - självständigt bestämma kemiska föreningars renhet och koncentration med hjälp av lämplig spektroskopisk metod
+    - välja och värdera lämplig spektroskopisk metod för att studera molekylers växelverkan
+    - kritiskt tolka mätresultat framtagna med de spektroskopiska metoder som diskuteras i kursen
+    - tillämpa symmetri för att klassificera och analysera spektra
+  content: Symmetri, IR och Raman-spektroskopi, NMR-spektroskopi, ESR-spektroskopi, laserspektroskopi,
+    Auger- och ESCA-spektroskopi, atomabsorption, -emission och röntgenspektroskopi, cirkulärdikroism,
+    fluoroscensspektroskopi.
+  instruction: Föreläsningar, lektioner och laborationer
+  assessment: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+    6 hp. Laborationerna motsvarar 4 hp. För godkänt slutbetyg krävs att alla delmoment bedömts godkända.
+    Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15181
+  sha256: e478385b8c106b99814b08c425d501a9c63313805d7753903f4d7e2bac56f51c
+  id: '15181'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

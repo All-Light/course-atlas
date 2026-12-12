@@ -1,0 +1,138 @@
+course: 1TD184
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Optimeringsmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-11-08'
+learning_outcomes:
+- id: LO1
+  text: formulera problemställningar från teknik och naturvetenskap som optimeringsproblem
+- id: LO2
+  text: beskriva och förklara idén bakom de algoritmer som ingår i kursen
+- id: LO3
+  text: förklara och tillämpa grundläggande begrepp inom optimeringsområdet såsom konvexitet, baslösningar,
+    extrempunkter, dualitet, konvergenshastighet, Lagrangian, KKT-villkor
+- id: LO4
+  text: välja lämplig numerisk metod för olika klasser av optimeringsproblem med utgångspunkt från metodernas
+    fördelar och begränsningar för olika problem
+- id: LO5
+  text: använda programvara för lösning av optimeringsproblem inom olika tillämpningsområden
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive 30 hp matematik, Programmeringsteknik I och någon av Introduktion till beräkningsvetenskap,
+    Beräkningsvetenskap I, Beräkningsvetenskap bryggningskurs eller Numeriska metoder och simulering.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Introduktion till beräkningsvetenskap
+          code: 1TD342
+        - kind: course
+          title: Numeriska metoder och simulering
+          code: 1TD403
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 30 hp matematik, Programmeringsteknik I och någon av Introduktion
+    till beräkningsvetenskap, Beräkningsvetenskap I, Beräkningsvetenskap bryggningskurs eller Numeriska
+    metoder och simulering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - formulera problemställningar från teknik och naturvetenskap som optimeringsproblem;
+    - beskriva och förklara idén bakom de algoritmer som ingår i kursen;
+    - förklara och tillämpa grundläggande begrepp inom optimeringsområdet såsom konvexitet, baslösningar, extrempunkter, dualitet, konvergenshastighet, Lagrangian, KKT-villkor;
+    - välja lämplig numerisk metod för olika klasser av optimeringsproblem med utgångspunkt från metodernas fördelar och begränsningar för olika problem;
+    - använda programvara för lösning av optimeringsproblem inom olika tillämpningsområden
+  content: |-
+    Exempel på optimeringsproblem för operationsanalys och för tekniska, naturvetenskapliga och finansiella tillämpningar. Formulering av problemställningar från dessa områden som optimeringsproblem.
+
+    Konvexitet och optimalitet. Optimalitetsvillkor för obegränsad optimering. Numeriska metoder för obegränsad optimering: Newtons metod, Steepest descent (brantaste lutningsmetoden), och kvasi-Newtonmetoder. Metoder för att garantera descentriktningar, linjesökning. Icke-linjära minstakvadratmetoder (Gauss-Newton).
+
+    Optimalitetsvillkor för optimering med bivillkor (KKT villkor). Orientering om metoder för optimering med bivillkor (straff- och barriärmetoder, Simplexmetoden). Dualitet och komplementaritet.
+
+    Den programvara som används är MATLAB inklusive Optimisation Toolbox.
+  instruction: Föreläsningar, seminarier och inlämningsuppgifter.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45933
+  sha256: 41c71d0b0e2e3b047be645ef18403803165bee0dc110f70484bb84c0384a2f55
+  id: '45933'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.233)

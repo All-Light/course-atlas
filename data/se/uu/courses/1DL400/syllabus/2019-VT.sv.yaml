@@ -1,0 +1,124 @@
+course: 1DL400
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Databasteknik II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Uppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 15 hp matematik och 40 hp datavetenskap eller systemvetenskap, inklusive en fortsättningskurs
+    i programmering, en grundkurs i algoritmer och datastrukturer samt en grundkurs i databasteknik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 15 hp matematik
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: datavetenskap
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: algoritmer och datastrukturer
+          code: 2IS206
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 15 hp matematik och 40 hp datavetenskap eller systemvetenskap, inklusive
+    en fortsättningskurs i programmering, en grundkurs i algoritmer och datastrukturer samt en grundkurs
+    i databasteknik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: Efter godkänd kurs ska studenten kunna använda design, tekniker och representationsmetoder
+    som används i moderna databashanteringssystem för avancerade tillämpningar.
+  content: |-
+    Kursen innehåller en fördjupad behandling av databasområdet som omfattar
+
+    - introduktion till säkerhets- och accesskontroll,
+    - mekanismer för dataintegritet,
+    - en genomgång av avancerad design av databassystem med procedurell SQL och applikationsgränssnitt,
+    - funktion hos aktiva databaser med databasregler eller triggers,
+    - en genomgång av funktionen hos objekt-orienterade och objekt-relationella databaser,
+    - frågeprocessning av databasfrågor inkluderande relationsalgebra, relationskalkyl och frågeoptimering,
+    - uppbyggnaden och funktionen hos datalager,
+    - hantering av icke-konventionella data inom multimedia och spatiala databaser,
+    - uppbyggnaden och funktionen hos distribuerade databassystem,
+    - hantering av distribuerade databaser,
+    - trimning av databasparametrar, samt
+    - en genomgång av krav från, och design av, avancerade databas-applikationer.
+  instruction: Föreläsningar, lektioner, laborationer och inlämningsuppgifter. Även seminarier och gästföreläsningar
+    kan förekomma.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och uppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38393
+  sha256: 28298b6b7dc09b10f26febcebfacd797450a43ea4703e9e445a2245275f16bcf
+  id: '38393'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.553
+      decision: review
+      reasons:
+      - score 0.553 < 0.85 (residual_ratio 0.265)

@@ -1,0 +1,132 @@
+course: 1TM002
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Magnetiska material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-07'
+learning_outcomes:
+- id: LO1
+  text: göra kvalitativa analyser av olika material utifrån deras magnetiska egenskaper samt förklara
+    samband mellan magnetiska egenskaper och utbytesväxelverkan, magnetisk anisotropi och materialdefekter
+- id: LO2
+  text: förklara de grundläggande principerna för utbytesväxelverkan, magnetisk anisotropi, magnetostriktion
+    och utföra beräkningar utifrån dessa principer
+- id: LO3
+  text: redogöra för hur olika typer av magnetiska egenskaper beror av material, temperatur och storlek
+- id: LO4
+  text: skilja mellan egenskaperna hos hård- och mjukmagnetiska material och hur dessa egenskaper används
+    för olika tillämpningar
+- id: LO5
+  text: redogöra för användningsområden för magnetiska material
+- id: LO6
+  text: bedöma betydelse, möjligheter och begränsningar av magnetiska material i i tillämpningar som gäller
+    magnetiska minnen och spinntronik
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laboration och skriftlig projektuppgift
+  credits: 1.0
+prerequisites:
+  text: |-
+    120 hp inom teknik/naturvetenskap. Genomgången kurs i Fasta tillståndets fysik I eller Introduktion till materialteknik.
+
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: |-
+    120 hp inom teknik/naturvetenskap. Genomgången kurs i Fasta tillståndets fysik I eller Introduktion till materialteknik.
+
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - göra kvalitativa analyser av olika material utifrån deras magnetiska egenskaper samt förklara samband mellan magnetiska egenskaper och utbytesväxelverkan, magnetisk anisotropi och materialdefekter,
+    - förklara de grundläggande principerna för utbytesväxelverkan, magnetisk anisotropi, magnetostriktion och utföra beräkningar utifrån dessa principer,
+    - redogöra för hur olika typer av magnetiska egenskaper beror av material, temperatur och storlek,
+    - skilja mellan egenskaperna hos hård- och mjukmagnetiska material och hur dessa egenskaper används för olika tillämpningar,
+    - redogöra för användningsområden för magnetiska material,
+    - bedöma betydelse, möjligheter och begränsningar av magnetiska material i i tillämpningar som gäller magnetiska minnen och spinntronik.
+  content: 'Definitioner av vanliga termer som används inom magnetism: enheter, principer bakom vanliga
+    mättekniker. Atomärt ursprung för magnetism, magnetisk utbytesväxelverkan, ferromagnetism och ferrimagnetism.
+    Fenomen i starkt magnetiska material - magnetisk anisotropi och magnetostriktion. Magnetiska domäner
+    och domänväggsrörelse. Material-, temperatur- och storleksberoende fenomen, beskrivna från bulk- till
+    nanometerstorlek. Kommersiella magnetiska material och deras tillämpningar (mjuka och hårda magneter,
+    spinntronik, magnetisk informationslagring, magnetoresistans i tunnfilmsstrukturer, sensorer och minneselement
+    i datorer).'
+  instruction: Föreläsningar, mindre projekt i grupp, laboration och räkneövningar.
+  assessment: |-
+    Skriftlig tentamen (4 hp). Laboration och skriftlig projektuppgift (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48637
+  sha256: 6915954eb3afb5cbd6d178fbae45ced002183938a32e5d4cd8853a3d39980932
+  id: '48637'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

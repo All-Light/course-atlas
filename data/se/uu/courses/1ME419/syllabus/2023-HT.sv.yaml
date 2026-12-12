@@ -1,0 +1,110 @@
+course: 1ME419
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Fjärranalys med tillämpningar inom väder och klimat
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Geovetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika typer av fjärranalyssystem inom väder och klimatbevakning
+- id: LO2
+  text: redogöra för hur fjärranalysdata kan användas i klimatologiska studier
+- id: LO3
+  text: använda fjärranalysdata för studier av atmosfäriska processer
+- id: LO4
+  text: skapa och tolka satellitprodukter
+modules:
+- name: Aktivt deltagande i seminarier
+  credits: 2.0
+- name: Muntlig presentation av laborationer
+  credits: 1.0
+- name: Skriftligt projektarbete
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap. Genomgången kurs Strålning i atmosfären 5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Strålning i atmosfären
+          code: 1ME418
+          credits: 5.0
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap. Genomgången kurs Strålning i atmosfären 5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för olika typer av fjärranalyssystem inom väder och klimatbevakning
+    - redogöra för hur fjärranalysdata kan användas i klimatologiska studier
+    - använda fjärranalysdata för studier av atmosfäriska processer
+    - skapa och tolka satellitprodukter
+  content: Principer för fjärranalys. Digital bildbehandling. Sensorer och plattformar. Metoder för åtkomst
+    av satellitdata. Aktiva och passiva fjärranalysmetoder som radar, satellit, sodar, lidar, blixtlokaliseringssystem.
+    Tillämpning av satellit och markbaserad fjärranalys för analys av temperatur, vind, aerosoler, molnegenskaper,
+    marken, haven och isens egenskaper.
+  instruction: Föreläsningar, laborationer, projektarbete och seminarier.
+  assessment: |-
+    Aktivt deltagande i seminarier (2 hp), muntlig presentation av laborationer (1 hp) och skriftligt projektarbete (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som 1ME410 Fjärranalys med meteorologiska tillämpningar,
+    10 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47720
+  sha256: cfc3497cdc235fa9c4ec1681e3bcf0ce3d1c940ca53d3a133f8c4e692c6737ea
+  id: '47720'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

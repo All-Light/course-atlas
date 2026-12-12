@@ -1,0 +1,119 @@
+course: 1MD042
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Avancerad djupinlärning för bildbehandling
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: använda moderna miljöer för djupininlärning för att lösa praktiska bildbehandlings- och bildanalysproblem
+- id: LO2
+  text: beskriva och använda djupa faltningsnätverk för bildklassificering, objektdetektering och bildsegmentering
+- id: LO3
+  text: beskriva och använda olika typer av regulariseringstekniker för visuella data
+- id: LO4
+  text: beskriva och använda metoder för bildgenerering
+- id: LO5
+  text: förklara och använda metoder för tolkning och förståelse av djupa modeller
+- id: LO6
+  text: kritiskt analysera forskning inom djupinlärning för bildbehandling, bedöma dess möjligheter och
+    begränsningar
+prerequisites:
+  text: 120 hp. Djupinlärning genomgången. En av kurserna Introduktion till Bildanalys och Datoriserad
+    bildanalys I ska vara genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Djupinlärning
+          code: 1RT720
+        - kind: course
+          title: Introduktion till Bildanalys
+          code: 1MD110
+        - kind: course
+          title: Datoriserad bildanalys I
+          code: 1TD396
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Djupinlärning genomgången. En av kurserna Introduktion till Bildanalys och
+    Datoriserad bildanalys I ska vara genomgången. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda moderna miljöer för djupininlärning för att lösa praktiska bildbehandlings- och bildanalysproblem;
+    - beskriva och använda djupa faltningsnätverk för bildklassificering, objektdetektering och bildsegmentering;
+    - beskriva och använda olika typer av regulariseringstekniker för visuella data;
+    - beskriva och använda metoder för bildgenerering;
+    - förklara och använda metoder för tolkning och förståelse av djupa modeller;
+    - kritiskt analysera forskning inom djupinlärning för bildbehandling, bedöma dess möjligheter och begränsningar.
+  content: Djupinlärning (deep learning) för visuella data. Faltningsneuronnät (CNN) och metoder för träning
+    av dessa, överföringsinlärning och artificiell utvidgning av datamängden. Olika arkitekturer samt
+    tillämpningar inom bildanalys (klassificering, detektion, segmentering). Djupa generativa modeller.
+    Visualisering och förståelse av djupa neuronnät. Möjligheter och begränsningar med djupinlärning.
+  instruction: Föreläsningar, inlämningsuppgifter, datorövningar och projektarbete i grupp.
+  assessment: Skriftlig tentamen, inlämningsuppgifter, muntlig och skriftlig presentation av projektarbeten.
+  transitional: Kan inte ingå i examen tillsammans med 1MD120 Djup maskininlärning för bildanalys.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49464
+  sha256: 323167a230a9e1340fa7382cc21347a302787407a8309c10381162d57637409c
+  id: '49464'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - score 0.71 < 0.85 (residual_ratio 0.16)

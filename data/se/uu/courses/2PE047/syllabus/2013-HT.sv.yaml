@@ -1,0 +1,108 @@
+course: 2PE047
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Examensarbete i pedagogiskt ledarskap
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Pedagogiskt ledarskap
+    progression: A1E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-03-12'
+prerequisites:
+  text: Godkänt på kurser på avancerad nivå om 15 hp, varav minst 7,5 hp inom huvudområdet pedagogiskt
+    ledarskap. Dessutom krävs godkänt på teori- och metodkurser på avancerad nivå motsvarande 15 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Godkänt på kurser på avancerad nivå om
+          unresolved: true
+          credits: 15.0
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: huvudområdet pedagogiskt ledarskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Godkänt på kurser på avancerad nivå om 15 hp, varav minst 7,5 hp inom huvudområdet
+    pedagogiskt ledarskap. Dessutom krävs godkänt på teori- och metodkurser på avancerad nivå motsvarande
+    15 hp.
+  learning_outcomes: |-
+    Efter avslutad kurs ska kursdeltagaren självständigt kunna:
+
+    -avgränsa och motivera ett vetenskapligt problem inom huvudområdet pedagogiskt ledarskap
+
+    -välja teoretisk ansats och metodangrepp för att undersöka en vetenskaplig problemställning
+
+    -söka fram tidigare forskning och annan relevant litteratur i anslutning till en vetenskaplig problemställning samt med ett vetenskapligt förhållningssätt kunna avgränsa, analysera och värdera den litteratur som presenteras i en teoriram för denna problemställning
+
+    -genomföra en vetenskaplig undersökning samt analysera, tolka och sammanställa ett material
+
+    -presentera en vetenskaplig undersökning med god språklig kvalitet och kritiskt diskutera dess vetenskapliga resultat
+
+    -försvara ett eget arbete genom att bemöta och diskutera andras synpunkter på det
+
+    -opponera på någon annans arbete utifrån ett vetenskapligt förhållningssätt
+
+    -i relation till samtliga faser av ett vetenskapligt arbete visa ett etiskt förhållningssätt.
+  content: Fördjupad teoretisk och metodologisk kunskap i anslutning till examensarbetet.
+  instruction: Examensarbetet bedrivs som ett självständigt arbete under handledning. Handledning kan
+    ske både enskilt och i grupp. Till kursen hör också ett aktivt deltagande i masterprogrammets seminarier
+    för examensarbeten.
+  assessment: Bedömningen av examensarbetet baseras på dess vetenskapliga kvalitet, försvar av det egna
+    arbetet samt opposition på ett annat arbete. Kursdeltagaren ska också ha deltagit aktivt i ytterligare
+    två seminarier för examensarbeten på magisternivå.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27314
+  sha256: 538561687e35860956f6289e2b70187a3e7a7f39e72f74fa2be9aa2af1232818
+  id: '27314'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.733
+      decision: provisional
+      reasons:
+      - score 0.733 < 0.85 (residual_ratio 0.111)

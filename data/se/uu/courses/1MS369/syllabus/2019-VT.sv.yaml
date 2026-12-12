@@ -1,0 +1,112 @@
+course: 1MS369
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Generaliserade linjära modeller
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för principerna för generalisering av den linjära modellen
+- id: LO2
+  text: finna rätt länkfunktion
+- id: LO3
+  text: genomföra inferens baserad på maximumlikelihood för generaliserade linjära modeller
+- id: LO4
+  text: redogöra för kvasilikelihood
+- id: LO5
+  text: genomföra tester i allmänna linjära modeller
+- id: LO6
+  text: använda R för analys av datamaterial
+- id: LO7
+  text: tolka resultaten från genomförd analys i praktiska exempel
+prerequisites:
+  text: 120 hp varav 90 hp matematik med Regressionsanalys. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Regressionsanalys
+          code: 1MS555
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp matematik med Regressionsanalys. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för principerna för generalisering av den linjära modellen;
+    - finna rätt länkfunktion;
+    - genomföra inferens baserad på maximumlikelihood för generaliserade linjära modeller;
+    - redogöra för kvasilikelihood;
+    - genomföra tester i allmänna linjära modeller;
+    - använda R för analys av datamaterial;
+    - tolka resultaten från genomförd analys i praktiska exempel.
+  content: Modeller med olika länkfunktioner. Binär (logistisk) regression. Skattning och modellanpassning.
+    Residualanalys. Blandade modeller. Hierarkiska modeller. Praktiska exempel. R-kommandon.
+  instruction: Föreläsningar och datorövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med obligatoriska inlämningsuppgifter under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38304
+  sha256: a867119c630974d38a51f6280ce6b8a69a9ac9ed2bfcc61df7b023ebdb064afd
+  id: '38304'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

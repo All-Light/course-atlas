@@ -1,0 +1,104 @@
+course: 1BG222
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Faunistik, vertebrater
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-08-27'
+learning_outcomes:
+- id: LO1
+  text: känna igen de flesta svenska ryggradsdjuren, vilket innefattar både artkunskap och fördjupade
+    färdigheter i fältbestämning
+- id: LO2
+  text: redogöra för svenska ryggradsdjurs habitatkrav, ekologi och utbredning samt grundläggande systematik
+    och morfologi
+- id: LO3
+  text: beskriva hur dessa färdigheter tillämpas i naturvårdsarbete inom företag och myndigheter
+prerequisites:
+  text: Biologi 80 hp motsvarande basblocket i biologi inom kandidatprogrammet i biologi samt kursen Floristik
+    och faunistik 10 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Biologi 80
+      - any_of:
+        - kind: course
+          title: Floristik och faunistik
+          candidates:
+          - 1BG106
+          - 1BG607
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Biologi 80 hp motsvarande basblocket i biologi inom kandidatprogrammet i biologi
+    samt kursen Floristik och faunistik 10 hp.
+  learning_outcomes: |-
+    Kursens målsättning är att ge en god kunskap om diversiteten hos fåglar, fiskar, groddjur, kräldjur och däggdjur, samt hur kunskaper om dessa organismer kan användas i naturvårds- och miljöarbete.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - känna igen de flesta svenska ryggradsdjuren, vilket innefattar både artkunskap och fördjupade färdigheter i fältbestämning.
+    - redogöra för svenska ryggradsdjurs habitatkrav, ekologi och utbredning samt grundläggande systematik och morfologi.
+    - beskriva hur dessa färdigheter tillämpas i naturvårdsarbete inom företag och myndigheter.
+  content: Kursen är uppdelad i fyra delar med avseende på djurgrupper (fiskar, grod- och kräldjur, däggdjur
+    samt fåglar). Identifiering av arter omfattar utseende samt i vissa fall även läten, spår och spårtecken.
+  instruction: Undervisningen utformas som exkursioner i Uppsala med omgivningar, museistudier, föreläsningar,
+    lektioner och demonstrationer, bestämningsövningar och tillämpningsuppgifter.
+  assessment: För att bli godkänd på kursen krävs godkänt prov på samtliga delkurser; Fåglar motsvarande
+    3 hp; Fiskar motsvarande 2 hp; Grod- och kräldjur motsvarande 1 hp; Däggdjur motsvarande 2 hp och
+    godkänd inlämningsuppgift motsvarande 1 hp och minst 50 % närvaro på fältmoment motsvarande 1 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19548
+  sha256: 98b518dda4cfd4bce921a0612f9331e5e8d4030eddfcd9da121cc03e0e1ad56e
+  id: '19548'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 8.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

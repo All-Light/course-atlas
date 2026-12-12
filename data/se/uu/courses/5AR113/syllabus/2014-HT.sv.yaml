@@ -1,0 +1,106 @@
+course: 5AR113
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Arkeologi, påbyggnadskurs C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Arkeologi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-12-05'
+learning_outcomes:
+- id: LO1
+  text: fördjupade kunskaper i teori och metod, liksom om arkeologisk förmedling och arkeologins roll
+    i dagens samhälle
+- id: LO2
+  text: fördjupad insikt i arkeologisk problemformulering, analys och tolkning
+- id: LO3
+  text: genomfört ett självständigt skriftlig arbete i form av en uppsats där en arkeologisk problemställning
+    presenterats, diskuterats och analyserats
+prerequisites:
+  text: Arkeologi B.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Arkeologi B
+          code: 5AR640
+sections:
+  entry_requirements: Arkeologi B.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten ha:
+
+    - fördjupade kunskaper i teori och metod, liksom om arkeologisk förmedling och arkeologins roll i dagens samhälle.
+
+    - fördjupad insikt i arkeologisk problemformulering, analys och tolkning.
+
+    - genomfört ett självständigt skriftlig arbete i form av en uppsats där en arkeologisk problemställning presenterats, diskuterats och analyserats.
+  content: |-
+    Moment 1: Teori och metod, 7,5 hp
+
+    Momentet fokuserar på arkeologisk vetenskapsteori, tvärvetenskaplig metodik liksom arkeologins roll i dagens samhälle. I mån av utbud ges möjlighet att delta i en arkeologisk fältkurs.
+
+    Moment 2: Valbar kurs, 7,5 hp
+
+    En valbar kurs väljs från ett fastställt kursutbud.
+
+    Moment 3: Uppsats, 15 hp
+
+    Uppsatsmomentet dominerar kursen och utgör en vetenskaplig bearbetning av en arkeologisk problemställning.
+  instruction: Undervisningen förmedlas i form av chattseminarier, studieanvisningar samt självständiga
+    arbeten och i förekommande fall, fältstudier.
+  assessment: |-
+    I moment 1: Teori och metod utgörs examinationen av två skriftliga uppgifter alternativt en skriftlig uppgift och deltagande i fältkurs. Som betyg på momentet används något av uttrycken Godkänd eller Underkänd
+
+    Som betyg på momenten 2-3 används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    Examinationen genomförs i form av uppsats och skriftliga tentamina. För betyget Godkänd krävs att samtliga moment är godkända. För betyget Väl godkänd krävs dessutom betyget Väl godkänd på moment 3, uppsats, 15 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29011
+  sha256: ddebd22dfa6e26c60f13d8d2d95c1d74b02a5a2d57c1d05b0a774ad2967e1015
+  id: '29011'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 15.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,82 @@
+course: 5FP098
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Massmedia i samhälle
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-02-24'
+prerequisites:
+  text: Grundläggande behörighet och Samhällskunskap 1b eller 1a1+1a2
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+sections:
+  entry_requirements: Grundläggande behörighet och Samhällskunskap 1b eller 1a1+1a2
+  learning_outcomes: Efter kursen skall studenten ha grundläggande kunskaper om massmediernas roll i dagens
+    samhälle och om massmediernas historiska utveckling.
+  content: Kursen ger en grundläggande orientering i medie- och kommunikationsvetenskapens forskningsområden
+    med utgångspunkt i såväl kulturteoretisk som samhällsvetenskaplig tradition. Mediernas institutioner,
+    publiker, estetiska uttryck och offentliga samtal belyses ur olika perspektiv. Mediernas historiska
+    framväxt och förändring studeras med utgångspunkt i begrepp såsom publicitet, mångfald och förnyelse.
+    Även föreställningar om publika arenor och offentliga samtal i skilda kontexter studeras.
+  instruction: Undervisningen består av föreläsningar och seminarier.
+  assessment: Examination sker genom skrivuppgifter och deltagande i obligatoriska seminarier.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51772
+  sha256: 3a2ac2e0beb491b78efd98a1469bb66916e80030b5741b7d8172bba35f78faae
+  id: '51772'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

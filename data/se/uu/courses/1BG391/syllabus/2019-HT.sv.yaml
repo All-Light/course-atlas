@@ -1,0 +1,119 @@
+course: 1BG391
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Statistiska metoder i naturvetenskapen
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva olika statistiska modeller
+- id: LO2
+  text: välja utvärderingsmetod för olika typer av empiriska data
+- id: LO3
+  text: använda de viktigaste och vanligaste statistiska metoderna
+- id: LO4
+  text: redogöra för filosofin och argumenten bakom experimentdesign och hypotesprövning
+prerequisites:
+  text: 150 hp inklusive 75 hp biologi motsvarande basblocket i biologi inom Kandidatprogram i biologi/molekylärbiologi
+    och 30 hp kemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: biologi motsvarande basblocket i biologi inom Kandidatprogram i biologi/molekylärbiologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 hp inklusive 75 hp biologi motsvarande basblocket i biologi inom Kandidatprogram
+    i biologi/molekylärbiologi och 30 hp kemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva olika statistiska modeller
+    - välja utvärderingsmetod för olika typer av empiriska data
+    - använda de viktigaste och vanligaste statistiska metoderna
+    - redogöra för filosofin och argumenten bakom experimentdesign och hypotesprövning.
+  content: Kursen utgår från studenternas grundläggande kännedom om basala statistiska begrepp som centralmått,
+    spridningsmått och hypotesprövning. Målet är att ge en god överblick över den statistiska verktygslåda
+    som används för analys av empiriska data, framförallt inom biologin. Kursen täcker analys av experimentella
+    data (ANOVA, ANCOVA, inklusive blockexperiment, "repeated measurement", nestade och faktoriella experiment)
+    men även observationsdata (regression, inklusive metoder för att välja prediktorer och utvärdera modeller,
+    generaliserade linjära modeller (GLIM) med logistisk och Poisson-fördelning). Introduktion till "power
+    analysis", multivariat analys, återsampling och permutationstekniker. En kort introduktion till programmet
+    R erbjuds också.
+  instruction: Föreläsningar, litteraturdiskussioner och självständiga datorövningar (analys av exempeldata).
+  assessment: |-
+    För betyget godkänd krävs dels närvaro vid samtliga moment dels godkända redovisningar för datorövningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39431
+  sha256: d913506b563b9c29eaf553d0df35f1491fdca91a09e628f43490bb281a504e62
+  id: '39431'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.71
+      decision: provisional
+      reasons:
+      - score 0.71 < 0.85 (residual_ratio 0.16)

@@ -1,0 +1,122 @@
+course: 2IS231
+institution: uu
+lang: sv
+valid_from: 2019-VT
+variant: 2
+title: Applikationsutveckling och mobilitet
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-25'
+learning_outcomes:
+- id: LO1
+  text: beskriva metoder, verktyg och ramverk för att utveckla och utvärdera mobila applikationer
+- id: LO2
+  text: designa, utveckla och utvärdera en mobil applikation
+- id: LO3
+  text: dokumentera och motivera val under design och utveckling av en mobil applikation
+- id: LO4
+  text: värdera en mobil applikation baserat på design, funktionalitet, dokumentation och testbarhet
+- id: LO5
+  text: diskutera hur användandet av mobila applikationer kan påverka individ, organisation och samhälle
+prerequisites:
+  text: 30 hp informationssystem varav 7,5 hp programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: informationssystem
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 30 hp informationssystem varav 7,5 hp programmering.
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - beskriva metoder, verktyg och ramverk för att utveckla och utvärdera mobila applikationer.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - designa, utveckla och utvärdera en mobil applikation,
+    - dokumentera och motivera val under design och utveckling av en mobil applikation.
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    - värdera en mobil applikation baserat på design, funktionalitet, dokumentation och testbarhet,
+    - diskutera hur användandet av mobila applikationer kan påverka individ, organisation och samhälle.
+  content: |-
+    Mobila lösningar breder ut sig mer och mer vilket påverkar individer, organisationer och samhället och kursen behandlar förändringen ur både ett tekniskt och samhällsvetenskapligt perspektiv. I kursen behandlas analys, design, utveckling och utvärdering av mobila lösningar där studenterna i en fallstudie får designa, utveckla och utvärdera en mobil applikation.
+
+    Moment 1: Mobilitet och samhälle 2 hp
+
+    Momentet introducerar metoder, verktyg och ramverk för att utveckla mobila lösningar och behandlar hur användandet av mobila applikationer kan påverka individer, organisationer och samhälle. Begreppet mobilitet problematiseras och behandlas utifrån ett samhällsvetenskapligt perspektiv.
+
+    Moment 2: Design av applikation 1,5 hp
+
+    Momentet behandlar metoder, verktyg och ramverk för att utveckla och utvärdera mobila applikationer. Momentet behandlar och betonar även dokumentation och vikten av att kunna motivera gjorde val.
+
+    Moment 3: Utveckling och utvärdering av prototyp 4 hp
+
+    Under momentet byggs och utvärderas en mobil applikation med hjälp av de metoder, verktyg och ramverk som kursen behandlar.
+  instruction: Kursen ges i form av föreläsningar och laborationer.
+  assessment: |-
+    Momenten examineras genom inlämningsuppgifter. För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd på hel kurs krävs väl godkänt på minst två av momenten.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38600
+  sha256: bafa63b6d347e5cb85614672c7ae4bbc990eb39f033ce021f50cbc1134981ee1
+  id: '38600'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.74
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.74 < 0.85 (unexplained_ratio 0.263)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Mobilitet och samhälle'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

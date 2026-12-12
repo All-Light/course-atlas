@@ -1,0 +1,107 @@
+course: 3MG018
+institution: uu
+lang: sv
+valid_from: 2011-HT
+variant: 2
+title: Immun-, gen- och cellterapi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk vetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Medicinska fakultetens grundutbildningskommitté/ordförandebeslut
+  'on': '2013-01-16'
+prerequisites:
+  text: 120 hp inom medicinska, biomedicinska, biologiska, farmaceutiska, laboratorievetenskapliga program.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: medicinska
+sections:
+  entry_requirements: 120 hp inom medicinska, biomedicinska, biologiska, farmaceutiska, laboratorievetenskapliga
+    program.
+  learning_outcomes: |-
+    Efter avslutad kurs förväntas studenten kunna:
+
+    Redogöra för olika sjukdomar som kan behandlas med immun, gen eller cellterapi
+
+    Redogöra principen för immunterapi
+
+    Redogöra principen för genterapi
+
+    Redogöra principen för cellterapi
+
+    Beskriva vilken roll immunförsvaret har vid cancer och autoimmuna sjukdomar
+
+    Redogöra för adoptiv T cells terapi för cancer eller infektionssjukdomar
+
+    Beskriva förloppet för transplantation av langerhanska cellöar till diabetespatienter
+
+    Redogöra för hur gener kan överföras till patienter i terapeutiskt syfte (eg beskriva ett vektorsystem, ex adenovirus)
+
+    Skriva en uppsats i ämnet immun, gen och cellterapi med referenser angivna.
+  content: |-
+    Kursen ska ge en överblick över nya och etablerade kliniska behandlingar baserade på immun-, gen- och cellterapi.
+
+    Utbildningen ska visa vilka möjligheter som finns med dessa behandlingar och vilka svårigheter som måste
+
+    övervinnas. Som exempel kan nämnas transplantation av endokrina celler, immunterapi av olika cancerformer och
+
+    stamcellstransplantation.
+  instruction: |-
+    Kursen ges som en föreläsningsserie om cirka tio dubbelföreläsningar. Föreläsarna består av forskare och/eller
+
+    läkare inom området. Undervisning ges på engelska.
+  assessment: Skriftlig fördjupningsuppgift.
+  other_directives: 'Kursansvarig: Peetra Magnusson telefon 018-6119185'
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26835
+  sha256: 85e0121cff8d23c3abbd3821de7caf5cd678e111d765919a14d85c004ca96e65
+  id: '26835'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.012
+      decision: review
+      reasons:
+      - score 0.012 < 0.85 (residual_ratio 0.625)

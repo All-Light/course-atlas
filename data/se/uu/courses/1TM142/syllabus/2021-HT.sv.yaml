@@ -1,0 +1,131 @@
+course: 1TM142
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Nanomaterialens fysik och kemi
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Kemi
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-02'
+learning_outcomes:
+- id: LO1
+  text: förklara hur storleken kan påverka partikels morfologi, kristallstruktur, reaktivitet och utvalda
+    fysiska egenskaper
+- id: LO2
+  text: identifiera syntesmetoder specifika för 0D, 1D och 2D nanomaterial samt nanoporösa material
+- id: LO3
+  text: redogöra för karakteriseringsmetoder för att kvantifiera partikelsammansättning och morfologi
+- id: LO4
+  text: diskutera etiska aspekter och hälso- och miljörisker förknippade med framställning, användning,
+    och återvinning/avfallshantering av nanomaterial
+- id: LO5
+  text: sammanfatta och presentera resultat hämtade ur vetenskaplig litteratur
+- id: LO6
+  text: sammanfatta och presentera resultat hämtade ur vetenskaplig litteratur genom skriftlig och muntlig
+    kommunikation
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Muntlig och skriftlig redovisning av grupparbete
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom naturvetenskap/teknik. Kvantfysik eller Kvantmekanik och kemisk bindning II ska vara
+    genomgångna. Materialkemi och Fasta tillståndets fysik som kan läsas parallellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+          concurrent_ok: true
+        - kind: course
+          title: Kvantmekanik och kemisk bindning II
+          code: 1KB502
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+          concurrent_ok: true
+sections:
+  entry_requirements: 60 hp inom naturvetenskap/teknik. Kvantfysik eller Kvantmekanik och kemisk bindning
+    II ska vara genomgångna. Materialkemi och Fasta tillståndets fysik som kan läsas parallellt.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - förklara hur storleken kan påverka partikels morfologi, kristallstruktur, reaktivitet och utvalda fysiska egenskaper,
+    - identifiera syntesmetoder specifika för 0D, 1D och 2D nanomaterial samt nanoporösa material,
+    - redogöra för karakteriseringsmetoder för att kvantifiera partikelsammansättning och morfologi,
+    - diskutera etiska aspekter och hälso- och miljörisker förknippade med framställning, användning, och återvinning/avfallshantering av nanomaterial,
+    - sammanfatta och presentera resultat hämtade ur vetenskaplig litteratur,
+    - sammanfatta och presentera resultat hämtade ur vetenskaplig litteratur genom skriftlig och muntlig kommunikation.
+  content: Begreppen "nanomaterial" och "nanopartikel", innebörden av ytarea och ytenergi på reaktivitet
+    och utseende, kontroll av sammansättning och morfologi, påverkan av begränsad storlek på fysiska egenskaper.
+    Etiska aspekter och hälso- och miljörisker under nanomaterialens livslängd diskuteras och problematiseras.
+    Informationssökning i databaser. Vetenskaplig kommunikation i form av skriftliga såväl som muntliga
+    presentationstekniker. Grupparbete i projektform där varje studentgrupp tilldelas varsin litteraturstudie.
+  instruction: Föreläsningar, lektioner och grupparbete.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (4 hp) samt muntlig och skriftlig redovisning av grupparbete (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44137
+  sha256: e42d87041fdb59066e4e6b9545b436cfe7411ee89b46755b8a911a9041437e26
+  id: '44137'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.574
+      decision: review
+      reasons:
+      - score 0.574 < 0.85 (residual_ratio 0.217)

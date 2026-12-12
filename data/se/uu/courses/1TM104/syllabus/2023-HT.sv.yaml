@@ -1,0 +1,124 @@
+course: 1TM104
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Metallpulvertillverkning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva olika processer för att producera metallpulver
+- id: LO2
+  text: förklara de pulveregenskaper som går att mäta och beskriva tekniker för detta
+- id: LO3
+  text: beskriva hur pulveregenskaper kan påverkas av legeringssammansättning och hantering
+- id: LO4
+  text: redovisa för produktionsmetoders inverkan på pulvrets generiska egenskaper
+- id: LO5
+  text: beskriva och bedöma lämpligheten för olika pulverbearbetningsvägar för användning inom additiv
+    tillverkning
+modules:
+- name: Hemuppgift
+  credits: 2.0
+- name: Laboration
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive antingen Introduktion till additiv tillverkning eller
+    Materialkemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: additiv tillverkning
+          candidates:
+          - 1TM009
+          - 1TM120
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive antingen Introduktion till additiv tillverkning
+    eller Materialkemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva olika processer för att producera metallpulver,
+    - förklara de pulveregenskaper som går att mäta och beskriva tekniker för detta,
+    - beskriva hur pulveregenskaper kan påverkas av legeringssammansättning och hantering,
+    - redovisa för produktionsmetoders inverkan på pulvrets generiska egenskaper,
+    - beskriva och bedöma lämpligheten för olika pulverbearbetningsvägar för användning inom additiv tillverkning.
+  content: Användning av metallpulver inom additiv tillverkning. Metoder för metallpulverproduktion. Pulveregenskaper
+    och karakteriseringsmetoder. Hantering av metallpulver. Bearbetning av metallpulver.
+  instruction: Föreläsningar, hemuppgift och laboration.
+  assessment: |-
+    Hemuppgift (2 hp), laboration (1 hp) och skriftlig tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48194
+  sha256: 97d9b3f9d9d5a0ca0d91cd8d7bb6eea00bc7dfcf3dd9f548cfc274530e091b08
+  id: '48194'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.333)

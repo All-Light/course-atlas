@@ -1,0 +1,97 @@
+course: 2NE823
+institution: uu
+lang: sv
+valid_from: 2021-VT
+title: Policyutvärdering
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-05-14'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp i nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha god kunskap om olika metoder för att
+    utvärdera effekter av politiskt beslutade reformer och åtgärder, och om metodernas styrkor och begränsningar.
+  content: 'Innehåll: Denna kurs syftar till att beskriva och problematisera de metoder som används för
+    att ta reda på om politiska beslut har avsedda (eller oavsedda) effekter på olika samhällsfenomen.
+    Framförallt diskuteras de olika mikroekonometriska utvärderingsmetoder som har vuxit fram under de
+    senaste 15 åren. Kursen syftar till att belysa det "grundläggande utvärderingsproblemet", d v s att
+    vi kan observera vad som händer efter en reform, men inte vad som hade hänt om samma reform inte hade
+    genomförts. Med detta som utgångspunkt förklaras de olika metoder som används för att, trots detta
+    fundamentala problem, ta reda på vilka effekter olika typer av åtgärder och reformer har. Tanken är
+    framförallt att visa på styrkor och svagheter med olika metoder genom verkliga exempel tagna från
+    olika forskningsområden. Exempel på frågeställningar som kan analyseras med dessa metoder är hur antal
+    elever i en klass påverkar elevernas studieresultat, hur sjukskrivningar påverkas av krav på läkarintyg
+    eller hur föräldrars tid med sina barn påverkas av införandet av pappamånader.'
+  instruction: Kursen består av föreläsningar
+  assessment: Kursen examineras med inlämningsuppgifter och en skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42840
+  sha256: af547df71188aea2cde753a861a2163d164c44c15bd77d5c0ace73673ffc466f
+  id: '42840'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

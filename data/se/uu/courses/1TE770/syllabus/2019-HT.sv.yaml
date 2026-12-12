@@ -1,0 +1,122 @@
+course: 1TE770
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Analog elektronik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-13'
+learning_outcomes:
+- id: LO1
+  text: beräkna förstärkningen för en resistiv OP-krets med negativ återkoppling
+- id: LO2
+  text: analysera och syntetisera första ordningens filter (kapacitiva) med Bode-diagram; både passiva
+    och spänningsmotkopplade OP
+- id: LO3
+  text: analysera och syntetisera vilopunkten (GE, GC och GB för bjt och GS, GD och GG för MOS) för transistorer
+    (likströmsegenskaper och signalparametrar)
+- id: LO4
+  text: rita och tillämpa signalschema för transistorkretsar enligt ovan för att bestämma in- och utresistans,
+    bandbredd och förstärkning
+- id: LO5
+  text: analysera och syntetisera Wien- och fasskiftsoscillatorn
+- id: LO6
+  text: beräkna maximal förlust- och uteffekt för Klass A, Klass B och Klass AB-steg för en sinusformad
+    spänning
+- id: LO7
+  text: analysera utspänning och uteffekt av ett linjärt spänningsaggregat uppbyggt av en OP och en zenerdiod
+- id: LO8
+  text: använda simuleringsprogram för analys och konstruktion av elektroniska kretsar
+modules:
+- name: Skriftlig tentamen
+  credits: 5.0
+- name: Inlämningsuppgifter
+  credits: 5.0
+prerequisites:
+  text: '30 hp inom teknik/naturvetenskap inklusive Elektroteknikens grunder II: Kretsteori, samt Funktionslära
+    för ingenjörer/Envariabelanalys.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: '30 hp inom teknik/naturvetenskap inklusive Elektroteknikens grunder II: Kretsteori,
+    samt Funktionslära för ingenjörer/Envariabelanalys.'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beräkna förstärkningen för en resistiv OP-krets med negativ återkoppling,
+    - analysera och syntetisera första ordningens filter (kapacitiva) med Bode-diagram; både passiva och spänningsmotkopplade OP,
+    - analysera och syntetisera vilopunkten (GE, GC och GB för bjt och GS, GD och GG för MOS) för transistorer (likströmsegenskaper och signalparametrar),
+    - rita och tillämpa signalschema för transistorkretsar enligt ovan för att bestämma in- och utresistans, bandbredd och förstärkning,
+    - analysera och syntetisera Wien- och fasskiftsoscillatorn,
+    - beräkna maximal förlust- och uteffekt för Klass A, Klass B och Klass AB-steg för en sinusformad spänning
+    - analysera utspänning och uteffekt av ett linjärt spänningsaggregat uppbyggt av en OP och en zenerdiod
+    - använda simuleringsprogram för analys och konstruktion av elektroniska kretsar.
+  content: Operationsförstärkare, dioder, bipolära och fälteffekt (FET) transistorer, transistorförstärkare,
+    analoga oscillatorer, kylflänsar, frekvensegenskaper hos grundläggande komponenter och kretsar, framtagning
+    av mönsterkort, lödning av kretskort, regulatoriska krav för CE-märkning.Termisk resistans och kylning;
+    principer för mönsterkortsdesign.
+  instruction: Föreläsningar, laborationer, handledning, grupparbeten och seminarier.
+  assessment: |-
+    Skriftlig tentamen, 5 hp. Inlämningsuppgifter 5 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte medräknas i examen tillsammans med 1TE646 Elektronik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38996
+  sha256: 6e357746d85c9c557038e0363d8ae35083dccb8b8c244b474ab8206c6e077ce0
+  id: '38996'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

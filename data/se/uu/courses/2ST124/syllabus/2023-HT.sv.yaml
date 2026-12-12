@@ -1,0 +1,118 @@
+course: 2ST124
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kausal inferens
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-11-10'
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik, alternativt 120 hp inklusive 60 hp statistik samt 30 hp matematik
+    och/eller datavetenskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: statistik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik, alternativt 120 hp inklusive 60 hp statistik samt
+    30 hp matematik och/eller datavetenskap.
+  learning_outcomes: |-
+    En student som gått utbildningen skall:
+
+    vara väl förtrogen med det teoretiska ramverket för potentiella utfall för kausal inferens och användandet av strukturella modeller (riktade acykliska grafer),
+
+    erhålla en fördjupad förståelse av de antaganden som ligger till grund för kausal inferens med experimentella data och observationsdata,
+
+    bemästra teori som presenteras för att skatta kausala parametrar, estimander, i randomiserade försök och observationsstudier,
+
+    kunna skatta kausala effekter med de parametriska och icke/semiparametriska estimatorer som presenterats under kursen,
+
+    kunna utföra känslighetsanalys på skattningar av en kausal effekt.
+  content: |-
+    Potentiella utfall, teori och antaganden
+
+    Fisher's exakta test och Neymans metod i randomiserade experiment
+
+    Estimatorer av kausala effekter, propensity score - modellbygnad, stratifiering och matchning
+
+    Variansestimatorer av kausala effekter
+
+    Skattning av kausala effekter med instrumentvariabler och maskininlärning
+
+    Riktade acykliska grafer (kausala), konstruktion, användning och tolkning
+
+    Känslighetsanalys och gränser för skattningar av kausala effekter
+  instruction: Undervisning ges i form av föreläsningar och datorövningar.
+  assessment: |-
+    Examinationen sker genom ett skriftligt prov i slutet av kursen.
+
+    "Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare."
+  other_directives: Kursen ingår i masterprogrammet i statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51729
+  sha256: 810833c041bdf4868e82e1576a7bb9b787d81e2cda274a494e194582b07b03a0
+  id: '51729'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.85
+      decision: accept

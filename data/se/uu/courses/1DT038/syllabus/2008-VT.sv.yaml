@@ -1,0 +1,87 @@
+course: 1DT038
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Datorarkitektur I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-18'
+modules:
+- name: Det teoretiska momentet som omfattar
+  credits: 3.0
+- name: Tentamen och det praktiska momentet som omfattar
+  credits: 2.0
+prerequisites:
+  text: Algebra I, Algoritmer och datastrukturer I eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer I
+          code: 1DL210
+    equivalent_ok: true
+sections:
+  entry_requirements: Algebra I, Algoritmer och datastrukturer I eller motsvarande.
+  learning_outcomes: Efter genomgången kurs ska studenterna ingående kunna beskriva funktionen hos och
+    uppbyggnaden av en dators delar såsom dess styrenhet, primärminne, in- och utmatningssystem och deltagarna
+    ska kunna skriva enkla program i assemblerspråk.
+  content: von Neumannmodellen för datorsystem. RISC och CISC arkitekturer. Assemblerprogrammering. Maskinoperationer
+    och instruktioner. Minnesorganisation, bussar, in- och utdata. CPU:ns uppbyggnad, kontrollenheten.
+  instruction: Föreläsningar och laborationer.
+  assessment: Det teoretiska momentet som omfattar 3 hp examineras med tentamen och det praktiska momentet
+    som omfattar 2 hp examineras med uppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15037
+  sha256: 91096a5e2082661aab8d2ebbd1fe98cc439db5a7b861869e2d59203011711a7f
+  id: '15037'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

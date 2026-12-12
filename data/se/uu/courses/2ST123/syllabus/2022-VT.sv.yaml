@@ -1,0 +1,102 @@
+course: 2ST123
+institution: uu
+lang: sv
+valid_from: 2022-VT
+title: Avancerad ekonometri
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-09-10'
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik.
+  learning_outcomes: |-
+    En student som gått utbildningen skall:
+
+    vara väl förtrogen med mjukvara för analys av ekonometriska modeller samt ekonomiska data,
+
+    ha fördjupade kunskaper inom statistisk teori och metodik, särskilt med anknytning till ekonomiska tillämpningar,
+
+    kunna estimera och tolka ekonometriska modeller.
+  content: |-
+    Regressionsanalys, estimation och inferens, egenskaper
+
+    Förutsättningar för estimation, konsekvenser och detektion
+
+    Asymptotik för estimatorer, test
+
+    Resampling
+
+    Multivariat regression
+
+    Instrumentvariabler
+
+    Beroende binära variabler
+
+    GMM
+  instruction: Undervisning ges i form av föreläsningar, datorövningar och seminarier.
+  assessment: |-
+    Examinationen sker genom ett skriftligt prov i slutet av kursen och/eller genom skriftlig och/eller muntlig redovisning av inlämningsuppgifter.
+
+    "Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare."
+  other_directives: Kursen ingår i masterprogrammet i statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45849
+  sha256: 849be4707dceef476a1676090ee46b7b856d3c8dec0d36ecb23dc8662fb9db78
+  id: '45849'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

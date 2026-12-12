@@ -1,0 +1,88 @@
+course: 5SW010
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Swahilitexter
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-09-20'
+learning_outcomes:
+- id: LO1
+  text: läsa enkla swahilitexter högt med ett försvarligt uttal
+- id: LO2
+  text: översätta givna enkla swahilitexter till svenska
+- id: LO3
+  text: ta ut satsdelar och analysera ordformer i givna swahilitexter
+prerequisites:
+  text: Kursen Swahili 2.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swahili 2
+          code: 5SW003
+sections:
+  entry_requirements: Kursen Swahili 2.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    • läsa enkla swahilitexter högt med ett försvarligt uttal
+
+    • översätta givna enkla swahilitexter till svenska
+
+    • ta ut satsdelar och analysera ordformer i givna swahilitexter
+  content: Kursen syftar till att ge färdigheter i att läsa, översätta och analysera texter på swahili.
+    Detta innefattar både skönlitterär text (drama och prosa) och journalistisk och/eller facklitteratur.
+  instruction: Undervisningen består av lektions- och övningsmoment. Studentens egna lärandeaktiviteter
+    är av avgörande vikt för arbetet på kursen.
+  assessment: Studenterna visar resultaten av sitt lärande genom en skriftlig hemtentamen.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28279
+  sha256: 4dc59e83698d916cd757095434b23ab71b69924acf2385f14258b2eff3e357ad
+  id: '28279'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

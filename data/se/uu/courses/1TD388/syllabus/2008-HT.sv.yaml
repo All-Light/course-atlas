@@ -1,0 +1,112 @@
+course: 1TD388
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Datorgrafik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva dataflödet i ett grafikrenderingssystem
+- id: LO2
+  text: använda matrisalgebra i datorgrafiktillämpningar
+- id: LO3
+  text: implementera grundläggande algoritmer och transformationer som ingår i betraktningsmodeller, projektionsmodeller,
+    belysningsmodeller och vid hantering av skymda ytor i polygonorienterad datorgrafik
+- id: LO4
+  text: beskriva effekter såsom texturmappning, bumpmappning och antialiasing
+- id: LO5
+  text: beskriva hur kurvor och ytor kan representeras utav splines
+- id: LO6
+  text: använda ett lågnivåbibliotek, OpenGL tillsammans med C++, för 3D-grafikprogrammering
+modules:
+- name: Skriftligt prov
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 6.0
+prerequisites:
+  text: 120 hp, inklusive matematik ca 20 p/30 hp och datavetenskap 15 p/22,5 hp, däribland Programmeringsteknik
+    NV2 eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 22.5
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp, inklusive matematik ca 20 p/30 hp och datavetenskap 15 p/22,5 hp, däribland
+    Programmeringsteknik NV2 eller motsvarande.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - beskriva dataflödet i ett grafikrenderingssystem;
+    - använda matrisalgebra i datorgrafiktillämpningar;
+    - implementera grundläggande algoritmer och transformationer som ingår i betraktningsmodeller, projektionsmodeller, belysningsmodeller och vid hantering av skymda ytor i polygonorienterad datorgrafik;
+    - beskriva effekter såsom texturmappning, bumpmappning och antialiasing;
+    - beskriva hur kurvor och ytor kan representeras utav splines;
+    - använda ett lågnivåbibliotek, OpenGL tillsammans med C++, för 3D-grafikprogrammering.
+  content: Rastrering och anti-aliasing. Matrisalgebra i anknytning till transformationer, projektioner
+    och koordinatsystem. Ljussättningsmodeller. Clipping och hantering av skymda ytor. Grafikrenderingssystem
+    och lågnivåbibliotek (API). Splines. Djupgående programmeringsprojekt för utformning av en fungerande
+    grafikmotor.
+  instruction: Föreläsningar, laborationer och obligatoriska inlämningsuppgifter.
+  assessment: Skriftligt prov (4 hp) samt inlämningsuppgifter (6 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15287
+  sha256: b53de83fec406b958c26f485a29c2816978d86d4c70ee4cfb015f7b7915030c6
+  id: '15287'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

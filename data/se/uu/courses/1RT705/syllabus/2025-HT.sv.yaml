@@ -1,0 +1,146 @@
+course: 1RT705
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Avancerad probabilistisk maskininlärning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+  - field: Matematik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-01-31'
+learning_outcomes:
+- id: LO1
+  text: diskutera och avgöra om ett ingenjörsmässigt relevant problem går att formulera som ett övervakat
+    (supervised) eller oövervakat (unsupervised) maskininlärningsproblem, och i så fall göra denna formulering
+- id: LO2
+  text: redogöra för likheter och skillnader (såväl praktiska som teoretiska) mellan probabilistiska och
+    "klassiska" maskininlärningsmetoder
+- id: LO3
+  text: redogöra och argumentera för ett probabilistiskt angreppssätt, samt kunna tolka och förklara resultat
+    från probabilistiska maskininlärningsmetoder
+- id: LO4
+  text: analysera, implementera och använda de probabilistiska modeller och metoder som ingår i kursen
+- id: LO5
+  text: kritiskt granska och ge konstruktiv kritik på andras texter om maskininlärning
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Muntlig och skriftlig redovisning av uppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys, Statistisk maskininlärning,
+    en kurs i flervariabelanalys och en kurs i grundläggande programmering. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Statistisk maskininlärning
+          code: 1RT700
+      - any_of:
+        - kind: course
+          title: flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys,
+    Statistisk maskininlärning, en kurs i flervariabelanalys och en kurs i grundläggande programmering.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - diskutera och avgöra om ett ingenjörsmässigt relevant problem går att formulera som ett övervakat (supervised) eller oövervakat (unsupervised) maskininlärningsproblem, och i så fall göra denna formulering.
+    - redogöra för likheter och skillnader (såväl praktiska som teoretiska) mellan probabilistiska och "klassiska" maskininlärningsmetoder.
+    - redogöra och argumentera för ett probabilistiskt angreppssätt, samt kunna tolka och förklara resultat från probabilistiska maskininlärningsmetoder.
+    - analysera, implementera och använda de probabilistiska modeller och metoder som ingår i kursen.
+    - kritiskt granska och ge konstruktiv kritik på andras texter om maskininlärning.
+  content: 'Detta är en fortsättningskurs i maskininlärning med fokus på moderna probabilistiska/Bayesianska
+    modeller: Bayesiansk linjär regression, generativa modeller, och grafiska modeller, samt metoder för
+    att göra exakt och approximativ inferens i dessa modeller: Monte Carlo metoder och variationsinferens.
+    Kursen innehåller även erforderlig sannolikhetsteori.'
+  instruction: Föreläsningar, lektioner (både med och utan dator), laboration, återkoppling på skriftliga
+    uppgifter.
+  assessment: |-
+    Skriftligt prov (3 hp) samt muntlig och skriftlig redovisning av uppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej ingå i samma examen som 1RT003 Avancerad probabilistisk maskininlärning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51622
+  sha256: e5e3c0c69b060d47049be102c7e202bd7c3dd5e9a16f047f0ca234d57aa01570
+  id: '51622'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.233)

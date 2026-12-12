@@ -1,0 +1,119 @@
+course: 1TE723
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Programmering av enkapseldatorer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-11'
+learning_outcomes:
+- id: LO1
+  text: programmera en enkapseldator i C, inklusive konfigurering av hårdvara och avbrottsrutiner
+- id: LO2
+  text: hantera parallella processer med olika prioritet utan hjälp av ett operativsystem
+- id: LO3
+  text: redogöra för valet av datatyper och algoritmer med hänsyn till begränsade resurser
+- id: LO4
+  text: ge en detaljerad beskrivning av begränsningarna i den valda systemdesignen
+- id: LO5
+  text: felsöka en enkapseldatorapplikation med hjälp av olika hjälpmedel
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive kurser i elektronik eller datorarkitektur, samt imperativ
+    programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektronik
+          code: 1TM024
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive kurser i elektronik eller datorarkitektur,
+    samt imperativ programmering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - programmera en enkapseldator i C, inklusive konfigurering av hårdvara och avbrottsrutiner,
+    - hantera parallella processer med olika prioritet utan hjälp av ett operativsystem,
+    - redogöra för valet av datatyper och algoritmer med hänsyn till begränsade resurser,
+    - ge en detaljerad beskrivning av begränsningarna i den valda systemdesignen,
+    - felsöka en enkapseldatorapplikation med hjälp av olika hjälpmedel.
+  content: Enkapseldatorers uppbyggnad och interna enheter, minnestyper. Anslutning av analoga och digital
+    signaler, inklusive grunder i elektronik. Seriell kommunikation. Hårdvarunära programmering i C, drivrutiner,
+    avbrottshantering. Hantering av parallella processer då operativsystem saknas, processprioritering,
+    tidsanalys, tillståndsmaskiner. Instruktions- och registeruppsättning samt adresseringsmoder för en
+    given enkapseldatorfamilj. Effektivitetsaspekter på olika datatyper och programkonstruktioner i C.
+    Utvecklingsverktyg och felsökning.
+  instruction: Föreläsningar och laborationer.
+  assessment: Skriftlig tentamen (4 hp). Laborationer (1 hp).
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE663.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29043
+  sha256: 34458bbaf2f0ec54109b9710626eccdbae14de56efb65c07f4b54e34bf25b07d
+  id: '29043'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.835
+      decision: provisional
+      reasons:
+      - score 0.835 < 0.85 (residual_ratio 0.077)

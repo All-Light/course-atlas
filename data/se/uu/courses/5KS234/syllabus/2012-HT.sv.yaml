@@ -1,0 +1,109 @@
+course: 5KS234
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Nyiriska II
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Engelska institutionens styrelse
+  'on': '2012-02-02'
+learning_outcomes:
+- id: LO1
+  text: kunna använda ett grundläggande nyiriskt ordförråd
+- id: LO2
+  text: kunna förstå vardaglig talad och skriven iriska
+- id: LO3
+  text: kunna tala och skriva om något mer komplexa fenomen på iriska
+- id: LO4
+  text: kunna visa grundläggande kunskaper i irisk grammatik
+prerequisites:
+  text: Avklarad kurs Nyiriska I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Nyiriska I
+          code: 5KS204
+sections:
+  entry_requirements: Avklarad kurs Nyiriska I.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    - kunna använda ett grundläggande nyiriskt ordförråd
+
+    - kunna förstå vardaglig talad och skriven iriska
+
+    - kunna tala och skriva om något mer komplexa fenomen på iriska
+
+    - kunna visa grundläggande kunskaper i irisk grammatik
+  content: Kursen bygger vidare på Nyiriska I och fokuserar på mer avancerade aspekter av irisk grammatik.
+    Studenternas färdigheter i att läsa och skriva iriska tränas genom studium av valda litterära texter.
+    Färdigheter i tal och hörförståelse tränas genom gruppdiskussioner.
+  instruction: |-
+    Campuskurs: gruppundervisning. Undervisningsspråk är engelska.
+
+    Undervisning på distanskurs: Undervisning sker via den Internetbaserade lärmiljön. Undervisningsspråk är engelska.
+  assessment: |-
+    Examination inom campuskurs: Examination sker både muntligt och skriftligt samt genom fortlöpande bedömning.
+
+    Examination inom distanskurs: examination sker skriftligt samt genom fortlöpande bedömning under hela kursen. En muntlig examination kan också förekomma.
+
+    Som betyg används något av uttrycken underkänd, godkänd eller väl godkänd.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första provtillfället.
+
+    En student som underkänts i visst prov två gånger har på egen begäran efter hänvändelse till prefekten rätt att få en annan examinator utsedd.
+  other_directives: |-
+    För tillträde till kursen Keltiska språk B krävs 30 högskolepoäng från Keltiska språk A.
+
+    Om planen eller kurslitteraturen för en delkurs ändras äger studenten rätt att prövas enligt den ursprungliga planen och kurslitteraturen vid två provtillfällen följande termin. Därefter upphör denna rätt normalt. I övrigt gäller inga begränsningar för antalet provtillfällen.
+  transitional: För övergångsbestämmelser vid ändringar i kursplaner var god kontakta studievägledaren.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24821
+  sha256: d9fcbc3a86a9050536a134e0194ee27378cce327fffd2987478b5034ef87325e
+  id: '24821'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

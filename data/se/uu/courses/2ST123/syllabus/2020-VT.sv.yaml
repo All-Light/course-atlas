@@ -1,0 +1,104 @@
+course: 2ST123
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Avancerad ekonometri
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-09-10'
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik.
+  learning_outcomes: |-
+    En student som gått utbildningen skall:
+
+    vara väl förtrogen med mjukvara för analys av ekonometriska modeller samt ekonomiska data,
+
+    ha fördjupade kunskaper inom statistisk teori och metodik, särskilt med anknytning till ekonomiska tillämpningar,
+
+    kunna estimera och tolka ekonometriska modeller.
+  content: |-
+    Regressionsanalys, estimation och inferens, egenskaper
+
+    Förutsättningar för estimation, konsekvenser och detektion
+
+    Asymptotik för estimatorer, test
+
+    Resampling
+
+    Multivariat regression
+
+    Instrumentvariabler
+
+    Beroende binära variabler
+
+    GMM
+
+    Paneldata
+
+    Icke-parametriska och ickelinjära metoder
+  instruction: Undervisning ges i form av föreläsningar, datorövningar och seminarier.
+  assessment: Examinationen sker genom ett skriftligt prov i slutet av kursen och/eller genom skriftlig
+    och/eller muntlig redovisning av inlämningsuppgifter.
+  other_directives: Kursen ingår i masterprogrammet i statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41150
+  sha256: 9922d3ff65b1fabf39c83c0215ffe60593f3cc9e9ed02bf54d7eb09c20b04856
+  id: '41150'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

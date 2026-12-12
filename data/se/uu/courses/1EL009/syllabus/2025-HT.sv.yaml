@@ -1,0 +1,133 @@
+course: 1EL009
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Cybersäkerhet och styrning av elkraftsystem
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för elkraftsystemets roll som samhällskritisk infrastruktur
+- id: LO2
+  text: redogöra för hur ett elkraftsystem styrs och övervakas
+- id: LO3
+  text: analysera elkraftsystemet och samhällets behov av säkra tekniska lösningar, speciellt behovet
+    av säkra digitala lösningar
+- id: LO4
+  text: redogöra för begreppen konfidentialitet, tillgänglighet, riktighet och spårbarhet inom cybersäkerhet
+    samt deras innebörd inom elkraftsystem
+- id: LO5
+  text: tillämpa cybersäkerhetsbegreppen för olika situationer i elkraftsystemsammanhang
+- id: LO6
+  text: kritisk analysera betydelsen av digitala säkerhetslösningar i elkraftsystem
+prerequisites:
+  text: 120 hp. Genomgången kurs om 5 hp på avancerad nivå inom Elektroteknik eller Förnybar elproduktion.
+    En av kurserna Elkraftteknik, Elkraftteknik med laborationer eller Elektromagnetism med elkraftteknik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+        - kind: course
+          title: Elkraftteknik med laborationer
+          code: 1TE791
+        - kind: course
+          title: Elektromagnetism
+          code: 1FA603
+        - kind: course
+          title: elkraftteknik
+          code: 1TE655
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: på avancerad nivå inom Elektroteknik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Genomgången kurs om 5 hp på avancerad nivå inom Elektroteknik eller Förnybar
+    elproduktion. En av kurserna Elkraftteknik, Elkraftteknik med laborationer eller Elektromagnetism
+    med elkraftteknik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för elkraftsystemets roll som samhällskritisk infrastruktur,
+    - redogöra för hur ett elkraftsystem styrs och övervakas,
+    - analysera elkraftsystemet och samhällets behov av säkra tekniska lösningar, speciellt behovet av säkra digitala lösningar,
+    - redogöra för begreppen konfidentialitet, tillgänglighet, riktighet och spårbarhet inom cybersäkerhet samt deras innebörd inom elkraftsystem,
+    - tillämpa cybersäkerhetsbegreppen för olika situationer i elkraftsystemsammanhang,
+    - kritisk analysera betydelsen av digitala säkerhetslösningar i elkraftsystem.
+  content: 'Sveriges elkraftsystem och dess betydelse behov av skydd. Styrning och övervakning av kraftsystem:
+    SCADA-system (Supervisory Control And Data Aquisition). Fysiska och digital sårbarheter och hotbilder.
+    Digitala intrång och attacker, med historiska exempel och mitigeringsåtgärder. Grundläggande terminologi
+    och begrepp. Metoder och lösningar mot möjliga cyberhot. Genomgång och analys av olika säkerhetsåtgärder,
+    såsom åtkomst, behörighet, kryptering, samt deras respektive styrkor och svagheter. Styrning av informationssäkerhet
+    med stöd av internationella standarder, såsom ISO/IEC 27000-serien. Säkerhetsmedvetenhet som skydd
+    mot social manipulation.'
+  instruction: Föreläsningar. Seminarier. Inlämningsuppgifter.
+  assessment: |-
+    Aktivt deltagande på seminarier. Skriftlig och muntlig presentation av inlämningsuppgifter. Skriftlig tentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50916
+  sha256: 1e27d7f450962c13a99d2c45f7a4d02cc4ccab68efdc2536d53a4340e10d3b1e
+  id: '50916'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.632
+      decision: provisional
+      reasons:
+      - score 0.632 < 0.85 (residual_ratio 0.212)

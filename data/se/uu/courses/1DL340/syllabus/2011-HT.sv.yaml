@@ -1,0 +1,113 @@
+course: 1DL340
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Artificiell intelligens
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-05-30'
+learning_outcomes:
+- id: LO1
+  text: känna igen om ett problem är AI-relaterat
+- id: LO2
+  text: modellera AI-problem och ange en lämplig lösningsmetod (t.ex. expertsystem, sökalgoritmer, lärande
+    system)
+- id: LO3
+  text: beskriva och använda sökmetoder, expertsystem, statistiska metoder och enkla metoder för lärande
+- id: LO4
+  text: diskutera olika definitioner av AI, och relatera dessa till AI:s historia
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Uppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp varav 15 hp matematik och 20 hp datavetenskap, inklusive en fortsättningskurs i programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp varav 15 hp matematik och 20 hp datavetenskap, inklusive en fortsättningskurs
+    i programmering.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - känna igen om ett problem är AI-relaterat
+    - modellera AI-problem och ange en lämplig lösningsmetod (t.ex. expertsystem, sökalgoritmer, lärande system)
+    - beskriva och använda sökmetoder, expertsystem, statistiska metoder och enkla metoder för lärande
+    - diskutera olika definitioner av AI, och relatera dessa till AI:s historia
+  content: |-
+    Heuristisk sökning, kunskapsrepresentation, expertsystem, statistiska metoder, lärande system.
+
+    Användningar av AI, t.ex. i dataspel.
+  instruction: Föreläsningar och laborationer.
+  assessment: Skriftligt prov (3 hp) samt uppgifter (2 hp) som redovisas muntligt eller skriftligt.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22119
+  sha256: 9fe95e63e21bc747a831d8a7089d6b652d8a822d0002a7e011b8e560585669c0
+  id: '22119'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

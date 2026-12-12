@@ -1,0 +1,95 @@
+course: 5GN005
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Genusvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Genusvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-02-27'
+prerequisites:
+  text: 'För tillträde till kursen krävs godkänd A-kurs: 20 p/30 hp i Genusvetenskap eller Feministiska
+    studier.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Genusvetenskap
+sections:
+  entry_requirements: 'För tillträde till kursen krävs godkänd A-kurs: 20 p/30 hp i Genusvetenskap eller
+    Feministiska studier.'
+  learning_outcomes: Kursen syftar till att ge fördjupad kunskap om och insikter i tvärvetenskaplig genusforskning
+    och det könsteoretiska forskningsområdet. Kursen innefattar även en tematisk fördjupningsdel. En tillämpning
+    av kunskaperna sker i form av ett självständigt uppsatsarbete. Förväntade studieresultat Efter genomgången
+    kurs förväntas studenten kunna kritiskt diskutera, problematisera och tillämpa valda teorier och metoder
+    från ett makt- och genusteoretiskt perspektiv redogöra för och diskutera olika genushistoriska analyser
+    göra självständiga genusteoretiska analyser av kulturella representationer redogöra för genusvetenskapliga
+    teorier och metoder kopplade till ett specifikt problemområde självständigt författa en kortare uppsats
+    om ett valt problem inom det genusvetenskapliga området, diskutera och försvara uppsatsen vid ett
+    seminarium samt genomföra en opposition på en annan students uppsats aktivt och självständigt delta
+    i seminariediskussioner samt själv eller tillsammans med andra studenter ansvara för delar av seminariediskussionerna
+    genomföra skriftliga och muntliga uppgifter på ett självständigt och kritiskt sätt.
+  content: |-
+    Moment 1: Feministiska teorier och metoder, 12 hp. Momentet syftar till att ge en historisk bakgrund och en aktuell orientering i genusteoretiska problemområden och genusvetenskapliga metoder.
+
+    Moment 2: Temafördjupning, 6 hp. Momentet syftar till att ge en ämnesteoretisk och ämnesmetodisk fördjupning inom ett aktuellt genusvetenskapligt problemområde.
+
+    Moment 3: Projektarbete och forskningsmetodik, 12 hp. Momentet syftar till att ge studenterna insikter i forskningsmetodik samt lära dem att tillämpa sina kunskaper genom ett självständigt arbete. Momentet ska också träna studenterna i kritiskt tänkande.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och gruppövningar.
+  assessment: Examinationen sker genom aktivt deltagande i undervisningen samt genom redovisning av skriftliga
+    eller muntliga examinationsuppgifter. På kursen tillämpas betygsskalan Väl godkänd, Godkänd och Underkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11836
+  sha256: 2bb4c4c38031983984971999196843a44d9a015f91fffc6ac53385ea5c13f61e
+  id: '11836'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Feministiska teorier och metoder'''
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

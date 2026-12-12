@@ -1,0 +1,122 @@
+course: 1KB155
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Kriminalteknisk kemi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-08'
+learning_outcomes:
+- id: LO1
+  text: redovisa kemin som ligger till grund för olika metoder att visualisera fynd som kan säkras på
+    brottsplats (såsom färg och kemikalierester)
+- id: LO2
+  text: redovisa kemin som ligger till grund för olika metoder att identifiera kemiska ämnen som kan användas
+    i brottslig verksamhet (såsom explosiva eller brandfarliga ämnen) samt kunna använda dessa analytiska
+    tekniker
+- id: LO3
+  text: redovisa principer för de instrumentella analytisk tekniker som presenteras under kursen
+- id: LO4
+  text: använda spektroskopiska tekniker för att undersöka objekt som kan utgöra del av bevismaterial
+    (såsom dokument, kulor eller verktyg)
+- id: LO5
+  text: använda statistiska och multivariata metoder och utvärdera analytiska data för att kunna särskilja
+    komplexa kemiska spår som kan insamlas från brottsplatser
+- id: LO6
+  text: kritiskt analysera resultat erhållna med olika metoder med avseende på selektivitet, specificitet
+    och känslighet
+modules:
+- name: Skriftlig tentamen i slutet av kursen
+  credits: 9.0
+- name: Laboratoriekurs och projekt presenterat muntligt och skriftligt
+  credits: 6.0
+prerequisites:
+  text: 120 hp inklusive 30 hp kemi/biokemi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 30 hp kemi/biokemi. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa kemin som ligger till grund för olika metoder att visualisera fynd som kan säkras på brottsplats (såsom färg och kemikalierester),
+    - redovisa kemin som ligger till grund för olika metoder att identifiera kemiska ämnen som kan användas i brottslig verksamhet (såsom explosiva eller brandfarliga ämnen) samt kunna använda dessa analytiska tekniker,
+    - redovisa principer för de instrumentella analytisk tekniker som presenteras under kursen,
+    - använda spektroskopiska tekniker för att undersöka objekt som kan utgöra del av bevismaterial (såsom dokument, kulor eller verktyg),
+    - använda statistiska och multivariata metoder och utvärdera analytiska data för att kunna särskilja komplexa kemiska spår som kan insamlas från brottsplatser,
+    - kritiskt analysera resultat erhållna med olika metoder med avseende på selektivitet, specificitet och känslighet.
+  content: Analys av prover tagna vid bränder för att hitta brandorsak. Metoder för att särskilja olika
+    explosiva ämnen och sprängämnen demonstreras. Visualiseringstekniker såsom spektroskopi (för tex fingeravtryck
+    och dokument) illustreras. Metoder för att koppla material insamlade på brottsplatser till användningsområde,
+    tillverkare och ursprung tas upp. Multivariat databehandling kommer att diskuteras och tillämpas.
+  instruction: Kursen omfattar föreläsningar, laborationer, seminarier och eventuellt studiebesök. I kursen
+    ingår även ett större litteraturprojekt.
+  assessment: |-
+    Skriftlig tentamen i slutet av kursen (9 hp). Laboratoriekurs och projekt presenterat muntligt och skriftligt (6 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50285
+  sha256: 31b0fab994033a1b570af56d3e3ac838b6d880e8f876de2b406fd59579f1b8c7
+  id: '50285'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

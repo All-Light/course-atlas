@@ -1,0 +1,118 @@
+course: 1ME038
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Klimatologi och klimatologiska arbetsmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för jordens klimatfördelning på global och regional skala och dess betydelse för samhälle
+    och ekosystem
+- id: LO2
+  text: tillämpa metoder att klassificera klimat
+- id: LO3
+  text: tillämpa statistiska metoder på stora mängder meteorologiska observationer för att erhålla klimatologisk
+    information
+- id: LO4
+  text: koppla klimatsystemets transportprocesser som en följd av klassiska fysikens lagar
+modules:
+- name: Muntlig tentamen
+  credits: 4.0
+- name: Laboration och hemuppgift
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive 35 hp matematik och 35 hp fysik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 35 hp matematik och 35 hp fysik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för jordens klimatfördelning på global och regional skala och dess betydelse för samhälle och ekosystem
+    - tillämpa metoder att klassificera klimat
+    - tillämpa statistiska metoder på stora mängder meteorologiska observationer för att erhålla klimatologisk information
+    - koppla klimatsystemets transportprocesser som en följd av klassiska fysikens lagar
+  content: |-
+    Regional klimatologi, klimatets betydelse för samhället och ekosystem, klimatklassificering (Köppen, Hendl), allmänna cirkulationen och termodynamiken av jord/atmosfärssystemet.
+
+    Statistisk bearbetning av meteorologiska observationer: normaliserade klimatindex, signifikanstest, regressionsanalys, tidsserier, fördelningar samt trendanalys. Återkommande klimatologiska mönster och statistiska metoder för att karakterisera dem (Empiriska ortogonala funktioner EOF).
+  instruction: Föreläsningar, räkneövningar, hemuppgift, laboration
+  assessment: |-
+    Muntlig tentamen (4 hp), laboration och hemuppgift (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50140
+  sha256: 136635de364546e63d6afa5ede83b1221af2e2b02329b04ac813d64ef83ab29d
+  id: '50140'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,141 @@
+course: 3FK228
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Tillämpad läkemedelsanalys
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: A1N
+  - field: Läkemedelsutveckling
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Ordförande Anja Sandström
+  'on': '2023-03-07'
+learning_outcomes:
+- id: LO1
+  text: Söka relevant litteratur och upprätta en försöksplan för en läkemedelsanalytisk frågeställning
+- id: LO2
+  text: Utföra en riskbedömning för laborativt arbete
+- id: LO3
+  text: Utifrån en framtagen försöksplan självständigt utveckla och validera en läkemedelsanalytisk metod
+    samt dokumentera denna på ett kvalitetssäkrat och vetenskapligt sätt
+- id: LO4
+  text: Redovisa erhållna resultat i form av en av en vetenskaplig artikel på engelska
+- id: LO5
+  text: Redovisa och försvara erhållna resultat muntligt
+- id: LO6
+  text: Opponera på annan students skriftliga och muntliga redovisning
+prerequisites:
+  text: |-
+    150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, naturvetenskap och/eller teknik. Tidigare studier ska innehålla analytisk kemi 15 hp.
+
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicin
+      - any_of:
+        - kind: course
+          title: Tidigare studier ska innehålla analytisk kemi
+          unresolved: true
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, naturvetenskap och/eller teknik. Tidigare studier ska innehålla analytisk kemi 15 hp.
+
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna
+
+    * Söka relevant litteratur och upprätta en försöksplan för en läkemedelsanalytisk frågeställning.
+
+    * Utföra en riskbedömning för laborativt arbete.
+
+    * Utifrån en framtagen försöksplan självständigt utveckla och validera en läkemedelsanalytisk metod samt dokumentera denna på ett kvalitetssäkrat och vetenskapligt sätt.
+
+    * Redovisa erhållna resultat i form av en av en vetenskaplig artikel på engelska.
+
+    * Redovisa och försvara erhållna resultat muntligt.
+
+    * Opponera på annan students skriftliga och muntliga redovisning.
+  content: Provtagning och provupparbetning. Avancerad separationsteori för kromatografiska och kapillärelektroforetiska
+    tekniker. Tillämpad masspektrometri. Metodkonstruktion och optimering. Kvalitetssäkring. Regulatoriska
+    aspekter på läkemedelsanalys. Litteratursökning. Forskningsdokumentation. Kritisk granskning av vetenskapliga
+    artiklar.
+  instruction: |-
+    Undervisningen meddelas i form av seminarier, studiebesök och metodutvecklingslaboration. Stor vikt läggs vid den studerandes eget inlärande samt förmåga att självständigt söka information och lösa problem.
+
+    Obligatoriska moment:
+
+    Kursdeltagares närvaro är obligatorisk vid seminarier och samtliga moment i samband med laboration.
+
+    Kursen ges på engelska när samläsning sker med utbytesstudenter.
+  assessment: |-
+    Examination sker i slutet av kursen i form av muntlig och skriftlig redovisning av laboration (provkod).
+
+    Komplettering av icke godkända obligatoriska moment kan tidigast ske vid nästa kurstillfälle och då i mån av plats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Motsvarar tidigare kurser 3FK063 eller 3FK308 Läkemedelsanalys och kan inte ingå i
+    examen tillsammans med dessa kurser. Motsvarar och ersätter 3FK328.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48942
+  sha256: b880a47a36e1c53269d9a23a08f68f7a83b29b5ebc55b7a3156abc378ed5dcff
+  id: '48942'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.491
+      decision: review
+      reasons:
+      - score 0.491 < 0.85 (residual_ratio 0.273)

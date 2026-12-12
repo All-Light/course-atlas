@@ -1,0 +1,87 @@
+course: 5MU075
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Historisk musikvetenskap
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Musikvetenskap
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-02-12'
+prerequisites:
+  text: Kandidatexamen. Dessutom krävs kunskaper i engelska motsvarande vad som krävs för grundläggande
+    behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen. Dessutom krävs kunskaper i engelska motsvarande vad som krävs för
+    grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: Vid slutet av kursen förväntas studenten ha skaffat sig en förståelse för historisk
+    musikvetenskap som en vetenskaplig disciplin, samt som ett angreppssätt inom andra discipliner.
+  content: Historisk musikvetenskap är ett vetenskapligt perspektiv som kan tillämpas på alla musikaliska
+    manifestationer från alla tider, inklusive vår egen tid. Traditionellt har detta utgjort en grundpelare
+    i musikvetenskap, med en mångfald av teoretiska angreppssätt och metodiska instrument. Inom denna
+    kurs studeras ett antal inflytelserika och centrala traditioner, texter och teorier inom historisk
+    musikvetenskap, samt dessas position och betydelse i en vidare intellektuell kontext.
+  instruction: Seminarier och föreläsningar.
+  assessment: |-
+    Seminariediskussioner och - presentationer, skrivna inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35700
+  sha256: 3f79a24feb36ba4a8d40c2657be4638fcc4fa85214bcaf63bb5bb64475a53588
+  id: '35700'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.332
+      decision: review
+      reasons:
+      - score 0.332 < 0.85 (residual_ratio 0.412)

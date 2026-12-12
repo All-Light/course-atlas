@@ -1,0 +1,134 @@
+course: 2PE381
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Pedagogik med inriktning mot vuxna och arbetsliv B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Prefekten vid pedagogiska institutionen
+  'on': '2010-12-01'
+learning_outcomes:
+- id: LO1
+  text: identifiera och diskutera olika synsätt och traditioner rörande inlärning och lärande
+- id: LO2
+  text: redogöra för och diskutera något perspektiv på lärande som är aktuellt idag
+- id: LO3
+  text: redogöra för karakteristiska drag i olika organisationskoncept
+- id: LO4
+  text: analysera och diskutera konsekvenser av olika organisationskoncept för personalarbete och kompetensutveckling
+    i organisationer
+- id: LO5
+  text: redogöra för olika teoretiska perspektiv rörande samspel i grupper
+- id: LO6
+  text: värdera och diskutera konsekvenser av olika kunskapssyner vad gäller relationer och grupper inom
+    arbetslivsområdet
+- id: LO7
+  text: formulera ett pedagogiskt problem och genomföra en mindre undersökning som redovisas i skriftlig
+    form
+- id: LO8
+  text: söka och värdera information inom de områden kursen behandlar
+prerequisites:
+  text: För att blir antagen krävs genomgången Pedagogik med inriktning mot vuxna och arbetsliv A 30 hp,
+    Pedagogik med inriktning mot personalutveckling, A 20 p/30 hp, Pedagogik A 20 p/30 hp eller motsvarande.
+    Studierna får påbörjas om prestationer motsvarande minst 15 p/22,5 hp på A-nivå är godkända.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pedagogik med inriktning mot vuxna och arbetsliv A
+          code: 4PE176
+          credits: 30.0
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Pedagogik A
+          code: 4PE301
+        - kind: credits
+          min: 30.0
+        - kind: credits
+          min: 22.5
+          field: på A-nivå är godkända
+    equivalent_ok: true
+sections:
+  entry_requirements: För att blir antagen krävs genomgången Pedagogik med inriktning mot vuxna och arbetsliv
+    A 30 hp, Pedagogik med inriktning mot personalutveckling, A 20 p/30 hp, Pedagogik A 20 p/30 hp eller
+    motsvarande. Studierna får påbörjas om prestationer motsvarande minst 15 p/22,5 hp på A-nivå är godkända.
+  learning_outcomes: |-
+    Efter avslutad kurs ska den studerande kunna:
+
+    - identifiera och diskutera olika synsätt och traditioner rörande inlärning och lärande
+    - redogöra för och diskutera något perspektiv på lärande som är aktuellt idag
+    - redogöra för karakteristiska drag i olika organisationskoncept
+    - analysera och diskutera konsekvenser av olika organisationskoncept för personalarbete och kompetensutveckling i organisationer
+    - redogöra för olika teoretiska perspektiv rörande samspel i grupper
+    - värdera och diskutera konsekvenser av olika kunskapssyner vad gäller relationer och grupper inom arbetslivsområdet
+    - formulera ett pedagogiskt problem och genomföra en mindre undersökning som redovisas i skriftlig form
+    - söka och värdera information inom de områden kursen behandlar.
+  content: |-
+    Kursen består av fyra delkurser om vardera 7,5 högskolepoäng.
+
+    - Teorier om inlärning och lärande, klassiska grunder
+    - Organisation och lärande
+    - Grupprocesser
+    - Projektarbete
+  instruction: Kursen består av föreläsningar, grupparbeten, övningar och seminarier.
+  assessment: Examinationen utgörs av muntliga och/eller skriftliga prov, vanligtvis i slutet av varje
+    delkurs. Examination kan också förekomma inom ramen för undervisningen. Betygskriterier redovisas
+    i separat dokument.
+  other_directives: Pedagogik med inriktning mot vuxna och arbetsliv B kan utgöra biområde i en kandidat
+    eller magisterexamen. Pedagogik med inriktning mot vuxna och arbetsliv B ger behörighet till Pedagogik
+    med inriktning mot vuxna och arbetsliv C.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22673
+  sha256: 07fba11f614a60ac4c0e34eb847200421f057cbc2dea2e6402ec96c1e54a8ed6
+  id: '22673'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av fyra delkurser om vardera'''
+      - 'modules_sum_to_credits: 7.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.531
+      decision: review
+      reasons:
+      - score 0.531 < 0.85 (residual_ratio 0.279)

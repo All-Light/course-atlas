@@ -1,0 +1,110 @@
+course: 3FV373
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Examensarbete i folkhälsovetenskap
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Folkhälsovetenskap
+    progression: A1E
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2017-04-25'
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp. Därutöver krävs 30 hp folkhälsovetenskap på avancerad nivå
+    inklusive 7,5 hp vetenskaplig metod. De 7,5 hp i vetenskaplig metod ska innehålla både kvantitativ
+    och kvalitativ metod.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: folkhälsovetenskap på avancerad nivå
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: vetenskaplig metod
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: vetenskaplig metod ska innehålla både kvantitativ
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp. Därutöver krävs 30 hp folkhälsovetenskap på
+    avancerad nivå inklusive 7,5 hp vetenskaplig metod. De 7,5 hp i vetenskaplig metod ska innehålla både
+    kvantitativ och kvalitativ metod.
+  learning_outcomes: Efter kursen ska de studerande självständigt kunna genomföra ett empirisk utvecklings-
+    och forskningsprojekt baserat på relevant forskningsdesign, metoder för datainsamling, val av analysmetoder
+    (kvalitativa och statistiska), sammanställning av data, tolkning av resultat, rapportskrivning, implementering
+    av resultat
+  content: |-
+    Utarbetande av projektplan
+
+    Genomförande av projektarbete
+
+    Författande av uppsats
+
+    Respondent och opponentskap
+  instruction: Enskilt arbete stöds genom handledning, gruppdiskussioner och seminarier. Vid ett antal
+    seminarier diskuteras arbetet tillsammans med andra studenter. Vid seminarierna deltar också en seniora
+    seminarieledare.
+  assessment: Projektplanen examineras av examinator och ska vara godkänd innan själva examensarbetet
+    påbörjas. Vid slutseminarium granskas examensarbetet av opponenter och betygsätts av examinator. Uppsatsen
+    försvaras vid ett offentligt seminarium. I examinationen ingår också opponentskap av en annan students
+    examensarbete.
+  other_directives: |-
+    Du ska registrera din uppsats i det Digitala Vetenskapliga Arkivet (DiVA), antingen för publicering och arkivering eller endast arkivering. Detta måste göras för att registrering av avslutad kurs kan ske.
+
+    Kursen ersätter 3FV295 Examensarbete i folkhälsovetenskap.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36477
+  sha256: 80f3e5dcb8ad2df046a256923801b55f74f4d71121d956044dd2d6652a171443
+  id: '36477'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.797
+      decision: provisional
+      reasons:
+      - score 0.797 < 0.85 (residual_ratio 0.069)

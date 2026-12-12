@@ -1,0 +1,135 @@
+course: 5SD818
+institution: uu
+lang: sv
+valid_from: 2025-HT
+variant: 2
+title: Modern C++ best practices
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+  - field: Speldesign
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-09-18'
+learning_outcomes:
+- id: LO1
+  text: identifiera och redogöra för idiomatisk hantering av resurser och objekt-livscykel i C++, såsom
+    Resource Acquisition Is Initialization (RAII) och Rule of Five
+- id: LO2
+  text: diskutera designprinciperna bakom standardbibliotekets containrar, iteratorer och algoritmer
+- id: LO3
+  text: diskutera principerna för stark typning i C++ och dess roll i att förbättra gränssnittets uttryckskraft,
+    minska fel och förbättra effektiviteten
+- id: LO4
+  text: redogöra för fördelarna och nackdelarna med olika lösningar för felhantering
+- id: LO5
+  text: använda stackbaserad resurshantering och implementera de speciella medlemsfunktionerna
+- id: LO6
+  text: använda enhetstester för att säkerställa kodens funktionalitet och robusthet
+- id: LO7
+  text: använda funktioner, namngivna algoritmer, anpassade typer och standardbibliotekstyper för att
+    öka expressivitet, säkerhet/korrekthet eller semantisk precision i C++-kod
+- id: LO8
+  text: använda olika mekanismer för felhantering, såsom undantag (exceptions), verifiering (assert) och
+    resultat-typer (optional, expected) för att signalera och hantera fel
+- id: LO9
+  text: med hänvisning till litteratur, statisk analys, dokumentation eller Core Guidelines, utvärdera
+    kodkvalitet som en funktion av semantisk noggrannhet, säkerhet/korrekthet, testbarhet, felhantering
+    och prestanda
+prerequisites:
+  text: 15 hp i C++-specifika kurser, alternativt 22.5 hp i Programvaruteknik, med minst 15 hp programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: C++-specifika kurser
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: Programvaruteknik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 15 hp i C++-specifika kurser, alternativt 22.5 hp i Programvaruteknik, med minst
+    15 hp programmering.
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - identifiera och redogöra för idiomatisk hantering av resurser och objekt-livscykel i C++, såsom Resource Acquisition Is Initialization (RAII) och Rule of Five
+    - diskutera designprinciperna bakom standardbibliotekets containrar, iteratorer och algoritmer
+    - diskutera principerna för stark typning i C++ och dess roll i att förbättra gränssnittets uttryckskraft, minska fel och förbättra effektiviteten
+    - redogöra för fördelarna och nackdelarna med olika lösningar för felhantering.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - använda stackbaserad resurshantering och implementera de speciella medlemsfunktionerna
+    - använda enhetstester för att säkerställa kodens funktionalitet och robusthet
+    - använda funktioner, namngivna algoritmer, anpassade typer och standardbibliotekstyper för att öka expressivitet, säkerhet/korrekthet eller semantisk precision i C++-kod
+    - använda olika mekanismer för felhantering, såsom undantag (exceptions), verifiering (assert) och resultat-typer (optional, expected) för att signalera och hantera fel.
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    - med hänvisning till litteratur, statisk analys, dokumentation eller Core Guidelines, utvärdera kodkvalitet som en funktion av semantisk noggrannhet, säkerhet/korrekthet, testbarhet, felhantering och prestanda.
+  content: Syftet med kursen är att hjälpa utvecklare att ta till sig Modern C++ och lära sig att skriva
+    sin kod enklare, mer läsbar och säkrare än de flesta existerande C++-kodbaser, utan att förlora prestanda.
+    Studenten kommer att lära känna det moderna C++-standardbiblioteket, C++ Core Guidelines och hur dessa
+    hjälper utvecklare att undvika vanliga fel som ofta leder till misstag, onödig komplexitet och sämre
+    prestanda. Kursen kommer att demonstrera verktyg som statisk analys och automatiserade tester för
+    att hjälpa studenter att följa bästa praxis och skriva idiomatisk modern C++.
+  instruction: Föreläsningar och workshops
+  assessment: |-
+    Kursen examineras genom workshops, projektarbete samt muntliga presentationer.
+
+    *Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.*
+  other_directives: Kursen överlappar 5SD815, API-design och best practices, 7.5 hp
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51136
+  sha256: 000ab37672ccf4ad707c2765b5a7e16ff4470321d94016242f52df602698def6
+  id: '51136'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.851
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

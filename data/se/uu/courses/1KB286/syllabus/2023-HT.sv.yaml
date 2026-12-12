@@ -1,0 +1,116 @@
+course: 1KB286
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Materialsyntes
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: redovisa principerna för olika metoder för framställning av material från fastfas, lösning, smältor,
+    och gasfas
+- id: LO2
+  text: kritiskt analysera och värdera metoder att framställa olika typer av porösa material
+- id: LO3
+  text: kritiskt analysera och värdera metoder att framställa nanostrukturerade material
+- id: LO4
+  text: utvärdera olika metoders styrkor och begränsningar
+- id: LO5
+  text: föreslå tekniska tillämpningar av material framställda med olika metoder
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Aktivt deltagande i seminarier
+  credits: 1.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Genomgången Materialtillverkning I. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Materialtillverkning I
+          code: 1KB281
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Genomgången Materialtillverkning I. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa principerna för olika metoder för framställning av material från fastfas, lösning, smältor, och gasfas,
+    - kritiskt analysera och värdera metoder att framställa olika typer av porösa material,
+    - kritiskt analysera och värdera metoder att framställa nanostrukturerade material,
+    - utvärdera olika metoders styrkor och begränsningar,
+    - föreslå tekniska tillämpningar av material framställda med olika metoder.
+  content: 'Kemisk syntes av oorganiska och hybridmaterial: fastfasreaktioner, materialframställning från
+    lösningar, smältor samt gasfas. Generella principer och förutsättningar diskuteras för varje metod
+    med konkreta exempel på tekniskt viktiga material. Speciellt behandlas oorganiska polymerer, porösa
+    material och nanostrukturerade material.'
+  instruction: Föreläsningar, laborationer, seminarier och gästföreläsningar.
+  assessment: Skriftligt prov (2 hp), aktivt deltagande i seminarier (1 hp) och laborationer (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47869
+  sha256: 24a28d8e65b9f535775f7a353fd5920db4290ce0a403fcec09921e724987a01e
+  id: '47869'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

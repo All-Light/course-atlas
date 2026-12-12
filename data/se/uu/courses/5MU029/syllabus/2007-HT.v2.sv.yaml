@@ -1,0 +1,82 @@
+course: 5MU029
+institution: uu
+lang: sv
+valid_from: 2007-HT
+variant: 2
+title: Musikanalys - Schenker
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2008-10-21'
+prerequisites:
+  text: Musikteori A, alt. Musikteori 1, eller motsvarande grundkurs i satslära och funktionsanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikteori 1
+          code: 5MU026
+    equivalent_ok: true
+sections:
+  entry_requirements: Musikteori A, alt. Musikteori 1, eller motsvarande grundkurs i satslära och funktionsanalys.
+  learning_outcomes: Efter genomgången kurs skall studenten kunna genomföra musikanalyser av Schenkertyp
+    samt kunna tillgodogöra sig litteratur på området.
+  content: Webbaserad grundkurs i schenkeranalys.
+  instruction: Fullgjorda arbetsuppgifter och inlämningsuppgifter inom webbkursen (förutsätter inläsning
+    av litteratur).
+  assessment: |-
+    Fullgjorda arbetsuppgifter och tester inom webbkursen.
+
+    Inlämningsuppgift.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17871
+  sha256: 7b8038e12c963f4b93d98c63d4f02a8cfc85e696faaa596f0cf80d8e2da81bce
+  id: '17871'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

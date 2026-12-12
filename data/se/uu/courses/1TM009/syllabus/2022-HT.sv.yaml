@@ -1,0 +1,117 @@
+course: 1TM009
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Additiv tillverkning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+  - field: Materialteknik
+    progression: A1F
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: planera för och använda olika principer för additiv tillverkning
+- id: LO2
+  text: bedöma möjligheter och begränsningar med additiv tillverkning
+- id: LO3
+  text: beskriva hur additiv tillverkning påverkar design av komponenter
+- id: LO4
+  text: redogöra för hur den additiva tillverkningen påverkar materialets struktur och komponenters egenskaper
+- id: LO5
+  text: visa färdigheter i praktiska moment inom additiv tillverkning
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap. Tekniska material eller Introduktion till materialteknik. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Tekniska material
+          code: 1TM143
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap. Tekniska material eller Introduktion till materialteknik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - planera för och använda olika principer för additiv tillverkning,
+    - bedöma möjligheter och begränsningar med additiv tillverkning,
+    - beskriva hur additiv tillverkning påverkar design av komponenter,
+    - redogöra för hur den additiva tillverkningen påverkar materialets struktur och komponenters egenskaper,
+    - visa färdigheter i praktiska moment inom additiv tillverkning.
+  content: Olika koncept för additiv tillverkning i material från olika materialklasser. Processernas
+    behov av olika typer av utgångsmaterial liksom hur dessa framställs. Förutsättningarna för design
+    för additiv tillverkning och behovet av processberedning diskuteras och praktiseras i laborativa moment.
+    Möjligheter och behov av efterbearbetning samt metoder för kvalitetssäkring.
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (4 hp). Laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45976
+  sha256: fc44a2fdef44232e087b2387227c1644a7904b3d0e97d5f22b0a6721ad53edf0
+  id: '45976'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.397
+      decision: review
+      reasons:
+      - score 0.397 < 0.85 (residual_ratio 0.368)

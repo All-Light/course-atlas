@@ -1,0 +1,108 @@
+course: 5NS115
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Fornisländska
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Svenska
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2010-03-30'
+learning_outcomes:
+- id: LO1
+  text: kunna läsa och översätta samt språkligt och innehållsligt kommentera de texter som ingår i kursen
+- id: LO2
+  text: kunna använda normaliserade prosatexter på fornisländska som källor med hjälp av ordböcker och
+    andra hjälpmedel
+- id: LO3
+  text: kunna redogöra för det fonologiska systemet och de viktigaste ljudförändringarna (avljud, omljud,
+    brytning)
+- id: LO4
+  text: kunna använda relevanta ordböcker
+- id: LO5
+  text: känna igen regelbundna kasusformer samt känna till fornisländskans böjningskategorier och kasussystemet
+    i den utsträckning som behövs för att identifiera viktiga satsdelar i texten
+prerequisites:
+  text: Svenska språket/Nordiska språk B, eller Isländska 1 och 2.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Nordiska språk B
+          code: 5NS229
+        - kind: course
+          title: Isländska 1
+          code: 5NS092
+sections:
+  entry_requirements: Svenska språket/Nordiska språk B, eller Isländska 1 och 2.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    - kunna läsa och översätta samt språkligt och innehållsligt kommentera de texter som ingår i kursen
+
+    - kunna använda normaliserade prosatexter på fornisländska som källor med hjälp av ordböcker och andra hjälpmedel
+
+    - kunna redogöra för det fonologiska systemet och de viktigaste ljudförändringarna (avljud, omljud, brytning)
+
+    - kunna använda relevanta ordböcker
+
+    - känna igen regelbundna kasusformer samt känna till fornisländskans böjningskategorier och kasussystemet i den utsträckning som behövs för att identifiera viktiga satsdelar i texten.
+  content: Utbildningen ger grundläggande kunskaper i fornisländska samt kännedom om nutida isländska.
+  instruction: Undervisningen ges i form av föreläsningar och övningar.
+  assessment: |-
+    Kunskapskontroll sker genom skriftligt eller muntligt prov vid kursens slut. För godkänt betyg krävs fullgjord transkriptionsuppgift.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första. En student som underkänts i visst prov tre gånger har efter hänvändelse till prefekten möjlighet att på egen begäran byta examinator eller examinationsform.
+
+    Betygsskala: Väl godkänd, Godkänd eller Underkänd.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18213
+  sha256: 33189e919e3667814d47f8692f8ac768a403ff8bf9d5916bbae5911ad963a373
+  id: '18213'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

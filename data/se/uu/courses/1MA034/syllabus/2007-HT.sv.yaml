@@ -1,0 +1,117 @@
+course: 1MA034
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Transformmetoder
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: 'kunna redogöra för följande transformers definitioner och egenskaper: Laplacetransformen, z-transformen,
+    Fouriertransformen'
+- id: LO2
+  text: kunna tillämpa transformregler för att beräkna enkla funktioners transformer, och kunna använda
+    tabeller för att beräkna inversa transformer
+- id: LO3
+  text: kunna beräkna periodiska funktioners Fourierkoefficienter samt känna till något kriterium för
+    Fourierseriens punktvisa konvergens
+- id: LO4
+  text: kunna redogöra för begreppet fullständigt ON-system samt känna till Parsevals och Plancherels
+    satser
+- id: LO5
+  text: kunna använda transformerna för att lösa differential- och differensekvationer
+- id: LO6
+  text: kunna formulera viktigare resultat och satser inom kursens område
+- id: LO7
+  text: kunna använda kursens teori, metoder och tekniker för problemlösning
+- id: LO8
+  text: kunna presentera matematiska resonemang för andra
+prerequisites:
+  text: Linjär algebra II, Envariabelanalys eller Serier och ordinära differentialekvationer
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Linjär algebra II, Envariabelanalys eller Serier och ordinära differentialekvationer
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - kunna redogöra för följande transformers definitioner och egenskaper: Laplacetransformen, z-transformen, Fouriertransformen;
+
+    - kunna tillämpa transformregler för att beräkna enkla funktioners transformer, och kunna använda tabeller för att beräkna inversa transformer;
+
+    - kunna beräkna periodiska funktioners Fourierkoefficienter samt känna till något kriterium för Fourierseriens punktvisa konvergens;
+
+    - kunna redogöra för begreppet fullständigt ON-system samt känna till Parsevals och Plancherels satser,
+
+    - kunna använda transformerna för att lösa differential- och differensekvationer
+
+    - kunna formulera viktigare resultat och satser inom kursens område;
+
+    - kunna använda kursens teori, metoder och tekniker för problemlösning;
+
+    - kunna presentera matematiska resonemang för andra.
+  content: Laplacetransformen, z-transformen, Fourierkoefficienten och Fourierserien. Orientering om Fouriertransformen.
+    Tillämpningar på ordinära och partiella differentialekvationer.
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: Skriftligt prov vid kursens slut eventuellt kombinerat med löpande examination enligt anvisningar
+    som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10116
+  sha256: c159c80a1b07f5afcd3ec6e1ebe954241410ee70a218713e48f3d892f20d7ce1
+  id: '10116'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

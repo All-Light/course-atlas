@@ -1,0 +1,115 @@
+course: 1FA654
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kvantmaterial I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Materialvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-06-07'
+learning_outcomes:
+- id: LO1
+  text: presentera och använda enklare teoretiska modeller inom kondenserade materiens fysik och utvärdera
+    deras användbarhet i olika sammanhang
+- id: LO2
+  text: klassificera fasta material efter deras elektronstruktur
+- id: LO3
+  text: använda Dirac-formalism för att analysera kvantmekaniska system
+- id: LO4
+  text: genomföra och redovisa experiment inom kondenserade tillståndets fysik
+modules:
+- name: Inlämningsuppgifter och skriftlig litteraturstudie för godkänt betyg, muntlig examination för
+    högre betyg
+  credits: 4.0
+- name: Laborationer med skriftlig och muntlig redovisning
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Kemisk bindning i molekyler och material och Introduktion till
+    materialvetenskap ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Kemisk bindning i molekyler och material och
+    Introduktion till materialvetenskap ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - presentera och använda enklare teoretiska modeller inom kondenserade materiens fysik och utvärdera deras användbarhet i olika sammanhang
+    - klassificera fasta material efter deras elektronstruktur
+    - använda Dirac-formalism för att analysera kvantmekaniska system
+    - genomföra och redovisa experiment inom kondenserade tillståndets fysik
+  content: Kvantmekanisk formulering av Blochfunktioner i en periodisk kristall. Enpartikelmodeller för
+    elektroner. Beskrivning av elektronstruktur och kvasipartiklar med Schrödinger- och Diracekvationerna.
+    Klassificering av material utifrån deras elektronstruktur. Termodynamiska egenskaper för fasta material.
+    Introducerande laboratorieexperiment med anknytning till fasta tillståndets fysik. Introduktion till
+    framväxande fenomen med Dirac-material, konventionella och okonventionella supraledare, spintroniska
+    och topologiska material. Kort introduktion till andrakvantisering.
+  instruction: Föreläsningar, lektionsövningar, seminarier och laborationer.
+  assessment: Inlämningsuppgifter och skriftlig litteraturstudie för godkänt betyg, muntlig examination
+    för högre betyg (4 hp). Laborationer med skriftlig och muntlig redovisning (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48420
+  sha256: 5a9953bdafe9274c03ddd88c58e23e27374665f5875a54209e8bb48b3a8b9197
+  id: '48420'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.315
+      decision: review
+      reasons:
+      - score 0.315 < 0.85 (residual_ratio 0.423)

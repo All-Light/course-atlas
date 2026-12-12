@@ -1,0 +1,108 @@
+course: 1FA121
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Fysikens matematiska metoder
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-18'
+prerequisites:
+  text: Linjär algebra och geometri I, Flervariabelanalys, Linjär algebra II, Transformmetoder, Mekanik
+    I. Eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: Linjär algebra och geometri I, Flervariabelanalys, Linjär algebra II, Transformmetoder,
+    Mekanik I. Eller motsvarande.
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna:
+
+    redogöra för fältbegreppet , skalärt fält och vektorfält samt fältets fysikaliska tolkning i olika fall
+
+    tillämpa grundläggande samband i den klassiska fysiken för att uppställa modeller av fysikaliska och tekniska förlopp
+
+    bearbeta den matematiska modellen vars geometri beskrivs med hjälp av cartesiska, cylindriska eller sfäriska koordinater
+
+    genomföra en fullständig lösning av ett väl ställt problem samt försvara och förklara resultatet
+  content: Fysikens matematiska metoder tillhandahåller grundläggande metoder och verktyg för behandling
+    av fysikaliska och tekniska problem. Orientering om generell teori. Fält, nablaoperatorn, integralsatser.
+    Cartesiska, cylindriska och sfäriska koordinater. Partiella och ordinära differentialekvationer i
+    fysiken. Rand- och begynnelsevillkor. Egenvärdesproblem och egenfunktionsutvecklingar. Sfäriska funktioner,
+    Besselfunktioner.
+  instruction: Föreläsningar och lektioner.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut.
+
+    Under kursen ges inlämningsuppgifter som ger bonus vid sluttentamen och vid första ordinarie omtentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15420
+  sha256: fc77b980342643289f2589c2987ca0e45c3f040207c58b0d9b7e24770a0be6bd
+  id: '15420'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.629
+      decision: provisional
+      reasons:
+      - score 0.629 < 0.85 (residual_ratio 0.214)

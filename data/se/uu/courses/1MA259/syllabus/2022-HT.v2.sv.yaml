@@ -1,0 +1,127 @@
+course: 1MA259
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Differentialtopologi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-02-11'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala differentialtopologiska begrepp och definitioner
+- id: LO2
+  text: återge Sards sats och beskriva några av dess tillämpningar
+- id: LO3
+  text: definiera och beräkna avbildningsgrad och snittindex mellan två delmångfalder
+- id: LO4
+  text: definiera index av ett vektorfält och återge Poincaré-Hopfs sats
+- id: LO5
+  text: definiera Morsefunktion och skissa ett bevis av existens
+- id: LO6
+  text: skissa klassificeringen av en- och tvådimensionella mångfalder
+- id: LO7
+  text: definiera fundamentalgruppen och redogör för dennas samband med övertäckningsrum
+modules:
+- name: Inlämningsuppgifter under kursens gång med muntligt uppföljande prov vid kursens slut
+  credits: 10.0
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Reell analys genomgången. Grundläggande topologi rekommenderas.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+      - any_of:
+        - kind: course
+          title: Grundläggande topologi
+          code: 1MA358
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Reell analys genomgången. Grundläggande topologi
+    rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för centrala differentialtopologiska begrepp och definitioner;
+    - återge Sards sats och beskriva några av dess tillämpningar;
+    - definiera och beräkna avbildningsgrad och snittindex mellan två delmångfalder;
+    - definiera index av ett vektorfält och återge Poincaré-Hopfs sats;
+    - definiera Morsefunktion och skissa ett bevis av existens;
+    - skissa klassificeringen av en- och tvådimensionella mångfalder.
+    - definiera fundamentalgruppen och redogör för dennas samband med övertäckningsrum.
+  content: Mångfalder, delmångfalder, glatta avbildningar, tangentrum och tangentbuntar. Implicita funktionssatsen.
+    Immersioner och inbäddningar. Submersioner. Transversalitet. Sards sats (skiss/bevis för simpel version).
+    Brouwers fixpunktssats. Snitteori modulo 2. Jordan-Brouwers separationssats. Orientering. Orienterad
+    snitteori. Avbildnings-grad. Hopfs gradsats. Vektorfält på mångfalder och Poincaré-Hopfs sats. Fundamentalgruppen
+    och övertäckningsrum. Morsefunktioner. Skiss av klassificeringen av en- och tvådimensionella mångfalder.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Inlämningsuppgifter under kursens gång med muntligt uppföljande prov vid kursens slut (10hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46835
+  sha256: 90982816643a3fe984dc8638d45761856ebf56e0f32e47d5562d112be07555cb
+  id: '46835'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

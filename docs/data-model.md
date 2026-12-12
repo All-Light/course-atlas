@@ -64,6 +64,7 @@ Every syllabus record carries `extraction.status`:
 | `accepted` | every field passed checks with a high score | use as fact |
 | `provisional` | no check failed, but at least one field has a moderate score or is absent from the source | use, and cite the source URL |
 | `needs_review` | at least one field failed a check or could not be settled; failing values are withheld (`null`) | use the accepted fields; fall back to `sections` text and the source URL for the rest |
+| `untranslated` | a translation that carries only the header (title, credits, grading, maybe entry requirements); the institution has not translated the body. Missing fields are `absent`, not errors | use the source-language version of the same term (Swedish for Swedish institutions) |
 | `reviewed` | a person checked the record | use as fact |
 
 `extraction.fields.<field>` gives the method (`rule`, `llm:<tier>:<model>`, `human`),

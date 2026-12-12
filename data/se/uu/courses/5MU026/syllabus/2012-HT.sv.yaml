@@ -1,0 +1,134 @@
+course: 5MU026
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Musikteori 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2012-10-22'
+learning_outcomes:
+- id: LO1
+  text: behärska traditionell harmonilära och funktionsanalys av västerländsk konstmusik från perioden
+    ca 1700 - ca 1850
+- id: LO2
+  text: kunna notera melodier och ackordföljder av enklare slag
+- id: LO3
+  text: kunna genomföra musikanalyser på elementär nivå
+modules:
+- name: 'Delkurs 1: Satslära och funktionsanalys'
+  credits: 7.5
+- name: 'Delkurs 2: Verkstudier och musikanalys'
+  credits: 7.5
+prerequisites:
+  text: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller Historia A,
+    Samhällskunskap A (områdesbehörighet A1/1). Därutöver krävs grundläggande kunskaper i notläsning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Historia 1b
+        - kind: school_course
+          name: Historia 1a1+1a2
+          quote: 1a1+1a2
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: course
+          title: Historia A
+          code: 5HA302
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A1
+sections:
+  entry_requirements: Grundläggande behörighet och Historia 1b/1a1+1a2, Samhällskunskap 1b/1a1+1a2 eller
+    Historia A, Samhällskunskap A (områdesbehörighet A1/1). Därutöver krävs grundläggande kunskaper i
+    notläsning.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten
+
+    - behärska traditionell harmonilära och funktionsanalys av västerländsk konstmusik från perioden ca 1700 - ca 1850
+
+    - kunna notera melodier och ackordföljder av enklare slag.
+
+    - kunna genomföra musikanalyser på elementär nivå.
+  content: |-
+    Delkurs 1: Satslära och funktionsanalys 7,5 hp
+
+    Satslära: Elementär harmonilära (fyrstämmig sats med given melodi och med givna ackordbeteckningar/funktionsanalysbeteckningar). Funktionsanalys: Grunderna i harmonisk analys. Gehör: transkriptionsövningar
+
+    Delkurs 2: Verkstudier och musikanalys 7,5 hp
+
+    Verkstudier. Övningar i musikanalys: steg- och generalbasbeteckningar, motivanalys, formanalys och Schenkeranalys.
+  instruction: 'Campuskursen: Föreläsningar och/eller grupplektioner. Distanskursen: webbaserad undervisning
+    via lärplattformen PingPong.'
+  assessment: |-
+    Delkurs 1: Satslära och funktionsanalys 7,5 hp
+
+    Campuskursen: Skriftligt prov
+
+    Distanskursen: fullgjorda inlämningsuppgifter
+
+    Delkurs 2: Verkstudier och musikanalys 7,5 hp
+
+    Campuskursen: aktivt deltagande i undervisningen samt fullgjorda inlämningsuppgifter. Distanskursen: fullgjorda inlämningsuppgifter.
+  other_directives: Kursen kan ej ingå i examen tillsammans med någon av kurserna Musikvetenskap A, 30
+    hp, eller Musikvetenskap AB, 30 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26444
+  sha256: 59dee4c0878a6f49747151b4ee11d9f07c161c26567fb7f90480581f52d24e3f
+  id: '26444'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

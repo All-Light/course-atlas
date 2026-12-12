@@ -1,0 +1,111 @@
+course: 1FA659
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Täthetsfunktionalteori
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Materialvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-07'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den grundläggande bakgrunden för Density Functional Theory (DFT)
+- id: LO2
+  text: använda Hohenberg-Kohns satser för olika tillämpningar
+- id: LO3
+  text: använda Kohn-Sham-ekvationen för att beräkna egenskaper hos realistiska material
+- id: LO4
+  text: använda Local Density Approximation (LDA) och Generalized Gradient Approximation (GGA) för elektronutbyte
+    och korrelation och analysera konsekvenserna
+- id: LO5
+  text: identifiera var DFT i allmänhet fungerar bra och där teorin misslyckas med att förutsäga egenskaper
+    hos bulkmaterial eller molekyler, såsom underskattning av bandgap i halvledare
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Introduktion till materialvetenskap och Kemisk bindning i molekyler
+    och material ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Introduktion till materialvetenskap och Kemisk
+    bindning i molekyler och material ska vara genomgångna. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - redogöra för den grundläggande bakgrunden för Density Functional Theory (DFT)
+    - använda Hohenberg-Kohns satser för olika tillämpningar
+    - använda Kohn-Sham-ekvationen för att beräkna egenskaper hos realistiska material
+    - använda Local Density Approximation (LDA) och Generalized Gradient Approximation (GGA) för elektronutbyte och korrelation och analysera konsekvenserna
+    - identifiera var DFT i allmänhet fungerar bra och där teorin misslyckas med att förutsäga egenskaper hos bulkmaterial eller molekyler, såsom underskattning av bandgap i halvledare
+  content: Hohenberg-Kohns teorem, Kohn-Shams ekvationer, utbytes- och korrelationsfunktioner, adiabatiska
+    koppling, "exchange correlation hole", utbytesväxelverkan , självväxelverkan, Janaks teorem, "transition
+    state theory", metoder för behandling av starkt korrelerade system (Hubbard korrektion (DFT+U), dynamisk
+    medelfältsteori (DMFT)), bandgap i halvledare (hybridfunktionaler, GW), tidsberoende täthetsfunktionalteori,
+    tillämpningar av täthetsfunktionalteori.
+  instruction: Föreläsningar. Handledning vid projektarbete.
+  assessment: |-
+    Projekt med skriftlig rapport och muntlig presentation.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47853
+  sha256: 574b94681879f92057753113deff1ae2b773b9fb09a727bce297ece5a1ecf0a1
+  id: '47853'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.315
+      decision: review
+      reasons:
+      - score 0.315 < 0.85 (residual_ratio 0.423)

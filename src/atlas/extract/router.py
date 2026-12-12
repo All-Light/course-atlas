@@ -25,6 +25,7 @@ class Action(StrEnum):
     ESCALATE = "escalate"
     PROVISIONAL = "provisional"  # good enough to publish, flagged for spot checks
     REVIEW = "review"
+    ABSENT = "absent"  # not in this language version of the source (untranslated)
 
 
 @dataclass(frozen=True)

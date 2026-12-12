@@ -1,0 +1,102 @@
+course: 1FA466
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Öppen fördjupningskurs i tillämpad fysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: genomföra självstudier för att hämta in material
+- id: LO2
+  text: sammanfatta tillägnad kunskap i ett valt specialområde inom tillämpad fysik
+- id: LO3
+  text: diskutera och utvärdera de centrala teserna i exempelvis böcker eller forskningsrapporter i det
+    valda området
+- id: LO4
+  text: i förekommande fall tillämpa förvärvade kunskaper genom beräkningar eller simuleringar av konkreta
+    exempel
+prerequisites:
+  text: 180 hp varav 30 hp på avancerad nivå. För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+sections:
+  entry_requirements: 180 hp varav 30 hp på avancerad nivå. För antagning krävs av institutionen godkänd
+    projektplan.
+  learning_outcomes: |-
+    Syftet med denna kurs är att ge möjlighet till sådan fördjupning inom tillämpad fysik som inte täcks i det ordinarie kursutbudet.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - genomföra självstudier för att hämta in material
+    - sammanfatta tillägnad kunskap i ett valt specialområde inom tillämpad fysik,
+    - diskutera och utvärdera de centrala teserna i exempelvis böcker eller forskningsrapporter i det valda området,
+    - i förekommande fall tillämpa förvärvade kunskaper genom beräkningar eller simuleringar av konkreta exempel.
+  content: Innehållet på fördjupningsnivå beroende på det valda specialområdet inom tillämpad fysik.
+  instruction: Kursinnehållet täcks av självstudier. Deltagandet i forskarkurser eller seminarier kan
+    ingå.
+  assessment: |-
+    Presentation av det valda området och muntlig examination.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39887
+  sha256: 09fe59193e91f7b2eaab1dc914e50e3ff1f7525d5e1b0714ad5fee88baac1e25
+  id: '39887'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

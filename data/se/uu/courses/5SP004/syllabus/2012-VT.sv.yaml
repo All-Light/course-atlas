@@ -1,0 +1,110 @@
+course: 5SP004
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Spanska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Spanska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionen för moderna språk
+  'on': '2012-01-18'
+prerequisites:
+  text: En B, Sp steg 3 (områdesbehörighet 2). Alternativt introduktionskurs i spanska A11+A12.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '2'
+    - all_of:
+      - any_of:
+        - kind: course
+          title: introduktionskurs i spanska A11
+          code: 5SP000
+sections:
+  entry_requirements: En B, Sp steg 3 (områdesbehörighet 2). Alternativt introduktionskurs i spanska A11+A12.
+  learning_outcomes: |-
+    Utbildningen är huvudsakligen inriktad på språkfärdighetsträning och syftar till att lägga en säker grund för den praktiska användningen av spanska. Färdigheten ska omfatta god förståelse av enklare spansk normalprosa och vardagligt talspråk, samt god förmåga att uttrycka sig muntligt och skriftligt på spanska. För studerande inom lärarutbildningarna skall kursen också ge insikter i ämnesdidaktik.
+
+    Efter avslutad kurs ska studenten:
+
+    - i tal och skrift kunna uttrycka sig klart och tydligt på spanska
+
+    - kunna redogöra för huvuddragen i de spanskspråkiga ländernas historia,
+
+    geografi och samhällsförhållanden
+
+    - kunna läsa, förstå och analysera spanskspråkig skönlitteratur och
+
+    sakprosa
+
+    - självständigt kunna söka information med hjälp av olika medier
+  instruction: Se ovan under Innehåll.
+  assessment: |-
+    Examination sker både muntligt och skriftligt samt genom fortlöpande bedömning. Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    För att erhålla betyget Väl godkänd på hela kursen krävs att detta betyg erhållits på minst 18 högskolepoäng, vari ska ingå delkurs 1.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första.
+  other_directives: |-
+    Samtliga studerande genomgår vid studiernas början ett diagnostiskt prov. Med ledning av detta prov ges studierådgivning. Under de första veckorna uppmärksammas studietekniska frågor.
+
+    För tillträde till fortsättningskurs Spanska B krävs minst 22 högskolepoäng på baskurs Spanska A, vari ska ingå delkurs 1.
+
+    Kursen får ej medtas i examen tillsammans med Introduktionskurs i spanska A 11 eller A 12, Spanska A 2 eller Spanska A 211 eller A 212.
+  transitional: Studenter som antagits till lärarprogrammet före ht 2010 och som väljer kurser inom programmet
+    omfattas inte av områdesbehörigheter, utan följer de gamla behörighetsreglerna (Sv B/Sv2 B, En A,
+    Ma B).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24762
+  sha256: 3d291af2eca8c012e8ac995570f3345c4df93ad94b853e8edad2bb9cbbb7def2
+  id: '24762'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kunna redogöra för huvuddragen i de spanskspråkiga ländernas
+        historia geografi o'''
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 18.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

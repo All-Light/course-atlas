@@ -1,0 +1,116 @@
+course: 5TY008
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Introduktionskurs II i tyska
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Tyska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-10-31'
+prerequisites:
+  text: Grundläggande behörighet och Tyska 2, Engelska 6 eller Tyska steg 2, Engelska B (områdesbehörighet
+    A2/2) eller Introduktionskurs I i tyska
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+        - kind: course
+          title: Introduktionskurs I i tyska
+          code: 5TY007
+sections:
+  entry_requirements: Grundläggande behörighet och Tyska 2, Engelska 6 eller Tyska steg 2, Engelska B
+    (områdesbehörighet A2/2) eller Introduktionskurs I i tyska
+  learning_outcomes: |-
+    Utbildningen syftar till att ge utvidgade kunskaper och färdigheter i tyska samt vidare insikter i de tyskspråkiga ländernas realia och kultur.
+
+    Efter avslutad kurs ska studenten:
+
+    * ha befäst och utvecklat grunderna i tyskans uttal, grammatik och
+
+    ordförråd
+
+    * kunna förstå klart och tydligt talad tyska inom områden som han/hon är
+
+    förtrogen med
+
+    * kunna läsa tillrättalagda nyhetstexter och även enklare skönlitteratur
+
+    * kunna yttra sig sammanhängande i tal och skrift om ämnen som arbete,
+
+    studier, fritid
+
+    * ha fördjupat insikterna i de tyskspråkiga ländernas realia och kultur
+  content: I gruppövningar och seminarier tränas utifrån ett allsidigt perspektiv på språk och språkinlärning
+    hörförståelse samt skriftlig och muntlig färdighet. Grunderna i tyskans grammatiska struktur och ett
+    visst basordförråd instuderas med hjälp av läromedel, där texterna är speciellt valda för att integrera
+    språkinlärningen med kunskaper i tysk kultur och realia.
+  instruction: Se ovan under Innehåll.
+  assessment: |-
+    Introduktionskurs II examineras dels genom löpande muntlig examination inom undervisningen (1,5 hp), dels i två skriftliga prov om 6 respektive 7,5 hp. Det första provet äger rum efter halva kursen och omfattar det stoff som har behandlats fram till denna tidpunkt; det andra provet i slutet av terminen omfattar framför allt kursens senare del.
+
+    Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd. För erhållande av slutbetyget Väl godkänd på hel kurs gäller att den studerande ska ha uppnått betyget Väl godkänd på 7,5 högskolepoäng.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43331
+  sha256: a539cb05fd9df8b067c6be3dcfed6562adeb566735ea1627504f6493290ee972
+  id: '43331'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''ha befäst och utvecklat grunderna i tyskans uttal, grammatik
+        ordförråd'''
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 16.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.685
+      decision: provisional
+      reasons:
+      - score 0.685 < 0.85 (residual_ratio 0.176)

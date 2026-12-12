@@ -1,0 +1,112 @@
+course: 1TE443
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Dimensionering av konstruktioner
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-14'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundprinciper vid val av beräkningsmodell och statiskt system
+- id: LO2
+  text: redogöra för begreppen dimensionering i brottgränstillstånd och bruksgränstillstånd enligt gällande
+    konstruktionsnormer
+- id: LO3
+  text: redogöra för olika byggnadsmaterial (stål, trä och betong) och deras egenskaper relaterat till
+    dimensionering
+- id: LO4
+  text: självständigt dimensionera balkar i trä, betong och stål belastade i ett plan
+- id: LO5
+  text: självständigt dimensionera centriskt tryckta pelare
+- id: LO6
+  text: dimensionering för samtidig normalkraft och moment
+- id: LO7
+  text: redogöra för begrepp och beteckningar som används vid konstruktiv utformning
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter samt skriftlig redovisning av laborationer
+  credits: 6.0
+prerequisites:
+  text: Algebra och vektorgeometri. Funktionslära för ingenjörer. Genomgången kurs Byggnadsmekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Byggnadsmekanik
+          code: 1TE601
+sections:
+  entry_requirements: Algebra och vektorgeometri. Funktionslära för ingenjörer. Genomgången kurs Byggnadsmekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundprinciper vid val av beräkningsmodell och statiskt system,
+    - redogöra för begreppen dimensionering i brottgränstillstånd och bruksgränstillstånd enligt gällande konstruktionsnormer,
+    - redogöra för olika byggnadsmaterial (stål, trä och betong) och deras egenskaper relaterat till dimensionering,
+    - självständigt dimensionera balkar i trä, betong och stål belastade i ett plan,
+    - självständigt dimensionera centriskt tryckta pelare,
+    - dimensionering för samtidig normalkraft och moment,
+    - redogöra för begrepp och beteckningar som används vid konstruktiv utformning.
+  content: |-
+    Dimensionering för tre konstruktionsmaterial: stål, trä och betong:
+
+    Dimensionerings- och konstruktionsregler, laster på byggnadskonstruktioner och stormstabilisering enligt Eurokoder. Materialegenskaper hos stål, trä och betong. Dimensionering och analys av balkar under plan böjning, centriskt tryckta pelare smat samtidig normalkraft och moment. Dimensioneringsregler och principer för konstruktiv utformning.
+  instruction: Föreläsningar och räkneövningar. Laboration. Inlämningsuppgifter.
+  assessment: |-
+    Skriftlig tentamen (4 hp). Inlämningsuppgifter samt skriftlig redovisning av laborationer (6 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE422 Stålbyggnad, 1TE401
+    Betongbyggnad I eller 1TE423 Träbyggnad.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48021
+  sha256: ab830ce8f2c28f245d511bdcc285ddc3a475352f4401724f96465611f25d9bf7
+  id: '48021'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

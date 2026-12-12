@@ -1,0 +1,150 @@
+course: 2IS233
+institution: uu
+lang: sv
+valid_from: 2018-VT
+title: Inledande programmering med Java
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1N
+  - field: Programvaruteknik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-11-03'
+learning_outcomes:
+- id: LO1
+  text: Förklara begrepp inom programmering och objektorientering
+- id: LO2
+  text: Beskriva datatyper och principer för felhantering
+- id: LO3
+  text: Konstruera enkla strukturerade objektorienterade program
+- id: LO4
+  text: Kommunicera och motivera lösningsförslag
+- id: LO5
+  text: Dokumentera kod
+- id: LO6
+  text: Formulera testplaner och genomföra grundläggande enhetstestning
+- id: LO7
+  text: Värdera lösningar utifrån givna kriterier
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2 eller Engelska
+    B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: school_course
+          code: MATMAT03b
+          name: Matematik 3b
+        - kind: school_course
+          name: Matematik 3c
+          quote: 3c
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap 1b
+        - kind: school_course
+          name: Samhällskunskap 1a1+1a2
+          quote: 1a1+1a2
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: school_course
+          name: Matematik C
+      - any_of:
+        - kind: school_course
+          name: Samhällskunskap A
+      - any_of:
+        - kind: area_eligibility
+          code: A4
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6, Matematik 3b/3c, Samhällskunskap 1b/1a1+1a2
+    eller Engelska B, Matematik C, Samhällskunskap A (områdesbehörighet A4/4)
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - Förklara begrepp inom programmering och objektorientering
+    - Beskriva datatyper och principer för felhantering
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - Konstruera enkla strukturerade objektorienterade program
+    - Kommunicera och motivera lösningsförslag
+    - Dokumentera kod
+    - Formulera testplaner och genomföra grundläggande enhetstestning
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    - Värdera lösningar utifrån givna kriterier
+  content: |-
+    Kursen behandlar hur man skapar strukturerade objektorienterade program med hjälp av programmeringsspråket Java. För att uppnå detta behandlas programmeringsbegrepp såsom variabel, metod, selektion och iteration. Kursen ger även en introduktion till objektorientering där klasser, objekt, arv och komposition är centralt. Andra delar som behandlas är dokumentation, felhantering, felsökning och test. De teoretiska kunskaperna tillämpas kontinuerligt i övningar och laborationer.
+
+    *Moment 1: Introduktion, 2,5 hp*
+
+    Momentet introducerar objektorientering och programmeringsbegrepp, teoretiskt och praktiskt.
+
+    *Moment 2: Färdighetsövning i programmering, 2,5 hp*
+
+    Momentet låter studenterna öva och fördjupa sina programmeringstekniska färdigheter.
+
+    *Moment 3: Tillämpning, 2,5 hp*
+
+    Momentet låter studenterna tillämpa sina kunskaper och färdigheter där fokus ligger på att skapa strukturerade program som är enkla att bygga vidare på.
+  instruction: Kursen ges i form av föreläsningar och övningsuppgifter.
+  assessment: Momenten examineras genom inlämningsuppgifter och skriftlig tentamen.
+  other_directives: Kursen ges på Campus Gotland samt som distanskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35534
+  sha256: d9a3ce05a93d499e450e6f6b484e40d8d01de049cc519861afe5d5a4bd7bb486
+  id: '35534'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.708
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.708 < 0.85 (unexplained_ratio 0.302)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''*Moment 1: Introduktion'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

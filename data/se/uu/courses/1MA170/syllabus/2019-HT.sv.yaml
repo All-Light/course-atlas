@@ -1,0 +1,108 @@
+course: 1MA170
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Grafteori
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: formulera och bevisa centrala satser om träd, matchningar, konnektivitet, färgläggningar och planära
+    grafer
+- id: LO2
+  text: beskriva och tillämpa några grundläggande algoritmer för grafer
+- id: LO3
+  text: använda grafteorin som verktyg vid modellering
+- id: LO4
+  text: redogöra för viktiga klasser av grafteoretiska problem
+prerequisites:
+  text: 35 hp matematik inklusive Linjär algebra II och Sannolikhet och statistik eller Sannolikhetsteori
+    I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+        - kind: course
+          title: Sannolikhetsteori I
+          code: 1MS034
+sections:
+  entry_requirements: 35 hp matematik inklusive Linjär algebra II och Sannolikhet och statistik eller
+    Sannolikhetsteori I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - formulera och bevisa centrala satser om träd, matchningar, konnektivitet, färgläggningar och planära grafer;
+    - beskriva och tillämpa några grundläggande algoritmer för grafer;
+    - använda grafteorin som verktyg vid modellering.
+    - redogöra för viktiga klasser av grafteoretiska problem;
+  content: 'Grundläggande grafteoretiska begrepp: vägar och cykler, konnektivitet, träd, uppspännande
+    delgrafer, bipartita grafer, Hamilton- och Eulercykler. Algoritmer för kortaste väg och uppspännande
+    träd. Matchning. Planära grafer. Färgläggning. Flöden i nätverk, maxflöde-minsnittsatsen. Slumpgrafer.
+    Strukturegenskaper hos stora grafer: graddistribution, klustringskoefficient, preferential attachment,
+    karakteristiska väglängder och små nätverk. Tillämpningar inom biologi, informationsteknologi och
+    samhällsvetenskap.'
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39271
+  sha256: 6549e90a7b11620c2eccb458320f4d3ab977a8d61d47390cc04b3744e621c441
+  id: '39271'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

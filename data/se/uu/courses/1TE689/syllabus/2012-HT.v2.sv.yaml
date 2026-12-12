@@ -1,0 +1,107 @@
+course: 1TE689
+institution: uu
+lang: sv
+valid_from: 2012-HT
+variant: 2
+title: Grafisk programmering i LabVIEW
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-08-07'
+learning_outcomes:
+- id: LO1
+  text: utveckla, implementera och felsöka applikationer med ett applikationsorienterat grafiskt användargränssnitt
+    i LabVIEW, givet en specifikation
+- id: LO2
+  text: använda LabVIEW för att konfigurera och kommunicera med datainsamlingskort och externa instrument
+- id: LO3
+  text: utnyttja LabVIEW:s dataflödesmodell för programexekevering, inherenta parallellism och eventhantering
+    för utveckling av effektiva välstrukturerade applikationer
+- id: LO4
+  text: utföra beräkningar i LabVIEW med hjälp av såväl grafiska noder som textbaserade formelhanterare
+    och motivera vilken variant som är att föredra i en given situation
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap I (eller annan grundkurs i imperativ
+    programmering) och Elektronik/Mätteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Elektronik
+          code: 1TM024
+        - kind: course
+          title: Mätteknik
+          code: 1FA513
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap inklusive Beräkningsvetenskap I (eller annan grundkurs
+    i imperativ programmering) och Elektronik/Mätteknik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - utveckla, implementera och felsöka applikationer med ett applikationsorienterat grafiskt användargränssnitt i LabVIEW, givet en specifikation,
+    - använda LabVIEW för att konfigurera och kommunicera med datainsamlingskort och externa instrument,
+    - utnyttja LabVIEW:s dataflödesmodell för programexekevering, inherenta parallellism och eventhantering för utveckling av effektiva välstrukturerade applikationer,
+    - utföra beräkningar i LabVIEW med hjälp av såväl grafiska noder som textbaserade formelhanterare och motivera vilken variant som är att föredra i en given situation.
+  content: Grundläggande principer i LabVIEW. Kontroller, indikatorer och beräkningsfunktioner. Programstrukturer
+    och datatyper, Sub VI:s, parallella processer och events. Kommunikation med DAQ-kort och externa instrument.
+  instruction: Föreläsningar, inlämingsuppgifter och seminarier.
+  assessment: Muntlig och skriftlig redovisning av inlämningsuppgifter.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE672, Mät- och styrsystem,
+    eller 1TE650, Elektriska system.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25313
+  sha256: 8c0b6b7c4e06cc85d71b5a44a2aeb0c0d380ca743410e57c4dce34f709e2b7c8
+  id: '25313'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

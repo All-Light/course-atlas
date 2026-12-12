@@ -1,0 +1,115 @@
+course: 1DL450
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Avancerad funktionell programmering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-05-30'
+learning_outcomes:
+- id: LO1
+  text: skriva program i Haskell, Erlang och Lisp
+- id: LO2
+  text: använda högre ordningens funktioner, och fortsättningar (continuations)
+- id: LO3
+  text: använda lat evaluering och oändliga datastrukturer i Haskell
+- id: LO4
+  text: använda Erlangs processbegrepp och lösa programmeringsuppgifter i Erlang genom att organisera
+    dem som system av kommunicerande processer
+- id: LO5
+  text: skriva program som interpreterar, transformerar och analyserar Lisp-program i Lisp, samt förstå
+    och använda Lisps macro-begrepp
+modules:
+- name: Tentamen
+  credits: 2.0
+- name: Obligatoriska uppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp varav 40 hp datavetenskap och 20 hp matematik. Programmeringsteknik II och Funktionell
+    Programmering I, alternativt Programkonstruktion, eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+      - any_of:
+        - kind: course
+          title: Funktionell Programmering I
+          code: 1DL330
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp varav 40 hp datavetenskap och 20 hp matematik. Programmeringsteknik II och
+    Funktionell Programmering I, alternativt Programkonstruktion, eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - skriva program i Haskell, Erlang och Lisp,
+    - använda högre ordningens funktioner, och fortsättningar (continuations),
+    - använda lat evaluering och oändliga datastrukturer i Haskell,
+    - använda Erlangs processbegrepp och lösa programmeringsuppgifter i Erlang genom att organisera dem som system av kommunicerande processer,
+    - skriva program som interpreterar, transformerar och analyserar Lisp-program i Lisp, samt förstå och använda Lisps macro-begrepp,
+  content: Programspråken Haskell, Erlang och Lisp. Högre ordningens funktioner, fortsättningar, lat evaluering
+    i Haskell, kommunicerande process i Erlang, program som data (metaprogrammering) i Lisp.
+  instruction: Föreläsningar, laborationer och obligatoriska uppgifter.
+  assessment: Tentamen 2 hp och obligatoriska uppgifter 3 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23223
+  sha256: cd0c49fa52eec8ac1d5980f1aa229cbe3d7e9d381662519aaa78e452c95cfbf2
+  id: '23223'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.862
+      decision: accept

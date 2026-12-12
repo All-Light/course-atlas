@@ -1,0 +1,80 @@
+course: 3DR402
+institution: uu
+lang: sv
+valid_from: 2007-HT
+variant: 2
+title: Nuklidproduktion och radiokemi
+credits: 9.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk nuklidteknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2016-03-16'
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp inom naturvetenskap (fysik, radiofysik, kemi eller biologi),
+    medicin, farmaci samt Strålskydd och medicinska effekter av strålning, 6 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: naturvetenskap
+      - any_of:
+        - kind: course
+          title: Strålskydd och medicinska effekter av strålning
+          code: 3DR401
+          credits: 6.0
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp inom naturvetenskap (fysik, radiofysik, kemi
+    eller biologi), medicin, farmaci samt Strålskydd och medicinska effekter av strålning, 6 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26709
+  sha256: fbfdc509f86c5980e66299650869f544527cb041fbaaa69afea2a1100dad8496
+  id: '26709'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

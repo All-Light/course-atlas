@@ -1,0 +1,116 @@
+course: 1FA255
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Rymdfysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-01-28'
+learning_outcomes:
+- id: LO1
+  text: Bedöma olika banors och raketers lämplighet för en given rymdfarkost
+- id: LO2
+  text: Använda adekvat terminologi för solsystemets huvudsakliga plasmamiljöer och deras fenomen
+- id: LO3
+  text: Kvalitativt bedöma strålningsrisker med olika satellitbanor
+- id: LO4
+  text: Bedöma risker för rymdväderstörningar utifrån sol-, solvinds- och magnetosfärdata
+- id: LO5
+  text: Använda begreppen adiabatisk invarians, magnetisk spegling och pitchvinkel för att beräkna partikelbanor
+    i magnetfält
+- id: LO6
+  text: Använda begreppet infrusna fältlinjer, och bedöma dess tillämpbarhet i ett givet fall
+- id: LO7
+  text: Göra termiska balansberäkningar för idealiserade rymdfarkoster
+prerequisites:
+  text: 120 hp med Mekanik III, Fysikens matematiska metoder eller motsvarande. Elektromagnetisk fältteori
+    rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: Fysikens matematiska metoder
+          code: 1FA121
+        - kind: course
+          title: Elektromagnetisk fältteori
+          code: 1FA252
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp med Mekanik III, Fysikens matematiska metoder eller motsvarande. Elektromagnetisk
+    fältteori rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Bedöma olika banors och raketers lämplighet för en given rymdfarkost.
+    - Använda adekvat terminologi för solsystemets huvudsakliga plasmamiljöer och deras fenomen.
+    - Kvalitativt bedöma strålningsrisker med olika satellitbanor.
+    - Bedöma risker för rymdväderstörningar utifrån sol-, solvinds- och magnetosfärdata.
+    - Använda begreppen adiabatisk invarians, magnetisk spegling och pitchvinkel för att beräkna partikelbanor i magnetfält.
+    - Använda begreppet infrusna fältlinjer, och bedöma dess tillämpbarhet i ett givet fall.
+    - Göra termiska balansberäkningar för idealiserade rymdfarkoster.
+  content: Plasma och magnetfält i rymden. Solstrålning, solatmosfären, solaktivitet, solvinden, heliosfären,
+    solsegel. Laddade partiklars rörelse i magnetfält. Jordens och andra himlakroppars magnetosfärer,
+    strålningsbälten, jonosfärer och plasmasfärer. Chockvågor och gränsskikt, rymdens cellstruktur. Rymdplasmats
+    dynamik i magnetohydrodynamik (MHD) och tvåfluidteori. Magnetosfärdynamik, geomagnetiska stormar,
+    substormar, rymdväder. Strömmar i magnetosfär-jonosfärsystem, polarsken, magnetiska stormar. Raketprincipen,
+    rörelse i centralfält, satellitbanor, interplanetära banor. Rymdfarkosters termiska och elektriska
+    växelverkan med rymdmiljön, jonmotorer.
+  instruction: Föreläsningar och lektioner.
+  assessment: Skriftlig tentamen efter kursen. Obligatoriska inlämningsuppgifter kan också förekomma.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19811
+  sha256: 09d792df539199cbe0d5b5d22b2e2f425614afdd7600bb94ef586bdfce5d9a62
+  id: '19811'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

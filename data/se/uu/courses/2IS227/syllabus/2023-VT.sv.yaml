@@ -1,0 +1,119 @@
+course: 2IS227
+institution: uu
+lang: sv
+valid_from: 2023-VT
+title: Databaser 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-05-19'
+learning_outcomes:
+- id: LO1
+  text: sammanfatta hur NoSQL-databaser fungerar
+- id: LO2
+  text: beskriva centrala begrepp inom big data
+- id: LO3
+  text: tillämpa avancerade tekniker i relationsdatabaser, exempelvis index, vyer, triggers och stored
+    procedures
+- id: LO4
+  text: utforma och hantera NoSQL-databaser
+- id: LO5
+  text: implementera hantering av databastransaktioner
+- id: LO6
+  text: värdera databasimplementationer utifrån aktuell kontext
+- id: LO7
+  text: reflektera kring hur användande av databaser och datalagring kan påverka individ, organisation
+    och samhälle utifrån etiska perspektiv
+prerequisites:
+  text: 30 hp informationssystem eller motsvarande inklusive 7,5 hp databaser
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: informationssystem
+        - kind: credits
+          min: 7.5
+          field: databaser
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp informationssystem eller motsvarande inklusive 7,5 hp databaser
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - sammanfatta hur NoSQL-databaser fungerar,
+    - beskriva centrala begrepp inom big data.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - tillämpa avancerade tekniker i relationsdatabaser, exempelvis index, vyer, triggers och stored procedures,
+    - utforma och hantera NoSQL-databaser,
+    - implementera hantering av databastransaktioner.
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgången kurs kunna:
+
+    - värdera databasimplementationer utifrån aktuell kontext,
+    - reflektera kring hur användande av databaser och datalagring kan påverka individ, organisation och samhälle utifrån etiska perspektiv
+  content: |-
+    Kursen ger en fördjupning i relationsdatabaser där transaktionshantering och fleranvändarsystem behandlas. Kursen innehåller även fördjupning i SQL med
+
+    övningar i att arbeta med vyer, index, triggers och stored procedures. Vidare behandlas olika typer av NoSQL-databaser med fokus på deras användning i
+
+    applikationer och deras funktionalitet. Kursen tar även upp begreppet big data samt användningsområden olika typer av databaser. Kursen behandlar även etiska aspekter på hur utformning och användande av olika former av databaser och datalagring påverkar individer, organisationer och samhälle.
+  instruction: Kursen ges i form av föreläsningar, seminarier och laborationer.
+  assessment: |-
+    Kursen examineras genom seminarier och inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47301
+  sha256: 526d707a1b14c9e5853256e4849d1fa459a7769eae3e74bfae5a06ff7dca2b1b
+  id: '47301'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.758
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgånge'
+      - score 0.758 < 0.85 (unexplained_ratio 0.239)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

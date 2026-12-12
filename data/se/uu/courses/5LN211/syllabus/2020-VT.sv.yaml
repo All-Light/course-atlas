@@ -1,0 +1,102 @@
+course: 5LN211
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Lingvistik A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Lingvistik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-12-19'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  learning_outcomes: |-
+    Utbildningen syftar till att ge en introduktion till ämnet lingvistik och några av lingvistikens centrala områden.
+
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna det som anges under respektive delkursers kursplaner:
+
+    Delkurs 1: Lingvistik I (5LN225), 7,5 hp.
+
+    Delkurs 2: Fonetik 1 (5LN226), 7,5 hp.
+
+    Delkurs 3: Världens språk (5LN133), 7,5 hp
+
+    Delkurs 4: Språket, individen och samhället (5LN228), 7,5 hp.
+  content: |-
+    Delkurs 1: Lingvistik I (5LN225), 7,5 hp.
+
+    Delkurs 2: Fonetik 1 (5LN226), 7,5 hp.
+
+    Delkurs 3: Världens språk (5LN133), 7,5 hp
+
+    Delkurs 4: Språket, individen och samhället (5LN228), 7,5 hp.
+  instruction: Se respektive delkurser.
+  assessment: |-
+    Se respektive delkurser. För att erhålla betyget VG på hela kursen krävs att detta betyg erhållits på minst 22,5 högskolepoäng i delkurserna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42141
+  sha256: c7475c498c3c5af3a1cb8d0ac2be31d6faeff4613a094372443e347cca3651f6
+  id: '42141'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

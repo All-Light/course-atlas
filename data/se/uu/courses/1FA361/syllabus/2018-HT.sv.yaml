@@ -1,0 +1,105 @@
+course: 1FA361
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Fysik och finans
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-03-08'
+learning_outcomes:
+- id: LO1
+  text: använda fysikaliska koncept och metoder för att lösa problem inom finans
+- id: LO2
+  text: lösa optimeringsproblem med randvillkor
+- id: LO3
+  text: finna optimala kontrollfunktioner för enkla dynamiska system och målfunktionaler
+- id: LO4
+  text: formulera stokastiska differential ekvationer och lösa dem med olika metoder
+- id: LO5
+  text: bedöma validitetsgränser i modeller som använder Gaussiskt vitt brus
+- id: LO6
+  text: analysera tidsserier och ta fram statistiska förutsägelser
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Mekanik III och Kvantfysik
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Mekanik III
+          code: 1FA103
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Mekanik III och Kvantfysik
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - använda fysikaliska koncept och metoder för att lösa problem inom finans,
+    - lösa optimeringsproblem med randvillkor,
+    - finna optimala kontrollfunktioner för enkla dynamiska system och målfunktionaler,
+    - formulera stokastiska differential ekvationer och lösa dem med olika metoder,
+    - bedöma validitetsgränser i modeller som använder Gaussiskt vitt brus,
+    - analysera tidsserier och ta fram statistiska förutsägelser.
+  content: Portföljteori och optimeringsproblem med randvillkor. Relation mellan stokastiska differentialekvationer,
+    Fokker-Plancks och Black-Scholes ekvationer. Regressionsmodeller, tidsserier och statistiska förutsägelser.
+    Bubblor, krascher, "fat tails" och Levy-stabila funktioner. Vägintegraler inom fysiken och finansvärlden.
+    Introdukton till optimal kontrollteori.
+  instruction: Föreläsningar.
+  assessment: Inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35574
+  sha256: 242af820bae04877d15fd2e085e14a760d425dcb8bc6ff57abec724300e27942
+  id: '35574'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

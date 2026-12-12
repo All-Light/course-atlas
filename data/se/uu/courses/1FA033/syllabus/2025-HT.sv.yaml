@@ -1,0 +1,118 @@
+course: 1FA033
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Fusionsenergi och plasmateknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för mekanismer för termonukleär fusion
+- id: LO2
+  text: analysera energiöverskott från fusionsreaktioner och fissionsreaktioner
+- id: LO3
+  text: tillämpa olika modeller för att beskriva plasma i olika situationer
+- id: LO4
+  text: formulera kraven för att ett plasma ska befinna sig i perfekt eller icke-perfekt termodynamisk
+    jämnvikt samt analysera stabiliteten hos detta jämnviktstillstånd och redogöra för de viktigaste plasmainstabiliteterna
+- id: LO5
+  text: redogöra för och värdera olika tekniker för att lagra fusionsplasma
+- id: LO6
+  text: analysera olika energikällors roll i dagens och framtidens energiförsörjning samt beskriva teknik
+    och kostnad utifrån termodynamisk effektivitet och materialval
+prerequisites:
+  text: 120 hp teknik och naturvetenskap inklusive Elektromagnetisk fältteori och Kärnfysik Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik
+      - any_of:
+        - kind: course
+          title: Elektromagnetisk fältteori
+          code: 1FA252
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp teknik och naturvetenskap inklusive Elektromagnetisk fältteori och Kärnfysik
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för mekanismer för termonukleär fusion,
+    - analysera energiöverskott från fusionsreaktioner och fissionsreaktioner,
+    - tillämpa olika modeller för att beskriva plasma i olika situationer,
+    - formulera kraven för att ett plasma ska befinna sig i perfekt eller icke-perfekt termodynamisk jämnvikt samt analysera stabiliteten hos detta jämnviktstillstånd och redogöra för de viktigaste plasmainstabiliteterna,
+    - redogöra för och värdera olika tekniker för att lagra fusionsplasma,
+    - analysera olika energikällors roll i dagens och framtidens energiförsörjning samt beskriva teknik och kostnad utifrån termodynamisk effektivitet och materialval.
+  content: |-
+    Fusionsreaktioner, beskrivning av reaktionstvärsnitt med kvantmekanik, grundläggande plasmafysik, jämvikt och plasmainstabiliteter. Grunderna för kinetisk beskrivning av plasma, magnetisk inneslutning, tokamakfysik, fusionsteknik.
+
+    Olika energikällor och energilagringsmetoder och hur de kan beskrivas i termodynamiska termer: fossila bränslen, biobränsle, vattenkraft, vindkraft, solkraft, kärnkraft, fusionskraft. Batterier, värmelagring, fasövergångslagring, kemisk lagring.
+  instruction: Föreläsningar och lektioner.
+  assessment: |-
+    Muntlig tentamen. Muntlig och skriftlig presentation av hemuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51025
+  sha256: cf67f205531f51c448d8b5b4cd7c54ac7739fd504c5370bbd5ec017c5e3af5f6
+  id: '51025'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

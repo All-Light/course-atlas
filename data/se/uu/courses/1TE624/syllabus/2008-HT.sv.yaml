@@ -1,0 +1,110 @@
+course: 1TE624
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Elektronik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-18'
+learning_outcomes:
+- id: LO1
+  text: analysera frekvensgång och fasgång för passiva och aktiva filter och använda Bodediagram
+- id: LO2
+  text: konstruera förstärkare med hjälp av OP-förstärkare
+- id: LO3
+  text: använda dioder och transistorer i enkla kopplingar
+- id: LO4
+  text: konstruera kombinatoriska nät och sekvensnät med D-vippor
+- id: LO5
+  text: använda ett simuleringsprogram för analys och konstruktion av elektroniska kretsar
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: För godkännande fordras även godkända laborationer
+  credits: 1.0
+prerequisites:
+  text: Elektromagnetism I. Mätteknik. Transformmetoder förutsätts läsas samtidigt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Mätteknik
+          code: 1FA513
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+          concurrent_ok: true
+sections:
+  entry_requirements: Elektromagnetism I. Mätteknik. Transformmetoder förutsätts läsas samtidigt.
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna
+
+    - analysera frekvensgång och fasgång för passiva och aktiva filter och använda Bodediagram
+    - konstruera förstärkare med hjälp av OP-förstärkare
+    - använda dioder och transistorer i enkla kopplingar
+    - konstruera kombinatoriska nät och sekvensnät med D-vippor
+    - använda ett simuleringsprogram för analys och konstruktion av elektroniska kretsar
+  content: Tvåpoler och tvåpolssatsen. Överföringsfunktioner, gränsfrekvens, Bodediagram. Operationsförstärkaren,
+    dioden. Fälteffekt- och bipolära transistorn. Digitala grundkretsar, Boolesk algebra, Karnaughdiagram.
+    Analys och syntes av kombinatoriska kretsar och synkrona sekvenskretsar.
+  instruction: Föreläsningar, lektioner och laborationer
+  assessment: Skriftlig tentamen vid kursens slut (4 hp). För godkännande fordras även godkända laborationer
+    (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15775
+  sha256: 66d66e2fa8a35d60b8f534426ed9a50d0652a441fed10fe87b09fcf7a370b513
+  id: '15775'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

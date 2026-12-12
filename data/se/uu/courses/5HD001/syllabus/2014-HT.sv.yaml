@@ -1,0 +1,105 @@
+course: 5HD001
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Introduktion till hindi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Indologi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-11-13'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  learning_outcomes: |-
+    Utbildningen syftar till att ge en orientering om hindispråkets allmänlingvistiska och sydasiatiska kontext.
+
+    Bakgrundskunskaper för en fortsatt inlärning av hindispråkets fonetik och grammatik samt viss läs- och skrivfärdighet skall
+
+    erhållas liksom kunskaper om den historiska och kulturella bakgrunden till dagens Indien.
+
+    Delkurs 1: se kursplanen för 5HD131 Hindigrammatik 7,5 hp
+
+    Delkurs 2: se kursplan för 5HD132 Hinditext I, 7,5 hp
+  content: |-
+    Kursen består av kurserna
+
+    Delkurs 1: 5HD131 Hindigrammatik I 7,5 hp
+
+    Delkurs 2: 5HD132 Hinditext I 7,5 hp
+  instruction: |-
+    Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna lärandeaktiviteter är avgörande
+
+    för genomförande av kursen. Vid lektionsundervisning med språkliga moment krävs en god förberedelse inför och aktiv
+
+    medverkan vid varje lektionstillfälle.
+  assessment: |-
+    Examination sker genom fortlöpande muntliga eller skriftliga prov inom ramen för undervisningen samt genom muntliga
+
+    och/eller skriftliga prov efter varje moments avslutning.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20354
+  sha256: 8c72e2b6bd62208c9d1a1819387ca80fa16d915af0964de9428868f914e3159c
+  id: '20354'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1: 5HD131 Hindigrammatik I'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

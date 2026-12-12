@@ -1,0 +1,121 @@
+course: 5GN005
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Genusvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Genusvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2011-09-27'
+prerequisites:
+  text: Genomgången kurs Genusvetenskap A eller Feministiska studier A, 30 hp med godkänt resultat
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Genusvetenskap A
+          code: 5GN004
+        - kind: credits
+          min: 30.0
+          field: med godkänt resultat
+sections:
+  entry_requirements: Genomgången kurs Genusvetenskap A eller Feministiska studier A, 30 hp med godkänt
+    resultat
+  learning_outcomes: |-
+    Syftet med kursen är att fördjupa kunskaper om och tillämpa aktuella teorier och metoder inom genusvetenskapen, samt att utveckla och tillämpa förmågan i akademiskt skrivande.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    -kritiskt diskutera och problematisera centrala begrepp, liksom valda teorier och metoder från makt- och genusteoretiska perspektiv
+
+    -självständigt tillämpa centrala riktningar och resonemang inom genusvetenskapen på ett fördjupat sätt
+
+    -författa en vetenskaplig uppsats utifrån grundläggande kunskaper om teori, metod och akribi
+  content: |-
+    I kursen ingår 4 delkurser om 7,5 hp:
+
+    Kursens delar
+
+    B1: Genusteoretisk fördjupning 7,5 hp
+
+    Under denna delkurs ges fördjupade kunskaper i aktuella och centrala forskningsfrågor inom genusvetenskapen och hur dessa tillämpas teoretiskt.
+
+    B2: Tematisk fördjupning 7,5 hp
+
+    Utifrån ett eller flera aktuella teman inom genusvetenskapen ger denna delkurs studenten en fördjupad kunskap i syfte att kritiskt kunna diskutera och reflektera kring centrala forskningsfrågor.
+
+    B3: Metoder i genusvetenskapen 7,5 hp
+
+    Delkursen syftar till att introducera, kritiskt diskutera och tillämpa ett urval av genusvetenskapens vanligaste metoder såväl kvalitativa som kvantitativa.
+
+    B4: Uppsats 7,5 hp
+
+    Delkursen syftar till att ge studenten färdigheter i att tillämpa teoretiska och metodiska kunskaper och färdigheter i form av ett självständigt skriftligt arbete.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och gruppdiskussioner. Alla seminarier
+    är obligatoriska. Icke lärarledda grupparbeten ingår i undervisningen. Studenten förväntas att självständigt
+    delta i seminariediskussionerna och att själv eller tillsammans med andra studenter i kursen ansvara
+    för delar av seminariediskussionerna, genomföra skriftliga och muntliga uppgifter på ett självständigt
+    och kritiskt sätt.
+  assessment: |-
+    Delkurserna 1 till 3: Examinationen sker genom deltagande i seminarier och fortlöpande kunskapskontroll samt avslutande muntligt eller skriftligt prov. Det skriftliga provet kan vara i form av hemskrivningsfrågor och/eller PM.
+
+    Delkurs 4: aktivt deltagande i uppsatsseminarier, framläggande av en självständigt författad uppsats, samt opponering på annan students uppsats.
+
+    Samtliga delkurser bedöms med betygen VG, G eller U.
+
+    För studeranden som underkänts i prov anordnas en omtentamen inom ett par veckor efter ordinarie prov. Vid terminsslut anordnas ett tredje provtillfälle. Den som godkänts i prov får ej undergå förnyat prov för högre betyg.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24070
+  sha256: 0f4a64d390a09181dd4fe2ebc3e2ee74c76fcc2aca3c141a3f2cdf001e5d77b9
+  id: '24070'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''I kursen ingår 4 delkurser om'''
+      - 'modules_sum_to_credits: 37.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

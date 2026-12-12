@@ -1,0 +1,120 @@
+course: 1MB203
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Biologisk mångfald - mönster och processer
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva grundläggande evolutionära processer, så som selektion -evolutionärt svar, genetisk drift
+- id: LO2
+  text: identifiera parametrar i modeller som beskriver evolutionära processer
+- id: LO3
+  text: generalisera och exemplifiera organismvärldens mångfald och mångformighet i ett fylogenetiskt
+    perspektiv
+- id: LO4
+  text: använda och tolka olika fylogenier
+- id: LO5
+  text: diskutera organismers byggnad i förhållande till fysikaliska faktorer
+- id: LO6
+  text: illustrera mångfalden och mångformigheten i biologiska system
+modules:
+- name: Teori
+  credits: 3.0
+- name: Projekt
+  credits: 2.0
+prerequisites:
+  text: Introduktion till bioteknik och bioinformatik. Cellbiologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: bioinformatik
+          code: 3MR103
+      - any_of:
+        - kind: course
+          title: Cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+sections:
+  entry_requirements: Introduktion till bioteknik och bioinformatik. Cellbiologi.
+  learning_outcomes: |-
+    Kursen syftar dels till att ge studenterna en insikt om den mångfald och mångformighet som existerar på alla organisationsnivåer inom biologin (molekyler, celler, organismer, populationer, ekosystem), dels till att ge kunskaper om de processer som genererar och bibehåller denna mångfald, och de observerbara mönster dessa ger upphov till.
+
+    Efter kursen ska studenten kunna
+
+    - beskriva grundläggande evolutionära processer, så som selektion -evolutionärt svar, genetisk drift
+
+    - identifiera parametrar i modeller som beskriver evolutionära processer
+
+    - generalisera och exemplifiera organismvärldens mångfald och mångformighet i ett fylogenetiskt perspektiv
+
+    - använda och tolka olika fylogenier
+
+    - diskutera organismers byggnad i förhållande till fysikaliska faktorer
+
+    - illustrera mångfalden och mångformigheten i biologiska system
+  content: |-
+    - Populationsgenetik och evolutionsteori; selektion, adaptation, genetisk drift. Makroevolution.
+    - Form och funktion, skalningseffekter (allometri), biomekaniska grunder.
+    - Artbegrepp och artbildning. Fylogenianalys. Tolkning av egenskaper på en fylogeni.
+    - Organismvärlden, i tid och rum; Reproduktionssystem;
+    - Bevarandebiologi, hållbar utveckling. Bioteknologiska tillämpningar (t.ex. antibiotikaresistens, bioprospektering)
+  instruction: Undervisningen ges som teori i form av föreläsningar och demonstrationer, samt ett projektarbete
+    för att belysa mångfalden och mångformigheten i biologiska system.
+  assessment: Teoridelen omfattar en skriftlig tentamen i slutet av kursen. Projektarbetet redovisas gruppvis
+    muntligen och skriftligen. Teori 3 hp; projekt 2 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=16490
+  sha256: 35617bd4c17c193da025e686534f85920814699fc482b07b7b1f32e817cd6dfe
+  id: '16490'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.5)

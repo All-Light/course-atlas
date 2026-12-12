@@ -1,0 +1,140 @@
+course: 3FF042
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: Farmaceutisk bioinformatik för läkemedelsutveckling
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Farmaceutisk vetenskap
+    progression: A1N
+  - field: Läkemedelsutveckling
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2023-10-12'
+learning_outcomes:
+- id: LO1
+  text: beskriva bioinformatiska verktyg och metoder och förklara hur de kan användas inom läkemedelsforskning
+- id: LO2
+  text: använda bio- och kemoinformatiska programvaror, t.ex. för sekvensanalys, expressionsanalys, och
+    struktur-aktivitetsbaserade metoder
+- id: LO3
+  text: konfigurera, populera och extrahera information med hjälp av relationsdatabaser och Structured
+    Query Language (SQL)
+- id: LO4
+  text: lokalisera relevant information i biologiska och kemiska databaser
+- id: LO5
+  text: beskriva, träna, validera och använda maskininlärning och djupinlärning baserad på biokemiska
+    data
+- id: LO6
+  text: beskriva och utföra grundläggande sekvensanalys
+- id: LO7
+  text: beskriva systembiologiska frågeställningar och konstruera biologiska nätverk
+prerequisites:
+  text: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, kemi, läkemedelsutveckling, naturvetenskap
+    och/eller teknik. Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: biomedicin
+      - any_of:
+        - kind: course
+          title: läkemedelsutveckling
+          code: 3FK229
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 hp varav 120 hp inom biomedicin, farmaceutisk vetenskap, kemi, läkemedelsutveckling,
+    naturvetenskap och/eller teknik. Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Studenten ska efter avslutad kurs kunna:
+
+    - beskriva bioinformatiska verktyg och metoder och förklara hur de kan användas inom läkemedelsforskning
+    - använda bio- och kemoinformatiska programvaror, t.ex. för sekvensanalys, expressionsanalys, och struktur-aktivitetsbaserade metoder
+    - konfigurera, populera och extrahera information med hjälp av relationsdatabaser och Structured Query Language (SQL)
+    - lokalisera relevant information i biologiska och kemiska databaser
+    - beskriva, träna, validera och använda maskininlärning och djupinlärning baserad på biokemiska data
+    - beskriva och utföra grundläggande sekvensanalys
+    - beskriva systembiologiska frågeställningar och konstruera biologiska nätverk
+  content: Kursen innehåller teori och metoder för bioinformatisk analys samt grunderna för hur bioinformatiska
+    verktyg kan användas för att lösa problem inom farmaceutiskt område. Kursen innehåller introduktion
+    och historik till farmaceutisk bioinformatik, representation av biologiska och kemiska data i datorer,
+    biologiska och kemiska databaser. Kursen börjar med en kort och intensiv introduktion till Linux samt
+    arbete med datorkluster. Kursen innehåller därutöver teori och metoder för analys av experimentella
+    biologiska data, sekvensanalys, expressionsanalys, prediktiv modellering, validering av modeller,
+    struktur-aktivitetsanalyser, djupinlärning och applikationer inom farmaceutisk bioinformatik. För
+    storskaliga analyser används högpresterande datorresurser.
+  instruction: 'Undervisningen sker i form av föreläsningar och datorövningar. Obligatoriska moment: datorlaborationer
+    och inlämningsuppgifter. Kursen ges på engelska.'
+  assessment: Skriftlig tentamen sker i slutet av kursen. För godkänd kurs krävs, förutom godkänd tentamen
+    (4,5 hp), godkänt resultat på obligatoriska moment (1+1+1 hp). Möjlighet att komplettera icke godkända
+    obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats. Om särskilda
+    skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student
+    examineras på annat sätt. Särskilda skäl kan t. ex. vara besked om särskilt pedagogiskt stöd från
+    universitetets samordnare.
+  other_directives: Kursen kan inte ingå i examen tillsammans med kurserna Farmaceutisk bioinformatik
+    3FF575 eller 8FF575, Farmaceutisk bioinformatik med Sekvensanalys 3FF276, då innehållet delvis är
+    detsamma.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49692
+  sha256: bfa653960880ca5209477b0e2b8165f6320d825b3f240f44ab59bafde20205a1
+  id: '49692'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.5 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

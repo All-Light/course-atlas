@@ -1,0 +1,85 @@
+course: 5MU035
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Editionsteknik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: estle976
+  'on': '2009-10-05'
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1)
+  learning_outcomes: Efter genomgången kurs skall studenten behärska grunderna i musikalisk editionsteknik
+    och moderna notationskonventioner och kunna förbereda en kritisk utgåva av musik från perioden 1600
+    – 1900.
+  content: |-
+    I kursen ingår följande inslag:
+
+    - översikt över några tongivande utgåvor och de synsätt som legat till grund för olika utgåvor av äldre musik
+
+    - genomgång av moderna notationsskonventioner
+
+    - genomgång av historiska notationskonventioner, 1600–1900, och problem vid överföringen till modern notskrift
+
+    - textkritisk metod: utval och värdering av källor; utformning av editionsprinciper och kritisk kommentar
+
+    - praktiska övningar med att förbereda utgåvor av äldre verk
+  instruction: Webbaserad undervisning, med inläsning av lektioner och kurslitteratur samt praktiska övningsuppgifter.
+  assessment: Inlämning av två självständigt utförda editionsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19574
+  sha256: 03d7721d8f208f54c12394688c25281238001e269bcafd93c578af4880074897
+  id: '19574'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

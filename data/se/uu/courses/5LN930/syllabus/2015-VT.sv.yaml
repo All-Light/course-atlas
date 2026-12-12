@@ -1,0 +1,95 @@
+course: 5LN930
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: 'Lingvistik: självständigt arbete'
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Lingvistik
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-03-06'
+prerequisites:
+  text: Kandidatexamen med lingvistik som huvudområde
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen med lingvistik som huvudområde
+  learning_outcomes: |-
+    Studenten ska genomföra en empirisk studie inom lingvistik, som
+
+    visar förmåga att kritisk, självständigt och kreativt identifiera och formulera en vetenskaplig frågeställning med relevans inom området,
+
+    visar fördjupad teori- och metodkunskap inom det specifika ämnet inom lingvistik som arbetet omfattar,
+
+    visar förmåga att planera och genomföra ett vetenskapligt forskningsarbete inom givna tidsramar,
+
+    visar förmåga att skriftligt klart redogöra för en vetenskaplig undersökning enligt givna mallar och med användande av fackterminologi,
+
+    visar förmåga att muntligt diskutera ett annat vetenskapligt arbete på motsvarande nivå, och
+
+    visar förmåga att muntligt presentera och försvara det egna arbetet enligt gängse normer.
+  content: |-
+    Kursen består av ett självständigt arbete i form av en uppsats, som redovisar ett studium av ett urval av vetenskaplig litteratur och en genomförd empirisk undersökning.
+
+    Det specifika ämnet för det självständiga arbetet bestäms i samråd med kursansvarig och handledare. Endast uppsatsämne för vilka handledning kan erbjudas godkännes.
+  instruction: Undervisning ges i form av handledning. Denna handledning kan genomföras såväl individuellt
+    som i grupp.
+  assessment: |-
+    Examination sker i form av ventilering och försvar av den egna uppsatsen om ca 30-60 sidor, samt opposition av annan uppsats. Formen för det senare kan variera beroende på om aktuella uppsatser finns tillgängliga. Uppsatsen skrivs på engelska eller svenska. Ventilering sker på engelska eller svenska. Efter ventilering har studenten en med examinator överenskommen tid (normalt två-tre veckor) att inkomma med en slutversion av det självständiga arbetet, där de synpunkter som inkommit vid ventilering kunnat beaktas.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte medtagas i examen tillsammans med 5LN920.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38045
+  sha256: 6e50e47becb531f2c1504ce01644702fd3e9cb7103a234ac2079d38ed24761bb
+  id: '38045'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - score 0.05 < 0.85 (residual_ratio 0.6)

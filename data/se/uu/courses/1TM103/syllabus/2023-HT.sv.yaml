@@ -1,0 +1,119 @@
+course: 1TM103
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Strukturoptimering för additiv tillverkning I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialteknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: identifiera olika klasser av strukturell optimering som adresserar storlek, form och topologi
+- id: LO2
+  text: förklara konceptet med designvariabler, begränsningar och målfunktioner i ett optimeringsproblem
+- id: LO3
+  text: formulera konstruktionsuppgifter med enkla bärande strukturer som optimeringsproblem
+- id: LO4
+  text: numeriskt lösa enkla storleksoptimeringsproblem
+- id: LO5
+  text: implementera optimeringsalgoritmer
+modules:
+- name: Projektarbete
+  credits: 2.0
+- name: Inlämningsuppgift
+  credits: 2.0
+- name: Laboration
+  credits: 1.0
+prerequisites:
+  text: 120 hp varav 90 hp teknik/naturvetenskap inklusive grundkurs i hållfasthetslära. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: hållfasthetslära
+          candidates:
+          - 1TE607
+          - 1TE635
+          - 1TE654
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp teknik/naturvetenskap inklusive grundkurs i hållfasthetslära.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera olika klasser av strukturell optimering som adresserar storlek, form och topologi,
+    - förklara konceptet med designvariabler, begränsningar och målfunktioner i ett optimeringsproblem,
+    - formulera konstruktionsuppgifter med enkla bärande strukturer som optimeringsproblem,
+    - numeriskt lösa enkla storleksoptimeringsproblem,
+    - implementera optimeringsalgoritmer.
+  content: Målfunktioner, begränsningar, optimeringsalgoritmer, numerisk implementering och problemlösning.
+  instruction: Föreläsningar, laborationer och projektarbete.
+  assessment: |-
+    Projektarbete (2 hp), inlämningsuppgift (2 hp) och laboration (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47630
+  sha256: 3f6d1219e58c2e14c26c27838ab8745ac9ab1a5278ebc49f201c085ad5d37e01
+  id: '47630'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.483
+      decision: review
+      reasons:
+      - score 0.483 < 0.85 (residual_ratio 0.278)

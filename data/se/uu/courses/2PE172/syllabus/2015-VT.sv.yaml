@@ -1,0 +1,106 @@
+course: 2PE172
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Pedagogik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-12-10'
+learning_outcomes:
+- id: LO1
+  text: kan jämföra några inom ämnet vanliga forskningsstrategier och deras grundantaganden, användningsområden
+    och tekniker och utifrån en given problemställning motivera val av strategi
+- id: LO2
+  text: kan känna till några inom ämnet förekommande analysmetoder och utifrån en given problemställning
+    motivera val av analysmetod
+- id: LO3
+  text: självständigt kan genomföra ett vetenskapligt arbete och i ett sådant integrera och använda förvärvade
+    kunskaper, visa ett vetenskapligt kritiskt förhållningssätt, hantera vetenskapliga teorier och metoder
+    samt avrapportera och försvara arbetet
+prerequisites:
+  text: Pedagogik A 30 hp och Pedagogik B 22,5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pedagogik A
+          code: 4PE301
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Pedagogik B
+          code: 4PE302
+          credits: 22.5
+sections:
+  entry_requirements: Pedagogik A 30 hp och Pedagogik B 22,5 hp.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande ha inhämtat fördjupade kunskaper och färdigheter, så att hon/han
+
+    - kan jämföra några inom ämnet vanliga forskningsstrategier och deras grundantaganden, användningsområden och tekniker och utifrån en given problemställning motivera val av strategi
+    - kan känna till några inom ämnet förekommande analysmetoder och utifrån en given problemställning motivera val av analysmetod
+    - självständigt kan genomföra ett vetenskapligt arbete och i ett sådant integrera och använda förvärvade kunskaper, visa ett vetenskapligt kritiskt förhållningssätt, hantera vetenskapliga teorier och metoder samt avrapportera och försvara arbetet
+  content: |-
+    Kursen består av tre delar, Metod C1, 7,5 hp, Metod C2, 7,5 hp och examensarbete, 15 hp.
+
+    Huvudsakligt innehåll:
+
+    - undersökningsplanering och datainsamlingsmetoder i vetenskapligt arbete
+    - analys och rapportering i vetenskapligt arbete
+    - ämnes- och metodfördjupning i anslutning till examensarbetet
+  instruction: Lektioner, seminarier, laborationer, handledning i anslutning till examensarbetet, examensarbete.
+  assessment: Examination sker genom skriftliga prov, muntliga och skriftliga redovisningar samt opposition
+    och närvaro vid 80 procent av seminarierna. Examensarbetet examineras genom offentlig granskning vid
+    seminarium. Betygskriterier redovisas i separat dokument.
+  other_directives: Kursen kan ingå i huvudområdet pedagogik i kandidat- och magisterexamen, men kan inte
+    ingå i en examen tillsammans med Pedagogik med inriktning mot personalutveckling C.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30624
+  sha256: 29d5910d0ed02c0bf60706f663a4cd4cf1fa04b2d88e477d0721f8bc161ddebd
+  id: '30624'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av tre delar, Metod C1'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

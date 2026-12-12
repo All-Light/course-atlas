@@ -1,0 +1,116 @@
+course: 2PE048
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Examensarbete i pedagogiskt ledarskap
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Pedagogiskt ledarskap
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Utbildningsvetenskapliga fakultetsnämnden
+  'on': '2010-06-15'
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp samt kurser inom masterprogram i pedagogiskt ledarskap motsvarande
+    22,5 hp inom huvudområdet och 22,5 hp färdighetskurser i vetenskapsteori, metod och aktuell forskning
+    inom huvudområdet.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: huvudområdet
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: färdighetskurser i vetenskapsteori
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp samt kurser inom masterprogram i pedagogiskt
+    ledarskap motsvarande 22,5 hp inom huvudområdet och 22,5 hp färdighetskurser i vetenskapsteori, metod
+    och aktuell forskning inom huvudområdet.
+  learning_outcomes: |-
+    Efter avslutat examensarbete ska kursdeltagaren självständigt
+
+    -kunna utföra en vetenskaplig studie med relevans för huvudområdet pedagogiskt ledarskap, vari ingår att:
+
+    avgränsa och motivera ett vetenskapligt problem
+
+    välja teoretisk ansats och metodangrepp för att undersöka en vetenskaplig problemställning
+
+    söka och redovisa tidigare forskning och annan relevant litteratur i anslutning till en vetenskaplig problemställning
+
+    genomföra en vetenskaplig undersökning samt
+
+    analysera, tolka och sammanställa ett datamaterial
+
+    -med god språklig förmåga kunna presentera ett vetenskapligt arbete, som ger ett bidrag till kunskapen inom det aktuella området
+
+    -kunna försvara ett eget vetenskapligt arbete genom att bemöta kvalificerade synpunkter på det
+
+    -kunna bidra med kvalificerade synpunkter på andras examensarbeten samt i andra forskningsorienterade diskussioner
+
+    -i relation till samtliga faser av ett vetenskapligt arbete visa ett etiskt förhållningssätt.
+  content: Fördjupad teoretisk och metodologisk kunskap i anslutning till examensarbetet. Deltagande vid
+    minst tre tillfällen i högre seminarier inom pedagogiska institutionen eller inom utbildningsvetenskaplig
+    fakultet.
+  instruction: Examensarbetet bedrivs som ett självständigt arbete under handledning. Till kursen hör
+    också ett aktivt deltagande i såväl masterprogrammets seminarier för examensarbeten som i forskningsseminarier.
+  assessment: Bedömningen av examensarbetet baseras på dess vetenskapliga kvalitet, försvar av det egna
+    arbetet samt opposition på ett annat arbete. Vidare krävs en aktiv närvaro vid masterprogrammets seminarier
+    för examensarbeten samt att man vid minst ett tillfälle fungerat som opponent. Dessutom ska kursdeltagaren
+    ha deltagit vid minst tre tillfällen i högre seminarier inom pedagogiska institutionen eller inom
+    utbildningsvetenskaplig fakultet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21658
+  sha256: 30470832bb44a7ef6cf374e46ba8f1b476d393614f626dd4a1423e81eb88c402
+  id: '21658'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

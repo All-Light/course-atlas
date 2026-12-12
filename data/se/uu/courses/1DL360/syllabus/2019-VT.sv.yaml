@@ -1,0 +1,127 @@
+course: 1DL360
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Informationsutvinning I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: förklara olika metoder att utvinna förädlad information ur stora datamängder, både i teori och
+    i praktisk tillämpning
+- id: LO2
+  text: använda dessa metoder med lämpliga verktyg
+- id: LO3
+  text: utvärdera och jämföra olika metoders lämplighet
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Uppgifter som redovisas muntligt och skriftligt
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 30 hp matematik, inklusive matematisk statistik, och 45 hp datavetenskap och/eller
+    teknik, inklusive Databasteknik I och en fortsättningskurs i programmering. Algoritmer och datastrukturer
+    I rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 30 hp matematik
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer I
+          code: 1DL210
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 30 hp matematik, inklusive matematisk statistik, och 45 hp datavetenskap
+    och/eller teknik, inklusive Databasteknik I och en fortsättningskurs i programmering. Algoritmer och
+    datastrukturer I rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara olika metoder att utvinna förädlad information ur stora datamängder, både i teori och i praktisk tillämpning
+    - använda dessa metoder med lämpliga verktyg
+    - utvärdera och jämföra olika metoders lämplighet.
+  content: |-
+    Introduktion till informationsutvinning och dess terminologi, översikt över olika typer av data och dess egenskaper, en översikt över olika metoder för att utforska och visualisera stora datamängder, introduktion till klassificeringsmetoder, introduktion till klustringsmetoder, introduktion till associationsanalys, hantering av personlig integritet inom området informationsutvinning.
+
+    Ämnena behandlas både teoretiskt och praktiskt genom laborationer där utvalda metoder implementeras och testas på typiska datamängder.
+  instruction: Föreläsningar, seminarier, laborationer och inlämningsuppgifter. Gästföreläsning.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och uppgifter som redovisas muntligt och skriftligt (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38732
+  sha256: 3e6dc95c1fbe028908d82929313ea8bb2c60d69aeb615c45cb5fc736249a74de
+  id: '38732'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.564
+      decision: review
+      reasons:
+      - score 0.564 < 0.85 (residual_ratio 0.257)

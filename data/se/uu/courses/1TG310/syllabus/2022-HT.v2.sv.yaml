@@ -1,0 +1,113 @@
+course: 1TG310
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Fasta tillståndets fysik II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kvantteknologi
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för sambanden mellan ett kristallint ämnes elektronstruktur och dess magnetiska, dielektriska
+    och supraledande egenskaper
+- id: LO2
+  text: bedöma giltigheten för och använda några standardmodeller för beskrivning av polarisation, magnetisering
+    och supraledning hos i fasta kroppar
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Laborationskurs
+  credits: 1.0
+prerequisites:
+  text: 120 hp. Fasta tillståndets fysik I ska vara genomgången. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Fasta tillståndets fysik I ska vara genomgången. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för sambanden mellan ett kristallint ämnes elektronstruktur och dess magnetiska, dielektriska och supraledande egenskaper.
+    - bedöma giltigheten för och använda några standardmodeller för beskrivning av polarisation, magnetisering och supraledning hos i fasta kroppar.
+  content: |-
+    Dielektriska egenskaper: Källor till polarisation i olika frekvensområden, inre fält och depolarisation, mikroskopiska teorier för polarisation.
+
+    Paramagnetism och magnetisk ordning: Kvantteori för dia- och paramagnetism, utbytesväxelverkan, magnetisk ordning: ferro-, ferri och antiferromagnetism, magnoner, anisotropi och domänbildning, hårda och mjuka ferromagnetiska material.
+
+    Supraledning: Fenomenologisk beskrivning, BCS-teori, supraledningens termodynamik, Londonekvationen, supraledning i tunna filmer, supraledare typ I och II, flödeskvantisering, elektrontunnling, Josephsoneffekt.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut, 4 hp, laborationskurs, 1 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46030
+  sha256: 79ff51a2db1b61922b5d0b17d0be6d11430a8891e674714dcb8e6a35b6a78f95
+  id: '46030'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

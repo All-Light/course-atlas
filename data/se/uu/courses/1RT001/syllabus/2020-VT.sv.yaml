@@ -1,0 +1,134 @@
+course: 1RT001
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Matematisk modellering av fotboll
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1N
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-06-12'
+learning_outcomes:
+- id: LO1
+  text: identifiera statistiska samband och visualisera data med t.ex. passningsnätverk och s.k. värmekartor
+- id: LO2
+  text: utveckla och anpassa modeller för förväntat antal mål och "action value" med hjälp av logistisk
+    regression, neurala nätverk och andra klassificerare
+- id: LO3
+  text: implementera simuleringar av fotbollsmatcher, såsom Poissonmodeller av antal mål, Markovmodeller
+    av spelarpositioner och modeller av rörelser baserade på självgående partiklar
+- id: LO4
+  text: utföra matchanalys med användning av spelares position och hastighet, samt laguppställningar,
+    baserat på spårningsdata
+- id: LO5
+  text: utföra taktisk analys med användning av konditionsdata och arbetsbelastningsdata
+prerequisites:
+  text: 120 hp inklusive sannolikhetslära och statistik, Linjär algebra II, envariabelanalys och grundläggande
+    programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: sannolikhetslära
+          code: 2ST080
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive sannolikhetslära och statistik, Linjär algebra II, envariabelanalys
+    och grundläggande programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera statistiska samband och visualisera data med t.ex. passningsnätverk och s.k. värmekartor.
+    - utveckla och anpassa modeller för förväntat antal mål och "action value" med hjälp av logistisk regression, neurala nätverk och andra klassificerare.
+    - implementera simuleringar av fotbollsmatcher, såsom Poissonmodeller av antal mål, Markovmodeller av spelarpositioner och modeller av rörelser baserade på självgående partiklar.
+    - utföra matchanalys med användning av spelares position och hastighet, samt laguppställningar, baserat på spårningsdata.
+    - utföra taktisk analys med användning av konditionsdata och arbetsbelastningsdata.
+  content: 'Verktyg för dataanalys av fotboll med tillämpningar inom professionella fotbollsklubbar, nationella
+    fotbollsorganisationer och media. Kursen täcker den tekniska kunskap som krävs för att inom detta
+    område bidra till fotbollsorganisation: grundläggande statistiska metoder och visualisering, datakällor
+    och molnberäkningar, standarder för hantering och lagring av data, klassificering och regression,
+    förväntade mål och "action value"-modeller, logistisk regression, neurala nätverk och andra maskininlärningsmodeller
+    tillämpade på fotboll, grundläggande analysmetoder för spårningsdata, simuleringsmetoder, spelplanskontroll.
+    Praktiska exempel som studeras i kursen kommer främst från fotboll, med fokus på praktiska tillämpningar
+    inom fotbollsorganisationer såsom skapande av prestationsmått för spelare och lag. Hur data och modeller
+    kan användas för att kommunicera med tränare, talangscouter, sportchefer, spelare och fans.'
+  instruction: Föreläsningar, datorövningar, återkoppling på kortare övningar samt handledning av grupparbete.
+  assessment: |-
+    Kortare uppgifter under datorövningar, inklusive att skapa en "före- och efter match"-rapport. Muntlig presentation av projektarbete i grupp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning. SAMT på engelska.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43509
+  sha256: 84ace7f7cfd426d396fd23a6821d2cc375acac1e62677dee34f6e036667467db
+  id: '43509'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

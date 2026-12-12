@@ -1,0 +1,114 @@
+course: 1FA225
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Teoretisk astrofysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-05-06'
+learning_outcomes:
+- id: LO1
+  text: förklara hur elektromagnetisk strålning skapas
+- id: LO2
+  text: förklara hur strålning transporterar energi genom olika astronomiska objekt
+- id: LO3
+  text: förklara utseendet av spektra från olika astronomiska objekt i olika våglängdsområden
+- id: LO4
+  text: redogöra för de metoder och tekniker som används för att detektera strålning från objekt i olika
+    våglängdsområden
+- id: LO5
+  text: utföra beräkningar relaterade till strålningens växelverka med materien
+modules:
+- name: Skriftlig tentamen efter kursens slut, motsvarande
+  credits: 7.0
+- name: Godkända laborationer, motsvarande
+  credits: 1.5
+- name: Inlämningsuppgifter, motsvarande
+  credits: 1.5
+prerequisites:
+  text: 120 hp varav matematik 30 hp och fysik 60 hp, Astrofysik I eller motsvarande förkunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Astrofysik I
+          code: 1FA204
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp varav matematik 30 hp och fysik 60 hp, Astrofysik I eller motsvarande förkunskaper.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - förklara hur elektromagnetisk strålning skapas
+    - förklara hur strålning transporterar energi genom olika astronomiska objekt
+    - förklara utseendet av spektra från olika astronomiska objekt i olika våglängdsområden
+    - redogöra för de metoder och tekniker som används för att detektera strålning från objekt i olika våglängdsområden
+    - utföra beräkningar relaterade till strålningens växelverka med materien
+  content: |-
+    Introduktion till strålningstransportteori: Skapande och transport av elektromagnetisk strålning. Växelverkan mellan strålning och materia (absorption och spridning mot atomer och stoftpartiklar). Introduktion till hydrodynamik (inkl. effekter av gravitation). Strålningstransport, gasdynamik, stjärndynamik som specialfall av Boltzmanns transport ekvation. Tillämpningar på modellering/tolkning av strålnings- dynamiska processer inom astrofysiken, speciellt stjärnor och det interstellära mediet.
+
+    Utvalda fördjupningsexempel, t.ex. spektrallinjebildning i stjärnatmosfärer, massutflöden från stjärnor och det interstellära mediets dynamik. Sambandet fundamental teori och astrofysikalisk modellering.
+  instruction: Föreläsningar, inlämningsuppgifter, datorlaboration samt individuella presentationer på
+    valda delar av kursen.
+  assessment: Skriftlig tentamen efter kursens slut, motsvarande 7 hp. Godkända laborationer, motsvarande
+    1,5 hp och inlämningsuppgifter, motsvarande 1,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17855
+  sha256: 5b210cad37389569ca0b26c541c641ee29c4a96caafbd5206c13e21dfd816aec
+  id: '17855'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

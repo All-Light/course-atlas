@@ -1,0 +1,133 @@
+course: 1TE765
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Kraftelektronik I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1N
+  - field: Förnybar elproduktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-04'
+learning_outcomes:
+- id: LO1
+  text: förklara det statiska och dynamiska beteendet hos grundläggande halvledarkomponenter för kraftelektronik
+- id: LO2
+  text: förklara principen för ostyrda likriktare och beräkna prestandaparametrar från medelvärden, RMS-värden
+    och toppvärden av de relaterade kretsparametrarna
+- id: LO3
+  text: beräkna övertoner i ingångs- och utgångsströmmar vid likriktning
+- id: LO4
+  text: konstruera och analysera olika typer av switchade DC-DC omvandlare
+- id: LO5
+  text: redogöra för styrningen av effektomvandlare med hjälp av pulsbreddsmodulering (PWM)
+- id: LO6
+  text: beskriva den grundläggande funktionsprincipen för switchade växelriktare
+- id: LO7
+  text: simulera enkla kraftelektronikkretsar med mjukvara som Spice eller MATLAB/Simulink
+- id: LO8
+  text: utföra experiment med omvandlare och jämföra med teoretiska förutsägelser och simuleringar
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Laborationer
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive grundläggande kunskaper i kretsteori, elektronik,
+    transformmetoder (spec. Fourierserier) och elkraftteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektronik
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: elkraftteknik
+          code: 1TE655
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive grundläggande kunskaper i kretsteori,
+    elektronik, transformmetoder (spec. Fourierserier) och elkraftteknik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara det statiska och dynamiska beteendet hos grundläggande halvledarkomponenter för kraftelektronik,
+    - förklara principen för ostyrda likriktare och beräkna prestandaparametrar från medelvärden, RMS-värden och toppvärden av de relaterade kretsparametrarna,
+    - beräkna övertoner i ingångs- och utgångsströmmar vid likriktning,
+    - konstruera och analysera olika typer av switchade DC-DC omvandlare,
+    - redogöra för styrningen av effektomvandlare med hjälp av pulsbreddsmodulering (PWM),
+    - beskriva den grundläggande funktionsprincipen för switchade växelriktare,
+    - simulera enkla kraftelektronikkretsar med mjukvara som Spice eller MATLAB/Simulink,
+    - utföra experiment med omvandlare och jämföra med teoretiska förutsägelser och simuleringar.
+  content: 'Översikt av halvledarkomponenter för kraftelektronik: dioder, tyristorer, transistorer (BJT,
+    MOSFET och IGBT). Likriktare: enfas och trefas diodlikriktare med olika typer av last, medelvärdesuteffekt,
+    prestandaparametrar, övertonsanalys. Switchade DC-DC-omvandlare: konstruktion, analys och styrning
+    av step-down (Buck), step-up (Boost), Buck-Boost och fullbryggsomvandlare. PWM, egenskaper av kontrollerbara
+    switchar, kontinuerlig och diskontinuerlig strömmodus. Switchade DC-AC-omvandlare: grundläggande begrepp,
+    sinusformad PWM.'
+  instruction: Föreläsningar, lektioner, laborationer inkluderande simuleringar.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och laborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med 1TE300 Kraftelektronik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42970
+  sha256: 22ec8c07bd8d77359c706b4564a85835cf89b45d4169a5527a7faad76735d155
+  id: '42970'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

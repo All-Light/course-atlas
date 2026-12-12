@@ -1,0 +1,106 @@
+course: 2PE382
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Pedagogik med inriktning mot vuxna och arbetsliv C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Pedagogiska institutionens styrelse
+  'on': '2008-10-14'
+learning_outcomes:
+- id: LO1
+  text: kan jämföra några inom ämnet vanliga forskningsstrategier och deras grundantaganden, användningsområden
+    och tekniker och utifrån en given problemställning motivera val av strategi
+- id: LO2
+  text: kan känna till några inom ämnet förekommande analysmetoder och utifrån en given problemställning
+    motivera val av analysmetod
+- id: LO3
+  text: självständigt kan genomföra ett vetenskapligt arbete och i ett sådant integrera och använda förvärvade
+    kunskaper, visa ett vetenskapligt kritiskt förhållningssätt, hantera vetenskapliga teorier och metoder
+    samt avrapportera och försvara arbetet
+prerequisites:
+  text: För att bli antagen krävs minst 80 p/120 hp varav Pedagogik med inriktning mot personalutveckling
+    40 p/60 hp (B-nivå) eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+    equivalent_ok: true
+sections:
+  entry_requirements: För att bli antagen krävs minst 80 p/120 hp varav Pedagogik med inriktning mot personalutveckling
+    40 p/60 hp (B-nivå) eller motsvarande.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande ha inhämtat fördjupade kunskaper och färdigheter, så att hon/han
+
+    - kan jämföra några inom ämnet vanliga forskningsstrategier och deras grundantaganden, användningsområden och tekniker och utifrån en given problemställning motivera val av strategi
+    - kan känna till några inom ämnet förekommande analysmetoder och utifrån en given problemställning motivera val av analysmetod
+    - självständigt kan genomföra ett vetenskapligt arbete och i ett sådant integrera och använda förvärvade kunskaper, visa ett vetenskapligt kritiskt förhållningssätt, hantera vetenskapliga teorier och metoder samt avrapportera och försvara arbetet.
+  content: |-
+    Kursen består av tre delar, Metod C1, 7,5 hp, Metod C2, 7,5 hp och examensarbete, 15 hp
+
+    Huvudsakligt innehåll:
+
+    - undersökningsplanering och datainsamlingsmetoder i vetenskapligt arbete
+    - analys och rapportering i vetenskapligt arbete
+    - ämnes- och metodfördjupning i anslutning till examensarbetet
+  instruction: Lektioner, seminarier, laborationer, handledning i anslutning till examensarbetet, examensarbete.
+  assessment: Examination sker genom skriftliga prov, muntliga och skriftliga redovisningar samt opposition
+    och närvaro vid 80 procent av seminarierna. Examensarbetet examineras genom offentlig granskning vid
+    seminarium. Betygskriterier redovisas i separat dokument
+  other_directives: |-
+    Kursen kan ingå i huvudområdet pedagogik i kandidat- och magisterexamen, men kan inte ingå i en examen tillsammans med Pedagogik C.
+
+    Som tilläggsinformation rapporteras också betyg enligt den sjugradiga skalan A, B, C, D, E, Fx, F.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17931
+  sha256: 7921ecbd902d9c2c80225c7f71823d135560ab46697978622da94e2df68b874b
+  id: '17931'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av tre delar, Metod C1'''
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

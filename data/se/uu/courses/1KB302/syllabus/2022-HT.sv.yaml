@@ -1,0 +1,122 @@
+course: 1KB302
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Fysik för kemister
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Kemi
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-12'
+learning_outcomes:
+- id: LO1
+  text: förklara sambanden mellan energi, kraft och rörelse samt lösa modellproblem baserade på dessa
+    samband
+- id: LO2
+  text: definiera grundläggande storheter inom elektrostatiken samt lösa problem inom elektrostatik av
+    relevans för kemi
+- id: LO3
+  text: dra slutsatser om trender i molekylers vibrationer utifrån teorier om periodisk rörelse
+- id: LO4
+  text: resonera kring de grundläggande begreppen och sambanden inom vågrörelselära samt tillämpa dessa
+    på modellproblem
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen och motsvarar
+  credits: 4.0
+- name: Laborationerna motsvarar
+  credits: 1.0
+prerequisites:
+  text: 15 hp kemi inklusive minst 5 hp från Kemiska principer I/Grundläggande kemi 10 hp eller Kemins
+    grunder och principer. Genomgångna ytterligare 15 hp kurser i kemi och Linjär algebra och geometri
+    I 5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: kemi
+        - kind: course
+          title: Grundläggande kemi
+          unresolved: true
+        - kind: course
+          title: Kemins grunder och principer
+          code: 1KB013
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: kurser i kemi
+      - any_of:
+        - kind: course
+          title: Linjär algebra och geometri I
+          unresolved: true
+          credits: 5.0
+sections:
+  entry_requirements: 15 hp kemi inklusive minst 5 hp från Kemiska principer I/Grundläggande kemi 10 hp
+    eller Kemins grunder och principer. Genomgångna ytterligare 15 hp kurser i kemi och Linjär algebra
+    och geometri I 5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - förklara sambanden mellan energi, kraft och rörelse samt lösa modellproblem baserade på dessa samband
+    - definiera grundläggande storheter inom elektrostatiken samt lösa problem inom elektrostatik av relevans för kemi.
+    - dra slutsatser om trender i molekylers vibrationer utifrån teorier om periodisk rörelse
+    - resonera kring de grundläggande begreppen och sambanden inom vågrörelselära samt tillämpa dessa på modellproblem.
+  content: 'Mekanik: Newtons ekvationer, rörelsemängd, rörelsemängdsmoment, arbete, energi, rotationsrörelse.
+    Elektrostatik: Coulombs lag, elektrisk fältstyrka och potential, elektrisk dipol. Kondensatorer, elektrostatisk
+    energi. Periodisk rörelse, vibrationer. Grundläggande vågrörelselära, diffraktion, interferens.'
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftliga prov anordnas vid slutet av kursen och motsvarar 4 hp. Laborationerna motsvarar 1 hp. För godkänt slutbetyg fordras att alla delmoment bedömts godkända.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46121
+  sha256: b68ebd9606b1e51f5194d3c7919d077aa5e1e3f331036d81e5dc4f792ec9161c
+  id: '46121'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.1)

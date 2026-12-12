@@ -1,0 +1,85 @@
+course: 5ES011
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Estetik B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Estetik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Estetik A, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Estetik A
+          code: 5ES065
+          credits: 30.0
+sections:
+  entry_requirements: Estetik A, 30 hp
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha en vidgad syn på estetiska grundfrågor
+    och problem genom att vara väl förtrogen med estetisk värdeteori, grundläggande estetisk/filosofiska
+    frågeställningar och den aktuella estetiska debatten.
+  content: |-
+    Kursen består av tre delar:
+
+    Estetiska teorier och begrepp, 15 hp
+
+    Uppsats, 7,5 hp
+
+    Valbar specialisering, 7,5 hp.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och handledning.
+  assessment: Kunskapskontrollen sker skriftligt 0ch/eller genom examinerande seminarier.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13146
+  sha256: 6114d2a0aa002d39db73b0709954797d3bd78efa421715206e13e257fc96551f
+  id: '13146'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Estetiska teorier och begrepp'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

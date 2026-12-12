@@ -1,0 +1,84 @@
+course: 5MU035
+institution: uu
+lang: sv
+valid_from: 2009-HT
+variant: 2
+title: Editionsteknik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2008-10-20'
+prerequisites:
+  text: Sv B/Sv2 B, Hi A, Sh A, samt grundläggande kunskaper i notläsning.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B, Hi A, Sh A, samt grundläggande kunskaper i notläsning.
+  learning_outcomes: Efter genomgången kurs skall studenten behärska grunderna i musikalisk editionsteknik
+    och moderna notationskonventioner och kunna förbereda en kritisk utgåva av musik från perioden 1600
+    – 1900.
+  content: |-
+    I kursen ingår följande inslag:
+
+    - översikt över några tongivande utgåvor och de synsätt som legat till grund för olika utgåvor av äldre musik
+
+    - genomgång av moderna notationsskonventioner
+
+    - genomgång av historiska notationskonventioner, 1600–1900, och problem vid överföringen till modern notskrift
+
+    - textkritisk metod: utval och värdering av källor; utformning av editionsprinciper och kritisk kommentar
+
+    - praktiska övningar med att förbereda utgåvor av äldre verk
+  instruction: Webbaserad undervisning, med inläsning av lektioner och kurslitteratur samt praktiska övningsuppgifter.
+  assessment: Inlämning av två självständigt utförda editionsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17856
+  sha256: 991e0a4b0ae4ab8fb0ff58216ddbc5ff5c0f617d7d242b5eb15400ad4790d2ca
+  id: '17856'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.154)

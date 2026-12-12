@@ -1,0 +1,112 @@
+course: 1MA211
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Fourieranalys
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-14'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp och satser inom Fourieranalysen
+- id: LO2
+  text: uppvisa grundläggande räknefärdighet avseende begreppen i föregående punkt
+- id: LO3
+  text: tillämpa ovanstående räknefärdighet vid lösandet av matematiska och fysikaliska problem, formulerade
+    som ordinära eller partiella differentialekvationer
+prerequisites:
+  text: 15 hp matematik. Flervariabelanalys, Flervariabelanalys M eller Geometri och analys III genomgången.
+    Linjär algebra II genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+        - kind: course
+          title: Geometri och analys III
+          code: 1MA212
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+sections:
+  entry_requirements: 15 hp matematik. Flervariabelanalys, Flervariabelanalys M eller Geometri och analys
+    III genomgången. Linjär algebra II genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för grundläggande begrepp och satser inom Fourieranalysen;
+    - uppvisa grundläggande räknefärdighet avseende begreppen i föregående punkt;
+    - tillämpa ovanstående räknefärdighet vid lösandet av matematiska och fysikaliska problem, formulerade som ordinära eller partiella differentialekvationer.
+  content: |-
+    Fourierserier på komplex och trigonometrisk form. Punktvis och likformig konvergens. Dirichletkärnan. Summabilitetsmetoder. L^2-teori: Ortogonalitet, fullständighet, ON-system. Tillämpningar på partiella differentialekvationer. Variabelseparation. Distributioner.
+
+    Fouriertransformen och dess egenskaper. Faltning. Inversionsformeln. Plancherels sats.
+
+    Laplacetransformen och dess egenskaper. Faltning. Tillämpningar på initialvärdesproblem och
+
+    integralekvationer.
+  instruction: Lektionsundervisning i stora och små grupper.
+  assessment: |-
+    Skriftligt prov vid kursens slut.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen får ej tillgodoräknas i examen tillsammans med Fourieranalys (1MA035), 5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45536
+  sha256: 771b0c0d1b56cb8637e9644154eac01e957bd2fc142b1512016438fbc0164f1c
+  id: '45536'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

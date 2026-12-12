@@ -1,0 +1,101 @@
+course: 1FA573
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Beräkningsfysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-05-28'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur numeriska metoder kan utvecklas
+- id: LO2
+  text: tillämpa sina praktiska erfarenheter på fysikaliska problem
+- id: LO3
+  text: redogöra för till vilka vetenskapliga problem de olika metoderna kan användas
+- id: LO4
+  text: redogöra för den roll som datormodeller och simuleringar spelar vid undersökningar av fysikaliska
+    system inom materialteknik
+prerequisites:
+  text: 120 hp inklusive Beräkningsvetenskap I och II och Kvantfysik eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Beräkningsvetenskap I och II och Kvantfysik eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - redogöra för hur numeriska metoder kan utvecklas
+    - tillämpa sina praktiska erfarenheter på fysikaliska problem
+    - redogöra för till vilka vetenskapliga problem de olika metoderna kan användas
+    - redogöra för den roll som datormodeller och simuleringar spelar vid undersökningar av fysikaliska system inom materialteknik
+  content: Översikt och fördjupning av numeriska metoder. Kursen fokuseras mot praktiska aspekter av beräkningsfysik
+    och innehåller upplägg och skrivande av programvara för att lösa fysikaliska problem, särskilt inom
+    molekyldynamik, statistisk fysik, och materialfysik. Olika aspekter av molekyldynamiksimuleringar,
+    t.ex. noggrannhet hos parpotentialer och längden på tidsteg kommer att belysas. Olika aspekter av
+    stokastiska och deterministiska simuleringar t.ex. Monte Carlo simuleringar och Langevin simuleringar..
+    Numeriska aspekter av elektronstrukturberäkningar med "tight-binding"-approximationen kommer att behandlas
+    tillsammans med Hartree-Fock och densitetsfunktionalteori.
+  instruction: Stark tonvikt på datorlaborationer och projektarbete; därtill lektioner och seminarier.
+  assessment: Datorlaborationer och projektarbete
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36605
+  sha256: cd114cc6884e72b8f63e9df7e3fded6192909b0854a11d6547173ebeefedb884
+  id: '36605'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

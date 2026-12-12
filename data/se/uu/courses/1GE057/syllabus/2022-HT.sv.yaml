@@ -1,0 +1,134 @@
+course: 1GE057
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Elektromagnetisk geofysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: med utgångspunkt i Maxwells ekvationer härleda de kvasistationära differentialekvationerna för
+    elektromagnetisk induktion i jorden
+- id: LO2
+  text: härleda elektromagnetiska fält och deras potentialer till följd av kontrollerade (galvaniska och
+    induktiva) och naturliga källor över en skiktad jordmodell
+- id: LO3
+  text: utveckla minsta-kvadratuppskattningar av överföringsfunktioner utgående från experimentella tidsseriedata
+- id: LO4
+  text: beskriva och tillämpa de fundamentala egenskaperna av impedanstensoren och andra överföringsfunktioner
+    för plana vågor över en jordmodell av godtycklig dimension med hänsyn tagen till galvanisk förvrängning
+- id: LO5
+  text: förklara principerna av numeriska modeller såsom finita-differens- och integralekvationsmetoder
+    för att lösa "forward"-problem i 2 och 3 dimensioner
+- id: LO6
+  text: förklara hur modellsensitiviteter kan beräknas med användning av reciprocitetsteoremet
+- id: LO7
+  text: ge rekommendationer för vilken teknik som är bäst lämpad för att lösa ett givet elektromagnetisk
+    problem med hänsyn till djuppenetration och resolution
+modules:
+- name: Skriftlig tentamen
+  credits: 8.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Muntlig presentation
+  credits: 1.0
+prerequisites:
+  text: 180 hp varav 80 hp fysik och matematik, inklusive Jordens potentialfält, 5 hp. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Jordens potentialfält
+          code: 1GE035
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp varav 80 hp fysik och matematik, inklusive Jordens potentialfält, 5 hp. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - med utgångspunkt i Maxwells ekvationer härleda de kvasistationära differentialekvationerna för elektromagnetisk induktion i jorden
+    - härleda elektromagnetiska fält och deras potentialer till följd av kontrollerade (galvaniska och induktiva) och naturliga källor över en skiktad jordmodell.
+    - utveckla minsta-kvadratuppskattningar av överföringsfunktioner utgående från experimentella tidsseriedata.
+    - beskriva och tillämpa de fundamentala egenskaperna av impedanstensoren och andra överföringsfunktioner för plana vågor över en jordmodell av godtycklig dimension med hänsyn tagen till galvanisk förvrängning
+    - förklara principerna av numeriska modeller såsom finita-differens- och integralekvationsmetoder för att lösa "forward"-problem i 2 och 3 dimensioner
+    - förklara hur modellsensitiviteter kan beräknas med användning av reciprocitetsteoremet
+    - ge rekommendationer för vilken teknik som är bäst lämpad för att lösa ett givet elektromagnetisk problem med hänsyn till djuppenetration och resolution.
+  content: 'Maxwells ekvationer. Reflektion och refraktion av plana vågor. Elektriska och magnetiska fält
+    och deras potentialer. Källor i helrummet. Finita källor: magnetiska och elektriska dipol. Tidsserieanalys:
+    minsta-kvadrat- och robusta minsta-kvadratuppskattningar. Elektromagnetiska överföringsfunktioner.
+    Förvrängning av elektromagnetiska fält. Numerisk modellering: integral- och finita-differensekvationer.
+    Beräkning av modellsensitiviteter. Geoelektriska metoder.'
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning och datorövningar
+  assessment: |-
+    Skriftlig tentamen (8 hp), inlämningsuppgifter (1 hp) och muntlig presentation (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45020
+  sha256: fc624250c15720670e7865fc55992dd8c84872b62f00fb199691181cfce361e1
+  id: '45020'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

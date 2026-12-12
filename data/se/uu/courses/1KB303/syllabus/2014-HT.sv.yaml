@@ -1,0 +1,117 @@
+course: 1KB303
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Yt- och kolloidkemi
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kemi
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-04-11'
+learning_outcomes:
+- id: LO1
+  text: diskutera grundläggande ytkemiska begrepp samt analysera och genomföra beräkningar på ytkemiska
+    problem med relevans till dessa
+- id: LO2
+  text: diskutera och redogöra för faktorer som påverkar fasbeteende och aggregarstruktur i självassocierade
+    system
+- id: LO3
+  text: analysera och lösa problem avseende termodynamiska och elektrostatiska egenskaper hos kolloider
+- id: LO4
+  text: redogöra för hur elektrokinetiska effekter uppkommer samt utföra beräkningar av motsvarande egenskaper
+- id: LO5
+  text: ge exempel på hur de olika kursmomenten anknyter till verksamheter inom samhälle och näringsliv
+- id: LO6
+  text: utföra risk- och säkerhetsbedömningar på laborativt arbete samt diskutera och dokumentera laborationernas
+    innehåll och resultat i skriftliga rapporter
+prerequisites:
+  text: 60 hp kemi inkl. Kemiska principer I/Grundläggande kemi, 10 hp, Fysikalisk kemi I, 5 hp eller
+    motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi inkl
+        - kind: course
+          title: Grundläggande kemi
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Fysikalisk kemi I
+          code: 1KB309
+          credits: 5.0
+sections:
+  entry_requirements: 60 hp kemi inkl. Kemiska principer I/Grundläggande kemi, 10 hp, Fysikalisk kemi
+    I, 5 hp eller motsv.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - diskutera grundläggande ytkemiska begrepp samt analysera och genomföra beräkningar på ytkemiska problem med relevans till dessa
+    - diskutera och redogöra för faktorer som påverkar fasbeteende och aggregarstruktur i självassocierade system
+    - analysera och lösa problem avseende termodynamiska och elektrostatiska egenskaper hos kolloider
+    - redogöra för hur elektrokinetiska effekter uppkommer samt utföra beräkningar av motsvarande egenskaper
+    - ge exempel på hur de olika kursmomenten anknyter till verksamheter inom samhälle och näringsliv
+    - utföra risk- och säkerhetsbedömningar på laborativt arbete samt diskutera och dokumentera laborationernas innehåll och resultat i skriftliga rapporter
+  content: Ytors termodynamik, ytspänning, ytenergi, ytadsorption, adhesion och kohesion. Vätning och
+    kontaktvinkel. Elektriska dubbelskikt och elektrokinetiska processer. Miceller och självassocierade
+    system. Intermolekylär växelverkan och växelverkningar mellan kolloidala partiklar. Polymeradsorption
+    och sterisk stabilisering. Tekniska tillämpningar av ytkemiska- och kolloidala system.
+  instruction: Föreläsningar, lektioner, seminarier, laborationer och projekt.
+  assessment: Seminarier (2 hp), laborationer (2 hp) samt projekt med muntlig presentation och skriftlig
+    rapport (3 hp) anordnas under kursens gång. Slutbetyget erhålles såsom en sammanvägning av resultatet
+    på den skriftliga tentamen, seminarierna samt laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29730
+  sha256: 2782bee144aa48959dd34d84b29367ef4211e1152fd0cbb7cabf84748e53c051
+  id: '29730'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 7.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.2)

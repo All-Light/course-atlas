@@ -1,0 +1,124 @@
+course: 1FA514
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Elektromagnetism I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-15'
+learning_outcomes:
+- id: LO1
+  text: kunna utföra elektriska och magnetiska fältberäkningar i rummet i vissa enkla geometrier med enkla
+    randvillkor
+- id: LO2
+  text: kunna beräkna statiska och tidsberoende strömmar i enklare kretsar innehållande resistanser, kapacitanser
+    och induktanser
+- id: LO3
+  text: kunna redogöra för enkla elektriska apparaters principer och funktion
+- id: LO4
+  text: kunna hantera de vanligaste elektriska mätinstrumenten
+prerequisites:
+  text: |-
+    Linjär algebra och geometri I, Envariabelanalys, Flervariabelanalys (kurv- och ytintegraler), Beräkningsvetenskap I (MATLAB), Mekanik I (kraft, energi, partikelrörelse) eller motsvarande kunskaper.
+
+    Kursen Mätteknik rekommenderas starkt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+        - kind: course
+          title: Mätteknik
+          code: 1FA513
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Linjär algebra och geometri I, Envariabelanalys, Flervariabelanalys (kurv- och ytintegraler), Beräkningsvetenskap I (MATLAB), Mekanik I (kraft, energi, partikelrörelse) eller motsvarande kunskaper.
+
+    Kursen Mätteknik rekommenderas starkt.
+  learning_outcomes: |-
+    Elektricitetsläran, inklusive magnetism, utgör en grundläggande del av den klassiska fysiken med mycket stora tekniska tillämpningar. Kursen utgör en bas för fortsatta studier i fysik, elektro- och materialteknik. Efter fullgjord kurs skall studenten känna till grundläggande teori i elektrostatik, elektriska strömkretsar, stationär elektromagnetism och elektromagnetisk induktion samt kunna tillämpa teorin genom att
+
+    - kunna utföra elektriska och magnetiska fältberäkningar i rummet i vissa enkla geometrier med enkla randvillkor.
+    - kunna beräkna statiska och tidsberoende strömmar i enklare kretsar innehållande resistanser, kapacitanser och induktanser.
+    - kunna redogöra för enkla elektriska apparaters principer och funktion.
+    - kunna hantera de vanligaste elektriska mätinstrumenten
+  content: |-
+    - Elektrostatik: elektrisk laddning och - fält, el. potential, el. dipol . Gauss lag för el. fältet i integralform. Kondensatorer, elektrostatisk energi.
+    - Elektrisk ström: Ohms lag, resistivitet och konduktivitet. Kirchhoffs lagar, emk. Upp- och urladdning av kondensatorer, RC kretsar. Orientering om växelström, effekt, och ideal transformator.
+    - Stationär elektromagnetism: magnetiska fält och - flödestäthet samt magnetisk kraftverkan. Amperes lag för B-f'ältet i integralform samt något om magnetiska material.
+    - Elektromagnetisk induktion: Faradays och Lenz' lagar. Induktans. LR kretsar
+    - Elektrisk allmänkunskap: Principer för elektriska motorer. Orientering om elsäkerhet..
+    - Laboration: Kondensatorförsök. Mätning av kapacitans och inverkan av dielektrika, Mätning vid upp- och urladdning av kapacitans, härledning av samband och anpassning av data till modell.
+    - Laboration: Induktion. Demonstration av Faraday's och Lenz' lagar och egenskapen induktans samt härledning av samband och anpassning av data till modell.
+    - Laboration: Magnetiska fält. Mätning av magnetiska fält i enkla geometrier samt teoretisk beräkning av fältbilden för samma geometrier och jämförelse med data.
+    - Förberedande labbövning: Elektrisk mätteknik för dem som inte har nödiga förkunskaper (motsvarande kursen Mätteknik). Inledande övningar med de elektriska mätinstrument som kommer att användas i laborationskursen.
+  instruction: Föreläsningar, lektionsövningar och laborationer. Inlämningsuppgifter kan förekomma. Gästföreläsning.
+  assessment: Skriftlig tentamen vid kursens slut (4 av 5 hp). För godkändkurs kurs fodras även godkänd
+    laborationskurs (1 av 5 hp). Laborationsrapporter, eventuellt förekommande inlämningsuppgifter och/eller
+    duggor bildar tillsammans med den skriftliga tentamen underlag för slutbetyget. Om ett bonussystem
+    används, ges endast bonus vid sluttentamen och vid första ordinarie omtentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25031
+  sha256: bfa8bf8093b3f188cc3ecd9a4bfb5f1a34a0538ca493d4e87b69413f41763f75
+  id: '25031'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 10.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.23
+      decision: review
+      reasons:
+      - score 0.23 < 0.85 (residual_ratio 0.48)

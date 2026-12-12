@@ -1,0 +1,115 @@
+course: 1MA331
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Funktionalanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande egenskaper hos Banachrum och Hilbertrum
+- id: LO2
+  text: redogöra för grundläggande egenskaper hos operatorer på Banachrum och Hilbertrum
+- id: LO3
+  text: formulera och tillämpa centrala satser inom funktionalanalys, samt kunna redogöra för deras bevis
+- id: LO4
+  text: använda kursens teori, metoder och tekniker vid problemlösning
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik. Linjär algebra II. Reell analys genomgången. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik. Linjär algebra II. Reell analys genomgången. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande egenskaper hos Banachrum och Hilbertrum;
+    - redogöra för grundläggande egenskaper hos operatorer på Banachrum och Hilbertrum;
+    - formulera och tillämpa centrala satser inom funktionalanalys, samt kunna redogöra för deras bevis;
+    - använda kursens teori, metoder och tekniker vid problemlösning.
+  content: 'Topologi i metriska rum. Normerade rum, Banachrum, inre produktrum, Hilbertrum. Linjära operatorer.
+    Dualrum. Grundläggande satser i funktionalanalys: Hahn-Banachs sats, Banach-Steinhaus sats, satsen
+    om den öppna avbildningen, satsen om den slutna grafen. Stark och svag konvergens. Konvergens av följder
+    av operatorer. Spektralteori. Spektralsatsen för kompakta självadjungerade operatorer.'
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Muntligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som Funktionalanalys, introduktionskurs (1MA321),
+    Funktionalanalys (1MA218).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45839
+  sha256: 6ab68bf04c7f0a2109af65da27b49b37da029dc63a07492f9b61ecf60bb17bb4
+  id: '45839'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.634
+      decision: provisional
+      reasons:
+      - score 0.634 < 0.85 (residual_ratio 0.211)

@@ -1,0 +1,120 @@
+course: 1TV021
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Akvatisk miljöanalys
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G1F
+  - field: Geovetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-20'
+learning_outcomes:
+- id: LO1
+  text: Tillämpa en effekt-dos-känslighetsanalys för att studera effekter av miljöproblem i akvatiska
+    miljöer
+- id: LO2
+  text: Redogöra för de viktigaste miljöproblemen som påverkar samhället och de akvatiska ekosystemen
+    i Sverige och dess omedelbara närhet
+- id: LO3
+  text: Rangordna dessa problem kvantitativt
+- id: LO4
+  text: Analysera miljöproblem med en stor areell utbredning med hjälp av geografiska informationssystem
+- id: LO5
+  text: Redogöra för grundläggande principer för att modellera förväntade resultat av åtgärder inom akvatiska
+    miljöproblem
+modules:
+- name: En rapport från laborationerna
+  credits: 1.0
+- name: Ett skriftligt prov som anordnas vid slutet av kursen
+  credits: 4.0
+prerequisites:
+  text: Biologi, Ekologi samt Sannolikhet och statistik eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates:
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+    equivalent_ok: true
+sections:
+  entry_requirements: Biologi, Ekologi samt Sannolikhet och statistik eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - Tillämpa en effekt-dos-känslighetsanalys för att studera effekter av miljöproblem i akvatiska miljöer
+    - Redogöra för de viktigaste miljöproblemen som påverkar samhället och de akvatiska ekosystemen i Sverige och dess omedelbara närhet
+    - Rangordna dessa problem kvantitativt
+    - Analysera miljöproblem med en stor areell utbredning med hjälp av geografiska informationssystem
+    - Redogöra för grundläggande principer för att modellera förväntade resultat av åtgärder inom akvatiska miljöproblem
+  content: 'Kursen är indelad i två huvuddelar: Delen vattenföroreningar handlar om de stora kemiska miljöhoten
+    mot främst akvatiska ekosystem dvs. försurning (av främst sjöar, vattendrag och grundvatten), övergödning
+    (av främst sjöar och kustvatten) och förgiftning (metaller, radioaktiva ämnen och organiska miljögifter
+    av främst sjöar, vattendrag och kustvatten). Ett system för att rangordna miljöhot behandlas, liksom
+    grundläggande effekt-dos-känslighetsanalys för ekosystem. Den teoretiska delen av momentet ekosystemmodellering
+    tar upp principer och processer som reglerar spridning, bioupptag och effekter av olika typer av miljöförstörande
+    substanser i akvatiska ekosystem. Kursen tar upp olika former för miljödata (regressionsanalys, transformationer,
+    etc.), olika massbalansmodeller för miljöförstörande substanser, samt olika metoder för att åstadkomma
+    "blandade" statistiska och dynamiska modeller. Avsnittet behandlar också grundläggande begrepp som
+    tids- och areakompatibla data.'
+  instruction: Föreläsningar och laborationer.
+  assessment: En rapport från laborationerna (1 hp) och ett skriftligt prov som anordnas vid slutet av
+    kursen (4 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21303
+  sha256: 760349f6ca3c94bf3fe01ce27df25c48e4f539a0f0a40724f91b4e26665dc41c
+  id: '21303'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.712
+      decision: provisional
+      reasons:
+      - score 0.712 < 0.85 (residual_ratio 0.125)

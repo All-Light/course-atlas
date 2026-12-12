@@ -1,0 +1,103 @@
+course: 1MS005
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Sannolikhet och statistik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: genomföra enkla beräkningar av sannolikheter och betingade sannolikheter och därvid kunna använda
+    metoder för oberoende händelser
+- id: LO2
+  text: redogöra för grundläggande egenskaper hos stokastiska variabler och de vanligaste sannolikhetsfördelningarna,
+    samt beräkna väntevärden och varians för dessa
+- id: LO3
+  text: förklara innebörden av stora talens lag och centrala gränsvärdessatsen, samt genomföra approximativa
+    beräkningar av sannolikheter utgående från dessa, speciellt med metodik för normalfördelningen
+- id: LO4
+  text: använda probabilistiska metoder inom något tillämpningsområde
+- id: LO5
+  text: redogöra för grunderna för statistiska undersökningar och för metoder inom beskrivande statistik
+- id: LO6
+  text: konstruera punkt- och intervallskattningar för några statistiska typproblem
+- id: LO7
+  text: konstruera skattningar i samband med enkel linjär regression
+prerequisites:
+  text: Envariabelanalys eller Derivator och integraler.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: Envariabelanalys eller Derivator och integraler.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - genomföra enkla beräkningar av sannolikheter och betingade sannolikheter och därvid kunna använda metoder för oberoende händelser;
+    - redogöra för grundläggande egenskaper hos stokastiska variabler och de vanligaste sannolikhetsfördelningarna, samt beräkna väntevärden och varians för dessa;
+    - förklara innebörden av stora talens lag och centrala gränsvärdessatsen, samt genomföra approximativa beräkningar av sannolikheter utgående från dessa, speciellt med metodik för normalfördelningen;
+    - använda probabilistiska metoder inom något tillämpningsområde;
+    - redogöra för grunderna för statistiska undersökningar och för metoder inom beskrivande statistik;
+    - konstruera punkt- och intervallskattningar för några statistiska typproblem;
+    - konstruera skattningar i samband med enkel linjär regression.
+  content: Sannolikhetsbegreppet. Oberoende och betingad sannolikhet. Stokastiska variabler. Vanliga sannolikhetsfördelningar.
+    Väntevärde och varians. Stora talens lag. Centrala gränsvärdessatsen. Tillämpade sannolikhetsproblem.
+    Statistiska undersökningar. Beskrivande statistik. Punkt- och intervallskattningar. Regressionsanalys.
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: Skriftligt prov vid kursens slut t kombinerat med inlämningsuppgifter under kursen enligt
+    anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27444
+  sha256: dc440207782a7b7f2eb0e949cf461ea2abeeaf3a19f7f43fc98e6aed30766778
+  id: '27444'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

@@ -1,0 +1,80 @@
+course: 5FP003
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Praktisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+prerequisites:
+  text: Praktisk filosofi A, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Praktisk filosofi A
+          code: 5FP006
+          credits: 30.0
+sections:
+  entry_requirements: Praktisk filosofi A, 30 hp
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha fördjupade kunskaper om praktiska filosofins
+    problem och teorier.
+  content: 'Kursen består av fyra delar: (1)Fördjupad kurs i etik, 7,5 hp(2) Fördjupad kurs i värdeteori,
+    7,5 hp(3) Fördjupad kurs i samhällsfilosofi, 7 hp (4) Valfri kurs, 7,5 hp.'
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: Examinationen på de obligatoriska delkurserna sker genom inlämningsuppgifter, examinationen
+    på den valfria delkursen sker genom traditionell salsskrivning och/eller genom inlämningsuppgift.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13154
+  sha256: 4ba35fe7f234615b3d91c243b6be7c529f5a9aac81e888a97d7e9883f3827c13
+  id: '13154'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av fyra delar: (1)Fördjupad kurs i etik'''
+      - 'modules_sum_to_credits: 29.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

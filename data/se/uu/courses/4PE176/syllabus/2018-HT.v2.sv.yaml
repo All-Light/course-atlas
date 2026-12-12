@@ -1,0 +1,88 @@
+course: 4PE176
+institution: uu
+lang: sv
+valid_from: 2018-HT
+variant: 2
+title: Pedagogik med inriktning mot vuxna och arbetsliv A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-02-01'
+modules:
+- name: Pedagogik i arbetslivet
+  credits: 7.5
+- name: Lärande, kunskap och kompetens
+  credits: 7.5
+- name: Behovsanalys och utbildningsdesign
+  credits: 7.5
+- name: Utvärdering i teori och praktik
+  credits: 7.5
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  content: |-
+    Kursen består av fyra delar om vardera 7,5 högskolepoäng:
+
+    - Pedagogik i arbetslivet, 7,5 hp.
+    - Lärande, kunskap och kompetens, 7,5 hp.
+    - Behovsanalys och utbildningsdesign, 7,5 hp.
+    - Utvärdering i teori och praktik, 7,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36078
+  sha256: ef085a82ffeb8622b0ca7a5b296b2d371f6a13bb96715b85b58d5fd64fcb0c5b
+  id: '36078'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.846
+      decision: provisional
+      reasons:
+      - overview paragraph used; later paragraphs break it down
+      - score 0.846 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

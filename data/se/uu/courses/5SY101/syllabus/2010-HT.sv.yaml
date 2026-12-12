@@ -1,0 +1,137 @@
+course: 5SY101
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Arameiska/syriska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitiska språk
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2010-08-29'
+prerequisites:
+  text: |-
+    En B (områdesbehörighet 2)
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '2'
+sections:
+  entry_requirements: |-
+    En B (områdesbehörighet 2)
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+  learning_outcomes: |-
+    Kursen syftar till att ge en introduktion till den klassiska syriskans grammatik, samt ge en orientering om kulturerna i Främre Orienten.
+
+    Efter avslutad kurs skall studenten kunna:
+
+    Avseende delkurs 1, Syrisk grundkurs:
+
+    redogöra för allmän fonologi, morfologi, syntax och semantik samt grundläggande grammatisk terminologi
+
+    redogöra för syriskans plats bland de semitiska språken samt för skillnaden mellan modern arameisk dialekt och klassisk syriska
+
+    beskriva huvuddragen i den klassiska syriskans ortografi (skriftsystem), fonologi (ljudstruktur) och elementära morfosyntax (form- och satslära) med användning av grundläggande språkvetenskaplig terminologi
+
+    använda ett reversibelt transkriptionssystem för den syriska skriften
+
+    läsa elementära texter på vokaliserad syriska med ett begripligt uttal
+
+    översätta lärobokstexter från syriska till svenska utan lexikon
+
+    ta ut satsdelar och analysera ordformer i några givna elementära texter på syriska
+
+    Avseende delkurs 2, Klassisk syriska I:
+
+    redogöra för huvuddragen i den klassiska syriskans ordbildning, formlära och elementära syntax med användning av grundläggande språkvetenskaplig terminologi
+
+    översätta lärobokstexter från syriska till svenska utan lexikon
+
+    läsa enkla klassiska syriska texter högt
+
+    Avseende delkurs 3, Klassisk syriska II:
+
+    redogöra för den klassiska syriskans ordbildning, formlära och grundläggande syntax med användning av språkvetenskaplig terminologi
+
+    översätta lärobokstexter från syriska till svenska utan lexikon
+
+    vid läsningen av lärobokstexter tillämpa elementär klassisk syrisk morfosyntax (form- och satslära)
+
+    Det som anges i följande delkursers målbeskrivningar, som återfinns i motsvarande fristående kursers kursplaner:
+
+    Delkurs 4: Araméernas/syrianernas historia
+  content: |-
+    Kursen består av följande 4 delkurser:
+
+    Delkurs 1. Syrisk grundkurs, 7,5 hp
+
+    Delkurs 2. Klassisk syriska I, 7,5 hp
+
+    Delkurs 3. Klassisk syriska II, 7,5 hp
+
+    Delkurs 4. Arameisk/syrisk historia, 7,5 hp
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: Studenterna visar resultaten av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga. De kan äga rum vid schemalagd tid och plats (t.ex.
+    inom ramen för ordinarie undervisning), eller vara sådana som studenten utför på egen hand. Föreskrifter
+    om detta föreligger vid kurstillfällets början. För betyget VG krävs VG på minst tre av de ingående
+    delkurserna.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20341
+  sha256: 2295ed291626af0e64b32eb83cae7334151bbcf64289d969eaa8530e58dab553
+  id: '20341'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Syrisk grundkurs'''
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

@@ -1,0 +1,122 @@
+course: 1FA455
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Komplexa system i teknik och samhälle - teknik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: använda probabilistiska metoder och verktyg för säkerhetsanalys
+- id: LO2
+  text: genomföra övergripande analyser av komplexa system med hänsyn till människa, teknik och organisation
+- id: LO3
+  text: identifiera, tillämpa och bedöma olika modeller för PSA och MTO riskanalys i verkliga situationer
+- id: LO4
+  text: diskutera teknikens möjligheter och risker samt växelverkan mellan tekniken och människan
+- id: LO5
+  text: muntligt och skriftligt presentera och diskutera problemställningar, lösningar och slutsatser
+- id: LO6
+  text: granska och opponera på en teknisk rapport
+modules:
+- name: Skriftliga projektrapporter om PSA
+  credits: 4.0
+- name: MTO
+  credits: 4.0
+- name: Muntlig projektredovisning
+  credits: 1.0
+- name: Skriftlig opponering
+  credits: 1.0
+prerequisites:
+  text: 145 hp inklusive Uppsats STS och 90 hp inom teknik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 145.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 145 hp inklusive Uppsats STS och 90 hp inom teknik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda probabilistiska metoder och verktyg för säkerhetsanalys,
+    - genomföra övergripande analyser av komplexa system med hänsyn till människa, teknik och organisation,
+    - identifiera, tillämpa och bedöma olika modeller för PSA och MTO riskanalys i verkliga situationer,
+    - diskutera teknikens möjligheter och risker samt växelverkan mellan tekniken och människan,
+    - muntligt och skriftligt presentera och diskutera problemställningar, lösningar och slutsatser,
+    - granska och opponera på en teknisk rapport.
+  content: |-
+    Kursen ges som en projektkurs där studenterna gör en säkerhetsanalys av ett komplext dynamiskt system. Studenterna ska i grupparbete genomföra en Probabilistisk SäkerhetsAnalys (PSA) och en Människa, Teknik och Organisation (MTO) analys. Beroende på projektval och handledartillgång kan projekt göras inom kärnteknisk verksamhet, IT-system, industri, transportsektorn, eller något annat komplext system.
+
+    PSA: risk, riskvärdering, riskhantering, händelseträd, felträd, primära komponenter och topphändelser, snitt och vägar, binära system, strukturfunktion, tillgänglighet och otillgänglighet, common cause failure, livslängdsfördelningar, osäkerhet i PSA, databaser.
+
+    MTO: systembegreppet, human reliability analysis, säkerhetskultur, organisatorisk säkerhet, sharp-end blunt-end, felhandlingar och överträdelser, barriärer, beteende, kognitiv ergonomi, human factor engineering, mänsklig kognition, kognitiva system, resilience engineering.
+  instruction: Föreläsningar, datorlaboration, grupp- och projektarbete.
+  assessment: |-
+    Skriftliga projektrapporter om PSA (4 hp) och MTO (4 hp). Muntlig projektredovisning (1 hp). Skriftlig opponering (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44978
+  sha256: d281b2ee937662a252f47021655c8f20607cf7c61c3bc19024ab52f1634dbee3
+  id: '44978'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

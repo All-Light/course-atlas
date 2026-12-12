@@ -1,0 +1,111 @@
+course: 5MU025
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Musikvetenskap A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2010-08-20'
+learning_outcomes:
+- id: LO1
+  text: ha kännedom om och insikt i olika skeden av den västerländska musikens historia i stora drag
+- id: LO2
+  text: ha tillägnat sig förståelse för musikvetenskapliga synsätt och metoder
+- id: LO3
+  text: kunna redovisa elementära kunskaper på ett antal musikvetenskapliga delområden
+- id: LO4
+  text: behärska traditionell harmonilära och funktionsanalys, kunna göra elementära musikanalyser samt
+    transkribera enklare musikaliska förlopp
+- id: LO5
+  text: kunna söka information från olika typer av källor samt förstå olika källors informationsvärde
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1)
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenterna
+
+    - ha kännedom om och insikt i olika skeden av den västerländska musikens historia i stora drag,
+
+    - ha tillägnat sig förståelse för musikvetenskapliga synsätt och metoder,
+
+    - kunna redovisa elementära kunskaper på ett antal musikvetenskapliga delområden,
+
+    - behärska traditionell harmonilära och funktionsanalys, kunna göra elementära musikanalyser samt transkribera enklare musikaliska förlopp.
+
+    - kunna söka information från olika typer av källor samt förstå olika källors informationsvärde.
+  content: |-
+    Delkurs 1. Musikhistoria från antiken till ca 1800 (7.5 högskolepoäng).
+
+    Delkursen ska ge en översikt över den västerländska musiken från antiken till ca 1800.
+
+    Delkurs 2. Musikhistoria från ca 1800 till nutid (7.5 högskolepoäng).
+
+    Delkursen ska ge en översikt över den västerländska konst- och populärmusikens historia från ca 1800 till nutid.
+
+    Delkurs 3. Gehör (3 högskolepoäng) Enkel transkription.
+
+    Delkurs 4. Satslära och funktionsanalys (6 högskolepoäng). Satslära: Elementär harmonilära (fyrstämmig sats med given melodi och med ackordbeteckningar/funktionsanalysbeteckningar). FUnktionsanalys: Grunderna i harmonisk analys.
+
+    Delkurs 5. Verkstudier (6 högskolepoäng): Musikanalytiska studier.
+  instruction: Föreläsningar, seminarier samt musiklyssning och andra arbetsuppgifter i grupp och individuellt.
+  assessment: Salstentamina, hemtentamina, uppsats samt muntliga redovisningar. Närvaro vid examininatoriska
+    seminarier, samt 80 % närvaro vid övrig undervisning krävs för betyg i kursen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19810
+  sha256: 3764d6f335ca6ba62a8de212bc8e418fee9e1b1b156732235cdeeaaa72162b04
+  id: '19810'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Musikhistoria från antiken till ca 1800'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

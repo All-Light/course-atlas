@@ -1,0 +1,138 @@
+course: 5KK048
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: 'Programmering i Python: standardbibliotek och externa bibliotek'
+credits: 5.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-01-16'
+learning_outcomes:
+- id: LO1
+  text: förstå de grundläggande koncept som behövs för pythonprogrammering med bibliotek och moduler
+  category: knowledge
+- id: LO2
+  text: kunna använda pythonbibliotek för tabelldata, vetenskapliga beräkningar, visualisering och språkteknologi
+    (NLP)
+  category: knowledge
+- id: LO3
+  text: kunna omsätta sina programmeringskunskaper på verkliga, praktiska exempel
+  category: knowledge
+- id: LO4
+  text: kunna använda fel- och undantagshantering
+  category: knowledge
+- id: LO5
+  text: förstå och använda versionshantering
+  category: knowledge
+- id: LO6
+  text: kunna hitta och välja ut lämpliga pythonbibliotek för att utföra specifika uppgifter inom områdena
+    vetenskapliga beräkningar, visualisering och språkteknologi
+  category: skills
+- id: LO7
+  text: kunna testa och felsöka program som använder pythonbibliotek och moduler
+  category: skills
+- id: LO8
+  text: kunna identifiera, utvärdera och använda externa resurser för att lösa problem som uppstår under
+    programmeringen
+  category: skills
+- id: LO9
+  text: kunna gå vidare med ytterligare kurser och ha en förståelse för vilka ytterligare ämnen som finns
+    inom programmering
+  category: judgement
+prerequisites:
+  text: Den nationella WASP-ED Python-kursen "Programmering i Python - grundläggande och förberedande
+    kurs" vid Lunds universitet eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmering i Python
+          code: 2IS244
+    equivalent_ok: true
+sections:
+  entry_requirements: Den nationella WASP-ED Python-kursen "Programmering i Python - grundläggande och
+    förberedande kurs" vid Lunds universitet eller motsvarande.
+  learning_outcomes: |-
+    Studenterna ska efter avslutad kurs ha fått en djupare förståelse för programmering i Python, specifikt ska de ha lärt sig hur bibliotek och moduler används. Efter kursen ska studenterna kunna delta i ytterligare kurser inom ämnet programmering.
+
+    **Kunskap och förståelse **
+
+    För godkänd kurs skall studenten
+
+    - förstå de grundläggande koncept som behövs för pythonprogrammering med bibliotek och moduler,
+    - kunna använda pythonbibliotek för tabelldata, vetenskapliga beräkningar, visualisering och språkteknologi (NLP),
+    - kunna omsätta sina programmeringskunskaper på verkliga, praktiska exempel,
+    - kunna använda fel- och undantagshantering,
+    - förstå och använda versionshantering.
+
+    **Färdighet och förmåga**
+
+    För godkänd kurs skall studenten
+
+    - kunna hitta och välja ut lämpliga pythonbibliotek för att utföra specifika uppgifter inom områdena vetenskapliga beräkningar, visualisering och språkteknologi,
+    - kunna testa och felsöka program som använder pythonbibliotek och moduler,
+    - kunna identifiera, utvärdera och använda externa resurser för att lösa problem som uppstår under programmeringen.
+
+    **Värderingsförmåga och förhållningssätt**
+
+    För godkänd kurs skall studenten
+
+    - kunna gå vidare med ytterligare kurser och ha en förståelse för vilka ytterligare ämnen som finns inom programmering.
+  content: Kunskap om hur bibliotek och moduler används i Python. Vidare, hantering av pythonbibliotek
+    för tabelldata, vetenskapliga beräkningar, visualisering och språkteknologi (NLP). Fel- och undantagshantering,
+    samt versionshantering.
+  instruction: All undervisning sker på distans (Zoom t ex). Vid kursstart är det obligatorisk närvaro
+    på den första inledande föreläsningen, även kursens uppgifter är obligatoriska.
+  assessment: |-
+    Prestationsbedömning: Inlämningsuppgifter med elektronisk inlämning.
+
+    Obligatoriska moment: Inlämningsuppgifter med elektronisk inlämning samt första föreläsningen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48948
+  sha256: fc76e57064ce9ed4d7452467e211dbe8f037b7d607799932868cbefe0970d283
+  id: '48948'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.91
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

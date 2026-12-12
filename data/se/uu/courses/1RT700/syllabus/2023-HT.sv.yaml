@@ -1,0 +1,142 @@
+course: 1RT700
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Statistisk maskininlärning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1N
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-08'
+learning_outcomes:
+- id: LO1
+  text: bedöma om ett tekniskt problem beskrivet utan specialiserad terminologi lämpar sig att formulera
+    som ett övervakat (supervised) maskininlärningsproblem, och i så fall göra denna formulering
+- id: LO2
+  text: strukturera och dela upp övervakade maskininlärningsproblem i hanterbara underproblem, formulera
+    en matematisk lösning av respektive problem och implementera denna med hjälp av statistisk mjukvara
+- id: LO3
+  text: använda och konstruera modeller för övervakad maskininlärning för att lösa klassificerings- och
+    regressionsproblem
+- id: LO4
+  text: beskriva de underliggande antagandena för övervakad maskininlärning och de begränsningar som följer
+    av dessa, inklusive möjliga etiska och hållbarhetsmässiga konsekvenser
+- id: LO5
+  text: analysera en modells kvalitet samt använda korsvalidering för modellselektion och modelljustering
+- id: LO6
+  text: redogöra för viktiga principer för generalisering, inklusive avvägningen mellan bias och varians
+    samt över- och underanpassning
+- id: LO7
+  text: kritiskt granska och ge konstruktiv kritik på andras texter om maskininlärning
+prerequisites:
+  text: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys och en kurs i
+    grundläggande programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Sannolikhet och statistik, Linjär algebra II, Envariabelanalys
+    och en kurs i grundläggande programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - bedöma om ett tekniskt problem beskrivet utan specialiserad terminologi lämpar sig att formulera som ett övervakat (supervised) maskininlärningsproblem, och i så fall göra denna formulering
+    - strukturera och dela upp övervakade maskininlärningsproblem i hanterbara underproblem, formulera en matematisk lösning av respektive problem och implementera denna med hjälp av statistisk mjukvara
+    - använda och konstruera modeller för övervakad maskininlärning för att lösa klassificerings- och regressionsproblem
+    - beskriva de underliggande antagandena för övervakad maskininlärning och de begränsningar som följer av dessa, inklusive möjliga etiska och hållbarhetsmässiga konsekvenser
+    - analysera en modells kvalitet samt använda korsvalidering för modellselektion och modelljustering
+    - redogöra för viktiga principer för generalisering, inklusive avvägningen mellan bias och varians samt över- och underanpassning
+    - kritiskt granska och ge konstruktiv kritik på andras texter om maskininlärning.
+  content: 'Detta är en introduktionskurs i statistisk maskininlärning med fokus på klassificering och
+    regression: linjär regression, regularisering, logistisk regression, diskriminantanalys, klassificerings-
+    och regressionsträd, ensemblemetoder, neurala nätverk, djupinlärning (deep learning); praktiska aspekter
+    så som korsvalidering, modellval, avvägning mellan bias och varians, tillämpning av metoderna på riktiga
+    data; etiska och hållbarhetshetsmässiga avvägningar vid användning av statistisk maskininlärning.'
+  instruction: Föreläsningar, lektioner (både med och utan dator), laboration, återkoppling på skriftliga
+    uppgifter inklusive ett miniprojekt.
+  assessment: |-
+    Skriftligt prov samt muntlig och skriftlig redovisning av uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48552
+  sha256: a46f715bb79b1731eba282d9f3dbfb3d4ff5cd815b849f640c293b75c95cb8ef
+  id: '48552'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

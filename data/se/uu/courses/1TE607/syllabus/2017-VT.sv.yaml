@@ -1,0 +1,91 @@
+course: 1TE607
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Hållfasthetslära
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-04-28'
+learning_outcomes:
+- id: LO1
+  text: formulera jämviktsvillkor för plana kraftsystem
+- id: LO2
+  text: analysera stänger, enkla fackverk, balkar och axlar med avseende på inre krafter, spänningar och
+    deformationer
+- id: LO3
+  text: använda elementarfall för balkar
+- id: LO4
+  text: dimensionera bärverk mot fenomen som plasticering och elastisk instabilitet
+modules:
+- name: Inlämningsuppgifter och laborationer
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 9.0
+prerequisites:
+  text: Algebra och vektorgeometri. Funktionslära för ingenjörer ska vara genomgången.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Algebra och vektorgeometri. Funktionslära för ingenjörer ska vara genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - formulera jämviktsvillkor för plana kraftsystem,
+    - analysera stänger, enkla fackverk, balkar och axlar med avseende på inre krafter, spänningar och deformationer,
+    - använda elementarfall för balkar,
+    - dimensionera bärverk mot fenomen som plasticering och elastisk instabilitet.
+  content: Krafter och moment. Jämviktsvillkor för plana kraftsystem. Drag- och tryckbelastade stänger.
+    Materialprovning. Linjärt elastiskt material. Enkla fackverk. Vridning av cirkulära axlar. Böjning
+    av balkar. Elementarfall för balkar. Elastisk instabilitet hos slanka balkar. Dimensioneringsvillkor.
+  instruction: Föreläsningar, räkneövningar, skriftliga inlämningsuppgifter och laborationer.
+  assessment: Inlämningsuppgifter och laborationer (1 hp) samt skriftlig tentamen (9 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34783
+  sha256: 208a223c205e3129442b1900679197ae8972c7238b448f28a186d99f11ce82b3
+  id: '34783'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.556)

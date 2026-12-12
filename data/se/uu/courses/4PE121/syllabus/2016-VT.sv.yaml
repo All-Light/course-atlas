@@ -1,0 +1,98 @@
+course: 4PE121
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Utbildningssystemens historia
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Utbildningssociologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2015-10-12'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och analysera utbildningssystemens framväxt under 1800- och 1900-talen
+- id: LO2
+  text: Förklara hur politiska och sociala konflikter har format olika utbildningssystem
+- id: LO3
+  text: redogöra för och kritiskt värdera olika teorier som använts för att undersöka och diskutera massundervisningens
+    och olika utbildningssystems framväxt
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp varav minst 90 hp i samhällsvetenskapligt eller humanistiskt
+    ämne.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: samhällsvetenskapligt
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp varav minst 90 hp i samhällsvetenskapligt eller
+    humanistiskt ämne.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande kunna:
+
+    - redogöra för och analysera utbildningssystemens framväxt under 1800- och 1900-talen.
+    - Förklara hur politiska och sociala konflikter har format olika utbildningssystem.
+    - redogöra för och kritiskt värdera olika teorier som använts för att undersöka och diskutera massundervisningens och olika utbildningssystems framväxt.
+  content: Kursen behandlar framväxten av olika utbildningssystem under 1800- och 1900-talen. Den fokuserar
+    på massundervisningen och de olika teorier som lanserats för att förklara dess uppkomst. Kursen behandlar
+    de materiella och ekonomiska förutsättningarna för utbildning såväl som spridningen av olika utbildningssystem
+    via transferprocesser. Kursen belyser även de olika syften och funktioner som utbildningen har haft
+    i skilda politiska system. En viktig del av kursen är därmed förhållandet mellan politiska mål och
+    konflikter samt utbildningens utformning
+  instruction: Kursen består av föreläsningar och seminarier
+  assessment: Examinationen består av aktivt deltagande vid kurstillfällena och muntlig och/eller skriftlig
+    examination.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30620
+  sha256: 4486f8add247dabf06fd2ed4df2de7f20a9be3bed3cb81c3c72343eb16b31f75
+  id: '30620'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.686
+      decision: provisional
+      reasons:
+      - score 0.686 < 0.85 (residual_ratio 0.143)

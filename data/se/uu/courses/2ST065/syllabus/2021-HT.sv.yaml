@@ -1,0 +1,123 @@
+course: 2ST065
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Sannolikhetslära och inferensteori I
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-08-13'
+learning_outcomes:
+- id: LO1
+  text: ha fått tillräckliga kunskaper i såväl sannolikhetslära som i allmänna principer för inferens
+    för att kunna förstå och tillämpa statistiska metoder
+- id: LO2
+  text: ha förvärvat en viss förmåga att förstå och självständigt kunna använda de teoretiska begrepp,
+    som förekommer i den grundläggande teorin för tillämpade statistiska metoder
+- id: LO3
+  text: ha kunskaper om hur statistiska metoder kan utvärderas med hjälp av datorsimuleringar
+- id: LO4
+  text: ha kunskaper om de matematiska metoder som används i teoretisk statistik
+- id: LO5
+  text: kunna bedöma om förutsättningarna för en statistisk metod är uppfyllda
+prerequisites:
+  text: För behörighet krävs 30 hp Statistik A (eller motsvarande). Alternativt A4 Grundläggande statistik
+    / A8 Statistik för ekonomer / Statistik för samhällsplanerare (eller motsvarande, totalt 15 hp), samt
+    registrering på kursen A5 Tillämpad statistik (eller motsvarande, totalt 15 hp).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Statistik A
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Tillämpad statistik
+          code: 1MS926
+        - kind: credits
+          min: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: För behörighet krävs 30 hp Statistik A (eller motsvarande). Alternativt A4 Grundläggande
+    statistik / A8 Statistik för ekonomer / Statistik för samhällsplanerare (eller motsvarande, totalt
+    15 hp), samt registrering på kursen A5 Tillämpad statistik (eller motsvarande, totalt 15 hp).
+  learning_outcomes: |-
+    En student som gått kursen skall
+
+    - ha fått tillräckliga kunskaper i såväl sannolikhetslära som i allmänna principer för inferens för att kunna förstå och tillämpa statistiska metoder.
+
+    - ha förvärvat en viss förmåga att förstå och självständigt kunna använda de teoretiska begrepp, som förekommer i den grundläggande teorin för tillämpade statistiska metoder
+
+    - ha kunskaper om hur statistiska metoder kan utvärderas med hjälp av datorsimuleringar
+
+    - ha kunskaper om de matematiska metoder som används i teoretisk statistik
+
+    - kunna bedöma om förutsättningarna för en statistisk metod är uppfyllda
+  content: |-
+    Matematiska grunder: Gränsvärdesbegreppet. Derivering och integrering.
+
+    Sannolikhetslära: Diskreta och kontinuerliga slumpvariabler. Förväntan och variansoperatorn. Linjära kombinationer av slumpvariabler. Bivariata fördelningar. Den betingade fördelningen och marginalfördelningen. Betingad förväntan och varians. Samplingsfördelningar och centrala gränsvärdessatsen.
+
+    Inferensteori: Punkt- och intervallestimation. Maximumlikelihood-metoden och andra estimationsmetoder. Estimatorers egenskaper: förväntningsriktighet, konsistens, relativ effektivitet. Hypotesprövning. Styrkefunktionen.
+  instruction: Undervisning ges i form av föreläsningar och räkneövningar
+  assessment: 'Examinationen sker dels genom ett skriftligt prov i slutet av kursen och dels genom redovisning
+    skriftligt och muntligt av ett antal obligatoriska inlämningsuppgifter, så kallade laborationer. De
+    betyg som kan ges på en kurs är: icke godkänd, godkänd respektive väl godkänd.'
+  other_directives: |-
+    Kursen kan ingå i Ekonomprogrammet, Finsamprogrammet, Politices magisterprogrammet och Samhällsvetarprogrammet. Kursen är obligatorisk i Finsamprogrammet med finansiell inriktning.
+
+    Kursen kan också läsas som fristående kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45464
+  sha256: 990182eabdf14a10072fbeb93ff1cd0e6dcdb0a0397519375fddf282f87d39d1
+  id: '45464'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

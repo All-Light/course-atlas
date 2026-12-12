@@ -1,0 +1,99 @@
+course: 5GN005
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Genusvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Genusvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-11-27'
+prerequisites:
+  text: 'För tillträde till kursen krävs godkänd A-kurs: 30 hp i Genusvetenskap eller Feministiska studier.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Genusvetenskap
+sections:
+  entry_requirements: 'För tillträde till kursen krävs godkänd A-kurs: 30 hp i Genusvetenskap eller Feministiska
+    studier.'
+  learning_outcomes: |-
+    Kursen syftar till att ge fördjupad kunskap om och insikter i aktuella teoretiska och metodiska frågor inom genusvetenskap. En tillämpning av kunskaperna sker i form av ett självständigt uppsatsarbete.
+
+    Förväntade studieresultat:
+
+    Efter genomgången kurs förväntas studenten kunna kritiskt diskutera, problematisera och tillämpa valda teorier och metoder från ett makt- och genusteoretiskt perspektiv, redogöra för och diskutera olika genusteoretiska analyser, göra självständiga genusteoretiska analyser av kulturella representationer, identifiera och redogöra för centrala riktningar och resonemang i feministisk vetenskapskritik, identifiera och självständigt förhålla sig till genusvetenskapens viktigaste metoder, självständigt författa en kortare uppsats om ett valt problem inom det genusvetenskapliga området, diskutera och försvara uppsatsen vid ett seminarium samt genomföra en opposition på en annan students uppsats, aktivt och självständigt delta i seminariediskussioner samt själv eller tillsammans med andra studenter ansvara för delar av seminariediskussionerna, genomföra skriftliga och muntliga uppgifter på ett självständigt och kritiskt sätt
+  content: |-
+    Moment 1: Genusteoretisk fördjupning 7,5 hp
+
+    Momentet syftar till att ge fördjupad kunskap om aktuella och centrala forskningsfrågor inom genusvetenskapen och med fokus på hur dessa tillämpas teoretiskt.
+
+    Moment 2: Feministiska vetenskapsstudier, 7,5 hp
+
+    Momentet syftar till att, främst genom originaltexter, ge en ökad kunskap i aktuell teoribildning inom feministiska vetenskapsstudier – om forskarens genus, forskningens genus, feministisk vetenskapsteori och naturvetenskaplig genusforskning – samt genom eget självständigt arbete fördjupa dessa kunskaper.
+
+    Moment 3: Metoder i genusvetenskapen, 7,5 hp
+
+    Momentet syftar till att introducera, kritiskt diskutera och värdera ett urval av genusforskningens vanligaste metoder eller arbetssätt, såväl kvalitativa som kvantitativa.
+
+    Moment 4: Uppsats, 7,5 hp
+
+    Momentet syftar till att ge studenterna färdighet i att tillämpa teoretiska och metodiska kunskaper i form av ett självständigt skriftligt arbete, och att ge träning i kritiskt tänkande
+  instruction: Undervisningen sker i form av föreläsningar, seminarier och gruppövningar.
+  assessment: Examinationen sker genom aktivt deltagande i undervisningen samt genom redovisning av skriftliga
+    eller muntliga examinationsuppgifter. Uppsats
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15406
+  sha256: c46511561c7cae1d42574f1618a84d12ca87caf087f89af2ccc8a312f2545f74
+  id: '15406'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Genusteoretisk fördjupning'''
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

@@ -1,0 +1,140 @@
+course: 1KB260
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Ytors fysik och kemi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Kemi
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för begreppen fasta ytors struktur, ytrekonstruktion och segregation
+- id: LO2
+  text: beskriva vanligt förekommande adsorptionsprocesser och hur man kan studera dessa med hjälp av
+    Langmuir- och BET- isotermer, samt Lennard-Jones potentialer
+- id: LO3
+  text: redogöra för olika metoder för ytfunktionalisering
+- id: LO4
+  text: beskriva nyttan med ytfunktionalisering genom att redovisa dess betydelse för ett visst antal
+    industriella tillämpningar inom ex.vis förnybar energi samt bioteknik
+- id: LO5
+  text: kunna använda yttermodynamiska metoder vid studie av ytors sammansättning och struktur
+- id: LO6
+  text: beskriva ytprocesser med dess kinetik för ett flertal viktiga industriella katalysprocesser
+modules:
+- name: Skriftlig tentamen vid kursens slut motsvarande
+  credits: 3.0
+- name: Godkänd på fördjupningsuppgift och laborationskurs
+  credits: 2.0
+prerequisites:
+  text: 60 hp kemi och/eller fysik. Genomgången Fasta tillståndets kemi varav minst 1 hp avklarad samt
+    genomgången Materialkemi 10 hp varav minst 3 hp avklarade. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets kemi
+          code: 1KB211
+      - any_of:
+        - kind: credits
+          min: 1.0
+          field: avklarad
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+          credits: 10.0
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: avklarade
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 60 hp kemi och/eller fysik. Genomgången Fasta tillståndets kemi varav minst 1 hp
+    avklarad samt genomgången Materialkemi 10 hp varav minst 3 hp avklarade. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - redogöra för begreppen fasta ytors struktur, ytrekonstruktion och segregation
+    - beskriva vanligt förekommande adsorptionsprocesser och hur man kan studera dessa med hjälp av Langmuir- och BET- isotermer, samt Lennard-Jones potentialer
+    - redogöra för olika metoder för ytfunktionalisering
+    - beskriva nyttan med ytfunktionalisering genom att redovisa dess betydelse för ett visst antal industriella tillämpningar inom ex.vis förnybar energi samt bioteknik
+    - kunna använda yttermodynamiska metoder vid studie av ytors sammansättning och struktur
+    - beskriva ytprocesser med dess kinetik för ett flertal viktiga industriella katalysprocesser
+  content: Grundläggande om fast ytors strukturer, ytrekonstruktion samt segregation. Detaljerade adsorptionsprocesser
+    på metalliska, kovalenta och jonkristallytor. Ytfunktionalisering (bl.a. organisk) för olika tillämpningar.
+    Effekt av omgivande atmosfär på den funktionaliserade ytans reaktivitet och elektroniska egenskaper.
+    Yttermodynamik. Ytmekanism och kinetik vid heterogen katalys. Industriella katalysprocesser.
+  instruction: Föreläsningar, seminarier, fördjupningsuppgift, laborationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut motsvarande 3 hp, samt godkänd på fördjupningsuppgift och laborationskurs, 2 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49569
+  sha256: 44dc373bb666eaf839319823686bc615f6c0b5b090f5ef98423d9c294b45b4be
+  id: '49569'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.167)

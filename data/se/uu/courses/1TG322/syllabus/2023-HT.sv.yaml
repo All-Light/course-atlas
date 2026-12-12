@@ -1,0 +1,105 @@
+course: 1TG322
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Programmering med Python
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande komponenter i ett Python-program
+- id: LO2
+  text: använda Python-bibliotek för beräkningar och grafisk presentation ur en produktions- och logistikkontext
+- id: LO3
+  text: lösa tekniska problem med tillämpad matematik genom numeriska beräkningar
+- id: LO4
+  text: redogöra för det grundläggande flödet i apputveckling, från idé till app
+- id: LO5
+  text: motivera valda metoder vid lösandet av tillämpade tekniska problem
+prerequisites:
+  text: 45 hp inom ingenjörsprogram, inklusive Algebra och vektorgeometri. Genomgångna kurser Funktionslära
+    för ingenjörer och Introduktion till datorteknik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: ingenjörsprogram
+sections:
+  entry_requirements: 45 hp inom ingenjörsprogram, inklusive Algebra och vektorgeometri. Genomgångna kurser
+    Funktionslära för ingenjörer och Introduktion till datorteknik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för grundläggande komponenter i ett Python-program,
+    - använda Python-bibliotek för beräkningar och grafisk presentation ur en produktions- och logistikkontext,
+    - lösa tekniska problem med tillämpad matematik genom numeriska beräkningar,
+    - redogöra för det grundläggande flödet i apputveckling, från idé till app,
+    - motivera valda metoder vid lösandet av tillämpade tekniska problem.
+
+    .
+  content: Introduktion till programmering med Python. Utvecklingsmiljöerna Anaconda och repl.it. Skapande
+    av multimodala dokument med både fungerande kod och text/bild. Arbete i online-IDE med realtidssamarbete
+    i fungerande kod. Pythons syntax med variabler, behållare, operatorer, funktioner och programstruktur.
+    Biblioteken NumPy, Matplotlib och SciPy. Orientering runt processen för apputveckling från idé till
+    app, endast med fokus på flödet. Exempel hämtas till största delen från matematiken samt tekniska
+    området, mot framförallt produktion och logistik, utgående ifrån de kurser studenterna skall ha genomgått
+    tidigare. Fokus på numerisk integration, lösning av ickelinjära ekvationer, minsta kvadratapproximation.
+    Grafisk presentation är också en central del, här används olika importerade bibliotek.
+  instruction: Föreläsningar, övningar och laborationer.
+  assessment: |-
+    Skriftligt prov, aktivt deltagande på laborationer samt skriftlig och muntlig redovisning av inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47946
+  sha256: e1907ec6b174a336939cd2a306afabb51808f74d509f864dc6a566ff4d4f9417
+  id: '47946'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.948
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

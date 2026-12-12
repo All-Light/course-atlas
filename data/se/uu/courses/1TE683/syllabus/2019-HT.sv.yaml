@@ -1,0 +1,108 @@
+course: 1TE683
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Styr- och reglerteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande reglertekniska begrepp
+- id: LO2
+  text: använda och tolka modeller av linjära dynamiska system i form av överföringsfunktioner samt förklara
+    sambanden mellan dessa och systemens stegsvar och Bodediagram
+- id: LO3
+  text: redogöra för, funktionsprova och utvärdera reglersystem med avseende på stabilitet och snabbhet
+    samt välja lämpliga reglerparametrar för ett givet reglersystem med PID-reglering
+- id: LO4
+  text: redogöra för hur enkla regulatorer kan diskretiseras
+- id: LO5
+  text: specificera funktionen hos ett system för sekvensstyrning med hjälp av ladderschema och boolesk
+    algebra samt på en översiktlig nivå beskriva hur detta kan implementeras
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom ingenjörsprogram, inkl. Algebra och vektorgeometri samt Funktionslära för ingenjörer.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: ingenjörsprogram
+sections:
+  entry_requirements: 60 hp inom ingenjörsprogram, inkl. Algebra och vektorgeometri samt Funktionslära
+    för ingenjörer.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande reglertekniska begrepp,
+    - använda och tolka modeller av linjära dynamiska system i form av överföringsfunktioner samt förklara sambanden mellan dessa och systemens stegsvar och Bodediagram,
+    - redogöra för, funktionsprova och utvärdera reglersystem med avseende på stabilitet och snabbhet samt välja lämpliga reglerparametrar för ett givet reglersystem med PID-reglering,
+    - redogöra för hur enkla regulatorer kan diskretiseras,
+    - specificera funktionen hos ett system för sekvensstyrning med hjälp av ladderschema och boolesk algebra samt på en översiktlig nivå beskriva hur detta kan implementeras,
+  content: Reglerteknisk terminologi, återkoppling, tidskontinuerliga och tidsdiskreta linjära system.
+    Statiska och dynamiska egenskaper, prestanda. Frekvensanalys med hjälp av Bodediagram. Dimensionering
+    av PID-regulatorer. Analys av stabilitet, snabbhet, statisk noggrannhet. Boolesk algebra, digitala
+    grindar, ladderschema. Sekvensstyrning, tillståndsdiagram, Översiktligt om olika implementeringsmetoder,
+    inkl. Programmable Logic Controllers (PLC).
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen (4 hp) samt laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1TE621 Automatiserings- och robotteknik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40291
+  sha256: bdf3229765668a69166911dc5d7d81b15649b01b6b42fed5b13cea8f27056e91
+  id: '40291'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

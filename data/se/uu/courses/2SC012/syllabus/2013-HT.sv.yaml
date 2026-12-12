@@ -1,0 +1,85 @@
+course: 2SC012
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Sociologi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Sociologi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2012-12-05'
+prerequisites:
+  text: Sociologi och Socialpsykologi A eller Sociologi A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sociologi och Socialpsykologi A
+          code: 2SC107
+sections:
+  entry_requirements: Sociologi och Socialpsykologi A eller Sociologi A
+  content: Kursen utgör en fortsättning av kursen Sociologi och Socialpsykologi A och syftar till att
+    studenten utvecklar sin förståelse av sociologisk analys och forskning. Kursen består av två delkurser.
+  instruction: Undervisningen består av föreläsningar, gruppövningar, seminarier och handledning. Deltagandet
+    i gruppövningar och seminarier är obligatoriskt. Övrig obligatorisk närvaro framgår av studiehandledningen.
+    Skriftlig komplettering av frånvaro från ett seminarium kan endast ske för en mindre del av seminarierna.
+    Innehållet i föreläsningarna kan utgöra grund för examinationsfrågor även i de fall föreläsningarna
+    inte är obligatoriska.
+  assessment: Delkurserna examineras genom salsskrivning alternativt hemskrivning, inlämningsuppgifter
+    och seminarier. För slutbetyget VG på hela kursen krävs VG på samtliga delkurser. Hemskrivningar som
+    lämnas in efter utsatt tid kan inte ges betyget VG, om inte särskilda skäl föreligger.
+  other_directives: En och samma examen kan inte utöver kursen Sociologi och Socialpsykologi A, innefatta
+    både Sociologi och Socialpsykologi. Inte heller kan något av ämnena ingå i samma examen som Sociologi
+    AOP.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26901
+  sha256: 8f8d203e1d3f79b859b830455c9e08b624d03c48fa728dcabd95a22b61730014
+  id: '26901'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

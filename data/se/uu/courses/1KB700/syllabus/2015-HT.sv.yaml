@@ -1,0 +1,109 @@
+course: 1KB700
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Kemisk fysik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Kemi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-04-17'
+learning_outcomes:
+- id: LO1
+  text: diskutera grundläggande teoretiska principer och modeller för samt lösa konceptuella problem inom
+    kemisk reaktionsdynamik, elektron- och energiöverföring
+- id: LO2
+  text: redogöra för grundläggande principer för fotokemi, fotofysik samt lasrar
+- id: LO3
+  text: lösa numeriska problem med relevans för kursens innehåll
+- id: LO4
+  text: utföra avancerade laborativa experiment med relevans för kursens innehåll, analysera och redovisa
+    resultat samt diskutera dem i sammanhang
+prerequisites:
+  text: 60 hp kemi inklusive Kvantmekanik, kemisk bindning och spektroskopi, 10 hp, eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: spektroskopi
+          code: 1KB750
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 60 hp kemi inklusive Kvantmekanik, kemisk bindning och spektroskopi, 10 hp, eller
+    motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - diskutera grundläggande teoretiska principer och modeller för samt lösa konceptuella problem inom kemisk reaktionsdynamik, elektron- och energiöverföring
+    - redogöra för grundläggande principer för fotokemi, fotofysik samt lasrar
+    - lösa numeriska problem med relevans för kursens innehåll
+    - utföra avancerade laborativa experiment med relevans för kursens innehåll, analysera och redovisa resultat samt diskutera dem i sammanhang
+  content: 'Kemisk reaktionsdynamik: kollisionsteori, övergångstillståndsteori, bimolekylära diffusions-reaktionsmodeller,
+    potentialytor, barriärer och övergångar; ultrasnabb dynamik, elektron- och energiöverföring. Exciterade
+    tillstånd och grundläggande fotokemi. Halvledare och solceller. Lasrar i kemin. Elektroniska kretsar.
+    Optiska och elektroniska mätteknik. Bruskällor och brusreduktion.'
+  instruction: Föreläsningar, lektioner, demonstrationer och laborationer.
+  assessment: Skriftlig tentamen vid kursens slut (8 hp). Laborationer (2 p). Slutbetyget erhålles såsom
+    en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31051
+  sha256: 3406e54ed0c520cf7aebf03fd190c2a0f2b80444e2d834ee7749627369ec4010
+  id: '31051'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 8.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

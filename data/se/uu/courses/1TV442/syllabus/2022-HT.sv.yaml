@@ -1,0 +1,127 @@
+course: 1TV442
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Grundvatten
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de grundläggande principerna för markvattnets och grundvattnets strömning
+- id: LO2
+  text: lösa problem beträffande grundvattenutvinning och mänsklig påverkan på grundvatten
+- id: LO3
+  text: använda en grundvattenströmningsmodell
+- id: LO4
+  text: analysera styrkor och begränsningar hos en grundvattenmodell
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 3.0
+- name: Laborationer
+  credits: 1.0
+- name: Fältarbete
+  credits: 1.0
+prerequisites:
+  text: 120 hp, varav 90 hp inom teknik/naturvetenskap inklusive Meteorologi, hydrologi och miljömätteknik
+    15 hp och Markvetenskap 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Meteorologi, hydrologi och miljömätteknik
+          code: 1TV015
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Markvetenskap
+          unresolved: true
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp, varav 90 hp inom teknik/naturvetenskap inklusive Meteorologi, hydrologi
+    och miljömätteknik 15 hp och Markvetenskap 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för de grundläggande principerna för markvattnets och grundvattnets strömning
+    - lösa problem beträffande grundvattenutvinning och mänsklig påverkan på grundvatten
+    - använda en grundvattenströmningsmodell
+    - analysera styrkor och begränsningar hos en grundvattenmodell
+  content: |-
+    Grundvattenflöde: Grundläggande fysikaliska begrepp. Stationärt och transient flöde. Flödesnät. Grundvattenresurser: karakterisering av akviferer, grundvattenbildning,
+
+    Grundvattenhydraulik, provpumpningsmetodik (fältprovpumpning och simulering).
+
+    Föroreningstransport med grundvatten. Grundvattenströmningsmodeller.
+  instruction: Föreläsningar, lektioner samt datorlaborationer och fältarbete.
+  assessment: |-
+    Skriftligt prov vid kursens slut (3 hp), laborationer (1 hp) och fältarbete (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45101
+  sha256: 882ef06dcc3fea81b18dd9a1eb13ae514e7e02658ddf5129422248ad3b950333
+  id: '45101'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.167)

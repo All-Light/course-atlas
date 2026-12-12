@@ -1,0 +1,151 @@
+course: 2PE382
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Pedagogik med inriktning mot vuxna och arbetsliv C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2020-12-08'
+prerequisites:
+  text: 'Pedagogik med inriktning mot vuxna och arbetsliv A, 30 hp, och minst 22,5 hp från Pedagogik med
+    inriktning mot vuxna och arbetsliv B. Inom Program med inriktning mot personal- och arbetslivsfrågor:
+    Pedagogik med inriktning mot vuxna och arbetsliv A, 15 hp, Metod och projektarbete A, 15 hp, samt
+    minst 22,5 hp från Pedagogik med inriktning mot vuxna och arbetsliv B.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pedagogik med inriktning mot vuxna och arbetsliv A
+          code: 4PE176
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: Pedagogik med inriktning mot vuxna och arbetsliv B
+          code: 2PE381
+      - any_of:
+        - kind: program
+          name: Program med inriktning mot personal- och arbetslivsfrågor
+      - any_of:
+        - kind: course
+          title: Pedagogik med inriktning mot vuxna och arbetsliv A
+          code: 4PE176
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Metod och projektarbete
+          code: 2SC211
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Pedagogik med inriktning mot vuxna och arbetsliv B
+          code: 2PE381
+sections:
+  entry_requirements: 'Pedagogik med inriktning mot vuxna och arbetsliv A, 30 hp, och minst 22,5 hp från
+    Pedagogik med inriktning mot vuxna och arbetsliv B. Inom Program med inriktning mot personal- och
+    arbetslivsfrågor: Pedagogik med inriktning mot vuxna och arbetsliv A, 15 hp, Metod och projektarbete
+    A, 15 hp, samt minst 22,5 hp från Pedagogik med inriktning mot vuxna och arbetsliv B.'
+  content: |-
+    Kursen består av tre delar: Fördjupningskurs inom pedagogik 7,5 hp, Vetenskapligt arbete 7,5 hp och Examensarbete 15 hp.
+
+    Huvudsakligt innehåll:
+
+    - ämnesfördjupning inom kunskapsområdet pedagogik
+    - undersökningsplanering, teoretiska perspektiv, etiska principer samt datainsamlings- och analysmetoder i ett vetenskapligt arbete inom kunskapsområdet pedagogik
+    - analys och rapportering i ett vetenskapligt arbete inom kunskapsområdet pedagogik
+
+    **Delkurs 1: Fördjupningskurs inom pedagogik 7,5hp**
+
+    Studenterna väljer ett fördjupningsområde.
+
+    Mål:
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - söka vetenskaplig litteratur och sammanställa en litteraturöversikt inom ett givet fördjupningsområde inom kunskapsområdet pedagogik
+    - redogöra för och diskutera vetenskapliga rön inom ett givet fördjupningsområde inom kunskapsområdet pedagogik
+    - formulera undersökningsfrågor utifrån en litteraturöversikt
+
+    **Delkurs 2: Vetenskapligt arbete 7,5 hp**
+
+    I kursen presenteras olika teoretiska perspektiv, metoder för datainsamling, analys i vetenskapligt arbete och tillämpningsuppgifter.
+
+    Mål:
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - beskriva och jämföra olika teoretiska perspektiv i vetenskapligt arbete
+    - beskriva och kritiskt granska olika metodiska vägval i forskningsprocessen
+    - tillämpa och diskutera metoder för datainsamling och analys
+    - förstå betydelsen av forskningsetiska överväganden i vetenskapligt arbete
+
+    **Delkurs 3: Examensarbete 15 hp**
+
+    Mål:
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - självständigt initiera, planera och genomföra ett vetenskapligt arbete med ett kritiskt reflekterande förhållningssätt inom kunskapsområdet pedagogik
+    - självständigt och på ett vetenskapligt och kritiskt reflekterande sätt diskutera andras vetenskapliga arbete inom kunskapsområdet pedagogik
+  instruction: Föreläsningar, seminarier, laborationer och handledning.
+  assessment: |-
+    Examination sker genom skriftliga prov, muntliga och skriftliga redovisningar samt opposition och aktivt deltagande i examinationsseminarierna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i en examen tillsammans med Pedagogik fortsättningskurs C.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44176
+  sha256: a71fa3d2c74d271c7182c5f88229478d656b06511652c14981a7e57b954f5ba4
+  id: '44176'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.736
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av tre delar: Fördjupningskurs inom pedagogik'''
+      - overview paragraph used; later paragraphs break it down
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

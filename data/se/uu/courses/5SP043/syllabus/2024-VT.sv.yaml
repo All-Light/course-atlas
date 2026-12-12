@@ -1,0 +1,104 @@
+course: 5SP043
+institution: uu
+lang: sv
+valid_from: 2024-VT
+title: Praktisk spanska
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Spanska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-06-13'
+learning_outcomes:
+- id: LO1
+  text: visa en grundläggande förmåga att kommunicera muntligt och skriftligt på spanska i olika situationer
+- id: LO2
+  text: skriva enklare texter på korrekt spanska och ge konstruktiv återkoppling på andras texter
+- id: LO3
+  text: läsa och förstå olika typer av vardagliga och formella texter
+prerequisites:
+  text: Grundläggande behörighet samt antingen Spanska 3, Introduktionskurs i spanska A11 och A12 eller
+    Nybörjarkurs i spanska
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: course
+          title: Introduktionskurs i spanska A11
+          code: 5SP000
+sections:
+  entry_requirements: Grundläggande behörighet samt antingen Spanska 3, Introduktionskurs i spanska A11
+    och A12 eller Nybörjarkurs i spanska
+  learning_outcomes: |-
+    Kursen syftar till att utveckla praktiska färdigheter i spanska så som muntlig och skriftlig kommunikationsförmåga i vardagliga och mer formella situationer.
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - visa en grundläggande förmåga att kommunicera muntligt och skriftligt på spanska i olika situationer
+    - skriva enklare texter på korrekt spanska och ge konstruktiv återkoppling på andras texter
+    - läsa och förstå olika typer av vardagliga och formella texter.
+  content: Kursen består av föreläsningar och övningar där muntlig och skriftlig språkfärdighet övas.
+    Den muntliga språkfärdigheten tränas genom kommunikativa övningar som individuella presentationer
+    och gruppdiskussioner om samhällsaktuella ämnen. Den skriftliga språkfärdigheten övas dels genom att
+    studera och analysera texter från autentiskt material, dels genom att studenterna skriver och bearbetar
+    kortare praktiskt inriktade texter. Kursen fokuserar även på att utveckla förmågan att ge konstruktiv
+    återkoppling på andras texter.
+  instruction: Undervisningen sker på distans genom videokonferens. Studenten förväntas också regelbundet
+    ta del av information och material via universitetets lärplattform, där även uppgifter kopplade till
+    kursen lämnas in. Undervisningen består av regelbundna seminarier, föreläsningar samt muntliga och
+    skriftliga övningsmoment. Studentens egna lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+    Undervisningsspråk är spanska och svenska.
+  assessment: |-
+    Examination sker löpande genom muntliga presentationer, aktivt deltagande i gruppdiskussioner samt inlämning av kortare texter och återkoppling på andras texter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen tillsammans med Spanska A.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49225
+  sha256: 32790cae89aca171b02aea09075e28e76236586b86dd33701f114d64e1eae7b4
+  id: '49225'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

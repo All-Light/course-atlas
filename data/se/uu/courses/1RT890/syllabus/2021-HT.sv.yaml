@@ -1,0 +1,125 @@
+course: 1RT890
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Empirisk modellering
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-02-16'
+learning_outcomes:
+- id: LO1
+  text: kritiskt bedöma olika modelleringsmetoders användbarhet och begränsningar
+- id: LO2
+  text: värdera och använda olika metoder för empirisk modellering, inklusive olika modellklasser, identifieringstekniker
+    och modellvalideringar
+- id: LO3
+  text: använda tillgängliga verktyg och mjukvara
+- id: LO4
+  text: beskriva de olika stegen som ingår då mätdata används för att skatta en modell, från utformning
+    av identifieringsexperiment till modellvalidering
+- id: LO5
+  text: förbehandla och analysera empirisk data insamlad från verkliga system, och ta fram modeller för
+    dessa
+- id: LO6
+  text: presentera projektresultat skriftligt och muntligt
+modules:
+- name: Projektuppgift
+  credits: 8.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive Reglerteknik I och en kurs i grundläggande matematisk statistik. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Reglerteknik I
+          code: 1RT490
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Reglerteknik I och en kurs i grundläggande matematisk statistik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - kritiskt bedöma olika modelleringsmetoders användbarhet och begränsningar,
+    - värdera och använda olika metoder för empirisk modellering, inklusive olika
+
+    modellklasser, identifieringstekniker och modellvalideringar,
+    - använda tillgängliga verktyg och mjukvara,
+    - beskriva de olika stegen som ingår då mätdata används för att skatta en modell, från utformning av identifieringsexperiment till modellvalidering,
+    - förbehandla och analysera empirisk data insamlad från verkliga system, och ta fram modeller för dessa,
+    - presentera projektresultat skriftligt och muntligt.
+  content: |-
+    Tidsdiskreta system. Introduktion till stokastiska processer. Korrelation- och spektralanalys. Exempel på modeller för system och signaler. Linjär regression, minsta kvadratmetoden och prediktionsfelsmetoder. Black box- och grey box-modellering. Modellvalidering och praktiska aspekter. Möjligheter och begränsningar med empirisk modellering. Rekursiva identifieringsmetoder och tillämpningar. Orientering kring olinjär modellering och närliggande forskningsområden.
+
+    Projektarbete: Under kursens gång kommer ett flertal projektuppgifter att genomföras. Här används empirisk modellering på data insamlad från olika system, bland annat inom energisektorn. Det finns även möjlighet att komma med egna förslag på intressanta system för modellering.
+  instruction: Föreläsningar, lektioner, och laborationer. Projekthandledning.
+  assessment: |-
+    Projektuppgift (8 hp). Inlämningsuppgifter (1 hp. Laborationer (1 hp). Kompletterande skriftligt prov för högre betyg.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen ersätter Empirisk modellering 7,5 hp (1ET100) och kan inte räknas in i en examen
+    tillsammans med denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44424
+  sha256: 429be13a8b0b9f09ae8d7b48fbeb0ed76a61cddbfd2043426ee890cf1c6ccadf
+  id: '44424'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

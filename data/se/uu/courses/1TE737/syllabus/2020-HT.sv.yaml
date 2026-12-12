@@ -1,0 +1,127 @@
+course: 1TE737
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Nätanslutning av variabla källor
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Förnybar elproduktion
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-04'
+learning_outcomes:
+- id: LO1
+  text: identifiera, modellera och simulera olika typer av förnybara, variabla energikällor (med fokus
+    på sol och vind)
+- id: LO2
+  text: identifiera, modellera och simulera växelriktare som används för att koppla variabla energikällor
+    till nätet
+- id: LO3
+  text: identifiera, modellera och simulera grundläggande kontrollstrategier för nätanslutning
+- id: LO4
+  text: implementera ett komplett system baserat på variabla energikällor, inklusive energikälla, växelriktare,
+    kontroll, lagring och nät
+- id: LO5
+  text: använda metoder för att kvantifiera geografisk och tidsmässig variabilitet hos förnybara energikällor
+    och hur geografiskt utbredd produktion jämnas ut
+- id: LO6
+  text: redogöra för vilka tekniska utmaningar det innebär och vilka lösningar det finns för att hantera
+    stora andelar variabel effektproduktion i kraftsystemet
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Laborationer och seminarier
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive Reglerteknik I. Kraftelektronik I. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Reglerteknik I
+          code: 1RT490
+      - any_of:
+        - kind: course
+          title: Kraftelektronik I
+          code: 1TE765
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive Reglerteknik I. Kraftelektronik I.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera, modellera och simulera olika typer av förnybara, variabla energikällor (med fokus på sol och vind),
+    - identifiera, modellera och simulera växelriktare som används för att koppla variabla energikällor till nätet,
+    - identifiera, modellera och simulera grundläggande kontrollstrategier för nätanslutning,
+    - implementera ett komplett system baserat på variabla energikällor, inklusive energikälla, växelriktare, kontroll, lagring och nät,
+    - använda metoder för att kvantifiera geografisk och tidsmässig variabilitet hos förnybara energikällor och hur geografiskt utbredd produktion jämnas ut,
+    - redogöra för vilka tekniska utmaningar det innebär och vilka lösningar det finns för att hantera stora andelar variabel effektproduktion i kraftsystemet.
+  content: Standarder för integrering av förnybara källor på elnätet, distribuerad generering, ö-drift
+    och mikrodrift/energilagring, solkraftsystem, vindkraftsystem, vågkraftsystem, växelriktare för nätintegration,
+    kontrollstrategier. Geografiska och tidsmässiga skillnader för olika variabla källor.
+  instruction: Föreläsningar, seminarier och laborationer.
+  assessment: |-
+    Skriftlig tentamen (3 hp). Laborationer och seminarier (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40838
+  sha256: 59d4168ff90f992a12e693dbcefd5352e8e86de9111c27f4148df659a50a8cc3
+  id: '40838'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

@@ -1,0 +1,114 @@
+course: 1FA430
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Strömnings- och värmelära
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-02'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp inom teknisk värme- och strömningslära
+- id: LO2
+  text: beräkna verkningsgrader, värme- och kylfaktorer
+- id: LO3
+  text: genomföra enkla beräkningar av värmeöverföring
+- id: LO4
+  text: beräkna friktions- och tilläggsförluster samt flöden och tryck i ledningar
+- id: LO5
+  text: bestämma vattendjup, flöden och hastigheter i öppna kanaler
+- id: LO6
+  text: visa analytisk problemlösningsförmåga vid byggtekniska tillämpningar samt bedöma resultatens rimlighet
+- id: LO7
+  text: genomföra experiment samt redovisa och förklara resultaten
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: Algebra och vektorgeometri, Funktionslära för ingenjörer samt minst 2 hp från Byggnadsmekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Byggnadsmekanik
+          code: 1TE601
+sections:
+  entry_requirements: Algebra och vektorgeometri, Funktionslära för ingenjörer samt minst 2 hp från Byggnadsmekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande begrepp inom teknisk värme- och strömningslära
+    - beräkna verkningsgrader, värme- och kylfaktorer
+    - genomföra enkla beräkningar av värmeöverföring
+    - beräkna friktions- och tilläggsförluster samt flöden och tryck i ledningar
+    - bestämma vattendjup, flöden och hastigheter i öppna kanaler
+    - visa analytisk problemlösningsförmåga vid byggtekniska tillämpningar samt bedöma resultatens rimlighet
+    - genomföra experiment samt redovisa och förklara resultaten
+  content: |-
+    Termodynamik: Grundläggande begrepp som inre energi, entalpi och entropi. Tillståndsdiagram och -tabeller. Termodynamikens huvudsatser. Energibalans för processer i slutna och öppna system. Kretsprocesser för värmemotor, kylmaskin och värmepump, termisk verkningsgrad, köldfaktor och värmefaktor.
+
+    Strömningslära: Grundläggande begrepp som massflöde, volymsflöde, kontinuitetsekvationen. Laminär och turbulent strömning, Reynolds tal, viskositet, kavitation, Bernoullis ekvation. Dimensionering av rörledningar. Kanalströmning, sub- och superkritisk strömning. Strömningsmaskiner såsom turbiner, pumpar, fläktar, kompressorer. Behovsberäkningar för byggnader.
+
+    Värmeöverföring: Grundläggande begrepp som värmeledning, -konvektion och -strålning, värmemotstånd. Värmeöverföring genom plana, cylindriska och och sfäriska skikt med olika material. Serie- och parallellkoppling av värmemotstånd. Principerna för med- och motströmsvärmeväxlare.
+  instruction: Föreläsningar, lektioner, laborationer och seminarium. Inlämningsuppgifter.
+  assessment: |-
+    Skriftlig tentamen (3 hp), inlämningsuppgifter (1 hp) och laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som Hydraulik för byggare 1TE417 och Installationsteknik
+    1TE418.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43803
+  sha256: 3b9e151915010e67f55db18fedbdfeb9b36f21f25a05a4556875a59ae44a1125
+  id: '43803'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.268
+      decision: review
+      reasons:
+      - score 0.268 < 0.85 (residual_ratio 0.455)

@@ -1,0 +1,133 @@
+course: 1TS334
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Industriellt projekt med utökad verklighet
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Industriell teknik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: beskriva och tolka avancerade projektledningsmodeller och teorier såsom agila och extrema
+- id: LO2
+  text: identifiera de etiska övervägandena för att utveckla applikationer baserade på utökad verklighet
+    (XR)
+- id: LO3
+  text: identifiera potentiella fördelar, begränsningar och systemkrav med att använda XR-verktyg i komplexa
+    industriella projekt
+- id: LO4
+  text: inom givna ramar och utifrån en allmänt given problemställning definiera, planera och genomföra
+    ett strukturerat projektarbete tillsammans med andra studenter samt reflektera över och utveckla gruppens
+    samarbete under processen
+- id: LO5
+  text: presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig
+    färdighet samt ge konstruktiv kritik på andras arbete
+modules:
+- name: Skriftlig och muntlig redovisning av projektarbete
+  credits: 8.0
+- name: Muntlig och skriftlig opposition på en annan grupps projektrapport
+  credits: 1.0
+- name: Aktivt deltagande i seminarier
+  credits: 1.0
+prerequisites:
+  text: 180 hp inklusive 10 hp programmering och 20 hp på avancerad nivå inom Industriell teknik och/eller
+    Datavetenskap. Genomgången kurs Data engineering I. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: på avancerad nivå inom Industriell teknik
+      - any_of:
+        - kind: course
+          title: Data engineering I
+          code: 1TD169
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp inklusive 10 hp programmering och 20 hp på avancerad nivå inom Industriell
+    teknik och/eller Datavetenskap. Genomgången kurs Data engineering I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva och tolka avancerade projektledningsmodeller och teorier såsom agila och extrema,
+    - identifiera de etiska övervägandena för att utveckla applikationer baserade på utökad verklighet (XR),
+    - identifiera potentiella fördelar, begränsningar och systemkrav med att använda XR-verktyg i komplexa industriella projekt,
+    - inom givna ramar och utifrån en allmänt given problemställning definiera, planera och genomföra ett strukturerat projektarbete tillsammans med andra studenter samt reflektera över och utveckla gruppens samarbete under processen,
+    - presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig färdighet samt ge konstruktiv kritik på andras arbete.
+  content: Projekt där studenter ska lösa en industriell frågeställning. Tillämpning av tekniker inom
+    utökad verklighet (XR). Etiska frågeställningar i användning av XR. Analys och kritisk granskning
+    av olika XR-verktygs fördelar, begränsningar och systemkrav. Genomgång av agila och extrema projektmodeller.
+  instruction: Föreläsningar, seminarier och handledning av projektarbete.
+  assessment: |-
+    Skriftlig och muntlig redovisning av projektarbete (8 hp), muntlig och skriftlig opposition på en annan grupps projektrapport (1 hp) samt aktivt deltagande i seminarier (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46306
+  sha256: bf688cee9efeae2ec274772604ccf83857671410ed6be96c37f5f378c8bcc95b
+  id: '46306'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.64
+      decision: provisional
+      reasons:
+      - score 0.64 < 0.85 (residual_ratio 0.207)

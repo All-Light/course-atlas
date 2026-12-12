@@ -1,0 +1,155 @@
+course: 3DR613
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Magnetresonanstomografi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Radiografi
+    progression: A1N
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2024-09-17'
+prerequisites:
+  text: Röntgensjuksköterskeexamen 180 hp/kandidatexamen 180 hp i radiografi, eller Biomedicinsk analytikerexamen
+    180 hp/kandidatexamen 180 hp i biomedicinsk laboratorievetenskap, eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: radiografi
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: biomedicinsk laboratorievetenskap
+    equivalent_ok: true
+sections:
+  entry_requirements: Röntgensjuksköterskeexamen 180 hp/kandidatexamen 180 hp i radiografi, eller Biomedicinsk
+    analytikerexamen 180 hp/kandidatexamen 180 hp i biomedicinsk laboratorievetenskap, eller motsvarande
+    kunskaper.
+  learning_outcomes: |-
+    Kunskap och förståelse
+
+    Efter kursen ska studenten kunna:
+
+    1. redogöra för tekniska och fysikaliska principer inom magnetisk resonanstomografi (MR)
+    2. redogöra för olika kontrastmedel inom området, deras användningsområden och risker
+    3. redogöra för uppkomst och åtgärdande av artefakter i MR-bilden
+    4. redogöra för och motivera val av parameterinställningar och sekvensval
+    5. redogöra för risker som finns i samband med MR
+
+    Färdigheter och förmågor
+
+    Efter kursen ska studenten kunna:
+
+    1. tillämpa gällande säkerhetsprinciper
+    2. tillämpa kunskaper inom parameterinställningar och sekvensval för att kunna optimera MR-protokoll inför undersökningar
+    3. ge individanpassad information om MR som undersökningsmetod till patienter och närstående
+    4. planera och genomföra enklare MR-undersökningar på simulator
+    5. tillämpa kunskaper i metodik, anatomi och diagnostik inom området för att korrekt kunna planera genomförandet av en MR-undersökning
+
+    Värderingsförmåga och förhållningssätt
+
+    Efter kursen ska studenten kunna:
+
+    1. kritiskt granska och analysera vetenskapliga artiklar och forskningsresultat inom området
+    2.
+
+    visa förmåga till ett professionellt förhållningssätt gentemot patienter och närstående i samband med den periradiografiska processen vid MR-undersökningar
+  content: |-
+    Teknik och fysik
+
+    - Magnetkamerans uppbyggnad
+
+    - MR-fysik: grunderna kring fenomenet magnetisk resonans
+
+    - Säkerhet
+
+    - Artefakter
+
+    - Sekvenser
+
+    Anatomi, patologi och diagnostik
+
+    - Anatomi i bilderna
+
+    - Funktionsdiagnostik
+
+    - Sjukdomslära och diagnostik
+
+    Metodik
+
+    - Undersökningsmetodik
+
+    - Kontrastmedel och dess tillämpning
+
+    - Sekvensoptimering
+
+    - Avancerad MR: funktionell MR (fMRI), DTI, spektroskopi.
+  instruction: Undervisningen ges i form av föreläsningar, laborationer, seminarier, simulatorövningar
+    samt studiebesök. Fältstudier ska genomföras för fördjupad kunskap i metodik och klinisk erfarenhet.
+    Undervisningen kan förläggas till kvällar och helger. Viss undervisning kan komma att genomföras på
+    engelska. Laborationer, seminarier, simulatorövningar, studiebesök och fältstudier är obligatoriska
+    delar.
+  assessment: |-
+    Examination sker genom enskild skriftligt tentamen, samt individuell skriftlig rapport och presentation vid seminarium. För betyget godkänd krävs, förutom godkänd skriftlig tentamen, skriftlig rapport och presentation av rapporten, dessutom godkända obligatoriska moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50887
+  sha256: 1f66685891d6ffa12821bd19bf0696849bbaae7e952027e580121ac1c418151a
+  id: '50887'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.906
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kritiskt granska och analysera vetenskapliga artiklar och
+        forskningsresultat ino'''
+      - 'unparsed line: Efter kursen ska studenten kunna:'
+      - 'unparsed line: Efter kursen ska studenten kunna:'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

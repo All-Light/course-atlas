@@ -1,0 +1,98 @@
+course: 5FR034
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Franska C, skriftlig språkfärdighet
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Franska
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-01-24'
+learning_outcomes:
+- id: LO1
+  text: väl behärska mer komplexa strukturer i franskan för att kunna översätta svensk text till idiomatisk
+    franska
+- id: LO2
+  text: kunna använda ett varierat och nyanserat franskt ordförråd
+- id: LO3
+  text: vara mycket väl förtrogen med skillnader och likheter mellan svenskt och franskt språkbruk
+- id: LO4
+  text: vara väl förtrogen med relevanta grammatikor och ordböcker
+prerequisites:
+  text: Franska A och minst 22,5 hp från Franska B1, inklusive delkursen Skriftlig språkfärdighet.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Franska B1
+          code: 5FR022
+sections:
+  entry_requirements: Franska A och minst 22,5 hp från Franska B1, inklusive delkursen Skriftlig språkfärdighet.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    - väl behärska mer komplexa strukturer i franskan för att kunna översätta svensk text till idiomatisk franska
+    - kunna använda ett varierat och nyanserat franskt ordförråd
+    - vara mycket väl förtrogen med skillnader och likheter mellan svenskt och franskt språkbruk
+    - vara väl förtrogen med relevanta grammatikor och ordböcker.
+  content: Övningar i översättning från svenska till franska.
+  instruction: |-
+    Undervisningen är campusbaserad, men studenten förväntas också regelbundet ta del av information och material via lärplattformen Studium, där även uppgifter kopplade till kursen lämnas in. Undervisningen består av regelbundna föreläsningar och skriftliga övningsmoment.
+
+    Studentens egna lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+
+    Undervisningsspråk är svenska.
+  assessment: |-
+    Skriftligt prov i översättning från svenska till franska.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan ej tas med i examen tillsammans med Franska C1.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48894
+  sha256: b74f140af3ce4acb1543e042187fd9ff1656b50ef9241cadb0c674e63127d5e7
+  id: '48894'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

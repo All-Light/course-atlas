@@ -1,0 +1,143 @@
+course: 1MS048
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Dataanalysens grundvalar
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: formulera beslutsproblem, inklusive beslutsrum och förlustfunktion, särskilt för hypotesprövning
+    och skattningsproblem
+- id: LO2
+  text: härleda konfidensintervall med hjälp av gränsvärdessatser som Glivenko-Canelli and Dvoretzky Kiefer-Wolfowitz-olikhet
+- id: LO3
+  text: använda koncentrationsolikheter för att härleda olikheter för specifika fördelningar och bevisa
+    grundläggandeolikheter
+- id: LO4
+  text: härleda Bayes-optimalitet för enkla beslutsmetoder
+- id: LO5
+  text: härleda olikheter för generaliseringsfel via Vapnik-Chervonenkis dimension
+- id: LO6
+  text: härleda olikheter för minimaxrisk
+- id: LO7
+  text: välja lämpliga modellkomplexitetsmått för att balansera väntevärdesfel och varians
+- id: LO8
+  text: tillämpa ovanstående för att härleda och implementera algoritmer, inklusive algoritmer ämnade
+    att fungera med begränsade resurser
+prerequisites:
+  text: 120 hp inklusive 30 hp matematik och 10 hp datavetenskap. Introduktion till dataanalys genomgången.
+    Linjär algebra för dataanalys eller Linjär algebra II genomgången. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Introduktion till dataanalys
+          code: 1MS041
+      - any_of:
+        - kind: course
+          title: Linjär algebra för dataanalys
+          code: 1MA330
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 30 hp matematik och 10 hp datavetenskap. Introduktion till dataanalys
+    genomgången. Linjär algebra för dataanalys eller Linjär algebra II genomgången. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - formulera beslutsproblem, inklusive beslutsrum och förlustfunktion, särskilt för hypotesprövning och skattningsproblem,
+    - härleda konfidensintervall med hjälp av gränsvärdessatser som Glivenko-Canelli and Dvoretzky Kiefer-Wolfowitz-olikhet,
+    - använda koncentrationsolikheter för att härleda olikheter för specifika fördelningar och bevisa grundläggandeolikheter,
+    - härleda Bayes-optimalitet för enkla beslutsmetoder,
+    - härleda olikheter för generaliseringsfel via Vapnik-Chervonenkis dimension,
+    - härleda olikheter för minimaxrisk,
+    - välja lämpliga modellkomplexitetsmått för att balansera väntevärdesfel och varians,
+    - tillämpa ovanstående för att härleda och implementera algoritmer, inklusive algoritmer ämnade att fungera med begränsade resurser.
+  content: Likformiga gränsvärdessatser och empiriska processer, måttkoncentration, optimalitetsvillkor
+    i statistisk beslutsteori, olikheter för generaliseringsfel och statistisk inlärningsteori, undre
+    begränsningar för minimaxrisk och informationsteori, lågdimensionella approximationer, algoritmer
+    för beslutsprocedurer i miljöer med begränsningar på grund av exempelvis beräkningsresurser och lagstiftning.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Inlämningsuppgifter under kursens gång med muntligt uppföljande prov vid kursens slut. Examinationen är uppdelad i två moment rörande grundläggande statistisk beslutsteori respektive a priori-skattningar av generaliseringsfel och modellval. Dessa moment omfattar 5 hp var och behandlas under motsvarande inlämningsuppgifter och även på det muntliga provet.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Teoretiska grunder för dataanalys
+    1MS047
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49469
+  sha256: 9e38d04d993f62e3c24917e7072ac7c521b1c26bb3e2c72979df256682916e34
+  id: '49469'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.743
+      decision: provisional
+      reasons:
+      - score 0.743 < 0.85 (residual_ratio 0.138)

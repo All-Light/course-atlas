@@ -1,0 +1,100 @@
+course: 5TU000
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Praktiktermin i turkiska språk/turkiska
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Turkiska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-09-02'
+learning_outcomes:
+- id: LO1
+  text: skriva en CV
+- id: LO2
+  text: genomföra en platsansökan
+- id: LO3
+  text: använda huvudspråket i praktiska uppgifter på ett för arbetet adekvat sätt
+- id: LO4
+  text: hantera dagliga arbetsuppgifter med anknytning till landet eller regionen som tjänstgöringen avser
+- id: LO5
+  text: redogöra för arbetet på en arbetsplats med anknytning till landet eller regionen som tjänstgöringen
+    avser
+prerequisites:
+  text: Kandidatexamen med turkiska språk som huvudområde.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen med turkiska språk som huvudområde.
+  learning_outcomes: |-
+    I anknytning till praktiktjänstgöring om minst 18 veckor (3 månader) vid en beskickning, organisation eller institution med anknytning till Turkiet eller ett annat turkiskt talande land skall studenten efter avslutad tjänstgöring kunna:
+
+    * skriva en CV;
+
+    * genomföra en platsansökan;
+
+    * använda huvudspråket i praktiska uppgifter på ett för arbetet adekvat sätt;
+
+    * hantera dagliga arbetsuppgifter med anknytning till landet eller regionen som tjänstgöringen avser;
+
+    * redogöra för arbetet på en arbetsplats med anknytning till landet eller regionen som tjänstgöringen avser.
+  instruction: Undervisningen består av praktiktjänstgöring. Studentens egna lärandeaktiviteter är avgörande
+    för genomförande av kursen.
+  assessment: |-
+    Studenten visar resultaten av sitt lärande genom en kombination av intyg från arbetsgivare och en kort skriftlig rapport som redogör för arbetsuppgifternas karaktär, arbetsplatsens anknytning till studentens huvudspråkområde, samt relevansen av studier i turkiska språk för den sektor i arbetslivet som praktikplatsen tillhör. Dessutom redovisar studenten sina erfarenheter muntligt inför en grupp studenter inom ämnet.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Studenten i samråd med en lärare i ämnet ansvarar för att finna lämplig praktikplats
+    och genomföra platsansökan. Praktikplatsen skall verifieras med ett avtal underskrivet av institutionen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47511
+  sha256: fe16c3516800a73fa4eab548002fc52133a07cab982e7107160f2d9e2c6354b8
+  id: '47511'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

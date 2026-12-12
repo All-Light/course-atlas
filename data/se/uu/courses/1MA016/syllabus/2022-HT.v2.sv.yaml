@@ -1,0 +1,126 @@
+course: 1MA016
+institution: uu
+lang: sv
+valid_from: 2022-HT
+variant: 2
+title: Flervariabelanalys
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: definiera, identifiera, förklara och exemplifiera de grundläggande begreppen i differential- och
+    integralkalkyl av flera variabler
+- id: LO2
+  text: redogöra för hur begreppen i föregående punkt teoretiskt hänger samman
+- id: LO3
+  text: matematiskt beskriva och analysera kurvor och ytor i låga dimensioner
+- id: LO4
+  text: beräkna derivator och integraler av funktioner och vektorfält
+- id: LO5
+  text: analysera och lösa system av ODE:er och vissa enklare PDE:er
+- id: LO6
+  text: tillämpa kunskapen i ovanstående punkter vid lösning av konkreta räkneuppgifter och av elementära
+    abstrakta problem
+- id: LO7
+  text: presentera matematiska resonemang för andra
+modules:
+- name: Skriftligt prov
+  credits: 8.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 5 hp matematik. Envariabelanalys genomgången. Linjär algebra och geometri I eller Algebra och
+    geometri genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: 5 hp matematik. Envariabelanalys genomgången. Linjär algebra och geometri I eller
+    Algebra och geometri genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - definiera, identifiera, förklara och exemplifiera de grundläggande begreppen i differential- och integralkalkyl av flera variabler;
+    - redogöra för hur begreppen i föregående punkt teoretiskt hänger samman;
+    - matematiskt beskriva och analysera kurvor och ytor i låga dimensioner;
+    - beräkna derivator och integraler av funktioner och vektorfält;
+    - analysera och lösa system av ODE:er och vissa enklare PDE:er;
+    - tillämpa kunskapen i ovanstående punkter vid lösning av konkreta räkneuppgifter och av elementära abstrakta problem;
+    - presentera matematiska resonemang för andra.
+  content: 'Polära, cylindriska och sfäriska koordinater. Parameterframställning av kurvor och ytor. Nivåkurvor
+    och nivåytor. Båglängd. Skalära och vektorvärda funktioner av flera variabler. Partiella derivator,
+    differentierbarhet, gradient, riktningsderivata, differential. Derivator av högre ordning. Kedjeregeln.
+    Jakobianen. Taylors formel. Implicita funktioner. Optimeringsproblem: lokala och globala problem,
+    problem med bivillkor i form av likheter. Multipelintegraler, variabelbyte, generaliserade integraler,
+    tillämpningar på volymberäkning, tyngdpunktsbestämning, m.m. Kurv- och ytintegraler för skalära och
+    vektorvärda funktioner. Divergens och rotation av vektorfält. Identiteter för grad, div och rot. Greens,
+    Stokes och Gauss satser. System av ordinära differentialekvationer. Exakta ekvationer. Linjära system.
+    Introduktion till partiella differentialekvationer och randvärden. Laplace ekvation, värmelednings-
+    och vågekvationen. Exempel från relevanta tillämpningsområden, t.ex. elektromagnetism, termodynamik
+    och flödesmekanik.'
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: |-
+    Skriftligt prov (8 hp). Inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med kursen Flervariabelanalys,
+    allmän kurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46826
+  sha256: d554bb21b68311f34671574fcf7c961ada9e6e1b47712262e7aa642a6eb4ce1c
+  id: '46826'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.414
+      decision: review
+      reasons:
+      - score 0.414 < 0.85 (residual_ratio 0.357)

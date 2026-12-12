@@ -1,0 +1,99 @@
+course: 5GN006
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Genusvetenskap C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Genusvetenskap
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-02-27'
+prerequisites:
+  text: För tillträde till kursen krävs godkänd A- och B-kurs, 40 p/60 hp i Genusvetenskap eller Feministiska
+    studier
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: Genusvetenskap
+sections:
+  entry_requirements: För tillträde till kursen krävs godkänd A- och B-kurs, 40 p/60 hp i Genusvetenskap
+    eller Feministiska studier
+  learning_outcomes: Kursen syftar till att ge vidgade och fördjupade kunskaper om och insikter i tvärvetenskaplig
+    genusforskning och dess aktuella teori- och metoddiskussioner. En tillämpning av kunskaperna sker
+    i form av ett självständigt uppsatsarbete. Förväntade studieresultat Efter genomgången kurs förväntas
+    studenten kunna föra en självständig argumentation utifrån skilda teoretiska utgångspunkter från ett
+    urval originaltexter inom det genusvetenskapliga fältet söka och kritiskt värdera vetenskapliga artiklar
+    i e-tidskrifter självständigt genomföra en kritisk granskning av sambandet mellan syfte, frågeställning,
+    metod, analys och resultat i en vetenskaplig artikel självständigt avgränsa, utforma och utföra en
+    mindre forskningsuppgift i form av en vetenskaplig uppsats där genusvetenskaplig teori och metod tillämpas
+    försvara sin uppsats vid ett seminarium självständigt genomföra en opposition på annan students uppsats
+    aktivt och självständigt delta i kvalificerade seminariediskussioner och bidra med synpunkter, t.ex.
+    rörande strukturen i vetenskapliga texter genomföra kvalificerade skriftliga och muntliga uppgifter
+    på ett självständigt och kritiskt sätt
+  content: |-
+    Moment 1: Genusvetenskaplig teoriutveckling, 9 hp. Momentet syftar till en fördjupning av aktuella genusvetenskapliga teman utifrån ett urval originaltexter med tonvikten lagd på internationell forskning inom området.
+
+    Moment 2: Tematisk fördjupning, 6 hp. Momentet ger en fördjupning i aktuell genusvetenskaplig forskning med fokus på teori- och metodfrågor.
+
+    Moment 3: Uppsats, 15 hp. Momentet syftar till utarbetandet av en självständig vetenskaplig uppsats.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier, gruppövningar och individuell
+    handledning. Handledning ges inom innevarande termin.
+  assessment: Examinationen av momenten 1 och 2 sker genom aktivt deltagande i undervisningen, fortlöpande
+    prov samt redovisning av skriftliga eller muntliga examinationsuppgifter. Moment 3 examineras genom
+    en vetenskaplig uppsats som ventileras vid seminarium samt genom opposition på en annan students uppsats.
+    På kursen tillämpas betygsskalan Väl godkänd, Godkänd och Underkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11837
+  sha256: 9a647d9b796d85343bd056f066e91ffa1ec0b4bae2370c9b1d6decb5d4f97984
+  id: '11837'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Genusvetenskaplig teoriutveckling'''
+    prerequisites:
+      method: rule
+      score: 0.509
+      decision: review
+      reasons:
+      - score 0.509 < 0.85 (residual_ratio 0.294)

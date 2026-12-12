@@ -1,0 +1,136 @@
+course: 1GE016
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Inversion av geofysiska data
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: Förklara sambandet mellan linjär regression, parameter estimering och invers teori
+- id: LO2
+  text: Härleda formlerna för olika minstakvadratlösningar för linjära problem
+- id: LO3
+  text: Förklara sambandet mellan kontinuerliga modeller och "representers"
+- id: LO4
+  text: Härleda "Singular Value Decomposition", beskriva egenskaperna hos den naturliga inverslösningen,
+    samt implementera en algoritm för att lösa ett enkelt, geofysiskt linjärt inversproblem
+- id: LO5
+  text: Beskriva principerna för Tikhonov regularisering och kritiskt tolka avvägningen mellan upplösning
+    och osäkerhet i Tikhonov lösningen
+- id: LO6
+  text: Förklara grundprinciperna bakom iterativa metoder för lösning av stora linjära ekvationssystem
+    och använde konjugerad gradientmetoden för lösning av ett enkelt, geofysisk linjärt inversproblem
+- id: LO7
+  text: Använda Fourier transformer för att lösa dekonvolutionsproblem med hjälp av "water levelling"
+    regularisering
+- id: LO8
+  text: Redogöra för och tillämpa grundprinciperna för lösning av icke-linjära ekvationssystem
+- id: LO9
+  text: Lösa ett enkelt geofysiskt icke-linjärt inversproblem med hjälp av Occam regularisering
+- id: LO10
+  text: Förklara Bayes princip för formuleringen av inversproblem och använda apriori information för
+    att lösa ett enkelt, geofysiskt inversproblem
+modules:
+- name: Muntlig tentamen
+  credits: 7.0
+- name: Obligatoriska moment
+  credits: 3.0
+prerequisites:
+  text: 180 hp inklusive 80 hp fysik och matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp inklusive 80 hp fysik och matematik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Förklara sambandet mellan linjär regression, parameter estimering och invers teori.
+    - Härleda formlerna för olika minstakvadratlösningar för linjära problem.
+    - Förklara sambandet mellan kontinuerliga modeller och "representers".
+    - Härleda "Singular Value Decomposition", beskriva egenskaperna hos den naturliga inverslösningen, samt implementera en algoritm för att lösa ett enkelt, geofysiskt linjärt inversproblem.
+    - Beskriva principerna för Tikhonov regularisering och kritiskt tolka avvägningen mellan upplösning och osäkerhet i Tikhonov lösningen.
+    - Förklara grundprinciperna bakom iterativa metoder för lösning av stora linjära ekvationssystem och använde konjugerad gradientmetoden för lösning av ett enkelt, geofysisk linjärt inversproblem.
+    - Använda Fourier transformer för att lösa dekonvolutionsproblem med hjälp av "water levelling" regularisering.
+    - Redogöra för och tillämpa grundprinciperna för lösning av icke-linjära ekvationssystem.
+    - Lösa ett enkelt geofysiskt icke-linjärt inversproblem med hjälp av Occam regularisering.
+    - Förklara Bayes princip för formuleringen av inversproblem och använda apriori information för att lösa ett enkelt, geofysiskt inversproblem.
+  content: Kort genomgång av matematiska redskap inom linjär algebra, statistik och vektor-algebra; linjär
+    regression och linjära inversproblem; "Singular Value Decomposition"; Tikhonov regularisering; andra
+    metoder för regularisering; Fouriertekniker; iterativa metoder, inklusive konjugerad gradient metoden;
+    icke-linjär regression och icke-linjära inversproblem inklusive Occams metod; Bayes metod.
+  instruction: Föreläsningar, inlämningsuppgifter, problem lösning och datorberäkningar av geofysiska
+    inversproblem med hjälp av MATLAB.
+  assessment: |-
+    Muntlig tentamen (7 hp) och obligatoriska moment (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40078
+  sha256: b8c5c609e91c19a601c0ac61007dadd0759c050c791df164257075e48ad3a74e
+  id: '40078'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

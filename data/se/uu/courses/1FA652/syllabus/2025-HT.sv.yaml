@@ -1,0 +1,116 @@
+course: 1FA652
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Tvärvetenskaplig projektkurs i materialvetenskap I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Materialvetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-08'
+learning_outcomes:
+- id: LO1
+  text: självständigt söka, värdera och sammanställa relevant information som krävs för arbete i ett tvärvetenskapligt
+    projektet samt planera för praktiskt utförande av projektet och utföra det under handledning
+- id: LO2
+  text: tillämpa och redogöra för vikten av försöksplanering
+- id: LO3
+  text: i tal och skrift redovisa det egna arbetet med ett tvärvetenskapligt perspektiv
+- id: LO4
+  text: bedöma andras förslag och arbeten i form av diskussion vid seminarier och redovisningar
+prerequisites:
+  text: '120 hp i teknik/naturvetenskap med 75 hp i fysik, kemi, materialteknik och/eller materialvetenskap.
+    15 hp i matematik. Genomgångna kurser: Introduktion till materialvetenskap (10 hp) och Materialsyntes
+    och karakterisering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap med 75 hp i fysik
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Materialsyntes och karakterisering
+          code: 1KB280
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: '120 hp i teknik/naturvetenskap med 75 hp i fysik, kemi, materialteknik och/eller
+    materialvetenskap. 15 hp i matematik. Genomgångna kurser: Introduktion till materialvetenskap (10
+    hp) och Materialsyntes och karakterisering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - självständigt söka, värdera och sammanställa relevant information som krävs för arbete i ett tvärvetenskapligt projektet samt planera för praktiskt utförande av projektet och utföra det under handledning
+    - tillämpa och redogöra för vikten av försöksplanering
+    - i tal och skrift redovisa det egna arbetet med ett tvärvetenskapligt perspektiv
+    - bedöma andras förslag och arbeten i form av diskussion vid seminarier och redovisningar
+  content: Materialsyntes och karaktärisering samt materialteori, praktiskt arbete i fokus. En grupp av
+    två studenter kommer att arbeta tillsammans i ett projekt där de utbyter kunskaper för att lösa ett
+    problem. Projektet kan vara antingen laborativt eller beräkningsorienterat, eller både och.
+  instruction: Handledning i grupp. Seminarier.
+  assessment: |-
+    Skriftlig rapport. Muntlig presentation vid ett seminarium.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51014
+  sha256: 82c35e9552fa3b37fe869b682bf2c01d5b3a2b1f041737438adfb1d763d99c5a
+  id: '51014'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

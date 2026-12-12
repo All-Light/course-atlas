@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from functools import lru_cache
 from typing import Any
 
 from ..text import clean_text, normalize_for_match
@@ -89,6 +90,19 @@ class Index:
     course_code_re: re.Pattern[str] | None = None
     known_codes: set[str] = field(default_factory=set)
     school_courses: dict[str, str] = field(default_factory=dict)  # normalised name -> code
+    _sorted: dict[str, list[tuple[str, Any]]] = field(default_factory=dict, repr=False)
+
+    def longest_first(self, which: str) -> list[tuple[str, Any]]:
+        """Titles or school course names, longest first, computed once per index."""
+        if which not in self._sorted:
+            table = self.course_titles if which == "titles" else self.school_courses
+            self._sorted[which] = sorted(table.items(), key=lambda kv: -len(kv[0]))
+        return self._sorted[which]
+
+
+@lru_cache(maxsize=8192)
+def _phrase(name: str) -> re.Pattern[str]:
+    return re.compile(rf"(?<!\w){re.escape(name)}(?!\w)")
 
 
 @dataclass
@@ -136,10 +150,11 @@ def _find_leaves(text: str, index: Index) -> list[_Leaf]:
                 leaf["unresolved"] = True
             claim(m.start(), m.end(), leaf)
     # Longest names first, so "Algebra och geometri" wins over "Algebra".
-    for name, _codes in sorted(index.course_titles.items(), key=lambda kv: -len(kv[0])):
-        if len(name) < 6:
+    # Thousands of titles: a substring test first, a (cached) regex only for those present.
+    for name, _codes in index.longest_first("titles"):
+        if len(name) < 6 or name not in low:
             continue
-        for m in re.finditer(rf"(?<!\w){re.escape(name)}(?!\w)", low):
+        for m in _phrase(name).finditer(low):
             claim(m.start(), m.end(), _course_leaf(text[m.start() : m.end()], index))
     for intro in ANY_OF_INTRO.finditer(text):
         end = ENUMERATION_END.search(text, intro.end())
@@ -155,8 +170,10 @@ def _find_leaves(text: str, index: Index) -> list[_Leaf]:
             if sep is None:
                 break
             pos = sep.end()
-    for name, code in sorted(index.school_courses.items(), key=lambda kv: -len(kv[0])):
-        for m in re.finditer(rf"(?<!\w){re.escape(name)}(?!\w)", low):
+    for name, code in index.longest_first("school"):
+        if name not in low:
+            continue
+        for m in _phrase(name).finditer(low):
             claim(
                 m.start(),
                 m.end(),

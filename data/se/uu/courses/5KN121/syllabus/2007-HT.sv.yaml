@@ -1,0 +1,94 @@
+course: 5KN121
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Kinesiska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kinesiska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-02-15'
+prerequisites:
+  text: Sv B/Sv2 B och En B eller lägst C-språk B/steg 3
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B och En B eller lägst C-språk B/steg 3
+  content: |-
+    Kursen består av följande tre delkurser:
+
+    Dk. 1. Introduktionskurs. 5 poäng
+
+    Introduktion till Kinas geografi, historia och samhälle. Introduktion till det kinesiska språket och den kinesiska skriften.
+
+    Dk. 2. Textkurs 1. 6 poäng.
+
+    Nybörjarkurs i modern kinesiska. Övningar i uttal, genomgång av grammatik, läsning av enklare texter samt översättning till och från kinesiska.
+
+    Dk. 3. Textkurs 2. 6 poäng.
+
+    Nybörjarkurs i modern kinesiska. Genomgång av grammatiska särdrag, läsning av mer komplicerade texter samt översättning till och från kinesiska.
+
+    Dk. 4. Praktisk språkfärdighet. 3 poäng.
+
+    Övningar i kinesiskt uttal och enklare vardagskonversation.
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: Kunskapskontrollen görs antingen genom fortlöpande muntliga eller skriftliga prov inom ramen
+    för undervisningen eller genom muntligt eller skriftligt prov efter varje moments avslutning. Prov
+    bedöms med någon av betygsgraderna Väl godkänd, Godkänd eller Underkänd. Efter överenskommelse med
+    studierektor eller betygsbestämmande lärare anordnas extra provtillfälle inom tre till fyra veckor
+    för studerande som underkänts vid ordinarie prov.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11220
+  sha256: 6d9f9a3005b659e1691235e31e728cd7213f983c4b9b86a96ca58e1d8b5d2716
+  id: '11220'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.231)

@@ -1,0 +1,120 @@
+course: 1KB741
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Framtidsperspektiv inom cellkemi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Batteriteknik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-18'
+learning_outcomes:
+- id: LO1
+  text: redovisa framtida cellkemikoncept och diskutera kritiska parametrar som bör beaktas för utveckling
+    av nya cellkemier
+- id: LO2
+  text: kritiskt analysera cellkemier bortom konventionella litiumjonteknologier, relatera dessa till
+    etablerade cellkemier och diskutera förutsättningar för deras tekniska implementering
+- id: LO3
+  text: redovisa och bedöma för- och nackdelar med olika cellkemier under utveckling
+- id: LO4
+  text: använda relevant vetenskapliga litteraturer för att kritiskt utvärdera aktuell forskning om avancerade
+    cellkemier
+modules:
+- name: Skriftlig tentamen
+  credits: 2.0
+- name: Aktivt deltagande i seminarier
+  credits: 2.0
+- name: Laborationer med skriftliga rapporter
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Genomgången kurs Återuppladdningsbara batterier 10 hp. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Återuppladdningsbara batterier
+          code: 1KB738
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Genomgången kurs Återuppladdningsbara batterier
+    10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa framtida cellkemikoncept och diskutera kritiska parametrar som bör beaktas för utveckling av nya cellkemier,
+    - kritiskt analysera cellkemier bortom konventionella litiumjonteknologier, relatera dessa till etablerade cellkemier och diskutera förutsättningar för deras tekniska implementering,
+    - redovisa och bedöma för- och nackdelar med olika cellkemier under utveckling,
+    - använda relevant vetenskapliga litteraturer för att kritiskt utvärdera aktuell forskning om avancerade cellkemier.
+  content: 'Nästa generations batterikemier och teknologier inklusive motivationen för deras utveckling:
+    Li-metall, Na-jon, multivalenta (Mg, Ca, Zn etc.), Li-S, Li-O2, organiska elektrodmaterial, fastfas,
+    vattenbaserade etc.'
+  instruction: Föreläsningar, seminarier och laborationer.
+  assessment: |-
+    Skriftlig tentamen (2 hp). Aktivt deltagande i seminarier (2 hp). Laborationer med skriftliga rapporter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51108
+  sha256: d14a271699865088c9c014bcfd493a0742684e22274a9689420ce3f0c14c48cb
+  id: '51108'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

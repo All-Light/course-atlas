@@ -1,0 +1,88 @@
+course: 5MU035
+institution: uu
+lang: sv
+valid_from: 2010-HT
+variant: 2
+title: Editionsteknik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2009-10-20'
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1) samt grundläggande kunskaper i notläsning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1) samt grundläggande kunskaper i notläsning.
+  learning_outcomes: Efter genomgången kurs skall studenten behärska grunderna i musikalisk editionsteknik
+    och moderna notationskonventioner och kunna förbereda en kritisk utgåva av musik från perioden 1600
+    - 1900.
+  content: |-
+    I kursen ingår följande inslag:
+
+    - översikt över några tongivande utgåvor och de synsätt som legat till grund för olika utgåvor av äldre musik
+
+    - genomgång av moderna notationsskonventioner
+
+    - genomgång av historiska notationskonventioner, 1600-1900, och problem vid överföringen till modern notskrift
+
+    - textkritisk metod: urval och värdering av källor; utformning av editionsprinciper och kritisk kommentar
+
+    - praktiska övningar med att förbereda utgåvor av äldre verk
+  instruction: Webbaserad undervisning med inläsning av lektioner och kurslitteratur samt praktiska övningsuppgifter.
+  assessment: Inlämning av två självständigt utförda editionsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19815
+  sha256: 8b8b8fc0741f6d817dd2d0da8fe8a3fff6ca533726a41207aff475061df64aac
+  id: '19815'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

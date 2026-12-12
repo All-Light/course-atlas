@@ -1,0 +1,99 @@
+course: 5SY101
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Arameiska/syriska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Semitiska språk
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-12-20'
+prerequisites:
+  text: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+        - kind: school_course
+          name: Engelska B
+      - any_of:
+        - kind: area_eligibility
+          code: A2
+sections:
+  entry_requirements: Grundläggande behörighet och Engelska 6 eller Engelska B (områdesbehörighet A2/2)
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten kunna:
+
+    Avseende delkurs 1, Syrisk grundkurs 15 hp: se Syrisk grundkurs (5SY122)
+
+    Avseende delkurs 2, Texter på klassisk syriska 7,5 hp: se Texter på klassisk syriska (5SY102)
+
+    Avseende delkurs 3, Arameisk/syrisk historia 7,5 hp: se Arameisk/syrisk historia (5SY121).
+  content: |-
+    Kursen syftar till att ge en introduktion till den klassiska syriskans grammatik, samt ge en orientering om kulturerna i Främre Orienten.
+
+    Kursen består av tre delkurser: Syrisk grundkurs (15 hp), Texter på klassisk syriska (7,5 hp) och Arameisk/syrisk historia (7,5 hp).
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: |-
+    Delkurs 1 examineras i enlighet med Syrisk grundkurs (5SY122), delkurs 2 i enlighet med Texter på klassisk syriska (5SY102) och delkurs 3 examineras i enlighet med Arameisk/syrisk historia (5SY121).
+
+    För betyget Väl Godkänt på hela kursen krävs VG på minst 22,5 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42071
+  sha256: 9d3db79f33c9e0cebe7d741360efcab5b8e662a06304c85ecc0229344a1a239a
+  id: '42071'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,122 @@
+course: 1DT116
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Lågnivå-parallellprogrammering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: förklara centrala problem inom parallellprogrammering såsom datadistribution, lastbalansering,
+    låsning och synkronisering
+- id: LO2
+  text: konstruera parallella algoritmer, dvs. identifiera parallellism i en given algoritm, implementera
+    denna parallellism samt identifiera faktorer som begränsar parallellismen i ett program eller algoritm
+- id: LO3
+  text: jämföra olika modeller för högprestanda parallellprogrammering, t.ex. med avseende på prestanda
+    och effektivitet i utvecklingen
+- id: LO4
+  text: använda olika modeller för parallellprogrammering och välja lämplig modell utifrån givna förutsättningar
+    som t.ex. datorarkitektur, tillämpning och effektivitet
+prerequisites:
+  text: 120 hp varav 60 hp datavetenskap inklusive programmering i C och en fortsättningskurs i programmering.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 60 hp datavetenskap inklusive programmering i C och en fortsättningskurs
+    i programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara centrala problem inom parallellprogrammering såsom datadistribution, lastbalansering, låsning och synkronisering
+    - konstruera parallella algoritmer, dvs. identifiera parallellism i en given algoritm, implementera denna parallellism samt identifiera faktorer som begränsar parallellismen i ett program eller algoritm
+    - jämföra olika modeller för högprestanda parallellprogrammering, t.ex. med avseende på prestanda och effektivitet i utvecklingen
+    - använda olika modeller för parallellprogrammering och välja lämplig modell utifrån givna förutsättningar som t.ex. datorarkitektur, tillämpning och effektivitet
+  content: Introduktion till parallellprogrammering och hårdvara. Centrala problem såsom datadistribution,
+    lastbalansering, låsning och synkronisering. Algoritmer för parallelprogrammering samt faktorer som
+    begränsar parallellism. Modeller för parallellprogrammering, deras för- och nackdelar, jämförelser
+    mellan olika modeller.
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Aktivt deltagande vid seminarier. Muntlig och skriftlig redovisning av uppgifter och projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte räknas in i examen med Lågnivå-parallellprogrammering (1DL550)
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49591
+  sha256: aec54469bc3304aed34754ad406034a3f6e576cc0cce9ba1d822d6f633453bcf
+  id: '49591'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.609
+      decision: provisional
+      reasons:
+      - score 0.609 < 0.85 (residual_ratio 0.227)

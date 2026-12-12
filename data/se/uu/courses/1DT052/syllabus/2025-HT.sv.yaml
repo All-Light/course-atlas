@@ -1,0 +1,115 @@
+course: 1DT052
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Datakommunikation I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-02-07'
+learning_outcomes:
+- id: LO1
+  text: förklara övergripande hur Internet är konstruerat och fungerar
+- id: LO2
+  text: resonera kring designalternativ i de olika skikten i TCP/IP-protokollstacken
+- id: LO3
+  text: använda standardverktyg för att felsöka kommunikationsvägar
+- id: LO4
+  text: teoretisera kring upprättande och bibehållande av kommunikationsvägar på olika abstraktionsnivåer
+- id: LO5
+  text: identifiera och diskutera vanliga säkerhetsproblem som kan uppstå i nätverksprotokoll och applikationer
+prerequisites:
+  text: 15 hp matematik och 30 hp datavetenskap, inklusive minst en fortsättningskurs i programmering
+    och minst 5 hp datorarkitektur.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+sections:
+  entry_requirements: 15 hp matematik och 30 hp datavetenskap, inklusive minst en fortsättningskurs i
+    programmering och minst 5 hp datorarkitektur.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara övergripande hur Internet är konstruerat och fungerar.
+    - resonera kring designalternativ i de olika skikten i TCP/IP-protokollstacken.
+    - använda standardverktyg för att felsöka kommunikationsvägar.
+    - teoretisera kring upprättande och bibehållande av kommunikationsvägar på olika abstraktionsnivåer.
+    - identifiera och diskutera vanliga säkerhetsproblem som kan uppstå i nätverksprotokoll och applikationer.
+  content: |-
+    Kursen är uppdelad i en teoretisk del och en praktisk del.
+
+    Den teoretiska delen består av introduktion till nätverk, kommunikationstillämpningar, dataöverföring, kärnprotokoll i Internet (TCP, UDP, IP, ICMP), introduktion till r*outing *och *forwarding*, Ethernet och andra fysiska teknologier, vanliga verktyg för felsökning i nätverk och introduktion till datasäkerhet.
+
+    Den praktiska delen består av undersöka nätverk, dataöverföring i praktiken och upprätta ett litet nätverk.
+  instruction: Föreläsningar, lektioner, handledda grupparbeten, laborationer och seminarier.
+  assessment: |-
+    Skriftlig tentamen. Skriftlig och muntlig redovisning av uppgifter och laborationer.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Denna kurs har stort innehållsmässigt överlapp med 1DT066 Distribuerade informationssystem
+    och 1DT094 Internet of Things och dessa kurser kan inte ingå i examen tillsammans.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51563
+  sha256: b074d10471ae08e17ec2404fbfda2111afc41b208ec92eee842091c67e2fcb7c
+  id: '51563'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.85
+      decision: accept

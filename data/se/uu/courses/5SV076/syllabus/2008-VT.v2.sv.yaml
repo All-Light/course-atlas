@@ -1,0 +1,151 @@
+course: 5SV076
+institution: uu
+lang: sv
+valid_from: 2008-VT
+variant: 2
+title: Svenska språket/nordiska språk C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Svenska
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionen för nordiska språk
+  'on': '2010-12-02'
+learning_outcomes:
+- id: LO1
+  text: genomföra en vetenskaplig undersökning där han/hon avgränsar ämnesområdet på ett rimligt sätt
+    tillämpar relevanta metoder och analyserar ett adekvat material ger en kortare översikt över relevant
+    forskning inom området redovisar resultat från en empirisk studie diskuterar och drar väl underbyggda
+    slutsatser av resultaten
+- id: LO2
+  text: presentera undersökningen i en uppsats enligt ett vetenskapligt framställningssätt med tydlig
+    struktur med god språklig form
+- id: LO3
+  text: kritiskt granska och diskutera andras uppsatsarbeten i olika stadier
+prerequisites:
+  text: Svenska språket/Nordiska språk A 30 hp och B 30 hp, Svenska 1 30 hp, 2 30 hp och 3 30 hp inom
+    Lärarprogrammet eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Nordiska språk A
+          code: 5NS310
+          credits: 30.0
+      - any_of:
+        - kind: course
+          title: B
+          unresolved: true
+          credits: 30.0
+      - any_of:
+        - kind: school_course
+          name: Svenska 1
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Lärarprogrammet
+    equivalent_ok: true
+sections:
+  entry_requirements: Svenska språket/Nordiska språk A 30 hp och B 30 hp, Svenska 1 30 hp, 2 30 hp och
+    3 30 hp inom Lärarprogrammet eller motsvarande.
+  learning_outcomes: |-
+    Utbildningen syftar till att den studerande ska fördjupa och/eller bredda sina kunskaper inom ett eller flera områden av ämnet, med hänsyn tagen till sin intresseinriktning. Den studerande ska också tillägna sig ett vetenskapligt betraktelsesätt och kunna genomföra och presentera en självständig undersökning.
+
+    Lärandemål för delkursen Examensarbete 15 hp
+
+    Efter genomgången kurs ska studenten kunna
+
+    - genomföra en vetenskaplig undersökning där han/hon
+
+    avgränsar ämnesområdet på ett rimligt sätt
+
+    tillämpar relevanta metoder och analyserar ett adekvat material
+
+    ger en kortare översikt över relevant forskning inom området
+
+    redovisar resultat från en empirisk studie
+
+    diskuterar och drar väl underbyggda slutsatser av resultaten
+
+    - presentera undersökningen i en uppsats
+
+    enligt ett vetenskapligt framställningssätt
+
+    med tydlig struktur
+
+    med god språklig form
+
+    - kritiskt granska och diskutera andras uppsatsarbeten i olika stadier
+  content: Utbildningen består av delkurserna Metod och teori i uppsatsarbetet 7,5 hp (se separat kursplan),
+    Examensarbete 15 hp, samt en valfri delkurs (se separat lista). I delkursen Examensarbete ingår att
+    göra ett självständigt examensarbete i form av en undersökning av ett begränsat problem inom nordisk
+    språkvetenskap. Ämnet bestäms i samråd med examinator och redovisas skriftligt i form av en uppsats
+    som presenteras vid ett seminarium.
+  instruction: Undervisningen ges i form av föreläsningar och seminarieövningar.
+  assessment: |-
+    I delkursen Examensarbete avgörs godkännande och betygsgrad framför allt av uppsatsens kvalitet men även av den studerandes insatser vid seminariegruppens sammanträden. Inom de övriga delkurserna kontrolleras kunskaperna genom skriftligt eller muntligt prov.
+
+    För studerande som underkänts i prov anordnas extra provtillfällen enligt särskilt schema. En student som underkänts i visst prov två gånger har efter hänvändelse till prefekten möjlighet att på egen begäran byta examinator eller examinationsform.
+
+    Betygsskala: Väl godkänd, Godkänd, Underkänd.
+
+    För betyget Väl godkänd på hela kursen krävs betyget Väl godkänd på delkursen Examensarbete samt på minst en av de valfria delkurserna.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22693
+  sha256: 851657ac33e4ba77d33e503630cf52522e8259b6e8990338c8ef54f8930e3e57
+  id: '22693'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Utbildningen består av delkurserna Metod och teori i
+        uppsatsarbetet'''
+      - 'modules_sum_to_credits: 22.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.733
+      decision: provisional
+      reasons:
+      - score 0.733 < 0.85 (residual_ratio 0.111)

@@ -1,0 +1,119 @@
+course: 2IS014
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: 'Informationssystem B: E-tjänster och webbprogrammering'
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2010-10-14'
+learning_outcomes:
+- id: LO1
+  text: Förklara begreppet e-tjänster
+- id: LO2
+  text: Beskriva principerna bakom leverans av e-tjänster
+- id: LO3
+  text: Förklara hur program och databaser samverkar i en webbtillämpning
+- id: LO4
+  text: Beskriva OSS-modellen (Open Source Software)
+- id: LO5
+  text: Beskriva nätgemenskaper och deras betydelse i informationssamhället
+- id: LO6
+  text: Planera och genomföra projekt
+- id: LO7
+  text: Programmera en webbapplikation med tillhörande databas i programmeringsverktygen
+- id: LO8
+  text: Diskutera implikationerna av social mjukvara och communities
+prerequisites:
+  text: Informationssystem, 22,5 högskolepoäng eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Informationssystem, 22,5 högskolepoäng eller motsvarande
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna
+
+    - Förklara begreppet e-tjänster
+
+    - Beskriva principerna bakom leverans av e-tjänster
+
+    - Förklara hur program och databaser samverkar i en webbtillämpning
+
+    - Beskriva OSS-modellen (Open Source Software)
+
+    - Beskriva nätgemenskaper och deras betydelse i informationssamhället
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna
+
+    - Planera och genomföra projekt
+
+    - Programmera en webbapplikation med tillhörande databas i programmeringsverktygen
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna
+
+    - Diskutera implikationerna av social mjukvara och communities
+  content: |-
+    I kursen kommer man att ta upp webbprogrammering mot databaser, inom ramen för den s.k. AMP-stacken Apache, MySQL och Php/Python/Pearl. Webbprogrammeringen kommer att ske inom ramen för Web-2.0 paradigmet, med en teoretisk bakgrund kring social och kollaborativ mjukvara.
+
+    I kursen ingår också teorier kring hur arbete med öppen källkod fungerar, samt den öppna OSS-modellen och dess implikationer. Här tar kursen även upp Content Management Systems (CMS), nätgemenskaper och community building som fenomen.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Tentamen, examinerande seminarium, inlämningsuppgifter.
+  other_directives: Kursen har dubbel ämnestillhörighet; Informationssystem/databasteknik
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22252
+  sha256: fcf4d349e76f7ad4214994aaa04d02e05d00056644457db8e9917bd21c2c820f
+  id: '22252'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.745
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.745 < 0.85 (unexplained_ratio 0.256)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

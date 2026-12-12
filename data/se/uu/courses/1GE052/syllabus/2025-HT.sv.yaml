@@ -1,0 +1,145 @@
+course: 1GE052
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Geodynamiska tillämpningar
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-08'
+learning_outcomes:
+- id: LO1
+  text: Tillämpa kontinuummekanik på geodynamiska problemställningar
+- id: LO2
+  text: Programera en- och tvådimensionella finita element och spektralmodeller i MATLAB för lösandet
+    av linjära ekvationssystem
+- id: LO3
+  text: Redogöra för skillnaden mellan och begränsningarna av olika numeriska metoder samt kunna avgöra
+    en lämplig metod för ett givet problem
+- id: LO4
+  text: Förklara skillnaden mellan Dirichlet and Neumann randvärdesvillkor
+- id: LO5
+  text: Nyttja det kommersiella programmet Comsol Multiphysics för att lösa olika dynamiska problemställningar
+- id: LO6
+  text: Visualisera resultatet (grafer, kontur figurer, filmer, etc.)
+modules:
+- name: Muntlig tentamen
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+- name: Muntlig presentation
+  credits: 1.0
+prerequisites:
+  text: 180 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och 45 hp fysik och
+    matematik. I båda fallen Kontinuummekanik inom geofysik; Global geofysik eller Jordens fysik och dynamik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 70.0
+          field: geovetenskap
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Kontinuummekanik inom geofysik
+          code: 1GE048
+      - any_of:
+        - kind: course
+          title: Global geofysik
+          code: 1GE009
+        - kind: course
+          title: Jordens fysik och dynamik
+          code: 1GE063
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och
+    45 hp fysik och matematik. I båda fallen Kontinuummekanik inom geofysik; Global geofysik eller Jordens
+    fysik och dynamik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Tillämpa kontinuummekanik på geodynamiska problemställningar.
+    - Programera en- och tvådimensionella finita element och spektralmodeller i MATLAB för lösandet av linjära ekvationssystem .
+    - Redogöra för skillnaden mellan och begränsningarna av olika numeriska metoder samt kunna avgöra en lämplig metod för ett givet problem.
+    - Förklara skillnaden mellan Dirichlet and Neumann randvärdesvillkor.
+    - Nyttja det kommersiella programmet Comsol Multiphysics för att lösa olika dynamiska problemställningar.
+    - Visualisera resultatet (grafer, kontur figurer, filmer, etc.).
+  content: 'Finita differens- och spektralmetoder. Introduktion till Comsol Multiphysics (ett kommersiellt
+    finita elementpaket). Jämförelse av analytiska och numeriska lösningar: värmeledningsekvationen, böjning
+    av tunna och tjocka plattor, flödesdynamik. Den astenosfäriska motflödesmodellen. Efterglacial kompensation.
+    Diapirism som en Rayleigh-Taylor instabilitet. Termisk konvektion. Endimensionellt flöde med konstant
+    eller variabel viskositet. Skjuvuppvärmning i Couetteflöde och termisk instabilitet. Förkastning,
+    friktion och enkla konceptuella jordbävningsmodeller. Spänningsdiffusion.'
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning, datorberäkningar.
+  assessment: |-
+    Muntlig tentamen (2 hp), inlämningsuppgifter (2 hp) och muntlig presentation (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50972
+  sha256: 7db7f6852d4757980c8c97b0fbe53ad8b35618b507547198ca54729cb0bfc001
+  id: '50972'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

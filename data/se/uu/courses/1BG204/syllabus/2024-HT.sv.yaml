@@ -1,0 +1,142 @@
+course: 1BG204
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Naturvård
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-18'
+learning_outcomes:
+- id: LO1
+  text: diskutera värdegrunder för bevarande av biologisk mångfald
+- id: LO2
+  text: redogöra för olika former av mänsklig påverkan på de naturliga ekosystemen
+- id: LO3
+  text: kombinera fysisk planering och naturvård
+- id: LO4
+  text: motivera anvisningar i skötselplaner och motsvarande
+- id: LO5
+  text: diskutera naturvårdsteori och -problem muntligt och skriftligt
+- id: LO6
+  text: kritiskt diskutera naturvårdslitteratur
+- id: LO7
+  text: tillämpa grunderna för geografiska informationssystem (GIS)
+modules:
+- name: 'Delkurser: Naturvårdsteori'
+  credits: 8.0
+- name: Seminarier
+  credits: 4.0
+- name: GIS-träning
+  credits: 3.0
+prerequisites:
+  text: 60 hp biologi inklusive Organismernas evolution och mångfald, 15 hp, 7,5 hp i floristik och faunistik,
+    samt utöver detta genomgången fördjupningskurs Ekologi 15 hp eller Limnologi 15 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: course
+          title: Organismernas evolution och mångfald
+          code: 1BG100
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: floristik och faunistik
+          candidates:
+          - 1BG106
+          - 1BG607
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates:
+          - 1BG200
+          - 1BG606
+          credits: 15.0
+        - kind: course
+          title: Limnologi
+          code: 1BG227
+          credits: 15.0
+sections:
+  entry_requirements: 60 hp biologi inklusive Organismernas evolution och mångfald, 15 hp, 7,5 hp i floristik
+    och faunistik, samt utöver detta genomgången fördjupningskurs Ekologi 15 hp eller Limnologi 15 hp.
+  learning_outcomes: |-
+    Studenten skall efter genomgången kurs vara väl förberedd för naturvårdsarbete.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - diskutera värdegrunder för bevarande av biologisk mångfald
+    - redogöra för olika former av mänsklig påverkan på de naturliga ekosystemen
+    - kombinera fysisk planering och naturvård
+    - motivera anvisningar i skötselplaner och motsvarande
+    - diskutera naturvårdsteori och -problem muntligt och skriftligt
+    - kritiskt diskutera naturvårdslitteratur
+    - tillämpa grunderna för geografiska informationssystem (GIS).
+  content: |-
+    - Människans roll i landskapet, och sociala och etiska övervägningar med naturvårdande insatser
+    - Karaktärisering av olika naturtyper enligt Natura 2000 och deras biologiska mångfald
+    - Identifiering och åtgärdande av minskad biologisk mångfald och andra skador på terrestra och akvatiska ekosystem
+    - Naturvårdande insatser i praktiken
+    - Evidensbaserad naturvård
+    - Grundläggande övningar i GIS samt tillämpningar inom naturvård.
+  instruction: Undervisningen ges i form av föreläsningar, diskussionsseminarier, exkursioner och självständigt
+    arbete. Deltagande i seminarier och gruppundervisning är obligatoriskt.
+  assessment: |-
+    Delkurser: Naturvårdsteori 8 hp; Seminarier 4 hp; GIS-träning 3 hp.
+
+    Naturvårdsteori examineras genom skriftlig tentamen. För seminarierna fordras aktivt deltagande i diskussionerna. GIS-träningen examineras genom inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49646
+  sha256: 3c83790c0c8835019f0fd05f5ceac3cfe7bbe734b424dd5946d509666b820e6e
+  id: '49646'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.654
+      decision: provisional
+      reasons:
+      - score 0.654 < 0.85 (residual_ratio 0.13)

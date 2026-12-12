@@ -1,0 +1,86 @@
+course: 5RY031
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Rysk text
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Slaviska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2008-06-12'
+learning_outcomes:
+- id: LO1
+  text: obehindrat kunna läsa olika typer av text
+- id: LO2
+  text: kunna analysera texter språkligt och innehållsmässigt mot bakgrund av den föreliggande politiska
+    och kulturella kontexten
+prerequisites:
+  text: Uppfyllda krav för kandidatexamen i ryska samt Sv B/Sv2 B.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen i ryska samt Sv B/Sv2 B
+sections:
+  entry_requirements: Uppfyllda krav för kandidatexamen i ryska samt Sv B/Sv2 B.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    - obehindrat kunna läsa olika typer av text
+
+    - kunna analysera texter språkligt och innehållsmässigt mot bakgrund av den föreliggande politiska och kulturella kontexten.
+  content: Läsning av originaltexter på ryska med utblickar mot rysk litteratur- och kulturhistoria. Kursen
+    omfattar 1200 normalsidor rysk text (större delen skönlitteratur men även ett antal sidor samhällsvetenskaplig
+    text).
+  instruction: Självständig läsning av rysk litteratur vald efter samråd med examinator.
+  assessment: Kunskapskontroll sker genom ett muntligt slutprov.
+  other_directives: Kursen får tillgodoräknas i Slaviska språk E1 som delkurs Rysk text, 7,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17177
+  sha256: 3dc575f92bce872a88b9d8ee00d62bee87e55b5eb91b92ba45f61e64f765f17e
+  id: '17177'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

@@ -1,0 +1,93 @@
+course: 5SW010
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Swahilitexter
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-04-12'
+learning_outcomes:
+- id: LO1
+  text: läsa enkla swahilitexter högt med ett begripligt uttal
+- id: LO2
+  text: översätta givna enkla swahilitexter till svenska
+- id: LO3
+  text: ta ut satsdelar och analysera ordformer i givna swahilitexter
+prerequisites:
+  text: Swahili, introduktionskurs eller Swahili 1
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Swahili 1
+          code: 5SW002
+sections:
+  entry_requirements: Swahili, introduktionskurs eller Swahili 1
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    * läsa enkla swahilitexter högt med ett begripligt uttal
+
+    * översätta givna enkla swahilitexter till svenska
+
+    * ta ut satsdelar och analysera ordformer i givna swahilitexter
+  content: Kursen syftar till att ge färdigheter i att läsa, översätta och analysera texter på swahili.
+    Detta innefattar både skönlitterär text (drama och prosa) och journalistisk och/eller facklitteratur.
+  instruction: Undervisningen består av lektions- och övningsmoment. Studentens egna lärandeaktiviteter
+    är av avgörande vikt för arbetet på kursen.
+  assessment: |-
+    Examination på kursen består av en hemtentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42256
+  sha256: 76ae32ced5fad41f58babe8eff64229084bc21a0af4114b101846d5358d9bf79
+  id: '42256'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

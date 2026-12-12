@@ -1,0 +1,114 @@
+course: 1DT093
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Datorarkitektur
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-08-29'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur moderna datorsystem är uppbyggda, inklusive detaljer om pipelines, minnesorganisation,
+    virtuellt och fysiskt minne samt minnesteknologi
+- id: LO2
+  text: redogöra för principerna för konstruktion av instruktionsuppsättningar, övergripande beskriva
+    vad som sätter begränsningar för datorsystem avseende bandbredd, effektförbrukning och kylning
+- id: LO3
+  text: redogöra för hur datorsystem interagerar med omvärlden genom in- och utmatningssystem samt avbrott
+- id: LO4
+  text: skriva korta program i assemblerspråk för att styra ett datorsystem och dess interaktion med omvärlden
+- id: LO5
+  text: redogöra för hur synkroniseringstekniker kan användas för att hantera samtidighet i datorsystem,
+    och bedöma deras lämplighet i olika situationer
+- id: LO6
+  text: presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig
+    färdighet
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Muntlig och skriftlig redovisning av laborationer och uppgifter
+  credits: 5.0
+- name: Aktivt deltagande i övningarna
+  credits: 2.0
+prerequisites:
+  text: 15 hp inom teknik/naturvetenskap. Algebra I samt Programkonstruktion och datastrukturer ska vara
+    genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: teknik/naturvetenskap
+sections:
+  entry_requirements: 15 hp inom teknik/naturvetenskap. Algebra I samt Programkonstruktion och datastrukturer
+    ska vara genomgångna.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - redogöra för hur moderna datorsystem är uppbyggda, inklusive detaljer om pipelines, minnesorganisation, virtuellt och fysiskt minne samt minnesteknologi.
+    - redogöra för principerna för konstruktion av instruktionsuppsättningar, övergripande beskriva vad som sätter begränsningar för datorsystem avseende bandbredd, effektförbrukning och kylning.
+    - redogöra för hur datorsystem interagerar med omvärlden genom in- och utmatningssystem samt avbrott.
+    - skriva korta program i assemblerspråk för att styra ett datorsystem och dess interaktion med omvärlden.
+    - redogöra för hur synkroniseringstekniker kan användas för att hantera samtidighet i datorsystem, och bedöma deras lämplighet i olika situationer.
+    - presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig färdighet.
+  content: Modeller och principer för moderna datorsystem. Assemblerprogrammering, maskinoperationer och
+    instruktioner. Minnesorganisation, bussar, in- och utmatningsenheter. Centralenhetens uppbyggnad,
+    kontrollenhet, ALU, pipelining. Arkitekturer för flerkärniga system. Problem som kan uppkomma i samband
+    med samtidighet, t.ex. data race, dödläge, ömsesidigt uteslutande. Praktisk användning av kunskaperna
+    genom arbete i grupp. Presentationsteknik.
+  instruction: Nätbaserade föreläsningar kombinerat med övningar i klassrum, laborationer och uppgifter.
+  assessment: Skriftlig tentamen (3 hp), muntlig och skriftlig redovisning av laborationer och uppgifter
+    (5 hp), och aktivt deltagande i övningarna (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28323
+  sha256: 5c1887f6f96f97b1a479dd5452227dbae55033e2ef7bfd4425f37d3a695a1539
+  id: '28323'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

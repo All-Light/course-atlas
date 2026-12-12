@@ -1,0 +1,100 @@
+course: 5FT012
+institution: uu
+lang: sv
+valid_from: 2021-VT
+title: Teoretisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2020-06-08'
+learning_outcomes:
+- id: LO1
+  text: fördjupade kunskaper på centrala filosofiska problemområden
+- id: LO2
+  text: grundläggande färdigheter i probleminriktat filosofiskt arbete
+- id: LO3
+  text: förmåga att formulera filosofiska tankegångar skriftligt
+prerequisites:
+  text: Teoretisk filosofi A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+sections:
+  entry_requirements: Teoretisk filosofi A
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha:
+
+    - fördjupade kunskaper på centrala filosofiska problemområden
+    - grundläggande färdigheter i probleminriktat filosofiskt arbete
+    - förmåga att formulera filosofiska tankegångar skriftligt.
+
+    Se även de enskilda delkursernas kursmål.
+  content: |-
+    Följande delkurser ingår:
+
+    1. Logik, 6 hp
+    2. Filosofins historia, 12 hp
+    3. Språkfilosofi, 6 hp
+    4. Specialiseringskurs, 6 hp
+  instruction: Se respektive delkursers kursplaner. Vissa delkurser kan komma att undervisas på engelska.
+  assessment: Se respektive delkursers kursplaner.
+  transitional: |-
+    Studenter som tidigare på A-nivå läst kursen **Filosofins klassiker från Platon till Nietzsche** får ta ena halvan av filosofihistoriekursen på B-nivå som en fördjupningskurs med extra uppgifter samt läsa två specialiseringskurser istället för en.
+
+    Studenter som tidigare på B-nivå läst delar av kursen **Filosofins klassiker från Platon till Nietzsche** kan tillgodogöra sig dessa och ersätta motsvarande delar av Filosofins historia.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43449
+  sha256: 76aa9be33eb208165aac84b867b6cde269f31b00f00a493c75d2538f2d5d3a7d
+  id: '43449'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.629
+      decision: provisional
+      reasons:
+      - 'unparsed line: Se även de enskilda delkursernas kursmål.'
+      - score 0.629 < 0.85 (unexplained_ratio 0.151)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Logik'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

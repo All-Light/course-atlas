@@ -1,0 +1,114 @@
+course: 1FA522
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Vågor och optik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-06-15'
+learning_outcomes:
+- id: LO1
+  text: lokalisera relevanta matematiska sammanhang i fackböcker och tillämpa dessa för att lösa problemställningar
+    som förekommer inom vågrörelseläran
+- id: LO2
+  text: identifiera och illustrera fysikaliska koncept och begrepp inom akustik och optik och förklara
+    dessa på en lämplig nivå
+- id: LO3
+  text: göra rimlighetsbedömningar av optiska och akustiska sammanhang
+- id: LO4
+  text: organisera och planera ett enklare laborationsexperiment och utarbeta en relaterad rapport i muntlig
+    och skriftlig form
+modules:
+- name: Skriftligt prov vid kursen slut (4 av
+  credits: 5.0
+prerequisites:
+  text: Mekanik II/Elektriska transmissionssystem, Elektromagnetism I/Elektroteknikens grunder III:Fältteori
+    eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik II
+          code: 1FA102
+        - kind: course
+          title: Elektriska transmissionssystem
+          code: 1TE744
+      - any_of:
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+    equivalent_ok: true
+sections:
+  entry_requirements: Mekanik II/Elektriska transmissionssystem, Elektromagnetism I/Elektroteknikens grunder
+    III:Fältteori eller motsvarande.
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna:
+
+    - lokalisera relevanta matematiska sammanhang i fackböcker och tillämpa dessa för att lösa problemställningar som förekommer inom vågrörelseläran.
+    - identifiera och illustrera fysikaliska koncept och begrepp inom akustik och optik och förklara dessa på en lämplig nivå.
+    - göra rimlighetsbedömningar av optiska och akustiska sammanhang.
+    - organisera och planera ett enklare laborationsexperiment och utarbeta en relaterad rapport i muntlig och skriftlig form.
+  content: |-
+    Kort repetition av grundläggande begrepp inom vågrörelselära, mekaniska/akustiska vågor: superposition, stående vågor, svävningar, Dopplereffekt. Elektromagnetiska vågor och optik: Reflexion, refraktion, dispersion, fas- och grupphastighet. Geometrisk optik, optiska instrument. Polarisation, optisk aktivitet, dubbelbrytning. Interferens. Fraunhofer- och Fresneldiffraktion. Holografi. Något om strålningskällor.
+
+    Laborationer inom stråloptik, vågoptik, interferens, polarisation. Projektarbete och obligatoriska uppgifter inom optik.
+  instruction: Föreläsningar, lektioner, laborationer och projektarbete. Gästföreläsning. Deltagande i
+    laborationer och med dessa integrerad undervisning är obligatoriskt.
+  assessment: |-
+    Skriftligt prov vid kursen slut (4 av 5 hp). För godkänt betyg på hela kursen krävs även
+
+    godkänd laborationskurs (1 av 5 hp) där obligatorisk skriftlig och muntlig redovisning kan ingå.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25173
+  sha256: 45e7510588bfa95032e1214c9437083ac0b10fcdadb603df0947368a1ee637c8
+  id: '25173'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - overview paragraph used; later paragraphs break it down
+      - score 0.736 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

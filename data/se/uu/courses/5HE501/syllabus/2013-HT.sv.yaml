@@ -1,0 +1,110 @@
+course: 5HE501
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: 'Hebreiska: breddningskurs i semitiskt tillvalsspråk'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitiska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-07-22'
+prerequisites:
+  text: Kandidatexamen med ett språkvetenskapligt ämne som huvudområde. Dessutom krävs kunskaper i svenska
+    och engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen med ett språkvetenskapligt ämne som huvudområde. Dessutom krävs kunskaper
+    i svenska och engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    Avseende delkurs 1: Klassisk hebreisk grammatik och text i ett semitiskt perspektiv
+
+    Genomföra en kontrastiv beskrivning av hebreiskans morfologi eller syntax mot bakgrunden av andra centralsemitiska språk, samt
+
+    det som anges i målbeskrivningen för delkursen Grundkurs i hebreiska inom Hebreiska A1
+
+    Avseende delkurs 2: Bibelhebreiska I
+
+    Det som anges i målbeskrivningen för delkursen Bibelhebreiska I inom Hebreiska A1
+
+    Avseende delkurs 3: Bibelhebreiska II
+
+    Det som anges i målbeskrivningen för delkursen Bibelhebreiska II inom Hebreiska A1
+  content: |-
+    Delkurs 1: Klassisk hebreisk grammatik och text i ett semitiskt perspektiv, 5 hp
+
+    Delkurs 2: Bibelhebreiska I, 5 hp
+
+    Delkurs 3: Bibelhebreiska II, 5 hp
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: |-
+    De komparativa momenten examineras i form av en fördjupningsuppgift om 5-10 sidor, som företrädesvis behandlar ett eller flera särdrag i hebreiskans språkstruktur i ett semitiskt perspektiv.
+
+    Studenterna visar resultaten av sitt lärande genom en kombination av examinerande moment. Dessa moment kan vara muntliga eller skriftliga. De kan äga rum vid schemalagd tid och plats (t.ex. inom ramen för ordinarie undervisning), eller vara sådana som studenten utför på egen hand. Föreskrifter om detta föreligger vid kurstillfällets början. För att erhålla betyget VG krävs VG på minst två av de ingående delkurserna.
+
+    Fördjupning i förhållande till examensfordringar:
+
+    Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28297
+  sha256: cfa7ead29164c379ebeb3d6a30acba919ccc24622c4a09bcd1a9a333d3ce8227
+  id: '28297'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1: Klassisk hebreisk grammatik och text i ett
+        semitiskt perspektiv'''
+    prerequisites:
+      method: rule
+      score: 0.23
+      decision: review
+      reasons:
+      - score 0.23 < 0.85 (residual_ratio 0.48)

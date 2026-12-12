@@ -1,0 +1,128 @@
+course: 1RT242
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Tillämpad systemanalys
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-05-02'
+learning_outcomes:
+- id: LO1
+  text: förstå och översiktligt redogöra för de grundläggande delarna i ett systemanalytiskt projekt,
+    från problemformulering, via modellkonstruktion, validering och problemlösning, till resultatutvärdering,
+    resultatpresentation och implementering
+- id: LO2
+  text: formulera och analysera matematiska modeller av verkliga problem i kontinuerlig och diskret tid
+- id: LO3
+  text: utföra datorsimuleringar av modellerna med aktuella simuleringsprogram, samt analysera resultaten
+    med relevanta statistiska metoder
+- id: LO4
+  text: formulera optimeringsproblem och lösa linjärprogrammeringsproblem med Simplexmetoden samt med
+    lämplig optimeringsprogramvara, utföra känslighetsanalys med hjälp av Simplextablå, och arbeta med
+    både primala och duala formuleringar av linjärprogrammeringsproblem
+- id: LO5
+  text: formulera och lösa optimeringsproblem med hjälp av Dynamisk Programmering
+- id: LO6
+  text: formulera och lösa beslutsproblem med hjälp av beslutsträd
+prerequisites:
+  text: 60 hp naturvetenskap/teknik inklusive Linjär algebra II, Sannolikhet och statistik, Beräkningsvetenskap
+    II, 5 hp alternativt Beräkningsvetenskap I, 7,5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Beräkningsvetenskap I
+          unresolved: true
+          credits: 7.5
+sections:
+  entry_requirements: 60 hp naturvetenskap/teknik inklusive Linjär algebra II, Sannolikhet och statistik,
+    Beräkningsvetenskap II, 5 hp alternativt Beräkningsvetenskap I, 7,5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förstå och översiktligt redogöra för de grundläggande delarna i ett systemanalytiskt projekt, från problemformulering, via modellkonstruktion, validering och problemlösning, till resultatutvärdering, resultatpresentation och implementering.
+    - formulera och analysera matematiska modeller av verkliga problem i kontinuerlig och diskret tid.
+    - utföra datorsimuleringar av modellerna med aktuella simuleringsprogram, samt analysera resultaten med relevanta statistiska metoder.
+    - formulera optimeringsproblem och lösa linjärprogrammeringsproblem med Simplexmetoden samt med lämplig optimeringsprogramvara, utföra känslighetsanalys med hjälp av Simplextablå, och arbeta med både primala och duala formuleringar av linjärprogrammeringsproblem.
+    - formulera och lösa optimeringsproblem med hjälp av Dynamisk Programmering.
+    - formulera och lösa beslutsproblem med hjälp av beslutsträd.
+  content: Det systemanalytiska arbetssättet för modellbaserad problemlösning, innefattande problemformulering,
+    modellkonstruktion, validering, problemlösning och resultatutvärdering. Speciellt betonas arbetet
+    med att hitta lämplig lösningsteknik till praktiska problemställningar i arbetslivet. Grundläggande
+    principer och tillämpningar av olika systemanalytiska och operationsanalytiska metoder, inklusive
+    optimering, köteori och simulering. Optimeringsmetoder beskrivs utgående från olika praktiska problemställningar
+    som resursallokering, produktionsplanering, transport- och flödesproblem. I första hand behandlas
+    formuleringen av linjära problem och en introduktion ges till simplexmetoden. Tidsstyrd, händelsestyrd
+    och pseudoparallell simulering. Statistiska metoder, bl.a. pseudoslumptalsgenerering, variansreduktion
+    och känslighetsanalys.
+  instruction: Föreläsningar, lektioner samt frivilliga uppgifter.
+  assessment: Skriftlig tentamen.
+  other_directives: Kursen har till stor del överlappande innehåll med kurserna System- och operationsanalys
+    (1RT316), Simulering och operationsanalys (1TG020), Simulering och systemanalys (1TV271) och Systemanalys
+    (1TS180) och kan inte tillgodoräknas i en examen tillsammans med någon av dessa.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23137
+  sha256: ea2a3732bf9372230d4586c482d96c458a515036af664f48dbb2e2ed832e5f2f
+  id: '23137'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.812
+      decision: provisional
+      reasons:
+      - score 0.812 < 0.85 (residual_ratio 0.059)

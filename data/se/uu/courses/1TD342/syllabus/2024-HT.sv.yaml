@@ -1,0 +1,136 @@
+course: 1TD342
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Introduktion till beräkningsvetenskap
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Matematik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-03-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen
+- id: LO2
+  text: beskriva och använda de algoritmer som ingår i kursen
+- id: LO3
+  text: undersöka egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden
+    som ingår i kursen
+- id: LO4
+  text: lösa tekniska och naturvetenskapliga beräkningsproblem givet en matematisk modell, genom att strukturera
+    problemet, välja lämplig numerisk metod, samt generera lösning med hjälp av matematisk programvara
+    och egen kod (Python)
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Övningsuppgifter och miniprojekt med skriftlig rapport
+  credits: 2.0
+prerequisites:
+  text: Kurs i programmering i Python (exempelvis Programmeringsteknik I) ska vara genomgången eller läsas
+    parallellt. En av kurserna Envariabelanalys, Envariabelanalys M, Geometri och analys och Funktionslära
+    för ingenjörer ska vara genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: programmering i Python
+          code: 2IS244
+          concurrent_ok: true
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+          concurrent_ok: true
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+          concurrent_ok: true
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+          concurrent_ok: true
+        - kind: course
+          title: Geometri och analys och Funktionslära för ingenjörer
+          unresolved: true
+          concurrent_ok: true
+sections:
+  entry_requirements: Kurs i programmering i Python (exempelvis Programmeringsteknik I) ska vara genomgången
+    eller läsas parallellt. En av kurserna Envariabelanalys, Envariabelanalys M, Geometri och analys och
+    Funktionslära för ingenjörer ska vara genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen;
+    - beskriva och använda de algoritmer som ingår i kursen;
+    - undersöka egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden som ingår i kursen;
+    - lösa tekniska och naturvetenskapliga beräkningsproblem givet en matematisk modell, genom att strukturera problemet, välja lämplig numerisk metod, samt generera lösning med hjälp av matematisk programvara och egen kod (Python).
+  content: 'Numeriska algoritmer för funktioner av en variabel och användning av programvara för att lösa
+    sådana problem. Innehållet är indelat i tre huvudområden med algoritmer för: polynomanpassning och
+    numerisk integration, numerisk lösning av ordinära differentialekvationer, lösning av icke-linjära
+    ekvationer. Numerisk integration: Simpsons metod och Trapetsregeln. Ordinära differentialekvationer:
+    Runge-Kutta metoder, explicita och implicita metoder. Lösning av icke-linjära ekvationer: Bisektion,
+    Newton-Raphsons metod. Analys av algoritmernas noggrannhet, stabilitet, konvergens och effektivitet.
+    IEEE-standard för flyttalsrepresentation. Problemlösning och programmering i Python. Problemlösningsmetodik.
+    Uppdelning av ett problem i delproblem och implementation i Python. Användande av avancerad programvara
+    för numeriska problem (NumPy och Matlab). Viktiga nyckelbegrepp som ingår i kursen är bl.a. algoritm,
+    numerisk metod, diskretisering och diskretiseringsfel, stabilitet och instabilitet, avrundningsfel,
+    maskinepsilon, overflow och underflow, kancellation, flyttal, noggrannhet och noggrannhetsordning,
+    iteration och iterativ metod, konvergens hos iterativ metod, konvergenshastighet.'
+  instruction: Föreläsningar, räkneövningar, laborationer och miniprojekt.
+  assessment: |-
+    Skriftligt prov (3 hp). Övningsuppgifter och miniprojekt med skriftlig rapport (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som 1TD393 och 1TD348.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50126
+  sha256: e73dd435f8b9298556aaa0b1fa270ce912aeced67a7b5ef8662983eb46573110
+  id: '50126'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.067)

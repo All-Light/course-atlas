@@ -1,0 +1,102 @@
+course: 1TE654
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Hållfasthetslära
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: identifiera och beskriva olika bärverks syfte och funktion
+- id: LO2
+  text: analysera stänger, axlar, balkar, enkla fackverk och tunnväggiga tryckkärl med avseende på spänning
+    och deformation
+- id: LO3
+  text: dimensionera dessa bärverk mot fenomen som plasticering, brott, materialutmattning och elastisk
+    instabilitet
+prerequisites:
+  text: 30 hp inom teknik/naturvetenskap. Mekanik I/Mekanik baskurs och Envariabelanalys ska vara genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: 30 hp inom teknik/naturvetenskap. Mekanik I/Mekanik baskurs och Envariabelanalys
+    ska vara genomgångna.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - identifiera och beskriva olika bärverks syfte och funktion,
+    - analysera stänger, axlar, balkar, enkla fackverk och tunnväggiga tryckkärl med avseende på spänning och deformation,
+    - dimensionera dessa bärverk mot fenomen som plasticering, brott, materialutmattning och elastisk instabilitet.
+  content: 'Drag- och tryckbelastade stänger. Materialprovning. Modellmaterial: linjärt elastiskt, elastiskt-idelplastiskt
+    . Statiskt bestämda och statiskt obestämda strukturer. Skjuvning och vridning i enkla fall. Böjning
+    av balkar: spänningar, deformationer. Egenspänningar. Allmän spännings- och deformationsanalys. Flytvillkor.
+    Brottmekanik. Utmattning. Elementär stabilitetsteori.'
+  instruction: Föreläsningar, gästföreläsning, lektioner och laborationer.
+  assessment: Skriftlig tentamen vid kursens slut. Laborationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27682
+  sha256: 7f8bfbefbfa9b76afaaae7f8ddbd9dc8fc4b90018ea5392bbe8c87f2c5f7b37e
+  id: '27682'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.835
+      decision: provisional
+      reasons:
+      - score 0.835 < 0.85 (residual_ratio 0.077)

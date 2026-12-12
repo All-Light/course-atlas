@@ -1,0 +1,106 @@
+course: 5FT012
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Teoretisk filosofi B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Historisk-filosofiska fakultetsnämnden
+  'on': '2007-01-23'
+learning_outcomes:
+- id: LO1
+  text: fördjupade kunskaper på centrala filosofiska problemområden
+- id: LO2
+  text: grundläggande färdigheter i probleminriktat filosofiskt arbete
+- id: LO3
+  text: förmåga att formulera filosofiska tankegångar skriftligt
+prerequisites:
+  text: Teoretisk filosofi A, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+          credits: 30.0
+sections:
+  entry_requirements: Teoretisk filosofi A, 30 hp
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha
+
+    1) fördjupade kunskaper på centrala filosofiska problemområden,
+
+    2) grundläggande färdigheter i probleminriktat filosofiskt arbete
+
+    3) förmåga att formulera filosofiska tankegångar skriftligt.
+  content: |-
+    Fyra av följande sju alternativ väljes
+
+    1 FÖRDJUPNING I FILOSOFINS HISTORIA 7,5 hp
+
+    2 FÖRDJUPNING I 1900-TALETS FILOSOFI 7,5 hp
+
+    3 FÖRDJUPNING I LOGIK, 7,5 hp
+
+    4 MEDVETANDEFILOSOFI, 7,5 hp
+
+    5 SPRÅKFILOSOFI, 7,5 hp
+
+    6 INLEDNING TILL VETENSKAPSTEORI, 7,5 hp
+
+    7 SPECIALISERING, 7,5 hp
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: Examinationen utgörs av dels seminarieuppgifter, dels hemtentamina.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13157
+  sha256: 4097da1b5941408197b1caf313a68643b74c630ff8eb47fbbbdb232582b2ff3b
+  id: '13157'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''1 FÖRDJUPNING I FILOSOFINS HISTORIA'''
+      - 'modules_sum_to_credits: 52.5 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,130 @@
+course: 1MP018
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Fysikaliska och kemiska egenskaper hos bergarter, mineral och material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-01-30'
+learning_outcomes:
+- id: LO1
+  text: analysera hur olika fysikaliska och kemiska egenskaper hos mineral och bergarter påverkar varandra
+- id: LO2
+  text: jämföra olika mineral och bergarter och deras fysikaliska och kemiska egenskaper
+- id: LO3
+  text: analysera symmetrisystem och deras kopplingar till anisotropi
+- id: LO4
+  text: tolka och jämföra data på olika mätskalor (från exempelvis laboratorium, fält och borrhålsmätningar)
+- id: LO5
+  text: utvärdera vilka geofysiska metoder och laboratoriemetoder som är lämpliga att använda när ett
+    givet mineral ska prospekteras eller undersökas
+modules:
+- name: Skriftlig tentamen
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Datorprojekt
+  credits: 1.0
+- name: Skriftlig rapport
+  credits: 1.0
+prerequisites:
+  text: 120 hp varav 90 hp inom teknik/naturvetenskap (fysik, kemi, biologi, matematik, geovetenskap,
+    datavetenskap, materialvetenskap) inklusive 15 hp matematik eller fysik samt 10 hp kemi. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: kemi
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp inom teknik/naturvetenskap (fysik, kemi, biologi, matematik,
+    geovetenskap, datavetenskap, materialvetenskap) inklusive 15 hp matematik eller fysik samt 10 hp kemi.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - analysera hur olika fysikaliska och kemiska egenskaper hos mineral och bergarter påverkar varandra,
+    - jämföra olika mineral och bergarter och deras fysikaliska och kemiska egenskaper,
+    - analysera symmetrisystem och deras kopplingar till anisotropi,
+    - tolka och jämföra data på olika mätskalor (från exempelvis laboratorium, fält och borrhålsmätningar),
+    - utvärdera vilka geofysiska metoder och laboratoriemetoder som är lämpliga att använda när ett givet mineral ska prospekteras eller undersökas.
+  content: 'Introduktion till bergarter och mineral. Fysikaliska egenskaper: Densitet, porositet, permeabilitet,
+    elastiska och oelastiska egenskaper, bergartskvalitet och seismiska egenskaper, magnetism, elektrisk
+    konduktivitet, termisk ledningsförmåga, mätningar i laboratorium. Påverkan av tryck och temperatur
+    på mineral och bergarter. Kemiska sammansättningar av mineral- och kristallstrukturer. Kopplingar
+    mellan kemiska och fysikaliska egenskaper.'
+  instruction: Föreläsningar, inlämningsuppgifter, datorberäkningar, laboratoriemätningar, seminarier.
+  assessment: |-
+    Skriftlig tentamen (2 hp), inlämningsuppgifter (1 hp), datorprojekt (1 hp) och skriftlig rapport (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: 1MP018 och 1GE053 kan inte ingå i samma examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50220
+  sha256: fc66cd3884c8d77a66ef1decadd3fd7221ebd26cf97f55eba68f9f5869bf7a39
+  id: '50220'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

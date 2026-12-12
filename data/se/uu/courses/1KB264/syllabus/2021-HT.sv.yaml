@@ -1,0 +1,123 @@
+course: 1KB264
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Biomaterial II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+  - field: Materialteknik
+    progression: A1F
+  - field: Materialvetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-10-21'
+learning_outcomes:
+- id: LO1
+  text: jämföra och kontrastera olika metoder för behandling och läkemedelsdistribution som kräver stabila
+    eller nedbrytbara material
+- id: LO2
+  text: förklara för hur materialens egenskaper påverkar viktiga cellulära processer, inflammation, ärrbildning
+    eller regenerering
+- id: LO3
+  text: redogöra för funktion och användning av stamceller i regenerativt syfte
+- id: LO4
+  text: analysera resultat från implantation
+- id: LO5
+  text: värdera inverkan av design och materialegenskaper på mekanotransduktion
+modules:
+- name: Examination sker genom skriftlig tentamen
+  credits: 3.0
+- name: Genom skriftliga och muntliga redovisningar, och deltagande i laborationer och seminarier
+  credits: 2.0
+prerequisites:
+  text: 120 hp och genomgången Biomaterial I, 5 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Biomaterial I
+          code: 1KB263
+          credits: 5.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp och genomgången Biomaterial I, 5 hp. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - jämföra och kontrastera olika metoder för behandling och läkemedelsdistribution som kräver stabila eller nedbrytbara material
+    - förklara för hur materialens egenskaper påverkar viktiga cellulära processer, inflammation, ärrbildning eller regenerering
+    - redogöra för funktion och användning av stamceller i regenerativt syfte
+    - analysera resultat från implantation
+    - värdera inverkan av design och materialegenskaper på mekanotransduktion
+  content: |-
+    Metoder som använder material för ersättning eller reparation av mänskliga organ som till exempel ben, hud och blodkärl. Vanliga terapier och metoder för vävnadsregenerering inklusive cellterapier, genterapier och materialbaserade terapier.
+
+    .
+  instruction: Föreläsningar och laborationer, projektarbete, gästföreläsningar. Grundläggande teori,
+    inbjudna specialister och projektarbeten med industri/forskning.
+  assessment: |-
+    Examination sker genom skriftlig tentamen (3 hp), samt genom skriftliga och muntliga redovisningar, och deltagande i laborationer och seminarier (2 hp). Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet och övriga moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44269
+  sha256: 893db2d4f68f118897ea8f1a61e1834389eac2f0296766c0ca4dce8299345408
+  id: '44269'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

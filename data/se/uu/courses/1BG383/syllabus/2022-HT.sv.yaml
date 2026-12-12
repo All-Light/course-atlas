@@ -1,0 +1,124 @@
+course: 1BG383
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Modellering i biologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-19'
+learning_outcomes:
+- id: LO1
+  text: redogöra för principerna bakom modellering - varför man använder matematiska modeller
+- id: LO2
+  text: utföra modelleringscykeln - (i) översätta en biologisk fråga till en matematisk modell, (ii) analysera
+    modellen samt (iii) tolka resultaten
+- id: LO3
+  text: välja lämplig modell för skiftande biologiska frågeställningar, exempelvis kvantitativa vs. kvalitativa
+    och deterministiska vs. stokastiska modeller
+- id: LO4
+  text: 'analysera modeller som formuleras i termer av differential- och differensekvationer: analys av
+    jämvikt och stabilitet, grundläggande numeriska metoder'
+- id: LO5
+  text: analysera och applicera klassiska modeller för ekologi och evolution såsom täthetsberoende tillväxt,
+    modeller för interaktioner mellan arter, strukturerade modeller; evolutionära modeller för förändringar
+    i allel-frekvenser och invasionsanalys
+- id: LO6
+  text: kritiskt tolka vetenskapliga artiklar som baseras på matematiska modeller
+prerequisites:
+  text: 150 hp inklusive 75 hp biologi samt Matematik och statistik för biologer 10 hp. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: biologi
+      - any_of:
+        - kind: course
+          title: Matematik och statistik för biologer
+          code: 1MA071
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 150 hp inklusive 75 hp biologi samt Matematik och statistik för biologer 10 hp.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens syfte är att studenter med biologisk bakgrund ska tillägna sig grundläggande färdigheter i att bygga och analysera matematiska modeller för biologiska system. Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för principerna bakom modellering - varför man använder matematiska modeller
+    - utföra modelleringscykeln - (i) översätta en biologisk fråga till en matematisk modell, (ii) analysera modellen samt (iii) tolka resultaten
+    - välja lämplig modell för skiftande biologiska frågeställningar, exempelvis kvantitativa vs. kvalitativa och deterministiska vs. stokastiska modeller
+    - analysera modeller som formuleras i termer av differential- och differensekvationer: analys av jämvikt och stabilitet, grundläggande numeriska metoder
+    - analysera och applicera klassiska modeller för ekologi och evolution såsom täthetsberoende tillväxt, modeller för interaktioner mellan arter, strukturerade modeller; evolutionära modeller för förändringar i allel-frekvenser och invasionsanalys
+    - kritiskt tolka vetenskapliga artiklar som baseras på matematiska modeller
+  content: |-
+    - Hur man konstruerar en modell: Att formulera en fråga; kvantitativa kontra kvalitativa modeller, modellcykeln
+    - Klassiska modeller i ekologin: Populationstillväxtmodeller för strukturerade och icke-strukturerade populationer; modeller för interaktioner mellan arter (konkurrens, predation)
+    - Klassiska modeller i evolutionsläran: ett- och två-locusmodeller, kvantitativ genetik, invasionsanalys, stokastisk Wright-Fisher- och Moranmodeller för allelfrekvensförändring
+    - Stabilitetsanalys av linjära och icke-linjära modeller med en eller två variabler, fasdiagram, grundläggande vektor- och matrisalgebra, egenvärden och egenvektorer, grundläggande sannolikhetsteori
+  instruction: Föreläsningar, hemuppgifter och handledningstillfällen.
+  assessment: |-
+    Hemuppgifterna och aktivt deltagande under handledningstillfällena.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=46011
+  sha256: 2068e5268a00cf75cdfbb91ce826b39cf07ff96d00e672984d8446f7bd4c72cb
+  id: '46011'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

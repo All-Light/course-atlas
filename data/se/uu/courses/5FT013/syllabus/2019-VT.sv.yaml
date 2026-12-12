@@ -1,0 +1,95 @@
+course: 5FT013
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Teoretisk filosofi C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-04-16'
+learning_outcomes:
+- id: LO1
+  text: en första kontakt med egen forskning, redovisad i form av en uppsats
+- id: LO2
+  text: fördjupad kännedom om två olika områden inom filosofin
+prerequisites:
+  text: Teoretisk filosofi B, 30 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi B
+          code: 5FT012
+          credits: 30.0
+sections:
+  entry_requirements: Teoretisk filosofi B, 30 hp
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha fått:
+
+    - en första kontakt med egen forskning, redovisad i form av en uppsats
+    - fördjupad kännedom om två olika områden inom filosofin
+  content: |-
+    Kursen består av tre delar:
+
+    - Valfri kurs 1 (7,5 hp)
+    - Valfri kurs 2 (7,5 hp)
+    - C-uppsats (15 hp)
+
+    Valfria kurser varierar från termin till termin. Kontakta institutionen för utbudet den aktuella terminen.
+
+    C-uppsatsen kan bytas ut mot ytterligare två valfria kurser, men observera att detta alternativ inte ger behörighet att ta ut filosofie kandidatexamen med teoretisk filosofi som huvudområde. Alternativet är främst avsett för utbytesstudenter vilkas universitet inte tillåter uppsatser på C-nivå.
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: Examinationen av C-uppsatsen sker genom ventilering av studentens självständigt författade
+    uppsats. Examinationen på de övriga delarna sker genom inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36981
+  sha256: 12dfd7221232a31a97d27805999be2b48b04e5a811b5f5f8b0a4dbbcf52e9410
+  id: '36981'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Valfri kurs 1'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

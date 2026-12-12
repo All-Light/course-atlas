@@ -1,0 +1,125 @@
+course: 1MB517
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Populationsgenomisk analys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1F
+  - field: Biologi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-17'
+learning_outcomes:
+- id: LO1
+  text: förklara populationsgenetiska/genomiska principer och lösa biologiska problem med hjälp av dessa
+- id: LO2
+  text: analysera genomsekvensdata från ett stort antal individer, med avseende på t.ex. mappning av egenskap
+    och identifiering av signaler från selektion
+- id: LO3
+  text: använda simuleringar för att testa så väl som generera hypoteser, och jämföra med empiriska observationer
+- id: LO4
+  text: identifiera relevanta populationsgenetiska problemställningar och formulera strategier för att
+    lösa problemen
+- id: LO5
+  text: kritiskt analysera, värdera och sammanställa erhållna resultat från populationsgenomiska analyser
+modules:
+- name: Skriftlig prov
+  credits: 5.0
+- name: Muntlig redovisning av övningar och datorlaborationer
+  credits: 3.0
+- name: Skriftlig redovisning av projektuppgift
+  credits: 2.0
+prerequisites:
+  text: Avklarade kurser om 120 hp samt minst 5 hp av kursen Genomanalys. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Avklarade kurser om
+          unresolved: true
+          credits: 120.0
+      - any_of:
+        - kind: course
+          title: Genomanalys
+          code: 1MB462
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Avklarade kurser om 120 hp samt minst 5 hp av kursen Genomanalys. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursen syftar till att ge kunskap om teori och analysmetoder inom populationsgenomiken.
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - förklara populationsgenetiska/genomiska principer och lösa biologiska problem med hjälp av dessa.
+    - analysera genomsekvensdata från ett stort antal individer, med avseende på t.ex. mappning av egenskap och identifiering av signaler från selektion.
+    - använda simuleringar för att testa så väl som generera hypoteser, och jämföra med empiriska observationer.
+    - identifiera relevanta populationsgenetiska problemställningar och formulera strategier för att lösa problemen.
+    - kritiskt analysera, värdera och sammanställa erhållna resultat från populationsgenomiska analyser.
+  content: Kursen behandlar populationsgenetikens principer; inklusive nedärvning, mendelsk genetik, allelfrekvenser,
+    allelfrekvensspektrum, kopplingsojämvikt, genetisk diversitet och mått på diversitet, Wright-Fisher-modellen,
+    koalescensteori, inavel, populationsstruktur, selektion, och kvantitativ genetik. Dessa principer
+    kopplas till empiriska genom-variations data och till simuleringsverktyg. Praktiska moment som behandlas
+    inkluderar skattning av parametrar (t.ex. mutationstakt och rekombinationstakt), mappning av egenskaper
+    (såväl kvantitativa som diskreta), test av modeller, inklusive neutralitetstest och selektionstest.
+  instruction: Föreläsningar, övningar, datorlaborationer och ett projekt.
+  assessment: |-
+    Skriftlig prov 5 hp. Muntlig redovisning av övningar och datorlaborationer 3 hp. Skriftlig redovisning av projektuppgift 2 hp.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47438
+  sha256: 17d2812d58cbd35c71ea1a979408a93d371584a744d1d3fb67d09075ac4fb4e4
+  id: '47438'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.584
+      decision: review
+      reasons:
+      - score 0.584 < 0.85 (residual_ratio 0.211)

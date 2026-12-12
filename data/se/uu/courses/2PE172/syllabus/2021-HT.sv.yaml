@@ -1,0 +1,126 @@
+course: 2PE172
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Pedagogik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2020-12-08'
+prerequisites:
+  text: Pedagogik A och minst 22,5 hp från Pedagogik B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pedagogik A
+          code: 4PE301
+      - any_of:
+        - kind: course
+          title: Pedagogik B
+          code: 4PE302
+sections:
+  entry_requirements: Pedagogik A och minst 22,5 hp från Pedagogik B
+  content: |-
+    Kursen består av tre delar: Fördjupningskurs inom pedagogik 7,5 hp, Vetenskapligt arbete 7,5 hp och Examensarbete 15 hp.
+
+    Huvudsakligt innehåll:
+
+    - ämnesfördjupning inom kunskapsområdet pedagogik
+    - undersökningsplanering, teoretiska perspektiv, etiska principer samt datainsamlings- och analysmetoder i ett vetenskapligt arbete inom kunskapsområdet pedagogik
+    - analys och rapportering i ett vetenskapligt arbete inom kunskapsområdet pedagogik
+
+    **Delkurs 1: Fördjupningskurs inom pedagogik 7,5 hp**
+
+    Studenterna väljer ett fördjupningsområde.
+
+    Mål:
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - söka vetenskaplig litteratur och sammanställa en litteraturöversikt inom ett givet fördjupningsområde inom kunskapsområdet pedagogik
+    - redogöra för och diskutera vetenskapliga rön inom ett givet fördjupningsområde inom kunskapsområdet pedagogik
+    - formulera undersökningsfrågor utifrån en litteraturöversikt
+
+    **Delkurs 2: Vetenskapligt arbete 7,5 hp**
+
+    I kursen presenteras olika teoretiska perspektiv, metoder för datainsamling, analys i vetenskapligt arbete och tillämpningsuppgifter.
+
+    Mål:
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - beskriva och jämföra olika teoretiska perspektiv i vetenskapligt arbete
+    - beskriva och kritiskt granska olika metodiska vägval i forskningsprocessen
+    - tillämpa och diskutera metoder för datainsamling och analys
+    - förstå betydelsen av forskningsetiska överväganden i vetenskapligt arbete
+
+    **Delkurs 3: Examensarbete 15 hp**
+
+    Mål:
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - självständigt initiera, planera och genomföra ett vetenskapligt arbete med ett kritiskt reflekterande förhållningssätt inom kunskapsområdet pedagogik
+    - självständigt och på ett vetenskapligt och kritiskt reflekterande sätt diskutera andras vetenskapliga arbete inom kunskapsområdet pedagogik
+  instruction: Föreläsningar, seminarier, laborationer och handledning.
+  assessment: |-
+    Examination sker genom skriftliga prov, muntliga och skriftliga redovisningar samt opposition och aktivt deltagande i examinationsseminarierna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i en examen tillsammans med Pedagogik med inriktning mot vuxna
+    och arbetsliv, fortsättningskurs C.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44175
+  sha256: f310f1621d35fd735f6a824f90cb6e0828a996c034e35bd0e79a9d333990e248
+  id: '44175'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.736
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av tre delar: Fördjupningskurs inom pedagogik'''
+      - overview paragraph used; later paragraphs break it down
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

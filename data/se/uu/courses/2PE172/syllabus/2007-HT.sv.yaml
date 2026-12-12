@@ -1,0 +1,130 @@
+course: 2PE172
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Pedagogik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Samhällsvetenskapliga fakultetsnämnden
+  'on': '2007-01-24'
+learning_outcomes:
+- id: LO1
+  text: värdera och förhålla sig kritisk till forskning som är relevant för det pedagogiska området
+- id: LO2
+  text: under handledning urskilja, precisera och motivera ett pedagogiskt problem med hänsyn till relevanta
+    vetenskapliga-, samhälleliga- och etiska aspekter
+- id: LO3
+  text: genom självständigt utförda informationssökningar beskriva det egna kunskapsområdet,analysera,
+    bearbeta och sammanställa informationen samt i några olika former kommunicera denna
+- id: LO4
+  text: jämföra inom pedagogikämnet några vanliga forskningsstrategier och deras grundantaganden, användningsområden
+    och tekniker
+- id: LO5
+  text: känna till några inom ämnet förekommande analysmetoder och utifrån en given problemställning motivera
+    val av analysmetod
+- id: LO6
+  text: under handledning planera, genomföra och redovisa ett självständigt arbete
+- id: LO7
+  text: aktivt och med ett kritiskt granskande förhållningssätt bidraga i seminariediskussioner och självständigt
+    genomföra opposition
+prerequisites:
+  text: För att bli antagen krävs minst 80 p/120 hp varav Pedagogik 40 p/60 hp (B-nivå) eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+    equivalent_ok: true
+sections:
+  entry_requirements: För att bli antagen krävs minst 80 p/120 hp varav Pedagogik 40 p/60 hp (B-nivå)
+    eller motsvarande.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten kunna
+
+    - värdera och förhålla sig kritisk till forskning som är relevant för det pedagogiska området
+
+    - under handledning urskilja, precisera och motivera ett pedagogiskt problem med hänsyn till relevanta vetenskapliga-, samhälleliga- och etiska aspekter
+
+    - genom självständigt utförda informationssökningar beskriva det egna kunskapsområdet,analysera, bearbeta och sammanställa informationen samt i några olika former kommunicera denna
+
+    - jämföra inom pedagogikämnet några vanliga forskningsstrategier och deras grundantaganden, användningsområden och tekniker
+
+    - känna till några inom ämnet förekommande analysmetoder och utifrån en given
+
+    problemställning motivera val av analysmetod
+
+    - under handledning planera, genomföra och redovisa ett självständigt arbete
+
+    - aktivt och med ett kritiskt granskande förhållningssätt bidraga i seminariediskussioner och självständigt genomföra opposition
+  content: |-
+    Kursen är indelad i tre delar, metod C1, 7,5 hp, Metod C2, 7,5 hp och Examensarbete, 15 hp
+
+    Huvudsakligt innehåll:
+
+    - olika inom pedagogiken förekommande forskningsstrategier och deras vetenskapsteoretiska grunder
+
+    - etiska regler och personuppgiftslagen
+
+    - urvals-, validitets- och generaliserbarhetsproblematik i förhållande till olika undersökningsstrategier
+
+    - datainsamlingsmetoder
+
+    - analys och rapportering
+
+    - uppsatsskrivande, disposition av rapport, formalia och referensteknik
+  assessment: Examination består i skriftliga prov, muntliga och skriftliga redovisningar samt opposition
+    och närvaro i seminarier. Examensarbetet examineras genom offentlig granskning vid seminarium.
+  other_directives: Kursen kan ingå som huvudområde i kandidatexamen men kan inte ingå i en examen tillsammans
+    med Pedagogik med inriktning mot personalutveckling C.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11031
+  sha256: 2800df163c9887c01f9c2898aa92a84e727653c874529729e2d531be0d67c123
+  id: '11031'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen är indelad i tre delar, metod C1'''
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

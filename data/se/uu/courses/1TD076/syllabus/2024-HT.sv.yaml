@@ -1,0 +1,133 @@
+course: 1TD076
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Data engineering II
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1F
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: redogöra för användningen av virtualisering på OS-nivå (containrar) och arbeta med applikationskontextualisering
+- id: LO2
+  text: beskriva styrkor och svagheter hos, samt praktiskt använda, moderna system för hantering av strömmande
+    data
+- id: LO3
+  text: analysera egenskaper hos dataintensiva tillämpningar med strömmande data och använda analysen
+    till att föreslå lämpliga arkitekturer för att hantera tillämpningen inklusive kombination av strömmande
+    data och batchanalys
+- id: LO4
+  text: implementera programvara där analysen från föregående punkt och teknik som presenteras i kursen
+    används
+- id: LO5
+  text: redogöra för och hantera praktiska aspekter av produktionssättning av maskininlärningsmodeller
+- id: LO6
+  text: använda sig av ramverk för storskalig distribuerad maskininlärning
+- id: LO7
+  text: kritiskt analysera, diskutera och presentera lösningar och implementationer skriftligt och muntligt
+modules:
+- name: Skriftlig rapport och aktivt deltagande i litteraturseminarier
+  credits: 1.0
+- name: Skriftliga rapporter för inlämningsuppgifterna
+  credits: 5.0
+- name: Muntlig och skriftlig rapport för programvaruprojektet
+  credits: 4.0
+prerequisites:
+  text: 120 hp. Genomgången Data engineering I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Data engineering I
+          code: 1TD169
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Genomgången Data engineering I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för användningen av virtualisering på OS-nivå (containrar) och arbeta med applikationskontextualisering;
+    - beskriva styrkor och svagheter hos, samt praktiskt använda, moderna system för hantering av strömmande data;
+    - analysera egenskaper hos dataintensiva tillämpningar med strömmande data och använda analysen till att föreslå lämpliga arkitekturer för att hantera tillämpningen inklusive kombination av strömmande data och batchanalys;
+    - implementera programvara där analysen från föregående punkt och teknik som presenteras i kursen används;
+    - redogöra för och hantera praktiska aspekter av produktionssättning av maskininlärningsmodeller;
+    - använda sig av ramverk för storskalig distribuerad maskininlärning;
+    - kritiskt analysera, diskutera och presentera lösningar och implementationer skriftligt och muntligt.
+  content: Avancerade koncept i molnberäkningar såsom orkestrering av programbehållare (containers) och
+    automatisering. Teori och ramverk för skalbar hantering och analys av dataströmmar såsom Apache Pulsar.
+    Driftsättning och användande av ramverk för distribuerad maskininlärning. Mjukvara och system för
+    konstruktion av molnnativa workflows för kontinuerlig modellering, övervakning och produktionssättning
+    av modeller. Livscykelhantering av maskininlärningsmodeller.
+  instruction: Föreläsningar, laborationer, seminarier och grupphandledning.
+  assessment: |-
+    Skriftlig rapport och aktivt deltagande i litteraturseminarier (1 hp). Skriftliga rapporter för inlämningsuppgifterna (5 hp), samt muntlig och skriftlig rapport för programvaruprojektet (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som 1TD075.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49524
+  sha256: a704e4c6655af5c231b95d0249bf82935958d99e17124a1fb0e388b6896798e0
+  id: '49524'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

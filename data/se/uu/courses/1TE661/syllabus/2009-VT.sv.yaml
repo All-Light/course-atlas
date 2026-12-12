@@ -1,0 +1,100 @@
+course: 1TE661
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Signaler och system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-16'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande teori för tidsdiskreta och tidskontinuerliga signaler och system, samt
+    hur dessa samverkar i tids- och frekvensdomän
+- id: LO2
+  text: analysera och syntetisera enkla analoga och digitala filter
+- id: LO3
+  text: redogöra för grundläggande teori för stokastiska signaler
+prerequisites:
+  text: Transformmetoder. Elektronik I eller Elkretsteori och elektronik. Beräkningsvetenskap I eller
+    Beräkningsvetenskap DV.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: elektronik
+          code: 1TM024
+sections:
+  entry_requirements: Transformmetoder. Elektronik I eller Elkretsteori och elektronik. Beräkningsvetenskap
+    I eller Beräkningsvetenskap DV.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna
+
+    - redogöra för grundläggande teori för tidsdiskreta och tidskontinuerliga signaler och system, samt hur dessa samverkar i tids- och frekvensdomän,
+    - analysera och syntetisera enkla analoga och digitala filter,
+    - redogöra för grundläggande teori för stokastiska signaler.
+  content: Fourier-, Laplace- och z-transformering av diskreta och kontinuerliga signaler och system.
+    Samplingsteoremet. Begreppen poler, nollställen och beloppsytor. Stabilitet och kausalitet. Analys
+    och syntes av analoga och digitala filter. Auto- och korskorrelation, matchade filter. Exempel på
+    tillämpningar.
+  instruction: Föreläsningar, lektioner och inlämningsuppgifter.
+  assessment: Skriftlig och/eller muntlig tentamen vid kursens slut. För godkännande fordras även godkända
+    inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18750
+  sha256: d099dc11c3b738ac62ec2e56ffc3218e2fe607039b8f366f5a7aaa3006ac8559
+  id: '18750'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

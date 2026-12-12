@@ -1,0 +1,133 @@
+course: 3MC300
+institution: uu
+lang: sv
+valid_from: 2019-VT
+variant: 2
+title: 3D-printning och bioprintning inom livsvetenskaperna
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biomedicin
+    progression: A1N
+  - field: Medicinsk vetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2018-06-29'
+learning_outcomes:
+- id: LO1
+  text: förklara principerna för stereolitografi (SLA) och fused deposition modeling (FDM)
+- id: LO2
+  text: förklara principerna för bioprintning (lager på lager)
+- id: LO3
+  text: redogöra för olika användningsområden av 3D-printning och bioprintning inom livsvetenskaperna
+- id: LO4
+  text: redogöra för processen att gå från idé till ett färdigt 3D-printat objekt
+- id: LO5
+  text: formulera en projektbeskrivning för ett eget mindre 3D-printningsprojekt, samt planera och genomföra
+    detta
+- id: LO6
+  text: skapa en enkel 3D-modell med hjälp av 3D-CAD
+- id: LO7
+  text: utföra 3D-printning av egen 3D-modell
+- id: LO8
+  text: kritiskt värdera och analysera objekt skapade genom 3D-printning för användning inom livsvetenskaperna
+prerequisites:
+  text: 180 hp inklusive (1) 90 hp biomedicin, medicinsk vetenskap eller biologi, eller (2) 60 hp biologi
+    och 30 hp kemi, teknik eller geovetenskap. Dessutom krävs kunskaper i engelska motsvarande Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biomedicin
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 180 hp inklusive (1) 90 hp biomedicin, medicinsk vetenskap eller biologi, eller
+    (2) 60 hp biologi och 30 hp kemi, teknik eller geovetenskap. Dessutom krävs kunskaper i engelska motsvarande
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursens övergripande mål är att ge grundläggande kunskaper om 3D-printning och bioprintning, samt god kännedom om därtill relaterade praktiska tillämpningar inom medicin, biologi, och biokemi. Efter kursen skall studenten kunna:
+
+    - förklara principerna för stereolitografi (SLA) och fused deposition modeling (FDM)
+    - förklara principerna för bioprintning (lager på lager)
+    - redogöra för olika användningsområden av 3D-printning och bioprintning inom livsvetenskaperna
+    - redogöra för processen att gå från idé till ett färdigt 3D-printat objekt
+    - formulera en projektbeskrivning för ett eget mindre 3D-printningsprojekt, samt planera och genomföra detta
+    - skapa en enkel 3D-modell med hjälp av 3D-CAD
+    - utföra 3D-printning av egen 3D-modell
+    - kritiskt värdera och analysera objekt skapade genom 3D-printning för användning inom livsvetenskaperna
+  content: Kursen introducerar de möjligheter som 3D-printning och bioprintning erbjuder forskare och
+    innovatörer inom medicin, biologi och biokemi. Kursen inleds med föreläsningar om 3D-printning och
+    bioprintning. Därefter följer undervisning i 3D-modellering och praktisk 3D-printning med tillhörande
+    projektarbete under handledning. Projektarbetet syftar till att konkretisera en egen idé kopplad till
+    en forskningstillämpning inom medicin, biologi eller biokemi. Arbetsprocessen samt projektresultat
+    dokumenteras genom en reflekterande rapport.
+  instruction: Undervisningen består av föreläsningar, teoretiska uppgifter, samt workshops och praktiska
+    projektuppgifter under handledning. Kursen ges på engelska.
+  assessment: |-
+    Examination sker genom följande obligatoriska moment: individuella inlämningsuppgifter i form av 3D-printade objekt, muntliga presentationer med tillhörande diskussioner, samt avslutande individuell reflekterande rapport som beskriver kopplingen mellan teori, metod och resultat.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37020
+  sha256: d8e01c8ff614918ffe4509d437fddf912aff3310c5c2fcdd92788a9efdb86457
+  id: '37020'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

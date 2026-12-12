@@ -1,0 +1,105 @@
+course: 5SY501
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: 'Arameiska/syriska: breddningskurs i semitiskt tillvalsspråk'
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Semitiska språk
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-03-06'
+prerequisites:
+  text: Kandidatexamen med ett språkvetenskapligt ämne som huvudområde. Dessutom krävs kunskaper i svenska
+    och engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen med ett språkvetenskapligt ämne som huvudområde. Dessutom krävs kunskaper
+    i svenska och engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    Avseende delkurs 1, Grundkurs i syriska:
+
+    Genomföra en kontrastiv beskrivning av arameiskans morfologi eller syntax mot bakgrunden av andra centralsemitiska språk, samt
+
+    Det som anges i målbeskrivningen för delkursen Grundkurs i syriska inom Arameiska/syriska A
+
+    Avseende delkurs 2, Klassisk syriska I:
+
+    Det som anges i målbeskrivningen för delkursen Klassisk syriska I inom Arameiska/syriska A
+
+    Avseende delkurs 3, Klassisk syriska II:
+
+    Det som anges i målbeskrivningen för delkursen Klassisk syriska II inom Arameiska/syriska A
+  content: |-
+    Delkurs 1. Grundkurs i syriska, 5 hp
+
+    Delkurs 2. Klassisk syriska I, 5 hp
+
+    Delkurs 3. Klassisk syriska II, 5 hp
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är avgörande för genomförande av kursen.
+  assessment: |-
+    Lärandemålen "den klassiska syriskans språkliga särdrag i kontexten av övriga semitiska språk" och "den klassiska syriskans uppkomst" examineras genom ett PM. Övriga lärandemål examineras genom en kombination av muntliga och skriftliga prov. Föreskrifter om detta föreligger vid kurstillfällets början. För att erhålla betyget VG krävs VG på minst två av de ingående delkurserna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37888
+  sha256: c796bdc84bccad1f07a361c96e5106a749f08432ed1dbb19e3bdd63edd1b5aff
+  id: '37888'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Grundkurs i syriska'''
+    prerequisites:
+      method: rule
+      score: 0.23
+      decision: review
+      reasons:
+      - score 0.23 < 0.85 (residual_ratio 0.48)

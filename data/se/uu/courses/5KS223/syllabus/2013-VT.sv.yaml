@@ -1,0 +1,99 @@
+course: 5KS223
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Forniriska II
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Engelska institutionens styrelse
+  'on': '2012-09-19'
+prerequisites:
+  text: Forniriska I eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Forniriska I
+          code: 5KS222
+    equivalent_ok: true
+sections:
+  entry_requirements: Forniriska I eller motsvarande
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    Kunna visa grundläggande kunskaper i det forniriska språket
+
+    Kunna läsa, översätta och analysera lite mer avancerade texter på forniriska
+
+    Kunna använda relevanta lexika och språkliga hjälpmedel.
+  content: Kursen fokuserar på mer avancerade aspekter av fornirisk grammatik. Forniriska texter översätts
+    och diskuteras med fokus på grammatik och vokabulär.
+  instruction: |-
+    Undervisning campuskurs: Gruppundervisning. Undervisningen kan ges med webbstöd.
+
+    Undervisning distanskurs: undervisning sker via den Internetbaserad lärmiljön. Ett antal fysiska träffar för gruppundervisning kan tillkomma.
+
+    Undervisningsspråk är engelska.
+  assessment: |-
+    Examination campuskurs: examination sker skriftligt samt genom fortlöpande bedömning.
+
+    Examination distanskurs: examinationen sker skriftligt samt genom fortlöpande bedömning.
+
+    Som betyg används något av uttrycken underkänd, godkänd eller väl godkänd.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första provtillfället.
+
+    En student som underkänts i visst prov två gånger har på egen begäran efter hänvändelse till prefekten rätt att få en annan examinator utsedd.
+  other_directives: Om planen eller kurslitteraturen för en delkurs ändras äger studenten rätt att prövas
+    enligt den ursprungliga planen och kurslitteraturen vid tre provtillfällen under följande tre terminer.
+    Därefter upphör denna rätt normalt. I övrigt gäller inga begränsningar för antalet provtillfällen.
+  transitional: För övergångsbestämmelser vid ändringar i kursplaner var god kontakta studievägledaren.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25922
+  sha256: 7eae178d9a027cbfe18d4f08ba3055267701154d8217de9cb7088d5783f3c875
+  id: '25922'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

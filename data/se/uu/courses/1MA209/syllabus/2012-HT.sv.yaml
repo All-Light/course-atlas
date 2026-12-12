@@ -1,0 +1,106 @@
+course: 1MA209
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Finansiella derivat
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: tillämpa modeller för prissättning av finansiella derivat
+- id: LO2
+  text: genomföra prissättning av enkla finansiella derivat med riskneutral värdering
+- id: LO3
+  text: redogöra för finansiella modeller och prissättning för olika användare av finansiella instrument
+- id: LO4
+  text: tillämpa stokastisk kalkyl inom olika tillämpningsområden
+- id: LO5
+  text: återge Feynman-Kacs representationsformel och använda den för att hitta lösningar till paraboliska
+    partiella differentialekvationer
+prerequisites:
+  text: 120 hp inklusive 40 hp matematik. Financial Theory I rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Financial Theory
+          code: 2NE831
+sections:
+  entry_requirements: 120 hp inklusive 40 hp matematik. Financial Theory I rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - tillämpa modeller för prissättning av finansiella derivat;
+    - genomföra prissättning av enkla finansiella derivat med riskneutral värdering;
+    - redogöra för finansiella modeller och prissättning för olika användare av finansiella instrument;
+    - tillämpa stokastisk kalkyl inom olika tillämpningsområden;
+    - återge Feynman-Kacs representationsformel och använda den för att hitta lösningar till paraboliska partiella differentialekvationer.
+  content: Diffusionsprocesser, stokastisk integration och Itos formel. Arbitrageteori i kontinuerlig
+    tid. Black-Scholes ekvation för prissättning av finansiella instrument. Feynman-Kacs representationsformel.
+    Riskneutral värdering och hedging. Fullständiga och icke fullständiga marknader. Tillämpningar på
+    finansiella instrument såsom optioner, forwards, futures, swaps och ränte- och valutaderivat.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt prov vid kursens.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Finansiell matematik II eller
+    motsvarande.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24119
+  sha256: 81b324790f728c8940d1449e8541ea9d8c0047782db3e220aabc49298c37a13b
+  id: '24119'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

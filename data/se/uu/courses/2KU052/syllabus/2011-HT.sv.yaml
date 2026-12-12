@@ -1,0 +1,127 @@
+course: 2KU052
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Praktik med samhällsvetenskaplig inriktning
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Ekonomisk historia
+    progression: G2F
+  - field: Företagsekonomi
+    progression: G2F
+  - field: Freds- och konfliktkunskap
+    progression: G2F
+  - field: Handelsrätt
+    progression: G2F
+  - field: Informationssystem
+    progression: G2F
+  - field: Kostvetenskap
+    progression: G2F
+  - field: Medie- och kommunikationsvetenskap
+    progression: G2F
+  - field: Nationalekonomi
+    progression: G2F
+  - field: Psykologi
+    progression: G2F
+  - field: Samhällsgeografi
+    progression: G2F
+  - field: Socialpsykologi
+    progression: G2F
+  - field: Sociologi
+    progression: G2F
+  - field: Statistik
+    progression: G2F
+  - field: Statskunskap
+    progression: G2F
+  - field: Utvecklingsstudier
+    progression: G2F
+grading: U-G
+decision:
+  by: Kulturgeografiska institutionens styrelse
+  'on': '2011-01-20'
+prerequisites:
+  text: Kursen schemaläggs till termin 5 eller 6 på samhällsvetarprogrammet och för antagning till kursen
+    krävs avklarade kurser om minst 120 hp varav minst 60 eller 90 hp i fördjupningsämnet varav 15 hp
+    skall utgöras av godkänd C-uppsats. Om fördjupningsämnet erbjuder en kurs om praktik skall studenten
+    i första hand välja denna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+        - kind: credits
+          min: 90.0
+          field: fördjupningsämnet
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: skall utgöras av godkänd C-uppsats
+sections:
+  entry_requirements: Kursen schemaläggs till termin 5 eller 6 på samhällsvetarprogrammet och för antagning
+    till kursen krävs avklarade kurser om minst 120 hp varav minst 60 eller 90 hp i fördjupningsämnet
+    varav 15 hp skall utgöras av godkänd C-uppsats. Om fördjupningsämnet erbjuder en kurs om praktik skall
+    studenten i första hand välja denna.
+  learning_outcomes: Efter genomgången kurs förväntas studenten ha förvärvat kunskaper och färdigheter
+    i arbetsuppgifter på en arbetsplats, samt haft möjligheter att tillämpa sina kunskaper från den teoretiska
+    utbildningen i konkret utrednings- eller projektarbete. Studenten förutsätts vidare ha utvecklat förmågan
+    att arbeta såväl självständigt som i samverkan med andra, liksom att kommunicera skriftligt och muntligt.
+  content: Arbetsplatsförlagd praktik.
+  instruction: För att syftet med kursen skall uppnås är det viktigt att den studerande får möjlighet
+    att arbeta med en mer omfattande arbetsuppgift (utredning eller projektarbete) som löper över en längre
+    tidsperiod. Liksom i den ämnesmässiga utbildningen utgör problemformulering, insamling av data, analys
+    och presentation viktiga inslag. Ansvarig handledare utses både på institutionen och på arbetsplatsen.
+    De arbetsplatsförlagda studierna kan genomföras vid myndigheter, organisationer eller företag, i första
+    hand i Sverige, som kan erbjuda arbetsuppgifter av värde för den studerandes ämnesinriktning och framtida
+    yrkesverksamhet. Praktik kan endast ske på en av institutionen godkänd praktikplats.
+  assessment: För att bli godkänd på kursen fordras att den studerande på ett tillfredsställande sätt
+    utfört tilldelade arbetsuppgifter på arbetsplatsen. Den studerande skall dessutom göra en skriftlig
+    beskrivning och utvärdering av genomförda arbetsuppgifter under kursens slutskede. Kursen bedöms med
+    något av betygen Godkänd eller Underkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23419
+  sha256: dc12876187cce24110d682510cc6ed9e5b4bf9276784ff3108ca85c44dbf66ef
+  id: '23419'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.428
+      decision: review
+      reasons:
+      - score 0.428 < 0.85 (residual_ratio 0.348)

@@ -1,0 +1,110 @@
+course: 1MA182
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Examensarbete E i finansiell matematik
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver
+    kreativitet, djupa kunskaper i finansiell matematik och att studenten tar del av vetenskaplig originallitteratur
+    eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur
+- id: LO2
+  text: att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig
+    som populärvetenskaplig form
+- id: LO3
+  text: att kommentera och ge konstruktiv kritik på andras arbeten inom ämnesområdet
+prerequisites:
+  text: Kandidatexamen samt därutöver kurser i finansiell matematik om minst 30 hp på avancerad nivå.
+    För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen samt därutöver kurser i finansiell matematik om minst 30 hp på avancerad
+    nivå. För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver kreativitet, djupa kunskaper i finansiell matematik och att studenten tar del av vetenskaplig originallitteratur eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur;
+    - att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig som populärvetenskaplig form;
+    - att kommentera och ge konstruktiv kritik på andras arbeten inom ämnesområdet.
+  content: |-
+    Det självständiga arbetet kan beroende på studentens inriktning och intresse vara av olika karaktär. Det kan exempelvis bestå i
+
+    - att studenten bidrar till forskningen i finansiell matematik med originalresultat;
+    - att studenten studerar en annan forskares originalpapper och kompletterar detta med detaljerade bevis och exempel;
+    - att studenten genomför en matematisk analys och behandling av något problemområde inom finansiell matematik;
+    - att studenten genomför en utredning av en finansiell problemställning som är hämtad från näringsliv eller offentlig förvaltning och där matematiska och statistiska metoder spelar en betydelsefull roll.
+  instruction: Examensarbetet genomförs under ledning av en handledare, som lämnar närmare anvisningar.
+  assessment: |-
+    För godkänt betyg fordras en godkänd muntlig och skriftlig presentation vid ett seminarium av examensarbetet. Den skriftliga presentationen skall bestå av en vetenskaplig rapport, en populärvetenskaplig sammanfattning och en sammanfattning på engelska. För att bli godkänd skall studenten också ha opponerat på ett annat examensarbete i finansiell matematik eller alternativt ha deltagit aktivt vid ett forskningsseminarium.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38294
+  sha256: 574c92db34c8721e39d7d2c5a26dd6260160e820f13b7eeeec02c60977ffc894
+  id: '38294'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.433
+      decision: review
+      reasons:
+      - score 0.433 < 0.85 (residual_ratio 0.345)

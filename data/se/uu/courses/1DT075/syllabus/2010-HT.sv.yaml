@@ -1,0 +1,101 @@
+course: 1DT075
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Kryptologi
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: ge exempel på hur kryptologiska teorier, principer och tekniker kan användas för att åstadkomma
+    datasäkerhet
+- id: LO2
+  text: förklara teorin bakom några vanliga kryptografiska metoder såsom t.ex. olika typer av hash-värden,
+    symmetriska och asymmetriska skiffer och slumptal
+- id: LO3
+  text: analysera och konstruera dessa metoder samt reflektera över deras begränsningar och tillämpbarhet
+modules:
+- name: Tentamen
+  credits: 3.0
+- name: Muntlig och skriftlig redovisning
+  credits: 2.0
+prerequisites:
+  text: Minst 120 hp inklusive Algoritmer och datastrukturer och Diskret matematik eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Minst
+          unresolved: true
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer
+          code: 2IS206
+    equivalent_ok: true
+sections:
+  entry_requirements: Minst 120 hp inklusive Algoritmer och datastrukturer och Diskret matematik eller
+    motsvarande.
+  learning_outcomes: |-
+    Efter genomgången kurs ska deltagaren kunna:
+
+    - ge exempel på hur kryptologiska teorier, principer och tekniker kan användas för att åstadkomma datasäkerhet.
+    - förklara teorin bakom några vanliga kryptografiska metoder såsom t.ex. olika typer av hash-värden, symmetriska och asymmetriska skiffer och slumptal.
+    - analysera och konstruera dessa metoder samt reflektera över deras begränsningar och tillämpbarhet.
+  content: Teori och praktik för olika typer av chiffer, t.ex. klassiska chiffer, blockchiffer, flödeschiffer,
+    affina chiffer, publika chiffer. Hashfunktioner med och utan nyckel, nyckelhantering, slumptal.
+  instruction: Föreläsningar, laborationer, seminarier.
+  assessment: Tentamen (3 hp) samt muntlig och skriftlig redovisning (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20302
+  sha256: fafa5e1ac3f6cbd1840c56b5ebb1e68471d41bfba57f756cb8f3bce8631e421e
+  id: '20302'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.627
+      decision: provisional
+      reasons:
+      - score 0.627 < 0.85 (residual_ratio 0.182)

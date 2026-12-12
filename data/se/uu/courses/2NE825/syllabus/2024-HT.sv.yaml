@@ -1,0 +1,90 @@
+course: 2NE825
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Maskininlärning med ekonomiska och finansiella tillämpningar
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1F
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-05-14'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp i nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp i nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Denna kurs syftar till att introducera studenter till dataanalys med fokus på maskininlärning
+    och prediktionsmodeller med tillämpningar inom ekonomi och finans. Vid kursens slut bör studenterna
+    vara bekanta med grunderna i maskininlärning och de vanligaste prediktionsmodellerna samt kunna använda
+    dessa metoder för att analysera stora datamängder. Kursen kommer också att introducera orsaksbaserad
+    maskininlärning. Ett ytterligare lärandemål är att studenterna ska kunna använda det statistiska programmeringsspråket
+    R för att implementera dessa metoder
+  content: Kursen kommer att använda föreläsningar och datorlaborationer
+  assessment: Skriftlig examination
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50673
+  sha256: d05039143fa18bdeb102b7b7c56acdba3f443504076b30f9997f9f06ea15e16f
+  id: '50673'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

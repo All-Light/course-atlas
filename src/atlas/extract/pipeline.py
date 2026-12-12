@@ -23,6 +23,10 @@ FIELDS = (
 # fmt: on
 # Not every source states these; absence is reported, not treated as an error.
 OPTIONAL = {"decision", "level"}
+# The body of a syllabus. A translation without any of these sections is untranslated.
+CONTENT_SECTIONS = ("learning_outcomes", "content", "assessment")
+# Fields that come from the body, and so are absent from an untranslated version.
+CONTENT_FIELDS = {"learning_outcomes", "modules", "prerequisites"}
 SECTION_OF = {
     "learning_outcomes": "learning_outcomes",
     "modules": "assessment",
@@ -48,6 +52,8 @@ class Context:
     tiers: list[CachedBackend] = field(default_factory=list)
     log: DecisionLog | None = None
     record_id: str = ""
+    # The language syllabi are decided in; other languages are translations.
+    source_lang: str = "sv"
 
 
 def _rule(name: str, doc: Document, ctx: Context, credits: float | None) -> FieldResult:
@@ -96,11 +102,27 @@ def _section_score(name: str, doc: Document) -> float:
     return doc.sections[section].score if section in doc.sections else 0.5
 
 
+def is_untranslated(doc: Document, ctx: Context) -> bool:
+    """A translation that carries only the header: uu.se, for one, publishes English
+    syllabus pages with title, credits and grading but no outcomes or content when the
+    syllabus has not been translated. Its missing fields are absent, not errors."""
+    return doc.lang != ctx.source_lang and not any(k in doc.sections for k in CONTENT_SECTIONS)
+
+
 def run_field(
     name: str, doc: Document, ctx: Context, credits: float | None
 ) -> tuple[FieldResult, Decision]:
     source = _source_text(name, doc)
     llm_tiers = ctx.tiers if name in tasks.TASKS else []
+    if (
+        name in CONTENT_FIELDS
+        and SECTION_OF[name] not in doc.sections
+        and is_untranslated(doc, ctx)
+    ):
+        empty = FieldResult(name, None, "source", 0.0)
+        decision = Decision(name, Action.ABSENT, 0.0, "source", ("not in this language version",))
+        _log(ctx, empty, decision, doc)
+        return empty, decision
     best = validate(_rule(name, doc, ctx, credits), source, credits)
     if name in OPTIONAL and best.empty and not best.hard_failures:
         decision = Decision(name, Action.PROVISIONAL, 0.0, best.method, ("not stated in source",))
@@ -201,13 +223,14 @@ def extract(
             key: doc.sections[key].text for key in SECTION_ORDER if key in doc.sections
         }
     actions = {d.action for d in decisions.values()}
-    status = (
-        "needs_review"
-        if Action.REVIEW in actions
-        else "provisional"
-        if Action.PROVISIONAL in actions
-        else "accepted"
-    )
+    if is_untranslated(doc, ctx):
+        status = "untranslated"  # consumers should read the source-language version
+    elif Action.REVIEW in actions:
+        status = "needs_review"
+    elif Action.PROVISIONAL in actions:
+        status = "provisional"
+    else:
+        status = "accepted"
     record["extraction"] = {
         "pipeline": PIPELINE_VERSION,
         "structure": doc.structure,

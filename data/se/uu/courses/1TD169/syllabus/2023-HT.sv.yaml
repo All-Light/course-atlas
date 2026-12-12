@@ -1,0 +1,153 @@
+course: 1TD169
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Data engineering I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-18'
+learning_outcomes:
+- id: LO1
+  text: använda publika och privata molnlösningar
+- id: LO2
+  text: diskutera nyckelbegrepp inom molnteknologi såsom Infrastructure as a Service (IaaS), Platform
+    as a service (PaaS) och Software as a Service (SaaS)
+- id: LO3
+  text: tillämpa grundläggande säkerhet i molnlösningar
+- id: LO4
+  text: använda moderna system för hantering av massiva datamängder inom vetenskapliga tillämpningar
+- id: LO5
+  text: analysera egenskaper hos dataintensiva vetenskapliga tillämpningar och använda analysen till att
+    föreslå lämpliga strategier för att hantera tillämpningen
+- id: LO6
+  text: implementera programvara där analysen från föregående punkt och teknologi som presenteras i kursen
+    används
+- id: LO7
+  text: kritiskt analysera, diskutera och presentera lösningar och implementationer skriftligt och muntligt
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive 50 hp datavetenskap och matematik, varav minst 20
+    hp datavetenskap och minst 20 hp matematik. Inom datavetenskap ska ingå minst 10 hp programmering
+    och genomgången Databasteknik I. Inom matematik ska linjär algebra och sannolikhet och statistik ingå.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: datavetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          code: 1DL301
+      - any_of:
+        - kind: course
+          title: sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive 50 hp datavetenskap och matematik, varav
+    minst 20 hp datavetenskap och minst 20 hp matematik. Inom datavetenskap ska ingå minst 10 hp programmering
+    och genomgången Databasteknik I. Inom matematik ska linjär algebra och sannolikhet och statistik ingå.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda publika och privata molnlösningar;
+    - diskutera nyckelbegrepp inom molnteknologi såsom Infrastructure as a Service (IaaS), Platform as a service (PaaS) och Software as a Service (SaaS);
+    - tillämpa grundläggande säkerhet i molnlösningar;
+    - använda moderna system för hantering av massiva datamängder inom vetenskapliga tillämpningar;
+    - analysera egenskaper hos dataintensiva vetenskapliga tillämpningar och använda analysen till att föreslå lämpliga strategier för att hantera tillämpningen;
+    - implementera programvara där analysen från föregående punkt och teknologi som presenteras i kursen används;
+    - kritiskt analysera, diskutera och presentera lösningar och implementationer skriftligt och muntligt.
+  content: Kursen är en tillämpningsorienterad introduktion till molnberäkningar och data engineering.
+    Grundläggande begrepp inom molnteknologi, såsom virtualisering, servicelager och grundläggande säkerhet.
+    Praktisk användning av molnlösningar. Olika lösningar för att hantera storskalig datalagring och deras
+    fördelar och nackdelar, inklusive molnbaserad dynamisk allokering av volymer, objektlagring, distribuerade
+    filsystem (såsom HDFS) och SQL och NoSQL databaser. Design och utveckling av batchanalyspipelines
+    för stora dataset. Programmeringsmodellen MapReduce och applikationer av denna baserat på ramverk
+    så som Apache Hadoop och Apache Spark. Utvärdering och analys av skalbarhet, inklusive begreppen horisontell
+    och vertikal skalning, samt stark och svag skalning.
+  instruction: Föreläsningar, seminarier, gästföreläsningar och laborationer. Kursdeltagarna arbetar både
+    i grupp och individuellt.
+  assessment: |-
+    Skriftlig och muntlig redovisning av inlämningsuppgifter. Skriftlig redovisning av programvaruprojekt. Aktivt deltagande i seminarier.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47724
+  sha256: a125429060d1eae8b8d7500fcdc059b7c8e7e56a564ac7588f06f46e7d78f251
+  id: '47724'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.599
+      decision: review
+      reasons:
+      - score 0.599 < 0.85 (residual_ratio 0.234)

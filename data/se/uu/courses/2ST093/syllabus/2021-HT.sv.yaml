@@ -1,0 +1,117 @@
+course: 2ST093
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Tidsserieanalys
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Statistik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2021-08-13'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade kunskaper inom statistisk teori och metodik, särskilt med anknytning till ofta förekommande
+    problemställningar inom ekonomiska och samhällsvetenskapliga tillämpningar
+- id: LO2
+  text: kunna estimera ekonomiska och andra modeller i samhällsvetenskaperna för tidsseriedata
+- id: LO3
+  text: kunna tolka resultaten av en genomförd modellanpassning
+- id: LO4
+  text: vara medveten om begränsningar och eventuella felkällor i analysen
+- id: LO5
+  text: ha förmåga att såväl i muntlig som skriftlig form redovisa resultat av genomförda undersökningar
+prerequisites:
+  text: För behörighet krävs 30 hp Statistik A (eller motsvarande). Alternativt A4 Grundläggande statistik
+    / A8 Statistik för ekonomer / Statistik för samhällsplanerare (eller motsvarande, totalt 15 hp), samt
+    registrering på kursen A5 Tillämpad statistik (eller motsvarande, totalt 15 hp).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Statistik A
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: course
+          title: Tillämpad statistik
+          code: 1MS926
+        - kind: credits
+          min: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: För behörighet krävs 30 hp Statistik A (eller motsvarande). Alternativt A4 Grundläggande
+    statistik / A8 Statistik för ekonomer / Statistik för samhällsplanerare (eller motsvarande, totalt
+    15 hp), samt registrering på kursen A5 Tillämpad statistik (eller motsvarande, totalt 15 hp).
+  learning_outcomes: |-
+    En student som gått kursen skall
+
+    - ha fördjupade kunskaper inom statistisk teori och metodik, särskilt med anknytning till ofta förekommande problemställningar inom ekonomiska och samhällsvetenskapliga tillämpningar
+
+    - kunna estimera ekonomiska och andra modeller i samhällsvetenskaperna för tidsseriedata.
+
+    - kunna tolka resultaten av en genomförd modellanpassning
+
+    - vara medveten om begränsningar och eventuella felkällor i analysen
+
+    - ha förmåga att såväl i muntlig som skriftlig form redovisa resultat av genomförda undersökningar
+  content: |-
+    Översikt över olika prognostekniker. Modeller för tidsserier. Tidsberoende säsongkomponenter. Autoregressiva (AR), moving average (MA) och blandade ARMA-modeller. Random walk-modellen. Box-Jenkins metodologi. Prognoser med ARIMA och VAR modeller.
+
+    Dynamiska modeller med tidsförskjutna förklarande variabler. Koyck-transformationen. "Partial adjustment" och "adaptive expectation" modeller. Grangers kausalitetstest. Stationaritet, enhetsrötter och kointegration. Modellering av volatilitet: ARCH- och GARCH-modellen.
+  instruction: Undervisning ges i form av föreläsningar och räkneövningar
+  assessment: |-
+    Examinationen sker dels genom ett skriftligt prov i slutet av kursen och dels genom redovisning skriftligt och muntligt av ett antal obligatoriska inlämningsuppgifter, så kallade laborationer. De betyg som kan ges på en kurs är: icke godkänd, godkänd respektive väl godkänd.
+
+    "Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare."
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45466
+  sha256: 5c06d2b74034cd29ef5b0e77cbf131c7bd0e50d4fabdc929c9e28daf031c0c2d
+  id: '45466'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.421
+      decision: review
+      reasons:
+      - score 0.421 < 0.85 (residual_ratio 0.353)

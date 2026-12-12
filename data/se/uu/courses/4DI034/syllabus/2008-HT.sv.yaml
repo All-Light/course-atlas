@@ -1,0 +1,109 @@
+course: 4DI034
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Examensarbete i specialpedagogik
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Specialpedagogik
+    progression: A1E
+grading: U-G-VG
+decision:
+  by: Utbildningsvetenskapliga fakultetsnämnden
+  'on': '2008-02-12'
+learning_outcomes:
+- id: LO1
+  text: självständigt genomföra ett mindre forskningsarbete med relevans för specialpedagogiskt arbete
+    i förskola/skola
+- id: LO2
+  text: försvara ett genomfört forskningsarbete vid ett ventileringsseminarium
+- id: LO3
+  text: opponera på ett annat forskningsarbete vid ett ventileringsseminarium
+prerequisites:
+  text: Lärarutbildning med avlagd examen på grundnivå om minst 120 p/180 samt Specialpedagogik 1, 20
+    p/30 hp och Vetenskaplig teori och metod inom specialpedagogisk forskning, 7,5 hp eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Vetenskaplig teori och metod inom specialpedagogisk forskning
+          unresolved: true
+          credits: 7.5
+sections:
+  entry_requirements: Lärarutbildning med avlagd examen på grundnivå om minst 120 p/180 samt Specialpedagogik
+    1, 20 p/30 hp och Vetenskaplig teori och metod inom specialpedagogisk forskning, 7,5 hp eller motsv.
+  learning_outcomes: |-
+    Övergripande mål
+
+    Efter genomgången kurs förväntas den studerande kunna kommunicera de uppnådda kunskaperna inom det specialpedagogiska området i tal såväl som i skrift.
+
+    Förväntade studieresultat
+
+    Efter genomgången delkurs förväntas den studerande kunna
+
+    - självständigt genomföra ett mindre forskningsarbete med relevans för specialpedagogiskt arbete i förskola/skola
+
+    - försvara ett genomfört forskningsarbete vid ett ventileringsseminarium
+
+    - opponera på ett annat forskningsarbete vid ett ventileringsseminarium
+  content: |-
+    – Självständigt genomförande av ett mindre forskningsarbete med relevans för specialpedagogiskt arbete i förskola/skola
+
+    – Försvar av forskningsarbete vid ventileringsseminarium
+
+    – Opposition av forskningsarbete vid ventileringsseminarium
+  instruction: Examensarbetet bedrivs som ett självständigt arbete. Det är möjligt att skriva arbetet
+    tillsammans med en annan studerande, men i detta fall måste det framgå vilka delar som var och en
+    bidragit med. Till kursen hör även deltagande i ventileringsseminarier med försvar av det egna examensarbetet
+    och opposition av annans arbete.
+  assessment: Kursen examineras vid ett avslutande seminarium, dels genom att studenten lägger fram ett
+    examensarbete som ventileras, dels genom att den studerande opponerar på ett annat examensarbete.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15375
+  sha256: 56dcb0792c9516e880d6ba22f9718bcb881469977e49e309ff177ae177feb105
+  id: '15375'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

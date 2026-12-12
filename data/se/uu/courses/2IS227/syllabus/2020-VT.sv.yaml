@@ -1,0 +1,120 @@
+course: 2IS227
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Databaser 2
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Informationssystem
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-09-03'
+learning_outcomes:
+- id: LO1
+  text: sammanfatta hur NoSQL-databaser fungerar
+- id: LO2
+  text: förklara vad data warehouse, data mining och distribuerade databaser är och hur de relaterar till
+    relations- och NoSQL-databaser
+- id: LO3
+  text: implementera hantering av databastransaktioner
+- id: LO4
+  text: tillämpa avancerade tekniker i relationsdatabaser, exempelvis index, vyer, triggers och stored
+    procedures
+- id: LO5
+  text: utforma och hantera NoSQL-databaser
+- id: LO6
+  text: diskutera skillnader och likheter mellan NoSQL-databaser och relationsdatabaser
+- id: LO7
+  text: reflektera kring hur användande av databaser och datalagring kan påverka individ, organisation
+    och samhälle utifrån etiska perspektiv
+prerequisites:
+  text: 30 hp informationssystem eller motsvarande inklusive 7,5 hp databaser
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: informationssystem
+        - kind: credits
+          min: 7.5
+          field: databaser
+    equivalent_ok: true
+sections:
+  entry_requirements: 30 hp informationssystem eller motsvarande inklusive 7,5 hp databaser
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - sammanfatta hur NoSQL-databaser fungerar
+    - förklara vad data warehouse, data mining och distribuerade databaser är och hur de relaterar till relations- och NoSQL-databaser.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - implementera hantering av databastransaktioner,
+    - tillämpa avancerade tekniker i relationsdatabaser, exempelvis index, vyer, triggers och stored procedures,
+    - utforma och hantera NoSQL-databaser.
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgången kurs kunna:
+
+    - diskutera skillnader och likheter mellan NoSQL-databaser och relationsdatabaser,
+    - reflektera kring hur användande av databaser och datalagring kan påverka individ, organisation och samhälle utifrån etiska perspektiv.
+  content: |-
+    Kursen är en fördjupning i relationsdatabaser där transaktionshantering och fleranvändarsystem behandlas samt en fördjupning i SQL med övningar i att arbeta med vyer, index, triggers, cursors och stored procedures.
+
+    Vidare behandlas olika typer av NoSQL-databaser med fokus på deras användning i applikationer och deras funktionalitet. Kursen tar även upp användningsområden och designprinciper för olika typer av databaser.
+
+    Kursen behandlar även etiska aspekter på hur utformning och användande av olika former av databaser och datalagring påverkar individer, organisationer och samhälle.
+  instruction: Kursen ges i form av föreläsningar, seminarier och laborationer.
+  assessment: |-
+    Kursen examineras genom seminarier och inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare eller beslut om undantag som fattats av institutionens arbetsgrupp för studieärenden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41568
+  sha256: e9940ae6ee3bb38f050d9951776fb58cd97d69be4149e30708e505d8f0c525fe
+  id: '41568'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.784
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter genomgånge'
+      - score 0.784 < 0.85 (unexplained_ratio 0.207)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

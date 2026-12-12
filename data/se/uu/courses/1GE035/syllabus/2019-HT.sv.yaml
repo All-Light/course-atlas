@@ -1,0 +1,122 @@
+course: 1GE035
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Jordens potentialfält
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: jämföra de gravitationella och magnetiska potentialerna med hjälp av Gauss teorem och Helmholtzs
+    teorem
+- id: LO2
+  text: beskriva potentialfälten med hjälp av harmoniska funktioner (Fourier komponenter och klotytefunktioner)
+    och använda detta för utåt samt inåt extrapolering
+- id: LO3
+  text: ge en detaljerad beskrivning av hur jordens gravitationella och magnetiska fält kan uppmätas och
+    undersökas
+- id: LO4
+  text: härleda metoder för kartläggning av strukturer och processer i jordens inre som är relaterade
+    till det gravitationella och det magnetiska fältet
+- id: LO5
+  text: beskriva grunderna inom direkt och omvänd modellering av jordens potentialfält
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive 75 hp fysik och matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: fysik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 75 hp fysik och matematik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - jämföra de gravitationella och magnetiska potentialerna med hjälp av Gauss teorem och Helmholtzs teorem.
+    - beskriva potentialfälten med hjälp av harmoniska funktioner (Fourier komponenter och klotytefunktioner) och använda detta för utåt samt inåt extrapolering.
+    - ge en detaljerad beskrivning av hur jordens gravitationella och magnetiska fält kan uppmätas och undersökas.
+    - härleda metoder för kartläggning av strukturer och processer i jordens inre som är relaterade till det gravitationella och det magnetiska fältet.
+    - beskriva grunderna inom direkt och omvänd modellering av jordens potentialfält.
+  content: Greens identiteter, Helmholtz teorem, Greens funktioner och Gauss lag för de gravitationella
+    och magnetiska fälten. Vektor- och skalärpotentialer. Magnetisering, magnetisk permeabilitet och susceptibilitet.
+    Poissons samband mellan den magnetiska potentialen och det gravitationella fältet. Klotytefunktionsanalys
+    och Fouriermetoder. Tyngdfältet, geoiden och jordens form. Gravitationsfält och densitetsfördelning
+    i jordens inre. Tyngdmätningsmetoder. Beräkning och tolkning av tyngdanomalier. Jordmagnetiska fältets
+    ursprung och variation i tid och rum. Geomagnetiska mätmetoder. Magnetometrisk tolkning. Direkta och
+    omvända metoder för modellering av gravitationen och magnetfältet.
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning.
+  assessment: |-
+    Skriftlig tentamen (4 hp) och inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40024
+  sha256: 1dafb52d83ecac1cbc3fff64a4ce3d52179825265c8d7c8caf5cb9a8764b5de4
+  id: '40024'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

@@ -1,0 +1,83 @@
+course: 5MU026
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Musikteori 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: martr101
+  'on': '2009-10-20'
+prerequisites:
+  text: Hi A, Sh A (områdesbehörighet 1) samt grundläggande kunskaper i notläsning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '1'
+sections:
+  entry_requirements: Hi A, Sh A (områdesbehörighet 1) samt grundläggande kunskaper i notläsning.
+  learning_outcomes: Efter genomgången kurs skall studenten behärska traditionell harmonilära och funktionsanalys,
+    kunna göra elementära musikanalyser samt transkribera enklare musikaliska förlopp.
+  content: |-
+    Moment 1: Gehör 3 högskolepoäng. Enkel transkription.
+
+    Moment 2. Satslära och funktionsanalys 6 högskolepoäng. Satslära: Elementär harmonilära (fyrstämmig sats med given melodi och med ackordbeteckningar/funktionsanalysbeteckningar). Funktionsanalys: Grunderna i harmonisk analys.
+
+    Moment 3. Verkstudier 6 högskolepoäng: Musikanalytiska studier.
+  instruction: Föreläsningar, seminarier, grupplektioner, hemuppgifter samt övningar vid dator och instrument
+    alt. webbaserad undervisning.
+  assessment: Skriftliga prov, hemskrivningar och hemuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19804
+  sha256: a9c26fb51e8ce0ecdeff031cbfe6b7b61b3872836c6d1171b19908befa4ffbbd
+  id: '19804'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Gehör'''
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

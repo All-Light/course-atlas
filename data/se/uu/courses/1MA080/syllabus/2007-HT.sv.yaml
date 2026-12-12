@@ -1,0 +1,102 @@
+course: 1MA080
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Examensarbete E i matematik
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-08-30'
+learning_outcomes:
+- id: LO1
+  text: att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver
+    kreativitet, djupa matematiska eller statistiska kunskaper och att studenten tar del av vetenskaplig
+    originallitteratur eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant
+    facklitteratur
+- id: LO2
+  text: att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig
+    som populärvetenskaplig form
+- id: LO3
+  text: att kommentera och ge konstruktiv kritik på andras arbeten inom ämnesområdet
+prerequisites:
+  text: Kandidatexamen samt därutöver kurser i matematik om minst 30 högskolepoäng på avancerad nivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+sections:
+  entry_requirements: Kandidatexamen samt därutöver kurser i matematik om minst 30 högskolepoäng på avancerad
+    nivå.
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten visa förmåga
+
+    - att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver kreativitet, djupa matematiska eller statistiska kunskaper och att studenten tar del av vetenskaplig originallitteratur eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur;
+    - att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig som populärvetenskaplig form;
+    - att kommentera och ge konstruktiv kritik på andras arbeten inom ämnesområdet.
+  content: |-
+    Det självständiga arbetet kan beroende på studentens inriktning och intresse vara av olika karaktär. Det kan exempelvis bestå i
+
+    - att studenten bidrar till forskningen i matematik med originalresultat;
+    - att studenten studerar en annan forskares originalpapper och kompletterar detta med detaljerade bevis och exempel;
+    - att studenten genomför en matematisk analys och behandling av problem från något tvärvetenskapligt område;
+    - att studenten genomför en utredning av en problemställning som är hämtad från näringsliv eller offentlig förvaltning och där matematiska och statistiska metoder spelar en betydelsefull roll.
+  instruction: Examensarbetet genomförs under ledning av en handledare, som lämnar närmare anvisningar.
+  assessment: För godkänt betyg fordras en godkänd muntlig och skriftlig presentation vid ett seminarium
+    av examensarbetet. Den skriftliga presentationen skall bestå av en vetenskaplig rapport, en populärvetenskaplig
+    sammanfattning och en sammanfattning på engelska. För att bli godkänd skall studenten också ha opponerat
+    på ett annat examensarbete i matematik eller alternativt ha deltagit aktivt vid ett forskningsseminarium.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14875
+  sha256: 1db390bc532cbd60b6c05e10cfa7c73d889d87230edd8e827ab67a9b2a0954cf
+  id: '14875'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

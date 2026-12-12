@@ -1,0 +1,113 @@
+course: 1TE022
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Tribomaterial
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: redogöra för tribologins betydelse inom olika samhällssektorer
+- id: LO2
+  text: analysera industriella tribologiska problem
+- id: LO3
+  text: föreslå lösningar baserade på förändrad design, bättre materialval, användning av tribologiska
+    ytskikt, eller förbättrad smörjning
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Godkända laborationer och uppgifter
+  credits: 1.0
+prerequisites:
+  text: 120 hp inklusive Tekniska material, samt genomgången Ytteknik och materialval för funktion och
+    design. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Tekniska material
+          code: 1TM143
+      - any_of:
+        - kind: course
+          title: Ytteknik och materialval för funktion och design
+          code: 1TM006
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Tekniska material, samt genomgången Ytteknik och materialval för
+    funktion och design. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för tribologins betydelse inom olika samhällssektorer,
+    - analysera industriella tribologiska problem,
+    - föreslå lösningar baserade på förändrad design, bättre materialval, användning av tribologiska ytskikt, eller förbättrad smörjning.
+  content: |-
+    Tribologi är namnet på den moderna vetenskapen om rörliga ytor i kontakt, och behandlar med andra ord friktion, smörjning och nötning. Kursen sammanväver kunskaper inom fysik, kemi, metallurgi och mekanik för att de ska kunna tillämpas inom områdena mekanisk kontakt, friktionsmekanismer, smörjningens mekanismer, smörjmedels funktion och sammansättning, nötning vid glidande och rullande kontakt, abrasion och erosion. Vidare specialbehandlas metallers, keramers, polymermaterials och ytskikts tribologiska egenskaper.
+
+    De generiska kunskaperna tillämpas och exemplifieras i en rad tekniska tillämpningar, såsom motorfordon med alla sina rörliga delar, svarvverktyg, sågar och borrar, pressverktyg, glidlager och kullager, proteser och implantat.
+  instruction: Föreläsningar, lektioner, rapportuppgifter och laborationer.
+  assessment: |-
+    Skriftlig tentamen (4 hp). Godkända laborationer och uppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48439
+  sha256: ee11f95fc55c603fdd89d77412407a80ec259925179228d3035e8a9abaffda17
+  id: '48439'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

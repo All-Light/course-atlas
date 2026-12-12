@@ -1,0 +1,113 @@
+course: 1DT340
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Examensarbete C i datavetenskap
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-10-23'
+learning_outcomes:
+- id: LO1
+  text: kunna visa förmåga att söka, samla, värdera och kritiskt tolka relevant information i en problemställning
+    samt att kritiskt diskutera företeelser, frågeställningar och situationer
+- id: LO2
+  text: kunna visa förmåga att självständigt identifiera, formulera och lösa problem samt att genomföra
+    uppgifter inom givna tidsramar
+- id: LO3
+  text: kunna visa förmåga att muntligt och skriftligt redogöra för och diskutera information, problem
+    och lösningar i dialog med olika grupper
+- id: LO4
+  text: kunna visa sådan färdighet som fordras för att självständigt arbetainom det område som utbildningen
+    avser
+- id: LO5
+  text: ha fått kontakt med forsknings- eller utvecklingsarbete
+prerequisites:
+  text: 150 högskolepoäng, varav minst 60 i datavetenskap. För antagning krävs av institutionen godkänd
+    projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+sections:
+  entry_requirements: 150 högskolepoäng, varav minst 60 i datavetenskap. För antagning krävs av institutionen
+    godkänd projektplan.
+  learning_outcomes: |-
+    Efter fullgjord kurs ska studenten
+
+    - kunna visa förmåga att söka, samla, värdera och kritiskt tolka relevant information i en problemställning samt att kritiskt diskutera företeelser, frågeställningar och situationer,
+    - kunna visa förmåga att självständigt identifiera, formulera och lösa problem samt att genomföra uppgifter inom givna tidsramar,
+    - kunna visa förmåga att muntligt och skriftligt redogöra för och diskutera information, problem och lösningar i dialog med olika grupper,
+    - kunna visa sådan färdighet som fordras för att självständigt arbetainom det område som utbildningen avser,
+    - ha fått kontakt med forsknings- eller utvecklingsarbete.
+  content: |-
+    Inom kursen genomför studenten ett självständigt projektarbete i datavetenskap. I detta arbete används och tränas de färdigheter och förmågor som skall uppnås enligt målen för en kandidatexamen. Inom projektet tillämpar studenten sina inhämtade kunskaper och erfarenheter i datavetenskap på en specifik problemställning. Projektet är vanligtvis av forsknings- eller utvecklingskaraktär.
+
+    1 hp av kursens 15 hp utgörs av lärarledd undervisning, med obligatorisk närvaro, om
+
+    - att söka information: bibliotekskunskap, vetenskapliga källor, källkritik
+    - att skriva och publicera: Tekniska, redaktionella och språkliga aspekter; hur man konstruerar figurer och tabeller, den redaktionella processen; vetenskaplig och populärvetenskaplig form
+    - att skriva på engelska och på svenska
+    - att göra en poster: tekniska och pedagogiska aspekter
+    - genusperspektiv på vetenskapligt arbete
+  instruction: Undervisningen utformas individuellt beroende på projektets inriktning. Handledning ges
+    individuellt eller i grupp, men även andra undervisningsformer kan förekomma. 1 hp av kursens 15 hp
+    utgörs av obligatorisk lärarledd undervisning, i regel i föreläsningsform (se Innehåll). Kursen avslutas
+    med ett redovisningsseminarium.
+  assessment: |-
+    Kursen examineras utifrån det genomförda arbetet samt den skriftliga och
+
+    muntliga redovisningen av detta.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24287
+  sha256: d21153d0d740c423e577ca914a4c607e59957a9a04b6b12ba1caec10741fe309
+  id: '24287'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.736
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Av kursens'''
+    prerequisites:
+      method: rule
+      score: 0.325
+      decision: review
+      reasons:
+      - score 0.325 < 0.85 (residual_ratio 0.417)

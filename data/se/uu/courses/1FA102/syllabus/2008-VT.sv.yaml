@@ -1,0 +1,129 @@
+course: 1FA102
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Mekanik II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-19'
+learning_outcomes:
+- id: LO1
+  text: redogöra för fundamentala storheter för stela kroppars kinematik och dynamik
+- id: LO2
+  text: redogöra för teorin för stela kroppars mekanik, bestående av relationer mellan de fundamentala
+    storheterna utgående från Eulers lagar
+- id: LO3
+  text: redogöra för kinematik och dynamik i icke-inertialsystem samt teorin för svängningsrörelse
+- id: LO4
+  text: redogöra för grunderna för fluiders mekanik och materials elastiska egenskaper
+- id: LO5
+  text: kunna tillämpa teorierna genom att analysera fysikaliska förlopp och ställa upp matematiska modeller
+    för olika föremåls rörelse och tekniska system
+- id: LO6
+  text: visa analytisk problemlösningsförmåga vid mekaniska och tekniska tillämpningar
+- id: LO7
+  text: kunna genomföra fysikaliska experiment samt förklara och försvara resultaten skriftligt och muntligt
+prerequisites:
+  text: Linjär algebra och geometri I, Flervariabelanalys, allmän kurs. Mekanik I. Eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys, allmän kurs
+          code: 1MA017
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: Linjär algebra och geometri I, Flervariabelanalys, allmän kurs. Mekanik I. Eller
+    motsvarande.
+  learning_outcomes: |-
+    Mekaniken utgör en grundläggande del av den klassiska fysiken med mycket stora tekniska tillämpningar. Efter fullgjord kurs skall studenten kunna:
+
+    - redogöra för fundamentala storheter för stela kroppars kinematik och dynamik
+    - redogöra för teorin för stela kroppars mekanik, bestående av relationer mellan de fundamentala storheterna utgående från Eulers lagar
+    - redogöra för kinematik och dynamik i icke-inertialsystem samt teorin för svängningsrörelse
+    - redogöra för grunderna för fluiders mekanik och materials elastiska egenskaper
+    - kunna tillämpa teorierna genom att analysera fysikaliska förlopp och ställa upp matematiska modeller för olika föremåls rörelse och tekniska system
+    - visa analytisk problemlösningsförmåga vid mekaniska och tekniska tillämpningar
+    - kunna genomföra fysikaliska experiment samt förklara och försvara resultaten skriftligt och muntligt.
+  content: |-
+    Hydromekanik.
+
+    Stela kroppars kinematik och dynamik, plan rörelse.
+
+    Kraft, rörelsemängd, kraftmoment, rörelsemängdsmoment, tröghetsmoment.
+
+    Eulers lagar för translation och plan rotationsrörelse.
+
+    Arbete och energi. Statik för stela kroppar.
+
+    Accelererade referenssystem.
+
+    Svängningsrörelse.
+
+    Elasticitet, mekaniska vågor.
+
+    Modeller för föremåls rörelse med tillämpningar.
+
+    Experimentellt arbete, laborationer, muntlig och skriftlig presentation.
+  instruction: Föreläsningar, lektionsövningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut.
+
+    Under kursen ges en dugga och/eller inlämningsuppgifter som ger bonus vid sluttentamen och vid ordinarie omtentamen. För godkänd kurs fordras även godkänd laborationskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13894
+  sha256: d0a7bb6d4064338459c7f0bd55d51ab4af1b217f47230594febbf6583f62ed51
+  id: '13894'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

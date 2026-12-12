@@ -1,0 +1,101 @@
+course: 2HT302
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Textilvetenskap B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Textilvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Konstvetenskapliga institutionens styrelse
+  'on': '2013-06-18'
+prerequisites:
+  text: Textilvetenskap A eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Textilvetenskap A
+          code: 2HT301
+    equivalent_ok: true
+sections:
+  entry_requirements: Textilvetenskap A eller motsvarande.
+  learning_outcomes: Efter genomgången kurs ska den studerande ha baskunskaper om sömnads-, tillskärnings-
+    och dräkthistoria, textil inredning, kyrklig skrud samt textilier i offentlig miljö i Norden och västvärlden
+    från förhistorisk tid till nutid. Den studerande ska kunna placera in textila företeelser i ett teknik-
+    och kulturhistoriskt sammanhang, använda ämnesspecifik terminologi, samt ha grundläggande färdigheter
+    i dokumentation och analys av textila föremål. Den studerande ska också ha baskunskaper i källkritik
+    och textilvetenskaplig metod, muntligt och skriftligt kunna presentera en problemformulering kring
+    ett textilt föremålsmaterial eller textilier i ett tillverkningstekniskt, kulturhistoriskt eller socialt
+    sammanhang, samt genomföra ett elementärt textilvetenskapligt forskningsarbete och författa en uppsats.
+  content: |-
+    Kursen behandlar sömnads-, tillskärnings- och dräkthistoria, textil inredning, kyrklig skrud samt textilier i offentlig miljö i Norden och västvärlden från förhistorisk tid till nutid. I kursen ingår hantverkstekniska moment vilka syftar till att ge en bas för dokumentation och analys av textila föremål och tekniker, samt praktiska muntliga och skriftliga övningar i att bestämma, dokumentera, analysera, förklara och tolka textila föremål och företeelser från ovan nämnda tidsperiod. Under kursen diskuteras textila föremål, framställningsprocesser och kulturhistoriska sammanhang. Den sista delkursen utgörs av ett uppsatsmoment där studenten under handledning övar sig i att genomföra en mindre textilvetenskaplig undersökning och författa en uppsats. Kursen ger en fördjupning inom ämnet samt övning i textilvetenskaplig metod och analys. Den utgör en bas för den som vill läsa Textilvetenskap C, men kan också fungera som ett komplement till andra kulturhistoriska och historiska ämnen.
+
+    Delkurs 1. Sömnad och mönsterkonstruktion i teori och praktik, 4 hp
+
+    Delkurs 2. Grundläggande dräkthistoria, 8 hp
+
+    Delkurs 3. Textil i inredning och offentlig miljö, 8 hp
+
+    Delkurs 4. Uppsats, 10 hp
+  instruction: Undervisningen består av föreläsningar, praktiska övningar, seminarier, studiebesök och
+    uppsatshandledning. I undervisningen ingår muntliga och skriftliga övningar. Obligatorisk närvaro
+    på föreläsningar, praktiska övningar och seminarier. Studenten har rätt till handledning endast under
+    ordinarie kurstid.
+  assessment: Delkurs 1 – 3 examineras genom skriftliga och muntliga tentamina, samt praktiska hantverkstekniska
+    övningar och muntliga och skriftliga föremålsdokumentationer och analyser. Vid betygsättning av delkurs
+    4, uppsatsen, bedöms arbetet med problemformulering, materialinsamling, bearbetning, analys, skriftlig
+    presentation och opposition. Samtliga delkurser, liksom kursen som helhet, bedöms med betygen Väl
+    godkänd, Godkänd eller Underkänd.
+  other_directives: Vid delkursernas start skall betygssättande lärare/kursansvarig lärare ge anvisningar
+    för hur obligatoriska moment skall tas igen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28189
+  sha256: 14a8ff650364f878f85bd1dbab86dab3ff703ad1769581ca337fe187ff845934
+  id: '28189'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Sömnad och mönsterkonstruktion i teori och praktik'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

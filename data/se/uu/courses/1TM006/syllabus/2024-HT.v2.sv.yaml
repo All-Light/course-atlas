@@ -1,0 +1,125 @@
+course: 1TM006
+institution: uu
+lang: sv
+valid_from: 2024-HT
+variant: 2
+title: Ytteknik och materialval för funktion och design
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-01-29'
+learning_outcomes:
+- id: LO1
+  text: förklara principerna för tekniskt viktiga ytbehandlings- och ytbeläggningsmetoder
+- id: LO2
+  text: redogöra för de vanligaste skiktens funktion, möjligheter och begränsningar
+- id: LO3
+  text: utvärdera skiktens egenskaper med de vanligaste analysmetoderna
+- id: LO4
+  text: motivera val av ytbehandling och ytbeläggning passande olika produkttyper och funktionskrav
+- id: LO5
+  text: genomföra ett systematiskt och rationellt materialval för ett antal givna konstruktions- och belastningssituationer
+- id: LO6
+  text: redogöra och argumentera för sina resultat både muntligt och skriftligt samt ge konstruktiv återkoppling
+    på andras arbeten
+modules:
+- name: Skriftlig slutrapport gruppvis
+  credits: 2.0
+- name: Muntlig gruppvis slutpresentation av projekten, aktivt deltagande vid övriga gruppers presentationer
+  credits: 1.0
+- name: Individuellt muntligt försvar av egna gruppens slutrapport
+  credits: 2.0
+prerequisites:
+  text: 130 hp inom teknik/naturvetenskap. Genomgången Tekniska material. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Tekniska material
+          code: 1TM143
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 130 hp inom teknik/naturvetenskap. Genomgången Tekniska material. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara principerna för tekniskt viktiga ytbehandlings- och ytbeläggningsmetoder,
+    - redogöra för de vanligaste skiktens funktion, möjligheter och begränsningar,
+    - utvärdera skiktens egenskaper med de vanligaste analysmetoderna,
+    - motivera val av ytbehandling och ytbeläggning passande olika produkttyper och funktionskrav,
+    - genomföra ett systematiskt och rationellt materialval för ett antal givna konstruktions- och belastningssituationer,
+    - redogöra och argumentera för sina resultat både muntligt och skriftligt samt ge konstruktiv återkoppling på andras arbeten.
+  content: 'Klassificering av tekniskt viktiga ytskikt, deras tillväxt, vidhäftning och egenskaper samt
+    applikationsområden och funktioner. Kortfattade metodpresentationer: ythärdningsmetoder, laserbehandling,
+    kemisk ytomvandling, elektrolytisk ytomvandling, jonimplantation, elektrolytisk beläggning, PVD, CVD,
+    kemisk beläggning, termisk sprutning, varmdoppning, explosionssvetsning, m fl. Systematiserad metodik
+    för materialval i konstruktioner där olika typer av belastningar och kravprofiler beaktas.'
+  instruction: Föreläsningar och projektdiskussioner.
+  assessment: Skriftlig slutrapport gruppvis (2 hp), muntlig gruppvis slutpresentation av projekten, aktivt
+    deltagande vid övriga gruppers presentationer (1 hp), samt individuellt muntligt försvar av egna gruppens
+    slutrapport (2 hp).
+  other_directives: Denna kurs kan inte ingå i examen tillsammans med 1TM663 Material i tekniska system
+    10 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50232
+  sha256: 1b3b4a15ac1e1ea07b593c48058ca4f73b2e744ba08f9d6fd0787207dc8b00ac
+  id: '50232'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

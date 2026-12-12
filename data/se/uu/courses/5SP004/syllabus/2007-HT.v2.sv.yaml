@@ -1,0 +1,100 @@
+course: 5SP004
+institution: uu
+lang: sv
+valid_from: 2007-HT
+variant: 2
+title: Spanska A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Spanska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2006-11-16'
+prerequisites:
+  text: Sv B/Sv2 B och Sp C-språk kurs B/steg 3.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Sv B/Sv2 B och Sp C-språk kurs B/steg 3.
+  learning_outcomes: |-
+    Utbildningen är huvudsakligen inriktad på språkfärdighetsträning och syftar till att lägga en säker grund för den praktiska användningen av spanska. Färdigheten ska omfatta god förståelse av enklare spansk normalprosa och vardagligt talspråk, samt god förmåga att uttrycka sig muntligt och skriftligt på spanska.
+
+    Efter avslutad kurs ska studenten:
+
+    - i tal och skrift kunna uttrycka sig klart och tydligt på spanska
+
+    - kunna redogöra för huvuddragen i de spanskspråkiga ländernas historia,
+
+    geografi och samhällsförhållanden
+
+    - kunna läsa, förstå och analysera spanskspråkig skönlitteratur och
+
+    sakprosa
+
+    - självständigt kunna söka information med hjälp av olika medier
+  content: 'Kursen består av följande fyra delkurser:'
+  instruction: Se ovan under Innehåll.
+  assessment: |-
+    Examination sker både muntligt och skriftligt samt genom fortlöpande bedömning. Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    För att erhålla betyget Väl godkänd på hela kursen krävs att detta betyg erhållits på minst 18 högskolepoäng, vari ska ingå delkurs 1.
+
+    För student som ej godkänts i ordinarie prov anordnas ett nytt provtillfälle inom rimlig tid efter det första.
+  other_directives: |-
+    Samtliga studerande genomgår vid studiernas början ett diagnostiskt prov. Med ledning av detta prov ges studierådgivning. Under de första veckorna uppmärksammas studietekniska frågor.
+
+    För tillträde till fortsättningskurs Spanska B krävs minst 22 högskolepoäng på baskurs Spanska A, vari ska ingå delkurs 1.
+
+    Kursen får ej medtas i examen tillsammans med Introduktionskurs i spanska A 11 eller A 12, Spanska A 2 eller Spanska A 211 eller A 212.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19628
+  sha256: d0f67b3b3e9d38a68af241d185da74f48b19126b9bacca801eea948f7412de71
+  id: '19628'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''kunna redogöra för huvuddragen i de spanskspråkiga ländernas
+        historia geografi o'''
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 18.0 vs 30.0'
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.273)

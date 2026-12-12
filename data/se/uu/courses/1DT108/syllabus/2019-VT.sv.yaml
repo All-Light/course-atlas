@@ -1,0 +1,118 @@
+course: 1DT108
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Programmering av inbyggda system, projekt
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: Utveckla inbyggd programvara av hög kvalitet med hjälp av högnivåspråk som t.ex. C
+- id: LO2
+  text: Utveckla inbyggda system baserat på realtidsoperativsystem
+- id: LO3
+  text: Utveckla programvara på inbyggda maskinvaruplattformar där hänsyn tas till begränsningar som t.ex.
+    minnesstorlek, processcykler och bandbredd
+- id: LO4
+  text: utveckla korrekt och effektiv programvara med hjälp av felsökning och testverktyg
+prerequisites:
+  text: 120 hp inklusive Datorarkitektur samt Operativsystem. Realtidssystem. Programmering av inbyggda
+    system. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Datorarkitektur
+          code: 1DT093
+      - any_of:
+        - kind: course
+          title: Realtidssystem
+          code: 1DT004
+      - any_of:
+        - kind: course
+          title: Programmering av inbyggda system
+          code: 1DT106
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Datorarkitektur samt Operativsystem. Realtidssystem. Programmering
+    av inbyggda system. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenterna kunna:
+
+    - Utveckla inbyggd programvara av hög kvalitet med hjälp av högnivåspråk som t.ex. C.
+    - Utveckla inbyggda system baserat på realtidsoperativsystem.
+    - Utveckla programvara på inbyggda maskinvaruplattformar där hänsyn tas till begränsningar som t.ex. minnesstorlek, processcykler och bandbredd.
+    - utveckla korrekt och effektiv programvara med hjälp av felsökning och testverktyg
+  content: 'Projektarbete i grupper som täcker in följande områden: utvecklingsmiljöer för inbyggda programvara,
+    resursmedveten programmering, maskinnära programmering, utveckling av multi-trådad programvara, inter-processkommunikation
+    med delade minnen och meddelandeöverföring, programmering baserad på realtidsoperativsystem, felsökning
+    och testning, feltolerans, felåterhämtning och felhantering'
+  instruction: Projekt
+  assessment: |-
+    Skriftlig och muntlig redovisning av projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38762
+  sha256: 770fc502dc167c733f03dfe52003147d0bb0c03a4df3115b661380195192494b
+  id: '38762'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

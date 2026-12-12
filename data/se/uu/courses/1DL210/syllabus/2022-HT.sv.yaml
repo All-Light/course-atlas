@@ -1,0 +1,136 @@
+course: 1DL210
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Algoritmer och datastrukturer I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-11-11'
+learning_outcomes:
+- id: LO1
+  text: analysera körtiden för en (enkel) algoritm/program i relation till indatats storlek, i bästa,
+    sämsta, och genomsnittliga fall
+- id: LO2
+  text: välja lämpliga algoritmer och datastrukturer för lagring av data, sökning och sortering, samt
+    implementera dessa
+- id: LO3
+  text: använda och implementera grundläggande grafalgoritmer
+modules:
+- name: Skriftligt prov
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 10 hp programmering (Programkonstruktion, Programmeringsteknik II eller motsvarande) och 10 hp
+    matematik, inklusive grundläggande algebra. Alternativt 45 hp inom Masterprogram i språkteknologi
+    (HSP2M).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: grundläggande algebra
+          code: 1MA348
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: Masterprogram i språkteknologi
+    equivalent_ok: true
+sections:
+  entry_requirements: 10 hp programmering (Programkonstruktion, Programmeringsteknik II eller motsvarande)
+    och 10 hp matematik, inklusive grundläggande algebra. Alternativt 45 hp inom Masterprogram i språkteknologi
+    (HSP2M).
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna:
+
+    - analysera körtiden för en (enkel) algoritm/program i relation till indatats storlek, i bästa, sämsta, och genomsnittliga fall,
+    - välja lämpliga algoritmer och datastrukturer för lagring av data, sökning och sortering, samt implementera dessa.
+    - använda och implementera grundläggande grafalgoritmer.
+  content: |-
+    Matematiska grunder: asymptotisk notation, summationer, rekursionsformler.
+
+    Datastrukturer: träd, köer, stackar, prioritetsköer, "heaps".
+
+    Sökmetoder: binära sökträd, balanserade sökträd, hashtabeller.
+
+    Sorteringsmetoder: instickssortering, merge sort, quick sort, heap sort.
+
+    Enkla grafalgoritmer: djupet-först och bredden-först sökning, topologisk sortering, komponenter.
+
+    Metoder: söndra och härska.
+
+    Implementering av algoritmer och datastrukturer.
+  instruction: Föreläsningar, lektioner, laborationer och obligatoriska inlämningsuppgifter.
+  assessment: |-
+    Skriftligt prov (4 hp) samt inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: |-
+    Kursen kan inte räknas in i examen med Programkonstruktion II (1IT022) eller
+
+    Datastrukturer (1DL009, 1TD191, 1MB026).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45853
+  sha256: 4053f8c99a5af07dd42231e708d3ffdfbaad65de42a3187aa1c6e89d6a1db4c4
+  id: '45853'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.807
+      decision: provisional
+      reasons:
+      - score 0.807 < 0.85 (residual_ratio 0.095)

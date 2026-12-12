@@ -1,0 +1,105 @@
+course: 1MA216
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Partiella differentialekvationer
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-04-22'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala egenskaper hos lösningar till Laplaces ekvation, värmeledningsekvationen
+    och vågekvationen
+- id: LO2
+  text: lösa icke-linjära ekvationer av första ordningen med metoden med karakteristiska kurvor
+- id: LO3
+  text: redogöra för Sobolevrum, centrala egenskaper hos Sobolevfunktioner som approximationssatser och
+    utvidgnings- och spårsatser, Sobolevs olikheter och satser om kompakthet
+- id: LO4
+  text: redogöra för existens- och entydighetssatser av svaga lösningar till andra ordningens elliptiska
+    ekvationer
+- id: LO5
+  text: redogöra för regularitetsteori, maximumprinciper och egenvärden/egenfunktioner för ordningens
+    elliptiska ekvationer
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik med Reell analys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Reell analys
+          code: 1MA362
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik med Reell analys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för centrala egenskaper hos lösningar till Laplaces ekvation, värmeledningsekvationen och vågekvationen;
+    - lösa icke-linjära ekvationer av första ordningen med metoden med karakteristiska kurvor;
+    - redogöra för Sobolevrum, centrala egenskaper hos Sobolevfunktioner som approximationssatser och utvidgnings- och spårsatser, Sobolevs olikheter och satser om kompakthet;
+    - redogöra för existens- och entydighetssatser av svaga lösningar till andra ordningens elliptiska ekvationer;
+    - redogöra för regularitetsteori, maximumprinciper och egenvärden/egenfunktioner för ordningens elliptiska ekvationer;
+  content: Laplace-ekvation. Värmeledningsekvation. Vågekvationen. Icke-linjära ekvationer av första ordningen.
+    Metoden med karakteristiska kurvor. Några metoder för att konstruera explicita lösningar. Introduktion
+    till för kursen relevant Funktionalanalys. Sobolevrum och approximationssatser för Sobolevfunktioner.
+    Utvidgnings- och spårsatser. Sobolevs olikheter och satser om kompakthet. Existens och entydighet
+    av svaga lösningar till andra ordningens elliptiska ekvationer. Regularitetsteori, maximumprinciper
+    och egenvärden/egenfunktioner för andra ordningens elliptiska ekvationer.
+  instruction: Föreläsningar, räkneövningar, studentpresentationer.
+  assessment: Inlämningsuppgifter och muntlig tentamen.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Partiella differentialekvationer,
+    fortsättningskurs eller motsvarande.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33064
+  sha256: 13fa58b6e4b7b4bb5cfa803e8cae426747573a1b95d0627f2f940e19bf3a01ba
+  id: '33064'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

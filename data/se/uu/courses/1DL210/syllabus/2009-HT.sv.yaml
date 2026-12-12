@@ -1,0 +1,141 @@
+course: 1DL210
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Algoritmer och datastrukturer I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-11-03'
+learning_outcomes:
+- id: LO1
+  text: analysera körtiden för en (enkel) algoritm/program i relation till indatats storlek, i bästa,
+    sämsta, och genomsnittliga fall
+- id: LO2
+  text: 'besvara frågor för att utvärdera algoritm/program: vad händer med körtiden om indata blir dubbelt
+    så stor? Vilka algoritmer/program ska man välja bland olika alternativ för samma specifikation? Med
+    vilka datastrukturer ska man implementera en algoritm, med tanke på operationerna (lägga till, ändra,
+    ta bort, söka, sortera) på datat. Spelar det någon roll (för stora indata) att byta ut en del av algoritmen/programmet
+    mot ett annat?'
+- id: LO3
+  text: i detalj ange antaganden som ligger till grund för denna analys
+- id: LO4
+  text: analysera körtiden för operationerna (lägga till, ändra, ta bort, söka, sortera) för vanliga datastrukturer
+    (listor, arrayer, köer, prioritetsköer, stackar, träd, och heaps)
+- id: LO5
+  text: förklara fördelar och nackdelar med "giriga algoritmer" (som gör lokalt optimala val utan att
+    ångra sig) för optimeringsproblem som generellt kräver för lång körtid för vanliga indata
+modules:
+- name: Skriftligt prov
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: |-
+    10 hp i programmering (Programkonstruktion 1DL200, Programmeringsteknik II eller motsvarande)
+
+    10 hp i matematik, inkl. grundläggande algebra.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          code: 1DL200
+          unresolved: true
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+        - kind: credits
+          min: 10.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: grundläggande algebra
+          code: 1MA348
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    10 hp i programmering (Programkonstruktion 1DL200, Programmeringsteknik II eller motsvarande)
+
+    10 hp i matematik, inkl. grundläggande algebra.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - analysera körtiden för en (enkel) algoritm/program i relation till indatats storlek, i bästa, sämsta, och genomsnittliga fall,
+    - besvara frågor för att utvärdera algoritm/program: vad händer med körtiden om indata blir dubbelt så stor? Vilka algoritmer/program ska man välja bland olika alternativ för samma specifikation? Med vilka datastrukturer ska man implementera en algoritm, med tanke på operationerna (lägga till, ändra, ta bort, söka, sortera) på datat. Spelar det någon roll (för stora indata) att byta ut en del av algoritmen/programmet mot ett annat?
+    - i detalj ange antaganden som ligger till grund för denna analys.
+    - analysera körtiden för operationerna (lägga till, ändra, ta bort, söka, sortera) för vanliga datastrukturer (listor, arrayer, köer, prioritetsköer, stackar, träd, och heaps).
+    - förklara fördelar och nackdelar med "giriga algoritmer" (som gör lokalt optimala val utan att ångra sig) för optimeringsproblem som generellt kräver för lång körtid för vanliga indata.
+  content: |-
+    Matematiska grunder: asymptotisk notation,
+
+    summationer, rekursionsformler.
+
+    Datastrukturer: stackar, köer, träd, prioritetsköer, "heaps". Sökmetoder: binära sökträd, balanserade sökträd, hashtabeller.
+
+    Sorteringsmetoder. Enkla grafalgoritmer och "giriga algoritmer". Implementering av algoritmer och datastrukturer.
+  instruction: |-
+    Föreläsningar, lektioner, laborationer och
+
+    obligatoriska inlämningsuppgifter.
+  assessment: Skriftligt prov (4 hp) samt inlämningsuppgifter (1 hp).
+  other_directives: |-
+    Kursen kan inte räknas in i examen med Programkonstruktion II (1IT022) eller
+
+    Datastrukturer MN1 (1DL009, 1TD191, 1MB026).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17858
+  sha256: 0012ccc71b42228bd17074ef672d875c09cb754dcbde480275ea79d60e4ffa3a
+  id: '17858'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.133)

@@ -1,0 +1,122 @@
+course: 1MD043
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Människa-robotinteraktion
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bildanalys och maskininlärning
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Människa-datorinteraktion
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-31'
+learning_outcomes:
+- id: LO1
+  text: redogöra för principer för och teorier bakom människa-robotinteraktion
+- id: LO2
+  text: genomföra behovsanalyser för användare och designa människa-robotinteraktion i verkliga scenarier
+- id: LO3
+  text: designa och utveckla sociala robotbeteenden för människa-robotinteraktion
+- id: LO4
+  text: med kvantitativa och kvalitativa angreppssätt utvärdera och analysera data från människa-robotinteraktion
+- id: LO5
+  text: utvärdera den inverkan som sociala robotar kan ha på etiska värden, såsom integritet, privatliv
+    och självständighet,som är viktiga för användare och samhället i stort
+modules:
+- name: Uppgifter
+  credits: 2.0
+- name: Muntlig och skriftlig presentation av projektarbete
+  credits: 3.0
+prerequisites:
+  text: 120 hp varav 45 hp sammanlagt i huvudområdena datavetenskap, dataanalys, informationssystem, tillämpad
+    beräkningsvetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: sammanlagt i huvudområdena datavetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 45 hp sammanlagt i huvudområdena datavetenskap, dataanalys, informationssystem,
+    tillämpad beräkningsvetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för principer för och teorier bakom människa-robotinteraktion.
+    - genomföra behovsanalyser för användare och designa människa-robotinteraktion i verkliga scenarier.
+    - designa och utveckla sociala robotbeteenden för människa-robotinteraktion
+    - med kvantitativa och kvalitativa angreppssätt utvärdera och analysera data från människa-robotinteraktion.
+    - utvärdera den inverkan som sociala robotar kan ha på etiska värden, såsom integritet, privatliv och självständighet,som är viktiga för användare och samhället i stort.
+  content: Teorier, metoder och paradigmer för människa-robotinteraktion. Interaktionstekniker och interaktionsdesign
+    för människa-robotinteraktion. Programmera robotbeteenden för människa-robotinteraktion. Analys av
+    användares behov samt att skapa prototyper för sociala robotar. Utvärdering av människa-robotinteraktion.
+    Tillämpningar av människa-robotinteraktion. Robotar och etik.
+  instruction: Föreläsningar och uppgifter.
+  assessment: |-
+    Uppgifter (2 hp) samt muntlig och skriftlig presentation av projektarbete (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med 1MD044 Människa-robotinteraktion med forskningsprojekt
+    eller 1MD300 Social robotik och människa-robotinteraktion.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50910
+  sha256: ec6af608c6650ca307759f370ad79aa9ffa66f1ddd416e74477385a496b8da0b
+  id: '50910'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

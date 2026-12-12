@@ -1,0 +1,117 @@
+course: 1ME416
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Numerisk modellering av atmosfären II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för assimilationsmetoder som används i prognosmodeller
+- id: LO2
+  text: sammanfatta grunderna inom ensemblemodellering
+- id: LO3
+  text: tillämpa metoder att utvärdera sannolikhetsprognoser
+- id: LO4
+  text: förklara metoder för säsongsprognoser samt kritiskt bearbeta prognosernas tillförlitlighet
+modules:
+- name: Skriftligt tentamen
+  credits: 3.0
+- name: Laboration med inlämningsuppgift
+  credits: 1.0
+- name: Seminarier
+  credits: 1.0
+prerequisites:
+  text: 120 hp. Numerisk modellering av atmosfären, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Numerisk modellering av atmosfären
+          code: 1ME406
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Numerisk modellering av atmosfären, 10 hp. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för assimilationsmetoder som används i prognosmodeller
+    - sammanfatta grunderna inom ensemblemodellering
+    - tillämpa metoder att utvärdera sannolikhetsprognoser
+    - förklara metoder för säsongsprognoser samt kritiskt bearbeta prognosernas tillförlitlighet
+  content: |-
+    Empiriska metoder för dataassimilation: succesiv korrektion, nudging, multivariat statistiska dataassimilationsmetoder: optimal interpolation, 3D-Var, 4D-Var, Kalman-filtrering.
+
+    Grundläggande teori för ensemblemodellering: tidiga metoder och operationella, tidsmässig tillväxt av fel i prognosmodeller samt gräns för förutsägbarhet. Säsongsprognoser.
+
+    Metoder att utvärdera sannolikhetsprognoser: Spridning och bias, Brier score, Brier skill score, spread reliability, attribute-reliability diagram.
+  instruction: Föreläsningar, datorlaborationer och seminarier.
+  assessment: |-
+    Skriftligt tentamen (3 hp). Laboration med inlämningsuppgift (1 hp). Seminarier (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45060
+  sha256: 63c961b79c621187109c3480bddbc5542dc73ceb0b06a5e3fa39d6c72bb2f983
+  id: '45060'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

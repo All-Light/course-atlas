@@ -1,0 +1,110 @@
+course: 2ST130
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Tidsserieekonometri
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-03-06'
+learning_outcomes:
+- id: LO1
+  text: ha en gedigen kunskap om grundläggande teman i modern tidsserieanalys
+- id: LO2
+  text: känna till och kunna använda begrepp och notation som ofta används i tidsserieanalys
+- id: LO3
+  text: känna till och kunna använda olika sannolikhetsteoretiska resultat för seriellt beroende observationer
+- id: LO4
+  text: känna till olika metoder för att estimera tidsseriemodeller
+- id: LO5
+  text: kunna välja lämplig modell och estimationsmetod för en given tidsserie
+- id: LO6
+  text: kunna tolka resultaten av en genomförd modellanpassning
+- id: LO7
+  text: vara medveten om begränsningar och eventuella felkällor i analysen
+prerequisites:
+  text: 30 hp ekonometri på avancerad nivå
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: ekonometri
+          code: 2ST092
+sections:
+  entry_requirements: 30 hp ekonometri på avancerad nivå
+  learning_outcomes: |-
+    Kursen är en introduktion till tidsserieekonometri på avancerad nivå och behandlar grundläggande teman i modern tidsserieanalys. En student som gått kursen skall:
+
+    * ha en gedigen kunskap om grundläggande teman i modern tidsserieanalys
+
+    * känna till och kunna använda begrepp och notation som ofta används i tidsserieanalys
+
+    * känna till och kunna använda olika sannolikhetsteoretiska resultat för seriellt beroende observationer
+
+    * känna till olika metoder för att estimera tidsseriemodeller
+
+    * kunna välja lämplig modell och estimationsmetod för en given tidsserie
+
+    * kunna tolka resultaten av en genomförd modellanpassning
+
+    * vara medveten om begränsningar och eventuella felkällor i analysen
+  content: 'Differensekvationer. Vitt brus, stationäritet och ergodicitet. Stationära ARMA processer:
+    Box-Jenkins metod. Prediktion: Wold''s teorem, test för prediktiv noggrannhet. Vektor autoregressiva
+    modeller. Maximum likelihood-estimering. Asymptotisk teori för seriellt beroende vektor autoregressiva
+    processer. Bayesiansk analys. Kalman-filtret: state-spacerepresentation. Modeller för icke-stationära
+    tidsserier: enhetsrotsteori. Kointegration.'
+  instruction: Undervisning ges i form av föreläsningar och övningstillfällen.
+  assessment: 'Examinationen sker genom ett skriftligt prov i slutet av kursen samt obligatoriska inlämningsuppgifter.
+    De betyg som kan fås på kursen är: icke godkänd, godkänd respektive väl godkänd.'
+  other_directives: Kursen ingår i masterprogrammet i nationalekonomi
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48796
+  sha256: 0a403fcebb2d764fdec08560360abf2ed467b430e0676b9fa180155248c16d83
+  id: '48796'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

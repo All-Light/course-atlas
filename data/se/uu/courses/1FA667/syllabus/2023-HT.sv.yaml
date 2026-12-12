@@ -1,0 +1,122 @@
+course: 1FA667
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Biomedicinsk avbildningsteknik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kvantteknologi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: redogöra för hur elektromagnetisk strålning och partikelstrålning används inom biomedicinsk diagnostik
+    och behandling
+- id: LO2
+  text: förklara och beskriva fysiken och tekniken bakom radiografi/fluoroskopi och datortomografi
+- id: LO3
+  text: förklara och beskriva hur gammakamera, SPECT (single photon computed tomography) och PET (positron
+    emission tomography) fungerar
+- id: LO4
+  text: förklara och beskriva hur magnetisk resonansavbildning fungerar
+- id: LO5
+  text: beräkna dos och absorption av strålning
+- id: LO6
+  text: förklara och beskriva grundprinciperna för strålskydd
+- id: LO7
+  text: jämföra och förklara fördelar, nackdelar och skillnader mellan olika avbildningstekniker
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Genomgången kurs Kvantmekanik varav 3 hp ska vara avklarade.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: credits
+          min: 3.0
+          field: ska vara avklarade
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Genomgången kurs Kvantmekanik varav 3 hp ska
+    vara avklarade. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för hur elektromagnetisk strålning och partikelstrålning används inom biomedicinsk diagnostik och behandling
+    - förklara och beskriva fysiken och tekniken bakom radiografi/fluoroskopi och datortomografi.
+    - förklara och beskriva hur gammakamera, SPECT (single photon computed tomography) och PET (positron emission tomography) fungerar.
+    - förklara och beskriva hur magnetisk resonansavbildning fungerar.
+    - beräkna dos och absorption av strålning
+    - förklara och beskriva grundprinciperna för strålskydd.
+    - jämföra och förklara fördelar, nackdelar och skillnader mellan olika avbildningstekniker
+  content: Växelverkan mellan elektromagnetisk strålning, partikelstrålning och materia, dosmätning samt
+    beräkning, strålskydd, nya detektormaterial, detektion (t.ex. koincidensdetektion inom PET), kärnstruktur,
+    kärnreaktioner, naturlig och artificiell radioaktivitet, isotopproduktion, magnetresonans (t.ex. spinexcitation,
+    fas- och frekvenskodning), moderna koncept inom biomedicinsk avbildningsteknik.
+  instruction: Föreläsningar, laboration och lektionsövningar.
+  assessment: Skriftlig tentamen. Skriftlig och muntlig redovisning av laboration.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45979
+  sha256: 7aaa4ef85d89c41b97011d92e715e3c0c55a199d8dc2e76619a62e4794d627cc
+  id: '45979'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

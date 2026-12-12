@@ -1,0 +1,83 @@
+course: 2PE381
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Pedagogik med inriktning mot vuxna och arbetsliv B
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-06-14'
+prerequisites:
+  text: Minst 22,5 hp från Pedagogik med inriktning mot vuxna och arbetsliv A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Pedagogik med inriktning mot vuxna och arbetsliv A
+          code: 4PE176
+sections:
+  entry_requirements: Minst 22,5 hp från Pedagogik med inriktning mot vuxna och arbetsliv A
+  content: |-
+    Kursen består av fyra delar om vardera 7,5 högskolepoäng:
+
+    - Kompetens och lärande, 7,5 hp
+    - Organisering och ledning av kompetensförsörjning, 7,5 hp
+    - Att tala och samtala: Kommunikation och professionella samtal, 7,5 hp
+    - Projektarbete, 7,5 hp
+  assessment: Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet
+    och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt
+    pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37233
+  sha256: 38060543cc303c7be8e9fed72d87713acd6ddbb93f468fa5208b3a1f6618b091
+  id: '37233'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.846
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kompetens och lärande'''
+      - overview paragraph used; later paragraphs break it down
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

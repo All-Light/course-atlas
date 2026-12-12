@@ -1,0 +1,106 @@
+course: 1TD389
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Vetenskaplig visualisering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-04-27'
+learning_outcomes:
+- id: LO1
+  text: beskriva dataflödet i ett visualiseringssystem
+- id: LO2
+  text: redogöra för metoder som transformerar data och information till visuella representationer
+- id: LO3
+  text: använda och programmera avancerad programvara för varierande visualiseringstekniker
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Laborationer och inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive Programmeringsteknik 5 hp och Beräkningsvetenskap 10 hp eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Beräkningsvetenskap
+          unresolved: true
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Programmeringsteknik 5 hp och Beräkningsvetenskap 10 hp eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beskriva dataflödet i ett visualiseringssystem,
+    - redogöra för metoder som transformerar data och information till visuella representationer,
+    - använda och programmera avancerad programvara för varierande visualiseringstekniker.
+  content: 'Diskreta modeller. Volymsrendering: raytracing, splatting, texturbaserad rendering. Konstruktion
+    av isoytor. Konvertering av diskreta volymdata till polygonmodeller. Topologier för och förenkling
+    av komplexa geometriska modeller. Visualiseringstekniker. Perceptionsrelaterade aspekter. Rendering
+    av partiklar. Tillämpad visualisering. Kursen omfattar projektarbete som t.ex. programmering i VTK
+    (Visualisation Toolkit).'
+  instruction: Föreläsningar, laborationer och obligatoriska inlämningsuppgifter.
+  assessment: Skriftligt prov (2 hp) samt laborationer och inlämningsuppgifter (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18983
+  sha256: 1c051d45d11b2a4a7478ab69e31480aa694caceb2c3af93cc6ce0e2d17da1e6e
+  id: '18983'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.85
+      decision: accept

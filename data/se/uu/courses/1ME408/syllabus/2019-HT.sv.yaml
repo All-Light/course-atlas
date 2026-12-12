@@ -1,0 +1,136 @@
+course: 1ME408
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Experimentell gränsskiktsmeteorologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva det atmosfäriska gränsskiktets turbulenta struktur och dess energiflöden baserat på teorier
+    och experimentella resultat i mer detalj
+- id: LO2
+  text: redogöra för vilka mätinstrument som vanligen används inom mikrometeorologi, hur de fungerar och
+    hur dessa bör placeras vid mätning
+- id: LO3
+  text: utföra turbulens- och profilmätningar
+- id: LO4
+  text: utvärdera turbulensmätningar m.h.a. eddy-korrelationsmetoden och spektralanalys
+- id: LO5
+  text: beskriva olika filtreringsmetoder, trendkorrektioner och koordinattransformationer som används
+    vid utvärdering av turbulensmätningar
+- id: LO6
+  text: tillämpa olika instrumentspecifika korrektioner
+modules:
+- name: Skriftligt prov
+  credits: 5.0
+- name: Projektarbete
+  credits: 5.0
+- name: För godkänt krävs även godkända laborationer och aktivt deltagande i seminarier
+  credits: 5.0
+prerequisites:
+  text: 120 hp och Turbulens och mikrometeorologi, 15 hp. Meteorologi, hydrologi och miljömätteknik, 15
+    hp, rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Turbulens och mikrometeorologi
+          code: 1ME405
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Meteorologi, hydrologi och miljömätteknik
+          code: 1TV015
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp och Turbulens och mikrometeorologi, 15 hp. Meteorologi, hydrologi och miljömätteknik,
+    15 hp, rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med kursen är att förstå det turbulenta atmosfäriska gränsskiktet. Detta görs genom att kombinera turbulensteori med praktiska mätningar, vilka utvärderas och undersöks med olika metoder.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva det atmosfäriska gränsskiktets turbulenta struktur och dess energiflöden baserat på teorier och experimentella resultat i mer detalj
+    - redogöra för vilka mätinstrument som vanligen används inom mikrometeorologi, hur de fungerar och hur dessa bör placeras vid mätning
+    - utföra turbulens- och profilmätningar
+    - utvärdera turbulensmätningar m.h.a. eddy-korrelationsmetoden och spektralanalys
+    - beskriva olika filtreringsmetoder, trendkorrektioner och koordinattransformationer som används vid utvärdering av turbulensmätningar
+    - tillämpa olika instrumentspecifika korrektioner
+  content: Fördjupad turbulensteori och resultat från mätexperiement i det atmosfäriska gränsskiktet.
+    Energiutbytet mellan atmosfär och jordytan, inklusive strålningsprocesser och inverkan av olika underlag.
+    Principer för turbulens- och profilmätningar av temperatur, vind, luftfuktighet och koldioxid. Utvärdering
+    av mätserier m.h.a. "eddy"-korrelationsmetoden och spektral analys till varianser, kovarianser, standadavvikelser
+    och högre ordningens moment som ingår i den turbulenta energibudgeten. Förståelse för inverkan av
+    olika typer av filtreringsmetoder, trendkorrektioner, koordinattransformationer (horisontella- och
+    vertikala) och instrumetspecifika korrektioner så som aerodynamisk påverkan av strömningen, korsvind-korrektion
+    och Webbkorrektion på utvärderade storheter. Spektralanalys av mätserier. Analys av mätdata m.h.a.
+    MATLAB.
+  instruction: Föreläsningar, laborationer, seminarier och projektarbete
+  assessment: |-
+    Skriftligt prov (5 hp), projektarbete (5 hp). För godkänt krävs även godkända laborationer och aktivt deltagande i seminarier (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39978
+  sha256: 7ebe79078397a662f787a8325aaff8b596736899c752a5136244efb272b76be2
+  id: '39978'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

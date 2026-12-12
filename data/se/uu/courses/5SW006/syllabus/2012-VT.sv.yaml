@@ -1,0 +1,96 @@
+course: 5SW006
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Östafrikansk historia, kultur och samhälle, med inriktning på swahilikulturen
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2011-09-23'
+learning_outcomes:
+- id: LO1
+  text: översiktligt redogöra för språkområdets historia och utveckling, från stenålder till modern tid
+- id: LO2
+  text: översiktligt redogöra för swahilikulturens och swahilispråkets historia, swahilispråkets nuvarande
+    utbredning och utvecklingen av standardswahili
+- id: LO3
+  text: resonera kring problematiken rörande mångspråkighet
+prerequisites:
+  text: |-
+    En B (områdesbehörighet 2).
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: area_eligibility
+          code: '2'
+sections:
+  entry_requirements: |-
+    En B (områdesbehörighet 2).
+
+    Kraven har sänkts jämfört med den ursprungliga områdesbehörigheten.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    - översiktligt redogöra för språkområdets historia och utveckling, från stenålder till modern tid,
+    - översiktligt redogöra för swahilikulturens och swahilispråkets historia, swahilispråkets nuvarande utbredning och utvecklingen av standardswahili, och
+    - resonera kring problematiken rörande mångspråkighet.
+  content: Läsning av litteratur, som översiktligt behandlar de Östafrikanska ländernas samhällsförhållanden,
+    geografi, historia , religion mm. Swahilispråkets historia och utveckling, samt swahilins ställning
+    i Östafrika idag.
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: Studenterna visar resultaten av sitt lärande genom en kombination av examinerande moment.
+    Dessa moment kan vara muntliga eller skriftliga. De kan äga rum vid schemalagd tid och plats (t.ex.
+    inom ramen för ordinarie undervisning), eller vara sådana som studenten utför på egen hand. Föreskrifter
+    om detta föreligger vid kurstillfällets början.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24388
+  sha256: 9992328f94fbcc84aa0975b4ce6056961555cae113c05c2bf1e5dcce8d4ca5ec
+  id: '24388'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

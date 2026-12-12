@@ -1,0 +1,110 @@
+course: 1ME429
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Observera, analysera och presentera väder
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Geovetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-27'
+learning_outcomes:
+- id: LO1
+  text: analysera klimatdata från återanalysprodukter och klimatmodeller
+- id: LO2
+  text: presentera analyser av meteorologiska observationer, väderprognoser och klimatdata för olika målgrupper
+- id: LO3
+  text: utföra manuella meteorologiska observationer
+- id: LO4
+  text: redogöra för det meteorologiska observationsnätet och dess roll i prognosarbetet
+modules:
+- name: Skriftlig projektrapport
+  credits: 2.0
+- name: Aktivt deltagande i seminarier
+  credits: 2.0
+- name: Muntlig redovising av laborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap. Genomgången kurs Atmosfärens och klimatets fysik 15 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Atmosfärens och klimatets fysik
+          code: 1ME400
+          credits: 15.0
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap. Genomgången kurs Atmosfärens och klimatets fysik
+    15 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - analysera klimatdata från återanalysprodukter och klimatmodeller
+    - presentera analyser av meteorologiska observationer, väderprognoser och klimatdata för olika målgrupper
+    - utföra manuella meteorologiska observationer
+    - redogöra för det meteorologiska observationsnätet och dess roll i prognosarbetet
+  content: Meteorologiska observationer. Molnklassificering. Hantering av NetCDF format. Klimatmodelldata.
+    Återanalysdata (ERA-Interim, NCEP/NCAR). Statistisk och grafisk behandling av klimatdata. Klimatstudier
+    med hjälp av av återanalysdata och klimatmodelldata. Träning i muntlig och skriftlig framställning.
+  instruction: Föreläsningar, laborationer, seminarier och projektarbete.
+  assessment: |-
+    Skriftlig projektrapport (2 hp), aktivt deltagande i seminarier (2 hp) och muntlig redovising av laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i examen tillsammans med 1ME423 Observera, analysera och presentera
+    väder 5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47749
+  sha256: 6ada353f08383ad509e5a273055e01cc1d141eac8e36362d434a5041491e91a0
+  id: '47749'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.814
+      decision: provisional
+      reasons:
+      - score 0.814 < 0.85 (residual_ratio 0.091)

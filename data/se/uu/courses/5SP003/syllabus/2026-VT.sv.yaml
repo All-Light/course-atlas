@@ -1,0 +1,136 @@
+course: 5SP003
+institution: uu
+lang: sv
+valid_from: 2026-VT
+title: Introduktionskurs i spanska A12
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Spanska
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-06-03'
+learning_outcomes:
+- id: LO1
+  text: ha utökat sina kunskaper i spanskans grammatik, ordförråd och fraseologi
+- id: LO2
+  text: ha förvärvat en viss förmåga att kommunicera muntligt och skriftligt på spanska
+- id: LO3
+  text: ha vissa kunskaper om den spansktalande världens kultur och samhällsliv
+prerequisites:
+  text: Grundläggande behörighet och Spanska nybörjare, nivå 1 alternativt Spanska 1 eller Introduktionskurs
+    i spanska A11
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktionskurs i spanska A11
+          code: 5SP000
+sections:
+  entry_requirements: Grundläggande behörighet och Spanska nybörjare, nivå 1 alternativt Spanska 1 eller
+    Introduktionskurs i spanska A11
+  learning_outcomes: |-
+    Utbildningen syftar till att fördjupa den muntliga och skriftliga språkfärdigheten i spanska, ge en orientering om kultur och samhällsliv i den spansktalande världen samt introducera litteraturstudiet.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha utökat sina kunskaper i spanskans grammatik, ordförråd och fraseologi
+
+    - ha förvärvat en viss förmåga att kommunicera muntligt och skriftligt på
+
+    spanska
+
+    - ha vissa kunskaper om den spansktalande världens kultur och samhällsliv
+  content: |-
+    Kursen består av följande två delkurser:
+
+    Delkurs 1. Text med muntlig och skriftlig språkfärdighet 1 (7,5 hp)
+
+    Genomgång av den spanska grammatikens grunder. Orientering om kultur och samhällsliv i den spansktalande världen på basis av enklare texter. Övningar i grammatik, vokabulär och fraseologi. Skriftlig examination.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha utvecklat sina kunskaper i spanskans grammatik, ordförråd och
+
+    fraseologi
+
+    - ha kunskaper om den spansktalande världens kultur och samhällsliv
+
+    - ha en viss förmåga att uttrycka sig i tal och skrift
+
+    Delkurs 2. Text med muntlig och skriftlig språkfärdighet 2 (7,5 hp)
+
+    Fortsatt genomgång av den spanska grammatikens grunder. Övningar i grammatik, vokabulär och fraseologi på basis av en enkel skönlitterär text. Skriftlig examination.
+
+    Efter avslutad kurs ska studenten:
+
+    - ytterligare ha utvecklat sina kunskaper i spanskans grammatik, ordförråd
+
+    och fraseologi
+
+    - kunna översätta enklare meningar till och från spanska
+
+    - ytterligare ha utvecklat sin förmåga att uttrycka sig i tal och skrift
+
+    - ha förvärvat en viss kännedom om den spanska litteraturen
+  instruction: Se ovan under Innehåll.
+  assessment: |-
+    Examination sker skriftligt. Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd. För att erhålla betyget Väl godkänd på hela kursen krävs normalt att detta betyg erhållits på båda delkurserna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: |-
+    Kursen får ej medtas i examen tillsammans med baskurs Spanska A, Spanska A 211 eller A 212.
+
+    Kursen ges normalt på halvfart med start på vårterminen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=52036
+  sha256: 78836a292c80613b3e9a9723d9a3c2dd590ae6402bf31079c80e6e3b5d45be19
+  id: '52036'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Text med muntlig och skriftlig språkfärdighet 1'''
+    prerequisites:
+      method: rule
+      score: 0.604
+      decision: provisional
+      reasons:
+      - score 0.604 < 0.85 (residual_ratio 0.231)

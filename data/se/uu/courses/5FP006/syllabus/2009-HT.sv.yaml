@@ -1,0 +1,89 @@
+course: 5FP006
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Praktisk filosofi A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Praktisk filosofi
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Filosofiska institutionens styrelse
+  'on': '2008-12-19'
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    kunna använda de begrepp och distinktioner som är nödvändiga för att kritiskt granska och ta ställning till argument
+
+    kunna läsa och förstå text som innehåller någon grad av formalisering av argument
+
+    kunna redogöra för några centrala praktisk-filosofiska problem
+
+    kunna analysera och kritiskt granska centrala normativa och värdemässiga frågor
+
+    kunna ge en systematisk behandling av vissa problem inom moralfilosofi
+
+    ha grundläggande kunskaper om värdeteori, normativa system och deras tillämpningar
+
+    kunna redogöra för huvuddragen i modern politisk filosofi och dithörande centrala frågor kring rättvisa, gällande rätt och rättigheter
+  content: 'Kursen består av följande delar: Kritiskt tänkande 7,5 hp, Etik 7,5 hp, Värdeteori och metafysik
+    7,5 hp och politisk filosofi 7,5 hp'
+  instruction: Undervisning sker i form av föreläsningar och seminarier.
+  assessment: Varje del av kursen examineras separat genom en traditionell salsskrivning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18130
+  sha256: 401078b971eb78b94b4cea47d39bd938c360a7adab79037ffe37c0e1ad51e38c
+  id: '18130'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Kursen består av följande delar: Kritiskt tänkande'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

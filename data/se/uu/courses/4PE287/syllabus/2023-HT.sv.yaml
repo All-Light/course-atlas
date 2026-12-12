@@ -1,0 +1,101 @@
+course: 4PE287
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Att handleda VFU-studenter i lärarutbildningen
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G2F
+  - field: Pedagogik
+    progression: G1F
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-10-25'
+learning_outcomes:
+- id: LO1
+  text: diskutera och redogöra för hur yrkeskunnande förmedlas
+- id: LO2
+  text: reflektera över betydelsen av professionellt förhållningssätt i rollen som handledare
+- id: LO3
+  text: visa teoretisk och praktisk förståelse om betydelsen av relationellt samspel och kommunikation
+    i lärandesituationer och handledning
+- id: LO4
+  text: kritiskt diskutera olika modeller för handledning och handledningsstrategier i relation till uppdraget
+    som handledare
+- id: LO5
+  text: beskriva och resonera om bedömningens möjligheter och utmaningar under verksamhetsförlagd utbildning
+prerequisites:
+  text: Lärar- eller förskollärarexamen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: lärarexamen
+sections:
+  entry_requirements: Lärar- eller förskollärarexamen.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas den studerande kunna:
+
+    - diskutera och redogöra för hur yrkeskunnande förmedlas,
+    - reflektera över betydelsen av professionellt förhållningssätt i rollen som handledare,
+    - visa teoretisk och praktisk förståelse om betydelsen av relationellt samspel och kommunikation i lärandesituationer och handledning,
+    - kritiskt diskutera olika modeller för handledning och handledningsstrategier i relation till uppdraget som handledare,
+    - beskriva och resonera om bedömningens möjligheter och utmaningar under verksamhetsförlagd utbildning.
+  content: |-
+    - Rollförväntningar och krav
+    - Samtalsfärdigheter och lärande samtal
+    - Handledningsmetoder
+    - Bedömning av VFU-student i relation till kursmål ur såväl formativt som summativt perspektiv
+    - Teorier, frågeställningar och fenomen ur ett handledarperspektiv
+  instruction: Undervisningen sker i form av föreläsningar, seminarium och workshops. Deltagande i undervisningen
+    är obligatorisk.
+  assessment: Kursen examineras genom aktivt deltagande i undervisningen samt genomförande av obligatoriska
+    uppgifter, exempelvis inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48247
+  sha256: 159217edd7f5fbb0f0fc9f456723b2c4f599e8aae10f92537a7a72ba79eab1e8
+  id: '48247'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

@@ -1,0 +1,120 @@
+course: 1TD403
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Numeriska metoder och simulering
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Matematik
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: lösa teknisk-naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet,
+    välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod
+- id: LO2
+  text: redogöra för olika nyckelbegrepp som ingår i kursen
+- id: LO3
+  text: beskriva och använda de olika algoritmer och numeriska metoder som ingår i kursen
+- id: LO4
+  text: analysera egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden
+    som ingår i kursen
+- id: LO5
+  text: värdera egenskaper hos olika beräkningsalgoritmer och matematiska modeller och utgående från en
+    sådan värdering, argumentera för olika metoders lämplighet givet olika tillämpningsproblem
+modules:
+- name: Muntlig och skriftlig redovisning av inlämningsuppgifter och projekt
+  credits: 3.0
+- name: Skriftlig tentamen
+  credits: 2.0
+prerequisites:
+  text: 60 hp inklusive Programkonstruktion och datastrukturer. Linjär algebra och geometri I. Envariabelanalys.
+    Sannolikhet och statistik DV ska vara genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik DV
+          code: 1MS321
+sections:
+  entry_requirements: 60 hp inklusive Programkonstruktion och datastrukturer. Linjär algebra och geometri
+    I. Envariabelanalys. Sannolikhet och statistik DV ska vara genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - lösa teknisk-naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet, välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod;
+    - redogöra för olika nyckelbegrepp som ingår i kursen;
+    - beskriva och använda de olika algoritmer och numeriska metoder som ingår i kursen;
+    - analysera egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden som ingår i kursen;
+    - värdera egenskaper hos olika beräkningsalgoritmer och matematiska modeller och utgående från en sådan värdering, argumentera för olika metoders lämplighet givet olika tillämpningsproblem.
+  content: |-
+    Kursen fokuserar kring projekt där ett tekniskt-naturvetenskapligt problem simuleras, och där problemet kan beskrivas av deterministiska respektive stokastiska modeller. Problemet löses med olika metoder baserade på numerisk lösning av ordinära differentialekvationer respektive Monte Carlo-metoder. Slutsatser utgående från de olika lösningarna diskuteras, med frågeställningar som när de olika matematiska modellerna är lämpliga, när de olika numeriska metoderna är lämpliga att använda, principiella skillnader i lösningarna.
+
+    För att projektet ska kunna lösas behöver kursdeltagarna inhämta information om olika numeriska metoder för lösning av ODE:er respektive för stokastiska modeller. Här ingår t.ex. Runge-Kuttametoder och Gillespies algoritm och hur dessa metodtyper principiellt fungerar. Dessutom kommer viktiga nyckelbegrepp som krävs för förståelsen och analys att gås igenom, t.ex. diskretisering, diskretiserings- och avrundningsfel, noggrannhet och noggrannhetsordning, numerisk stabilitet/instabilitet, explicita respektive implicita metoder och när de är lämpliga.
+  instruction: Seminarier, föreläsningar och problemlösningspass.
+  assessment: |-
+    Muntlig och skriftlig redovisning av inlämningsuppgifter och projekt (3 hp). Skriftlig tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte räknas i examen tillsammans med 1TD393 Beräkningsvetenskap I, 1TD395
+    Beräkningsvetenskap II och 1TD394 Beräkningsvetenskap DV.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39197
+  sha256: d7fd30c8de3402d4109eb9c63dee0dec23a9aea169c40f0c04d0796d1296e482
+  id: '39197'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

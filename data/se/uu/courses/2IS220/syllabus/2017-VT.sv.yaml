@@ -1,0 +1,137 @@
+course: 2IS220
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Dynamiska webbapplikationer
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-09-14'
+learning_outcomes:
+- id: LO1
+  text: Förklara standarder för HTML och stilmallar (CSS)
+- id: LO2
+  text: Beskriva riktlinjer för användbarhet och tillgänglighet
+- id: LO3
+  text: Förklara begreppen DOM (Document Object Model) och Ajax (Asynchronous JavaScript and XML)
+- id: LO4
+  text: Tillämpa grundläggande HTML- och CSS-kodning
+- id: LO5
+  text: Använda CSS för responsiv design
+- id: LO6
+  text: Konstruera enkla dynamiska webbapplikationer som använder externa system
+- id: LO7
+  text: Validera webbsidor enligt W3C standard med beaktande av beställares och användares behov
+- id: LO8
+  text: Analysera och värdera webbplatser ur användbarhets- och tillgänglighetsperspektiv
+prerequisites:
+  text: Programmering, 7,5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Programmering
+          code: 1DL042
+          credits: 7.5
+sections:
+  entry_requirements: Programmering, 7,5 hp
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    • Förklara standarder för HTML och stilmallar (CSS)
+
+    • Beskriva riktlinjer för användbarhet och tillgänglighet
+
+    • Förklara begreppen DOM (Document Object Model) och Ajax (Asynchronous JavaScript and XML)
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    • Tillämpa grundläggande HTML- och CSS-kodning
+
+    • Använda CSS för responsiv design
+
+    • Konstruera enkla dynamiska webbapplikationer som använder externa system
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    • Validera webbsidor enligt W3C standard med beaktande av beställares och användares behov
+
+    • Analysera och värdera webbplatser ur användbarhets- och tillgänglighetsperspektiv
+  content: |-
+    Kursen behandlar konstruktion och design av dynamiska webbsidor. Tyngdpunkten ligger på standardiserad HTML och CSS för att skapa struktur och utseende. I kursen behandlas även grundläggande JavaScript för att skapa ett dynamiskt beteende på sajter. Andra delar som behandlas är tillgänglighet, responsivitet och validering av webbsidor.
+
+    Moment 1: Struktur med HTML, 1,5 hp
+
+    Momentet behandlar standardiserad HTML och elementens betydelse för uppbyggnad av webbsidors struktur. Vidare behandlas validering av HTML kod för att verifiera korrekt syntax gällande element och attribut för den standard man följer.
+
+    Moment 2: Design med CSS, 2,5 hp
+
+    Momentet behandlar standardiserad CSS för att skapa design och layout för webbsidor. Momentet behandlar även validering av CSS-kod för att verifiera att syntax följer vald standard.
+
+    Moment 3: Dynamiskt beteende med JavaScript, 2,5 hp
+
+    Momentet behandlar grundläggande syntax och semantik i språket JavaScript som används för att skapa ett dynamiskt beteende på webbsidor. Momentet behandlar även olika JavaScript bibliotek och dess användning och hur man genom API:er kan hämta data från externa system.
+
+    Moment 4: Tillgänglighet och Responsivitet, 1 hp
+
+    Momentet behandlar vikten av att webbsajter är tillgängliga för alla användare oavsett funktionsvariationer och de riktlinjer som finns för att säkra detta. Momentet behandlar även hur man skapar responsiva sajter som fungerar för olika skärmupplösningar.
+  instruction: Kursen ges i form av föreläsningar, workshops och övningar.
+  assessment: |-
+    Kursen examineras genom inlämningsuppgifter.
+
+    För betyget Godkänd på hel kurs krävs att samtliga moment är godkända. För betyget Väl godkänd krävs dessutom väl godkänt på minst tre av momenten.
+  other_directives: Kursen ges på Campus Gotland samt som distanskurs.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32303
+  sha256: 247bf5f00dd85dfc5745ad15825601dda6b61f6390250927e1162d3cfee6515f
+  id: '32303'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.767
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.767 < 0.85 (unexplained_ratio 0.229)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Struktur med HTML'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

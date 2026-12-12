@@ -1,0 +1,106 @@
+course: 1EL033
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Elektriska fordon
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-28'
+learning_outcomes:
+- id: LO1
+  text: presentera elektriska system för elektromobilitet, inkluderande drivlinor för elektriska fordon,
+    batteriladdning och laddningsinfrastruktur
+- id: LO2
+  text: motivera möjliga framtidsscenarier för utvecklingen av elektromobilitet med avseende på hållbarhetsaspekter
+    rörande miljön, ekonomin och samhället
+- id: LO3
+  text: bedöma fördelar och nackdelar för olika system för elektromobilitet och föreslå möjliga förbättringar
+    för systemens identifierade svagheter
+modules:
+- name: Muntlig och skriftlig presentation av projekt
+  credits: 3.0
+- name: Aktivt deltagande i seminarier
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Introduktion till elektromobilitet. Engelska 6. (Med svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Introduktion till elektromobilitet. Engelska
+    6. (Med svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - presentera elektriska system för elektromobilitet, inkluderande drivlinor för elektriska fordon, batteriladdning och laddningsinfrastruktur,
+    - motivera möjliga framtidsscenarier för utvecklingen av elektromobilitet med avseende på hållbarhetsaspekter rörande miljön, ekonomin och samhället,
+    - bedöma fördelar och nackdelar för olika system för elektromobilitet och föreslå möjliga förbättringar för systemens identifierade svagheter.
+  content: Elektriska system för elfordon. Batterisystemets, drivlinans, elmotorns, kraftelektronikens
+    och laddningsinfrastrukturens funktion för elektromobilitet. Elektromobilitet och framtida utveckling
+    av elsystem. Aspekter gällande säkerhet och hållbarhet.
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Muntlig och skriftlig presentation av projekt (3 hp), aktivt deltagande i seminarier (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47917
+  sha256: f1d55119aff75ec894553b161c2ab83012498aca0380e5b9c4649d60a84d6485
+  id: '47917'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.25
+      decision: review
+      reasons:
+      - score 0.25 < 0.85 (residual_ratio 0.467)

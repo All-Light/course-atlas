@@ -1,0 +1,125 @@
+course: 1TD056
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Tillämpade finita elementmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundbegrepp inom matematisk modellering med partiella differentialekvationer samt
+    grundläggande egenskaper hos elliptiska, paraboliska och hyperboliska ekvationer
+- id: LO2
+  text: formulera och med dator lösa andra ordningens elliptiska randvärdesproblem i en och två rumsdimensioner
+    med finita elementmetoden
+- id: LO3
+  text: härleda feluppskattningar för elliptiska ekvationer i en och två rumsdimensioner samt konstruera
+    en adaptiv algoritm där lokal nätförfining styrs av feluppskattningen
+- id: LO4
+  text: lösa paraboliska och hyperboliska partiella differentialekvationer med finita elementmetoden i
+    rummet och finita differenser i tiden, samt värdera olika tidstegningsmetoder givet olika problem
+- id: LO5
+  text: använda vanligt förekommande programvara för att lösa mer komplicerade problem, såsom kopplade
+    system av ekvationer
+- id: LO6
+  text: värdera olika lösningsmetoder och kunna motivera vid vilka tillfällen det är mer fruktbart att
+    skriva egna program och när det är bättre att använda färdiga programvaror
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive 30 hp matematik där linjär algebra och flervariabelanalys
+    ska ingå. Beräkningsvetenskap III.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik där linjär algebra
+      - any_of:
+        - kind: course
+          title: flervariabelanalys
+          code: 1MA016
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive 30 hp matematik där linjär algebra och
+    flervariabelanalys ska ingå. Beräkningsvetenskap III.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för grundbegrepp inom matematisk modellering med partiella differentialekvationer samt grundläggande egenskaper hos elliptiska, paraboliska och hyperboliska ekvationer;
+    - formulera och med dator lösa andra ordningens elliptiska randvärdesproblem i en och två rumsdimensioner med finita elementmetoden;
+    - härleda feluppskattningar för elliptiska ekvationer i en och två rumsdimensioner samt konstruera en adaptiv algoritm där lokal nätförfining styrs av feluppskattningen;
+    - lösa paraboliska och hyperboliska partiella differentialekvationer med finita elementmetoden i rummet och finita differenser i tiden, samt värdera olika tidstegningsmetoder givet olika problem;
+    - använda vanligt förekommande programvara för att lösa mer komplicerade problem, såsom kopplade system av ekvationer;
+    - värdera olika lösningsmetoder och kunna motivera vid vilka tillfällen det är mer fruktbart att skriva egna program och när det är bättre att använda färdiga programvaror.
+  content: |-
+    Kursens innehåll byggs upp kring ett designproblem, att lösa en kopplad fysikalisk modell. Detta inkluderar att modifiera geometrin på lämpligt sätt och att säkerställa att noggrannheten uppfyller ett förutbestämt noggrannhetskrav.
+
+    Problemklasser som hanteras i kursen är elliptiska randvärdesproblem, hyperboliska och paraboliska tidsberoende problem. Finita elementverktyg som används är ytrepresentationer i CAD-system, diskreta finita elementrum i en och två dimensioner, styckvisa polynomapproximationer (interpolation och projektion, kvadraturer), nätgenerering (triangulering i en och två dimensioner), lokal nätförfining, Delaunay och Voronoi.
+
+    Variationsformulering, Galerkin FEM (finita elementmetoden) i en och två dimensioner inklusive tidsberoende problem, standardstabilitetsuppskattning, a priori och posteriori uppskattningar i en dimension för elliptiska problem, a priori i två dimensioner för elliptiska problem.
+  instruction: Föreläsningar, laborationer och inlämningsuppgifter.
+  assessment: Skriftlig tentamen (3hp) och inlämningsuppgifter (2hp).
+  other_directives: Kan ej räknas i examen tillsammans med 1TD253 Finita elementmetoder.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31896
+  sha256: 5520732f2c91189bb563eb5b10764376cd6b2bfb8722e1609dce530071ec05b6
+  id: '31896'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.669
+      decision: provisional
+      reasons:
+      - score 0.669 < 0.85 (residual_ratio 0.188)

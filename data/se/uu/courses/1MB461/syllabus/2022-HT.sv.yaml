@@ -1,0 +1,126 @@
+course: 1MB461
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Molekylär evolution
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: beskriva evolutionära processer som ger upphov till variation i sekvenser och genom och hur dessa
+    påverkar genomets arkitektur, innehåll och bassammansättning
+- id: LO2
+  text: förklara och motivera olika modeller för sekvens- och genomevolution
+- id: LO3
+  text: välja, tillämpa och utvärdera bioinformatiska metoder för att studera genetisk variation inom
+    och mellan arter
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Datorlaborationer
+  credits: 2.0
+- name: Skriftlig redovisning av projekt
+  credits: 1.0
+prerequisites:
+  text: Alt. 1) 120 hp inom civilingenjörsprogrammet i molekylär bioteknik. Alt. 2) 120 hp. 5 hp inom
+    Masterprogrammet i bioinformatik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: civilingenjörsprogrammet i molekylär bioteknik
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: bioinformatik
+          code: 3MR103
+sections:
+  entry_requirements: Alt. 1) 120 hp inom civilingenjörsprogrammet i molekylär bioteknik. Alt. 2) 120
+    hp. 5 hp inom Masterprogrammet i bioinformatik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva evolutionära processer som ger upphov till variation i sekvenser och genom och hur dessa påverkar genomets arkitektur, innehåll och bassammansättning
+    - förklara och motivera olika modeller för sekvens- och genomevolution
+    - välja, tillämpa och utvärdera bioinformatiska metoder för att studera genetisk variation inom och mellan arter.
+  content: Mutationsprocessen, evolution av mutationshastighet, evolution av DNA-sekvenser, molekylära
+    klockan, selektion och drift på molekylär nivå, nukleotidsammansättning, polymorfism och SNPs. Grundläggande
+    mekanismer som genererar variation i genom. Mönster som dessa ger upphov till i genomet; rekombination,
+    duplikation, horisontell genöverföring, mutationsskevhet. Modeller för sekvens- och genomevolution.
+    Bioinformatiska metoder för att detektera evolutionära processer, t.ex. selektion, utifrån sekvensdata.
+  instruction: Föreläsningar, seminarier, datorlaborationer och projekt.
+  assessment: |-
+    Skriftligt prov (2 hp), datorlaborationer (2 hp), skriftlig redovisning av projekt (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45045
+  sha256: 464cb05879200e37093f089832c094ba231993bb2ad01718ac339435185abb08
+  id: '45045'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.624
+      decision: provisional
+      reasons:
+      - score 0.624 < 0.85 (residual_ratio 0.217)

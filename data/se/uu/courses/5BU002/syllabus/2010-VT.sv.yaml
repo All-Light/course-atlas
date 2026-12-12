@@ -1,0 +1,116 @@
+course: 5BU002
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Bulgariska II
+credits: 15.0
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2010-04-09'
+learning_outcomes:
+- id: LO1
+  text: ha ökade praktiska och teoretiska kunskaper om det bulgariska språket
+- id: LO2
+  text: ha viss kännedom om bulgarisk litteratur och bulgariska realia
+- id: LO3
+  text: ha ökad säkerhet i användningen av relevanta språkliga hjälpmedel
+prerequisites:
+  text: Bulgariska I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Bulgariska I
+          code: 5BU001
+sections:
+  entry_requirements: Bulgariska I
+  learning_outcomes: |-
+    Utbildningen syftar till att ge ökade praktiska och teoretiska kunskaper om det bulgariska språket och viss kännedom om bulgarisk litteratur och bulgarisk realia.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha ökade praktiska och teoretiska kunskaper om det bulgariska språket
+    - ha viss kännedom om bulgarisk litteratur och bulgariska realia
+    - ha ökad säkerhet i användningen av relevanta språkliga hjälpmedel
+  content: |-
+    Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens självständiga lärandeaktiviteter är av avgörande vikt för måluppfyllelsen på kursen.
+
+    Kursen består av följande två delkurser:
+
+    Delkurs 1. Skriftlig och muntlig språkfärdighet, 7,5 hp
+
+    Delkursen innehåller moment för träning av den bulgariska formläran och syntaxen.
+
+    Efter avslutad delkurs ska studenten:
+
+    - kunna översätta från svenska till bulgariska och omvänt med inriktning främst på vardagsspråkets ordförråd
+    - kunna i ökad utsträckning tala och uppfatta bulgariska.
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen (muntlig språkfärdighet 3,5 hp) och genom ett skriftligt slutprov (skriftlig språkfärdighet 4 hp).
+
+    Delkurs 2. Bulgarienkunskap, 7,5 hp
+
+    Delkursen ger en översikt över Bulgariens geografi, historia, kultur, idrott och film. Den behandlar också det bulgariska språkets historia och struktur relaterade till de andra slaviska språken samt ger en allmän översikt över Bulgariens litteraturhistoria. I kursen ingår läsning av två bulgariska noveller i översättning eller original.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha grundläggande kännedom om Bulgariens historia, politiska förhållanden och geografi
+    - ha viss kännedom om slaviska folk och språk
+    - ha viss kännedom om bulgarisk film och idrott
+    - ha en översiktlig kunskap om bulgarisk litteratur och dess historia.
+
+    Som examinationsformer används fortlöpande muntligt eller skriftligt examinations, ett skriftligt eller muntligt slutprov, inlämningsuppgifter, PM eller hemtenta.
+  instruction: Kursen är Internetbaserad.
+  assessment: |-
+    Kursen betygssätts med någon av betygsgraderna Väl godkänd, Godkänd eller Underkänd. Olika examinationsformer används (se under varje delkurs).
+
+    För att erhålla betyget Väl godkänd på hela kursen krävs att detta betyg erhållits på minst 11,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21351
+  sha256: db8bbf6e2ae61aedf42b095952f9fd62841300fd5579937a814582e0dc44c455
+  id: '21351'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.37
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 11.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

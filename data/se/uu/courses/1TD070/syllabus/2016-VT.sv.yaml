@@ -1,0 +1,116 @@
+course: 1TD070
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Parallell och distribuerad programmering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: utveckla program med distribuerad parallellism, inklusive parallell felsökning
+- id: LO2
+  text: konstruera parallella algoritmer, det vill säga identifiera parallellism i en given algoritm samt
+    implementera denna parallellism
+- id: LO3
+  text: analysera egenskaper, exempelvis effektivitet, uppsnabbning, hos parallella algoritmer
+- id: LO4
+  text: analysera prestanda hos parallella algoritmer
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Högprestandaprogrammering (eller Lågnivå-parallellprogrammering,
+    5 hp, och Beräkningsvetenskap och analys, 10 hp, där den senare kan ingå i de 120 hp).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Högprestandaprogrammering
+          code: 1TD062
+        - kind: course
+          title: Lågnivå-parallellprogrammering
+          code: 1DT116
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Beräkningsvetenskap och analys
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Högprestandaprogrammering (eller Lågnivå-parallellprogrammering,
+    5 hp, och Beräkningsvetenskap och analys, 10 hp, där den senare kan ingå i de 120 hp).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - utveckla program med distribuerad parallellism, inklusive parallell felsökning;
+    - konstruera parallella algoritmer, det vill säga identifiera parallellism i en given algoritm samt implementera denna parallellism;
+    - analysera egenskaper, exempelvis effektivitet, uppsnabbning, hos parallella algoritmer;
+    - analysera prestanda hos parallella algoritmer.
+  content: 'Klassificering av parallelldatorer: olika typer av minnesorganisation, processorer, nätverk
+    och programkontroll. Olika former av parallellism. MPI-programmering (Message Passing Interface) och
+    datapartitionering. Parallellisering av grundläggande algoritmer i numerisk linjär algebra och beräkningsvetenskap:
+    matris-vektor-multiplikation, matris-matris-multiplikation, FFT (snabba Fouriertransformen), N-kroppssimulering,
+    grafalgoritmer.'
+  instruction: Föreläsningar, laborationer, inlämningsuppgifter och projektuppgifter.
+  assessment: Inlämnings- och projektuppgifter som redovisas skriftligt och muntligt.
+  other_directives: Kursen kan ej räknas i examen tillsammans med 1TD480 Programmering av parallelldatorer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31898
+  sha256: 70a2da0c4172f028ad4d1b1911eb77098826846db503700ed0b1209af2a190b8
+  id: '31898'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.627
+      decision: provisional
+      reasons:
+      - score 0.627 < 0.85 (residual_ratio 0.182)

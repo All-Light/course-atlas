@@ -1,0 +1,125 @@
+course: 1TD322
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Öppen fördjupningskurs i beräkningsvetenskap I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-18'
+learning_outcomes:
+- id: LO1
+  text: tillgodogöra sig nytt material på avancerad nivå genom betydande andel självstudier
+- id: LO2
+  text: sammanfatta och utvärdera innehållet i det valda specialområdet
+- id: LO3
+  text: identifiera, införskaffa och använda nyckelkunskap associerad med uppgiften
+- id: LO4
+  text: integrera, generalisera och kombinera tidigare tillägnad kunskap inom området tillämpad beräkningsvetenskap
+prerequisites:
+  text: 120 hp inklusive 30 hp matematik och 20 hp datavetenskap där Beräkningsvetenskap III ska ingå.
+    En av institutionen godkänd projektplan över kursgenomförandet. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: datavetenskap där Beräkningsvetenskap III ska ingå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 30 hp matematik och 20 hp datavetenskap där Beräkningsvetenskap
+    III ska ingå. En av institutionen godkänd projektplan över kursgenomförandet. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med denna kurs är att ge möjlighet till sådan fördjupning inom beräkningsvetenskap som inte täcks i det ordinarie kursutbudet. Det kan t.ex. ske genom studier av forskningsrapporter, böcker, genom ett individuellt projekt eller genom att följa en kurs inom forskarutbildningen.
+
+    I de fall då innehållet består av studier av forskningsrapporter, böcker och individuellt projekt gäller följande mål:
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - tillgodogöra sig nytt material på avancerad nivå genom betydande andel självstudier
+    - sammanfatta och utvärdera innehållet i det valda specialområdet
+    - identifiera, införskaffa och använda nyckelkunskap associerad med uppgiften
+    - integrera, generalisera och kombinera tidigare tillägnad kunskap inom området tillämpad beräkningsvetenskap
+
+    I de fall då innehållet består av att följa en kurs inom forskarutbildningen ska studenten uppfylla de mål som gäller för forskarutbildningskursen.
+  content: Det exakta innehållet fastställs vid varje enskilt tillfälle. Innehållet ska vara på fördjupningsnivå
+    inom ett delområde av beräkningsvetenskap. Här avses beräkningsvetenskap i vid mening; tillämpningar
+    inom t.ex. fysik, biologi, kemi passar i kursen förutsatt att de har en beräkningsteknisk inriktning.
+  instruction: Fastställs vid varje enskilt kurstillfälle.
+  assessment: |-
+    Lämplig examination beror av innehållet och fastställs av examinator vid varje enskilt kurstillfälle. De examinationsformer som förekommer är skriftlig tentamen, muntlig examination av innehåll i bok eller forskningsrapport och implementation och undersökning av numeriska metoder och egenskaper hos dessa metoder.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: |-
+    Kursens innehåll (i form av titel) och examinator registreras i UPPDOK för varje enskild registrering. Denna kurs skiljer sig från 1TD326 Öppen fördjupningskurs II, 10 hp enbart ifråga om omfattning, och inte ifråga om nivå. Båda kurserna kan räknas in i en masterexamen förutsatt att innehållet inte överlappar.
+
+    För civilingenjörsexamen i teknisk fysik kan inte 1TD326 Öppen fördjupningskurs II medräknas inom examenskravet utan särskilt beslut om införande av kurs i teknisk yrkesexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45925
+  sha256: 69a3960f226c3e58fe074b2b3bbc58e18871884495a4592f00eff0b3fc20e31c
+  id: '45925'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.823
+      decision: provisional
+      reasons:
+      - 'unparsed line: I de fall då innehållet består av att följa en kurs inom forskarutbildningen ska'
+      - score 0.823 < 0.85 (unexplained_ratio 0.159)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

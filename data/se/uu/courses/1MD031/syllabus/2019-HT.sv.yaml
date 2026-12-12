@@ -1,0 +1,124 @@
+course: 1MD031
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Gränssnittsprogrammering med ett användarperspektiv
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: System i teknik och samhälle
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-19'
+learning_outcomes:
+- id: LO1
+  text: använda grundläggande teorier och designprinciper inom området människa-datorinteraktion i konstruktionen
+    av effektiva, ändamålsenliga och tillfredsställande interaktiva användargränssnitt
+- id: LO2
+  text: använda befintliga komponenter från ett gränssnittsbibliotek för att bygga upp ett interaktivt
+    användargränssnitt
+- id: LO3
+  text: separera ett användargränssnitts beteende från dess utseende och innehåll genom att implementera
+    flerspråksstöd och en visuell presentation som är oberoende av den underliggande datamängdens struktur.
+    Den visuella presentationen ska också i hög grad vara oberoende av klientdatorers skärmstorlekar och
+    tillgängliga inmatningsenheter
+- id: LO4
+  text: strukturera programkod på ett sätt så att lagring, bearbetning och presentation i hög utsträckning
+    är oberoende av varandra
+- id: LO5
+  text: koppla ett gränssnitt till en databas
+- id: LO6
+  text: genomföra en enkel utvärdering av ett grafiskt gränssnitt
+prerequisites:
+  text: 60 hp varav 15 hp matematik och 15 hp datavetenskap inklusive grundläggande programmering
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 60 hp varav 15 hp matematik och 15 hp datavetenskap inklusive grundläggande programmering
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda grundläggande teorier och designprinciper inom området människa-datorinteraktion i konstruktionen av effektiva, ändamålsenliga och tillfredsställande interaktiva användargränssnitt;
+    - använda befintliga komponenter från ett gränssnittsbibliotek för att bygga upp ett interaktivt användargränssnitt;
+    - separera ett användargränssnitts beteende från dess utseende och innehåll genom att implementera flerspråksstöd och en visuell presentation som är oberoende av den underliggande datamängdens struktur. Den visuella presentationen ska också i hög grad vara oberoende av klientdatorers skärmstorlekar och tillgängliga inmatningsenheter;
+    - strukturera programkod på ett sätt så att lagring, bearbetning och presentation i hög utsträckning är oberoende av varandra;
+    - koppla ett gränssnitt till en databas;
+    - genomföra en enkel utvärdering av ett grafiskt gränssnitt.
+  content: |-
+    Implementering av grafiska användargränssnitt till datorsystem. Strategier och tekniker för hur man praktiskt konstruerar användargränssnitt till nya eller existerande system, inklusive databaskopplingar. Fokus ligger på den strukturella utvecklingen av gränssnitten. Även verktyg för att skapa gränssnitt, liksom metoder för att koppla databaser till ett grafiskt gränssnitt. Olika sätt att konstruera gränssnitt gås igenom via praktiska övningar.
+
+    Nyckelbegrepp: modell-vy-kontroll, trådade gränssnitt, avbrottsstyrning, klient-server, språkoberoende applikationer, designmönster, kortkommandon, actions, renderers, API.
+  instruction: Kursen är praktiskt inriktad vilket medför att stor del av kunskapen inhämtas via enskild
+    och gruppvis programmering.
+  assessment: |-
+    Muntlig och skriftlig redovisning av programmeringsuppgifter. Muntlig redovisning av och diskussion kring projektuppgift. Skriftliga inlämningsuppgifter samt aktivt deltagande i seminarier.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan ej ingå i examen tillsammans med 1MD002 Gränssnittsprogrammering I, 1MD029
+    Gränssnittsprogrammering med ett systemperspektiv eller 1MD034 Systemdesign med ett användarperspektiv.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38889
+  sha256: 6bd9cc2e6c6503f7ccde0802bd8947a16d177963037313f779b917d150e9c90d
+  id: '38889'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

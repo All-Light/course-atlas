@@ -1,0 +1,139 @@
+course: 1GE070
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Seismisk avbildning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för de grundläggande principerna för insamling och behandling av reflektions- och refraktionsseismiska
+    data
+- id: LO2
+  text: Applicera Snells lag för att lösa strålgångsproblemet
+- id: LO3
+  text: Använda eikonalekvationen vid seismisk migration
+- id: LO4
+  text: Förklara koncepten bakom samt tillämpa de olika migrationsteknikerna (Kirchhoff-migration, downward
+    continuation, fasskiftes-migration)
+- id: LO5
+  text: Behandla och analysera seismiska data med hjälp av MATLAB samt modifiera de källskript som används
+- id: LO6
+  text: Utvärdera modeller av seismiska våghastigheter framtagna genom inversion (tomografi) av refraktionsseismiska
+    data för flertydighet och ekvivalens av modellstrukturer
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 180 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och 45 hp fysik och
+    matematik. I båda fallen Kontinuummekanik inom geofysik, 5 hp, och minst 2,5 hp från Introduktion
+    till seismologi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 70.0
+          field: geovetenskap
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Kontinuummekanik inom geofysik
+          code: 1GE048
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Introduktion till seismologi
+          code: 1GE068
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 180 hp inklusive (1) 80 hp fysik och matematik eller (2) 70 hp geovetenskap och
+    45 hp fysik och matematik. I båda fallen Kontinuummekanik inom geofysik, 5 hp, och minst 2,5 hp från
+    Introduktion till seismologi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Redogöra för de grundläggande principerna för insamling och behandling av reflektions- och refraktionsseismiska data.
+    - Applicera Snells lag för att lösa strålgångsproblemet.
+    - Använda eikonalekvationen vid seismisk migration.
+    - Förklara koncepten bakom samt tillämpa de olika migrationsteknikerna (Kirchhoff-migration, downward continuation, fasskiftes-migration).
+    - Behandla och analysera seismiska data med hjälp av MATLAB samt modifiera de källskript som används.
+    - Utvärdera modeller av seismiska våghastigheter framtagna genom inversion (tomografi) av refraktionsseismiska data för flertydighet och ekvivalens av modellstrukturer.
+  content: Grunderna inom reflektions- och refraktionsseismik samt seismisk tomografi. Numeriska metoder
+    för filtrering av reflektionsseismiska data. Migration inklusive pre-stack-migration, dip moveout
+    (DMO), Radontransformer. Inversion av refraktionsseismiska löptider.
+  instruction: Föreläsningar, inlämningsuppgifter, problemlösning och datorberäkningar.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49442
+  sha256: 2a8ed09956177c3f7efcb445028431b7f6cb654857aef3a852165ddb752a3324
+  id: '49442'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.626
+      decision: provisional
+      reasons:
+      - score 0.626 < 0.85 (residual_ratio 0.216)

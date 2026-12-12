@@ -1,0 +1,116 @@
+course: 1TE654
+institution: uu
+lang: sv
+valid_from: 2023-HT
+variant: 2
+title: Hållfasthetslära
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-03-03'
+learning_outcomes:
+- id: LO1
+  text: förklara begreppen spänning och töjning i endimensionellt såväl som tredimensionellt tillstånd
+    samt kvantifiera inre krafter och deformation
+- id: LO2
+  text: förklara och tillämpa endimensionella såväl som tredimensionella materialmodeller för elastiska,
+    elastoplastiska och termoelastiska material
+- id: LO3
+  text: tolka och framställa symboliska framställningar av endimensionella bärverk under mekanisk last
+- id: LO4
+  text: bestämma inre krafter och deformation i stänger, fackverk, axlar, balkar och tunnväggiga tryckkärl
+- id: LO5
+  text: beräkna relevanta kriterier för realistiska dimensioneringsproblem, med syfte att undvika plastisk
+    deformation samt elastisk instabilitet
+modules:
+- name: Skriftlig tentamen
+  credits: 4.5
+- name: Laboration
+  credits: 0.5
+prerequisites:
+  text: 30 hp inom teknik/naturvetenskap. Kurserna Envariabelanalys och Mekanik baskurs ska vara genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: 30 hp inom teknik/naturvetenskap. Kurserna Envariabelanalys och Mekanik baskurs
+    ska vara genomgångna.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara begreppen spänning och töjning i endimensionellt såväl som tredimensionellt tillstånd samt kvantifiera inre krafter och deformation,
+    - förklara och tillämpa endimensionella såväl som tredimensionella materialmodeller för elastiska, elastoplastiska och termoelastiska material,
+    - tolka och framställa symboliska framställningar av endimensionella bärverk under mekanisk last,
+    - bestämma inre krafter och deformation i stänger, fackverk, axlar, balkar och tunnväggiga tryckkärl,
+    - beräkna relevanta kriterier för realistiska dimensioneringsproblem, med syfte att undvika plastisk deformation samt elastisk instabilitet.
+  content: Denna grundläggande kurs i hållfasthetslära ger en introduktion till analys av spänning och
+    töjning i fasta material under elastisk deformation. Fokus läggs på undersökning av ett antal fundamentala
+    strukturelement såsom exempelvis stänger, axlar och balkar under olika typer av belastning. I analysen
+    tillämpas både endimensionell och tredimensionell metod. I kursen ingår inte analys av plastisk deformation,
+    men däremot dimensionering för att undvika densamma.
+  instruction: Föreläsningar, räkneövningar, seminarier, laboration.
+  assessment: |-
+    Skriftlig tentamen (4,5 hp). Laboration (0,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48636
+  sha256: 1c0029b1077b69df8ce6f6f9d2143fb37d609295fa7a8f4bc9bb510212cf6215
+  id: '48636'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.825
+      decision: provisional
+      reasons:
+      - score 0.825 < 0.85 (residual_ratio 0.083)

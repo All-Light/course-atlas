@@ -1,0 +1,122 @@
+course: 1TD184
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Optimeringsmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: formulera problemställningar från teknik och naturvetenskap som optimeringsproblem
+- id: LO2
+  text: formulera fundamentala optimeringsproblem som linjära program
+- id: LO3
+  text: beskriva och förklara idén bakom de algoritmer som ingår i kursen
+- id: LO4
+  text: förklara och tillämpa grundläggande begrepp inom optimeringsområdet såsom konvexitet, baslösningar,
+    extrempunkter, dualitet, konvergenshastighet, Lagrangian, KKT-villkor
+- id: LO5
+  text: välja lämplig numerisk metod för olika klasser av optimeringsproblem med utgångspunkt från metodernas
+    fördelar och begränsningar för olika problem
+- id: LO6
+  text: använda programvara för lösning av optimeringsproblem inom olika tillämpningsområden
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive matematik 30 hp, Programmeringsteknik I och Beräkningsvetenskap II eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive matematik 30 hp, Programmeringsteknik I och Beräkningsvetenskap
+    II eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - formulera problemställningar från teknik och naturvetenskap som optimeringsproblem;
+    - formulera fundamentala optimeringsproblem som linjära program;
+    - beskriva och förklara idén bakom de algoritmer som ingår i kursen;
+    - förklara och tillämpa grundläggande begrepp inom optimeringsområdet såsom konvexitet, baslösningar, extrempunkter, dualitet, konvergenshastighet, Lagrangian, KKT-villkor;
+    - välja lämplig numerisk metod för olika klasser av optimeringsproblem med utgångspunkt från metodernas fördelar och begränsningar för olika problem;
+    - använda programvara för lösning av optimeringsproblem inom olika tillämpningsområden
+  content: |-
+    Exempel på optimeringsproblem för operationsanalys och för tekniska, naturvetenskapliga och finansiella tillämpningar. Formulering av problemställningar från dessa områden som optimeringsproblem. Linjära program (LP), omformuleringar. Simplexmetoden för LP, dualitet och komplementaritet för LP.
+
+    Konvexitet och optimalitet. Optimalitetsvillkor för obegränsad optimering. Numeriska metoder för obegränsad optimering: Newtons metod, Steepest descent (brantaste lutningsmetoden), och kvasi-Newtonmetoder. Metoder för att garantera descentriktningar, linjesökning. Icke-linjära minstakvadratmetoder (Gauss-Newton).
+
+    Optimalitetsvillkor för optimering med bivillkor (KKT villkor). Orientering om metoder för optimering med bivillkor (straff- och barriärmetoder).
+
+    Den programvara som används är MATLAB inklusive Optimisation Toolbox.
+  instruction: Föreläsningar, laborationer och inlämningsuppgifter.
+  assessment: Skriftlig tentamen (3 hp). Inlämningsuppgifter (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28250
+  sha256: a7845610b40032c5eaf6952d37787dad13f07dffd1ffd754802454a9e5c93ec8
+  id: '28250'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

@@ -1,0 +1,127 @@
+course: 1RT999
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Introduktion till processreglering
+credits: 4.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-05-10'
+learning_outcomes:
+- id: LO1
+  text: definiera grundläggande reglertekniska begrepp
+- id: LO2
+  text: analysera linjära system utgående från deras överföringsfunktion
+- id: LO3
+  text: implementera en digital PID-regulator med hänsyn till praktiska begränsningar
+- id: LO4
+  text: beskriva och använda empiriska metoder för trimning av PID-regulatorer
+- id: LO5
+  text: motivera och använda olika reglerstrategier
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp med minst 90 hp inom teknik/naturvetenskap, varav 20 hp matematik
+    samt en grundkurs i programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 90 hp inom teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp med minst 90 hp inom teknik/naturvetenskap,
+    varav 20 hp matematik samt en grundkurs i programmering. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med kursen är att ge en beskrivning av reglertekniska metoder och problem som är vanligt förekommande i industrin med tonvikt på processindustrin.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - definiera grundläggande reglertekniska begrepp,
+    - analysera linjära system utgående från deras överföringsfunktion,
+    - implementera en digital PID-regulator med hänsyn till praktiska begränsningar,
+    - beskriva och använda empiriska metoder för trimning av PID-regulatorer,
+    - motivera och använda olika reglerstrategier.
+  content: |-
+    Grundläggande begrepp: System och signaler, återkoppling, stabilitet, statisk förstärkning.
+
+    Matematisk beskrivning av linjära dynamiska system: impulssvar, stegsvar, överföringsfunktion, Bodediagram.
+
+    Digital implementering av PID-regulatorn där hänsyn tas till praktiska aspekter såsom integratoruppvridning, stötfri övergång mellan manuell och automatisk drift, börvärdesviktning, val av samplingshastighet, och bruskänslighet.
+
+    Inställningsmetoder för PID-regulatorn baserat på enkla experiment och estimerade processmodeller. Utvärdering av reglerprestanda.
+
+    Reglerstrategier: Framkoppling, kaskadreglering och parameterstyrning. Orientering om andra vanligt förekommande reglerstrategier.
+
+    Reglertekniska lösningar för en specifik industriell process.
+  instruction: Föreläsningar, lektioner och datorövningar.
+  assessment: |-
+    Inlämningsuppgifter med muntlig och skriftlig redovisning.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning
+  other_directives: Kursen har till stor del överlappande innehåll med kurserna Processreglering (1RT002),
+    Reglerteknik I (1RT490) och Introduktion till datorbaserade reglersystem (1RT485) och kan inte tillgodoräknas
+    i en examen tillsammans med någon av dessa.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45183
+  sha256: a055f4cb3d6e663a65504ee653c5faf40f3fc73cb4cc034c54920296f38a77f0
+  id: '45183'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.588
+      decision: review
+      reasons:
+      - score 0.588 < 0.85 (residual_ratio 0.241)

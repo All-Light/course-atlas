@@ -1,0 +1,124 @@
+course: 1MS014
+institution: uu
+lang: sv
+valid_from: 2008-HT
+variant: 3
+title: Tidsserieanalys
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Finansiell matematik
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-12-15'
+learning_outcomes:
+- id: LO1
+  text: känna till stationära tidsserier och autokorrelationen för en tidsserie, samt kunna skatta autokorrelation
+    baserat på en observerad tidsserie
+- id: LO2
+  text: känna till metoder för skattning av trend och säsongsvariation i en tidsserie
+- id: LO3
+  text: vara förtrogen med några vanliga tidseriemodeller, särskilt ARIMA-processer
+- id: LO4
+  text: kunna skatta parametrarna i ARIMA-processer och känna till hur den anpassade modellens giltighet
+    kan testas
+- id: LO5
+  text: kunna göra prediktioner, särskilt för ARIMA-processer
+- id: LO6
+  text: känna till grunderna i spektralteori samt kunna skatta spektraltäthet
+- id: LO7
+  text: ha grundläggande kunskaper om multivariata modeller, Kalman-filter och icke-linjära modeller såsom
+    ARCH- och GARCH-modeller
+- id: LO8
+  text: kunna använda någon statistisk mjukvara till att analysera och anpassa en modell till en tidsserie
+prerequisites:
+  text: 120 högskolepoäng inklusive Inferensteori, alternativt inklusive Sannolikhet och statistik och
+    Stokastisk modellering
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+sections:
+  entry_requirements: 120 högskolepoäng inklusive Inferensteori, alternativt inklusive Sannolikhet och
+    statistik och Stokastisk modellering
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - känna till stationära tidsserier och autokorrelationen för en tidsserie, samt kunna skatta autokorrelation baserat på en observerad tidsserie;
+
+    - känna till metoder för skattning av trend och säsongsvariation i en tidsserie;
+
+    - vara förtrogen med några vanliga tidseriemodeller, särskilt ARIMA-processer;
+
+    - kunna skatta parametrarna i ARIMA-processer och känna till hur den anpassade modellens giltighet kan testas;
+
+    - kunna göra prediktioner, särskilt för ARIMA-processer;
+
+    - känna till grunderna i spektralteori samt kunna skatta spektraltäthet;
+
+    - ha grundläggande kunskaper om multivariata modeller, Kalman-filter och icke-linjära modeller såsom ARCH- och GARCH-modeller;
+
+    - kunna använda någon statistisk mjukvara till att analysera och anpassa en modell till en tidsserie.
+  content: Stationäritet. ARIMA-processer. Modellanpassning, Box-Jenkins metod. Prediktion. Säsongsmodeller.
+    Spektralteori, skattning av spektrum. Kalman-filter. ARCH- och GARCH-modeller. Mjukvara för analys
+    av tidsserier.
+  instruction: Föreläsningar, lektioner, räkneövningar och datorlaborationer.
+  assessment: Skriftligt prov (8 poäng) vid kursens slut samt inlämningsuppgifter och datorlaborationer
+    (2 poäng) under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18478
+  sha256: 93e1bc529fe94d2e70b570e4f70093345b8e2d012f550561ec331f0695d59b17
+  id: '18478'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

@@ -1,0 +1,118 @@
+course: 2HR123
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Beskattningsrätt
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Handelsrätt
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-02-19'
+learning_outcomes:
+- id: LO1
+  text: ha förvärvat grundläggande kunskaper i svensk skattelagstiftning och rättspraxis och förstå betydelsen
+    av innehållet i detta
+- id: LO2
+  text: kunna analysera de skatterättsliga problemen i en given situation
+- id: LO3
+  text: kunna presentera lösningar som leder fram till en riktig skattekostnad för ett företag
+modules:
+- name: Tentamen
+  credits: 15.0
+prerequisites:
+  text: Handelsrättslig översiktskurs, 15 hp, eller grundläggande juridiska studier om 15 hp vid svenskt
+    universitet eller högskola, samt 30 hp företagsekonomi eller motsvarande redovisningskunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Handelsrättslig översiktskurs
+          candidates:
+          - 2HR114
+          - 2HR214
+          credits: 15.0
+        - kind: credits
+          min: 15.0
+          field: vid svenskt universitet
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: företagsekonomi
+    equivalent_ok: true
+sections:
+  entry_requirements: Handelsrättslig översiktskurs, 15 hp, eller grundläggande juridiska studier om 15
+    hp vid svenskt universitet eller högskola, samt 30 hp företagsekonomi eller motsvarande redovisningskunskaper.
+  learning_outcomes: |-
+    Kursen skall utveckla studenternas förmåga att självständigt kunna lösa skatterättsliga problem för såväl aktiebolag som enskilda näringsidkare och löntagare.
+
+    Efter genomgången kurs förväntas studenterna:
+
+    - ha förvärvat grundläggande kunskaper i svensk skattelagstiftning och rättspraxis och förstå betydelsen av innehållet i detta.
+    - kunna analysera de skatterättsliga problemen i en given situation.
+    - kunna presentera lösningar som leder fram till en riktig skattekostnad för ett företag.
+  content: |-
+    Huvudvikten av kursen är lagd på studium av betydelsefulla stadganden i den svenska skattelagstiftningen. Företagsbeskattning intar en central plats i kursen. I viss utsträckning uppmärksammas rättspraxis. Den indirekta beskattningen, sociala avgifter, internationell beskattning, taxeringsförfarandet och skattebetalningsreglerna samt skattestraffrättsliga bestämmelser behandlas översiktligt.
+
+    Ett inledande avsnitt behandlar skatterättens olika begrepp och definitioner. Därefter genomgås inkomstslagen - tjänst, kapital och näringsverksamhet - varvid grundläggande karaktäristika för vart och ett av inkomstslagen studeras. Vidare tas särskilda beskattningsfrågor upp för genomgång och analys såsom fåmansföretagsbeskattningsreglerna, koncernbeskattningsreglerna, mervärdesskatten och den internationella skatterätten.
+  instruction: |-
+    Undervisningen bedrivs i form av föreläsningar med teoretisk genomgång och gruppövningar med praktiska tillämpningsmoment samt tillämpningsseminarier.
+
+    Till stor del är undervisningen upplagd med självstudier utifrån problembaserat övningsmaterial och med tillgång till "konsulterande" lärare.
+  assessment: |-
+    Tentamen, 15 hp.
+
+    Betygskriterier redovisas i studiehandledningen, eller motsvarande informationsdokument, som är tillgänglig vid start av ett kurstillfälle. Kursbetyg ges som underkänd (U), godkänd (G) eller väl godkänd (VG). Eventuella bonuspoäng, som kan komplettera tentamensresultatet, meddelas i anslutning till respektive kurstillfälle. Om bonuspoäng meddelats får dessa endast tillgodoräknas vid kurstillfällets ordinarie tentamen samt omtentamen.
+
+    Uppsala universitet accepterar inte fusk och plagiat. Studenter som misstänks vara inblandade i någon form av fusk och/eller plagiat anmäls till universitetets disciplinnämnd. De disciplinära åtgärderna är varning och avstängning från studier under en begränsad tid.
+
+    OBS Endast avslutad kurs kan ingå i examen.
+  other_directives: Inga obligatoriska moment.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32651
+  sha256: 1ec510242dbdecafe1d182718e9d5ffe3cf5e6261f1a8bac768a43ec5b32ae98
+  id: '32651'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.2)

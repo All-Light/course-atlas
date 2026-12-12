@@ -1,0 +1,127 @@
+course: 1KB103
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Analytisk kemi med mätvärdesbehandling och kemometri
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Kemi
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-04-18'
+modules:
+- name: Skriftlig tentamen under kursens gång och/eller i slutet av kursen, motsvarande
+  credits: 6.0
+- name: För godkännande krävs även godkänd laboratoriekurs och godkända inlämningsuppgifter motsvarande
+  credits: 4.0
+prerequisites:
+  text: Kemiska principer I/Grundläggande kemi, 10 hp, Organisk kemi I, 10 hp, Oorganisk kemi I, 10 hp,
+    Biokemi I, 5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Grundläggande kemi
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Organisk kemi I
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Oorganisk kemi I
+          code: 1KB208
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Biokemi I
+          code: 1KB408
+          credits: 5.0
+sections:
+  entry_requirements: Kemiska principer I/Grundläggande kemi, 10 hp, Organisk kemi I, 10 hp, Oorganisk
+    kemi I, 10 hp, Biokemi I, 5 hp
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera och beskriva de steg som ingår i ett fullständigt analysförfarande
+    - redogöra för vanliga provtagningsmetoder för oorganiska och organiska föreningar samt beräkna nödvändig provstorlek och provantal i samband med provtagning
+    - redogöra för och använda uppslutnings- och upparbetningsmetoder för oorganiska och organiska föreningar
+    - redogöra för och använda analysmetoder baserade på vätske- och gaskromatografiska
+
+    metoder, elektroanalytiska metoder, metoder baserade på atomär och
+
+    molekylär spektroskopi och masspektrometri samt känna till lämpliga användningsområden för respektive metod
+    - redogöra för mätkvalitet vid kemiska bestämningar (mätosäkerhet, kvalitetskontroll) samt tillämpa relevanta statistiska metoder på kemiska mätdata.
+    - plan a och utvärda försök med flera påverkande faktorer
+
+    samt utnyttja multivariata data för klassificering och kalibrering
+    - tillämpa ovanstående moment inom läkemedels- och tillverkningsindustrin
+  content: |-
+    Analytisk metodik inklusive beaktande av kvalitetssäkring. Provtagning och provberedning. Kromatografiska metoder såsom GC och LC. Elektroanalytiska metoder (potentiometriska och voltammetriska tekniker). Atomär spektroskopi (AAS, AES). Molekylär spektroskopi (UV/VIS, fluorescens, kemiluminiscens). Masspektrometri.
+
+    Tillämpningar av univariat statistik. Kvalitetssäkring vid analytiskt arbete. Orientering om försöksplanering för modellering och optimering. Orientering om multivariata metoder för kalibrering och klassificering.
+
+    *Laborationer:* Laborationer belysande atomär spektroskopi, potentiometri, gaskromatografi och vätskekromatografi.
+
+    *Datorövningar:*Datorövningar med Excel för statistisk analys av mätdata. Kemometriska tillämpningar med Minitab och Unscrambler som robusthetstest, klassificering, multivariat kalibrering.
+  instruction: Föreläsningar, lektioner, laborationer och datorövningar.
+  assessment: Skriftlig tentamen under kursens gång och/eller i slutet av kursen, motsvarande 6 hp. För
+    godkännande krävs även godkänd laboratoriekurs och godkända inlämningsuppgifter motsvarande 4 hp.
+    Slutbetyget motsvarar en sammanvägning av resultaten på skriftliga prov och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24901
+  sha256: e58925c61c357e9f0571b683725f916e05eee9ce4e0d51d3e59d16659521011c
+  id: '24901'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''redogöra för och använda analysmetoder baserade på vätske-
+        och gaskromatografisk'''
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.674
+      decision: provisional
+      reasons:
+      - score 0.674 < 0.85 (residual_ratio 0.118)

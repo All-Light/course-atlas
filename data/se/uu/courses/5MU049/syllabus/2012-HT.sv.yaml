@@ -1,0 +1,85 @@
+course: 5MU049
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Gehör 1
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1N
+grading: U-G
+decision:
+  by: martr101
+  'on': '2012-10-22'
+learning_outcomes:
+- id: LO1
+  text: gehörsmässigt kunna identifiera de musikaliska intervallen och i tonal musik vanligt förekommande
+    ackord
+- id: LO2
+  text: gehörsmässigt kunna notera kortare rytmiska och melodiska förlopp
+- id: LO3
+  text: kunna läsa enklare durmolltonala melodier från bladet
+prerequisites:
+  text: Ob1, A1
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Ob1, A1
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten
+
+    - gehörsmässigt kunna identifiera de musikaliska intervallen och i tonal musik vanligt
+
+    förekommande ackord
+
+    - gehörsmässigt kunna notera kortare rytmiska och melodiska förlopp
+
+    - kunna läsa enklare durmolltonala melodier från bladet
+  content: Gehörsövningar med inriktning på intervall, ackord, skalor och rytmer.
+  instruction: Webbaserad undervisning via lärplattformen PingPong.
+  assessment: Fullgjorda inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26442
+  sha256: 9d3abebace2d5a82855f32e8a123a3c96ed8db61292ee2261f0d6c43a6688edd
+  id: '26442'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

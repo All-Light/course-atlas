@@ -1,0 +1,125 @@
+course: 1ME408
+institution: uu
+lang: sv
+valid_from: 2008-VT
+title: Experimentell gränsskiktsmeteorologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-13'
+learning_outcomes:
+- id: LO1
+  text: beskriva det atmosfäriska gränsskiktets turbulenta struktur och dess energiflöden baserat på teorier
+    och experimentella resultat i mer detalj
+- id: LO2
+  text: vilka mätinstrument som vanligen används inom mikrometeorologi, hur de fungerar och hur dessa
+    bör placeras vid mätning
+- id: LO3
+  text: utföra turbulens- och profilmätningar
+- id: LO4
+  text: utvärdera turbulensmätningar m.h.a. eddy-korrelationsmetoden och spektral analys
+- id: LO5
+  text: kvantifiera skillnaden mellan olika filtreringsmetoder, trendkorrektioner och koordinattransformationer
+    som används vid utvärdering
+- id: LO6
+  text: tillämpa olika instrumentspecifika korrektioner
+modules:
+- name: Skriftligt prov
+  credits: 10.0
+- name: För godkänt krävs även godkända laborationer och hemuppgifter
+  credits: 5.0
+prerequisites:
+  text: |-
+    120 hp och Turbulens och mikrometeorologi 15 hp.
+
+    Kursen Miljömätteknik rekommenderas, men ej krav.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Turbulens och mikrometeorologi
+          code: 1ME405
+          credits: 15.0
+sections:
+  entry_requirements: |-
+    120 hp och Turbulens och mikrometeorologi 15 hp.
+
+    Kursen Miljömätteknik rekommenderas, men ej krav.
+  learning_outcomes: |-
+    Syftet med kursen är att förstå det turbulenta atmosfäriska gränsskiktet. Detta görs genom att kombinera turbulensteori med praktiska mätningar, vilka utvärderas och undersöks med olika metoder.
+
+    Efter kursen ska studenten kunna:
+
+    - beskriva det atmosfäriska gränsskiktets turbulenta struktur och dess energiflöden baserat på teorier och experimentella resultat i mer detalj.
+    - vilka mätinstrument som vanligen används inom mikrometeorologi, hur de fungerar och hur dessa bör placeras vid mätning.
+    - utföra turbulens- och profilmätningar.
+    - utvärdera turbulensmätningar m.h.a. eddy-korrelationsmetoden och spektral analys.
+    - kvantifiera skillnaden mellan olika filtreringsmetoder, trendkorrektioner och koordinattransformationer som används vid utvärdering.
+    - tillämpa olika instrumentspecifika korrektioner.
+  content: Fördjupad turbulensteori och resultat från mätexperiement i det atmosfäriska gränsskiktet.
+    Energiutbytet mellan atmosfär och jordytan, inklusive strålningsprocesser och inverkan av olika underlag.
+    Principer för turbulens- och profilmätningar av temperatur, vind, luftfuktighet och koldioxid. Utvärdering
+    av mätserier m.h.a. "eddy"-korrelationsmetoden och spektral analys till varianser, kovarianser, standadavvikelser
+    och högre ordningens moment som ingår i den turbulenta energibudgeten. Förståelse för inverkan av
+    olika typer av filtreringsmetoder, trendkorrektioner, koordinattransformationer (horisontella- och
+    vertikala) och instrumetspecifika korrektioner så som aerodynamisk påverkan av strömningen, korsvind-korrektion
+    och Webbkorrektion på utvärderade storheter. Spektralanalys av mätserier. Analys av mätdata m.h.a.
+    MATLAB.
+  instruction: Föreläsningar, laborationer och hemuppgifter.
+  assessment: Skriftligt prov (10 hp). För godkänt krävs även godkända laborationer och hemuppgifter (5
+    hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15369
+  sha256: b1916519de4d2b6e29f0a4823ade26e2cdbaf1378431db0a19356a57fd4be0f3
+  id: '15369'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

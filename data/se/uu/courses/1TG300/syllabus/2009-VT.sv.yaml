@@ -1,0 +1,115 @@
+course: 1TG300
+institution: uu
+lang: sv
+valid_from: 2009-VT
+title: Fasta tillståndets fysik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-16'
+learning_outcomes:
+- id: LO1
+  text: Förklara de grundläggande begrepp som används för att beskriva kristallina ämnens uppbyggnad och
+    fysikaliska egenskaper
+- id: LO2
+  text: Använda fysikaliska modeller för att utföra grundläggande beräkningar av fasta ämnens egenskaper
+- id: LO3
+  text: Sammanfatta ett laborativt arbete och dess teoretiska tolkning i en skriftlig rapport
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Godkänd laborationskurs
+  credits: 1.0
+prerequisites:
+  text: Flerdimensionell analys. Ordinära differentialekvationer. Transformmetoder. Termodynamik. Kvantfysik
+    eller Kvantmekanik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: Termodynamik
+          code: 1FA517
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+sections:
+  entry_requirements: Flerdimensionell analys. Ordinära differentialekvationer. Transformmetoder. Termodynamik.
+    Kvantfysik eller Kvantmekanik.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - Förklara de grundläggande begrepp som används för att beskriva kristallina ämnens uppbyggnad och fysikaliska egenskaper.
+    - Använda fysikaliska modeller för att utföra grundläggande beräkningar av fasta ämnens egenskaper.
+    - Sammanfatta ett laborativt arbete och dess teoretiska tolkning i en skriftlig rapport.
+  content: |-
+    Kristallens uppbyggnad: Gitter, kristallstruktur, reciprokt gitter, Brillouin zoner.
+
+    Diffraktion: Teori och experimentella metoder.
+
+    Gitterdynamik: Fononer, tillståndstäthet, specifikt värme, värmeledningsförmåga.
+
+    Elektronteori: Frielektronmodell, grundläggande bandteori, metaller, halvledare, elektrisk ledningsförmåga.
+
+    Laborationer: Halvledarfysik, Enkla bandstrukturmodeller.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Skriftlig tentamen vid kursens slut, 4 hp. Godkänd laborationskurs, 1 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18062
+  sha256: 2200ab41bb3c88caf3e16daa1896563bed49ec8081ac292a67904ed615a0bc1b
+  id: '18062'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

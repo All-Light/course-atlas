@@ -1,0 +1,124 @@
+course: 1MP024
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Gruvbrytningens utmaningar
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-10'
+learning_outcomes:
+- id: LO1
+  text: demonstrera professionellt beaktande och hanterande av faror kopplade till bergmekanik, seismicitet,
+    etc
+- id: LO2
+  text: uppvisa välgrundad insikt i förhållanden som uppkommer med ökat djup som ventilation, temperaturkontroll,
+    detektion av explosiva gaser och andra faktorer som påverkar gruvarbetarnas arbetsmiljö
+- id: LO3
+  text: kritiskt utvärdera tekniska och kompetensmässiga behov som måste fyllas för att bedriva fungerande
+    och säker gruvdrift
+- id: LO4
+  text: utvärdera ekonomiska utmaningar och miljömässiga faror från gruvverksamhet på stort djup
+modules:
+- name: Inlämninguppgifter
+  credits: 2.0
+- name: Aktiv medverkan i grupparbete och seminarier
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 2.0
+prerequisites:
+  text: 120 hp varav 90 hp inom teknik/naturvetenskap (fysik, kemi, biologi, matematik, geovetenskap,
+    datavetenskap, materialvetenskap) inklusive 15 hp matematik eller fysik. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 90 hp inom teknik/naturvetenskap (fysik, kemi, biologi, matematik,
+    geovetenskap, datavetenskap, materialvetenskap) inklusive 15 hp matematik eller fysik. Engelska 6.
+    (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - demonstrera professionellt beaktande och hanterande av faror kopplade till bergmekanik, seismicitet, etc.
+    - uppvisa välgrundad insikt i förhållanden som uppkommer med ökat djup som ventilation, temperaturkontroll, detektion av explosiva gaser och andra faktorer som påverkar gruvarbetarnas arbetsmiljö.
+    - kritiskt utvärdera tekniska och kompetensmässiga behov som måste fyllas för att bedriva fungerande och säker gruvdrift
+    - utvärdera ekonomiska utmaningar och miljömässiga faror från gruvverksamhet på stort djup
+  content: 'Gruvdrift på större djup kommer att bli vanligare i framtiden när grunda kol- och mineralresurser
+    förbrukats. Projektioner av global efterfrågan i framtiden och dess implikationer för gruvbrytning.
+    Översikt av pågående gruvbrytning på stort djup från olika delar av världen. Bergsmekanik och beräkningar
+    av stressbelastningar, spänningsfält och bergmassors påverkan, inducerad seismicitet. Identifikation
+    av seismogena strukturer. Katastrofala händelser inom bergteknik på stort djup: bergsprickors deformationer,
+    höga temperaturer, etc. Strategier för att hantera, säkra och konstruera på stort djup. Stigande temperaturer
+    med ökat djup, ventilation och kylbehov. Lämpliga förhållanden för god arbetsmiljö och hur de nås
+    på stora djup. Utveckling av automatiserad gruvteknik och automatiseringens framtidsutsikter.'
+  instruction: Föreläsningar, seminarier, fallstudier och praktiska övningar.
+  assessment: |-
+    Inlämninguppgifter (2 hp), aktiv medverkan i grupparbete och seminarier (1 hp), skriftlig tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49410
+  sha256: f7ebca5726e20c7cf6f01efea159c98d73b0ad8e9cda17e832763447e1b5bf52
+  id: '49410'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.283
+      decision: review
+      reasons:
+      - score 0.283 < 0.85 (residual_ratio 0.444)

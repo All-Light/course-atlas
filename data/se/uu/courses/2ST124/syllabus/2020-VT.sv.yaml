@@ -1,0 +1,104 @@
+course: 2ST124
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: Kausal inferens
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Statistik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-09-10'
+prerequisites:
+  text: 120 hp inklusive 90 hp statistik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: statistik
+sections:
+  entry_requirements: 120 hp inklusive 90 hp statistik.
+  learning_outcomes: |-
+    En student som gått utbildningen skall:
+
+    vara väl förtrogen med det teoretiska ramverket för potentiella utfall för kausal inferens och användandet av strukturella modeller (riktade acykliska grafer),
+
+    erhålla en fördjupad förståelse av de antaganden som ligger till grund för kausal inferens med experimentella data och observationsdata,
+
+    bemästra teori som presenteras för att skatta kausala parametrar i randomiserade försök och observationsstudier,
+
+    kunna skatta kausala effekter med de parametriska och icke/semiparametriska estimatorer som presenterats under kursen,
+
+    kunna utföra känslighetsanalys på skattningar av en kausal effekt.
+  content: |-
+    Potentiella utfall, teori och antaganden
+
+    Fisher's exakta test och Neymans metod i randomiserade experiment
+
+    Estimatorer av en kausal effekt, propensity score - modellbygnad, stratifiering och matchning
+
+    Variansskattning
+
+    Skattning av kausala effekter med instrumentvariabler
+
+    Riktade acykliska grafer (kausala), konstruktion, användning och tolkning
+
+    Medieringsanalys - parametrar - estimatorer
+
+    Känslighetesanalys och gränser
+  instruction: Undervisning ges i form av föreläsningar och datorövningar.
+  assessment: Examinationen sker genom ett skriftligt prov i slutet av kursen och/eller genom skriftlig
+    och/eller muntlig redovisning av inlämningsuppgifter.
+  other_directives: Kursen ingår i masterprogrammet i statistik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=41152
+  sha256: 361ffc72a582ce9bebe38d93d5b36fb6c50044663f7b28b0735fce918847f383
+  id: '41152'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

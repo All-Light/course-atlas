@@ -1,0 +1,146 @@
+course: 5RY016
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Ryska C111
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Ryska
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Språkvetenskapliga fakultetsnämnden
+  'on': '2007-11-08'
+learning_outcomes:
+- id: LO1
+  text: väsentligt ha utvecklat sina kommunikativa och lingvistiska färdigheter
+- id: LO2
+  text: i tal och skrift kunna uttrycka sig på idiomatisk ryska
+- id: LO3
+  text: ledigt kunna använda ett centralt ryskt ordförråd i såväl tal som skrift
+prerequisites:
+  text: Minst 22,5 högskolepoäng på Ryska B vari skall ingå delkurserna grammatik och språkfärdighet.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Ryska B
+          code: 5RY005
+sections:
+  entry_requirements: Minst 22,5 högskolepoäng på Ryska B vari skall ingå delkurserna grammatik och språkfärdighet.
+  learning_outcomes: |-
+    Utbildningen syftar till att ge god och allsidig praktisk språkfärdighet och ytterligare ökade teoretiska kunskaper om ryska språket.
+
+    Efter avslutad kurs ska studenten:
+
+    - väsentligt ha utvecklat sina kommunikativa och lingvistiska färdigheter
+
+    - i tal och skrift kunna uttrycka sig på idiomatisk ryska
+
+    - ledigt kunna använda ett centralt ryskt ordförråd i såväl tal som skrift
+  content: |-
+    Kursen består av följande två delkurser:
+
+    Delkurs 1: Grammatik, 7,5 hp
+
+    Delkursen innehåller fördjupning i rysk formlära, syntax och ordbildning samt rysk grammatisk terminologi.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha goda kunskaper i rysk syntax
+
+    - ha mycket goda kunskaper i rysk morfologi
+
+    - vara förtrogen med rysk grammatisk terminologi
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen och/eller genom ett skriftligt slutprov.
+
+    Delkurs 2: Språkfärdighet (muntlig och skriftlig), 7,5 hp
+
+    Skriftlig språkfärdighet
+
+    Kursen ger goda färdigheter i att i skrift tillämpa ryska språkets formlära och syntax. Intensiv träning i att tala och uppfatta ryska. Översättning från svenska till ryska samt fri skrivning.
+
+    Efter avslutad kurs ska studenten kunna:
+
+    - argumentera för eller emot en ståndpunkt i skrift
+
+    - översätta något mer avancerade texter från svenska till ryska
+
+    - utforma egna texter av olika karaktär
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen och genom ett skriftligt slutprov.
+
+    Muntlig språkfärdighet
+
+    Kursen innehåller intensiv träning i att tala och uppfatta ryska.
+
+    Efter avslutad kurs ska studenten:
+
+    - ha utökat sin kunskap om formellt och informellt tal
+
+    - kunna oförberett hantera de vanligaste spontant uppkomna situationerna vid kontakt med språkområdet, såväl i den vardagliga, som den offentliga sfären
+
+    - kunna initiera, genomföra och avsluta ett samtal i givna ämnen
+
+    - nyanserat kunna redogöra för egna upplevelser och resonera kring en artikel, bok eller film
+
+    - kunna argumentera för eller emot en ståndpunkt i tal
+
+    Kunskapskontroll sker fortlöpande i samband med undervisningen.
+  instruction: Undervisning består av föreläsnings-, övnings- och examinationsmoment. Studentens självständiga
+    lärandeaktiviteter är av avgörande vikt för måluppfyllelsen på kursen.
+  assessment: |-
+    Studenterna visar resultatet av sitt lärande genom en kombination av examinerande moment. Dessa moment kan vara muntliga eller skriftliga (se under varje delkurs).
+
+    För betyget Väl godkänd på hela kursen krävs att detta betyg erhållits på båda delkurserna.
+  other_directives: Kursen får ej medtagas i examen som fristående kurs om motsvarande moment lästs inom
+    annan kurs som ingår i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15530
+  sha256: 6f538375f73515deece420390b17fa5335e460b71e989227d03d8b088cc6b9f4
+  id: '15530'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1: Grammatik'''
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

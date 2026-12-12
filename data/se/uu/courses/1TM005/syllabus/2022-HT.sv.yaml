@@ -1,0 +1,138 @@
+course: 1TM005
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Teknik i extrema miljöer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: beskriva de problem som modern teknik i allmänhet och elektroniska komponenter, kretsar och system
+    i synnerhet utsätts för i extrema miljöer såsom strålning, vibrationer, temperaturvariationer och
+    fukt, samt kritiskt reflektera över hur dessa problem kan motverkas
+- id: LO2
+  text: analysera vilka negativa effekter joniserande fotoner och partiklar har på halvledarkomponenter
+- id: LO3
+  text: analysera vilken långsiktig inverkan extrema miljöer har på teknik, från komponent- till systemnivå
+- id: LO4
+  text: välja sätt att motverka strålningsskador på halvledarkomponenter och elektronik
+- id: LO5
+  text: karakterisera olika halvledarkomponenters beteende då de används i extrema miljöer
+- id: LO6
+  text: analysera för- och nackdelar med att använda högtemperaturmaterial för halvledare, passiver och
+    substrat
+- id: LO7
+  text: övergripande beskriva olika rymdmiljöer i solsystemet och vilka faror de utgör för rymdteknik
+- id: LO8
+  text: förklara vad som skiljer traditionell och modern rymdteknik både från varandra och från den som
+    används på jorden
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 3.5
+- name: Redovisning av laborationer och miniprojekt
+  credits: 1.5
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive Signaler och system samt Elektronik I/Analog elektronik.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Signaler och system
+          code: 1TE661
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+        - kind: course
+          title: Analog elektronik
+          code: 1TE770
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive Signaler och system samt Elektronik
+    I/Analog elektronik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de problem som modern teknik i allmänhet och elektroniska komponenter, kretsar och system i synnerhet utsätts för i extrema miljöer såsom strålning, vibrationer, temperaturvariationer och fukt, samt kritiskt reflektera över hur dessa problem kan motverkas,
+    - analysera vilka negativa effekter joniserande fotoner och partiklar har på halvledarkomponenter,
+    - analysera vilken långsiktig inverkan extrema miljöer har på teknik, från komponent- till systemnivå,
+    - välja sätt att motverka strålningsskador på halvledarkomponenter och elektronik,
+    - karakterisera olika halvledarkomponenters beteende då de används i extrema miljöer,
+    - analysera för- och nackdelar med att använda högtemperaturmaterial för halvledare, passiver och substrat,
+    - övergripande beskriva olika rymdmiljöer i solsystemet och vilka faror de utgör för rymdteknik,
+    - förklara vad som skiljer traditionell och modern rymdteknik både från varandra och från den som används på jorden.
+  content: Inverkan av extrema omgivningar på modern teknik i allmänhet och elektronik i synnerhet. Extremt
+    syftar här på miljöer där parametrar som strålning, tryck, temperatur, kemisk korrosivitet och elektromagnetiska
+    störningar kraftigt överstiger gränsen för vad vanlig teknik förväntas hantera. Exempel från rymden,
+    djuphavet, polarregionerna och människokroppen, med tyngdpunkt på den förstnämnda. Introduktion till
+    rymdteknik och rymdväder med fokus på strålning och temperatur. Joniserande strålnings inverkan på
+    elektroniska komponenter. Kvalitet och tillförlitlighet hos rymdelektronik. Metoder att motverka strålningsskador.
+  instruction: Föreläsningar, lektioner, laborationer och miniprojekt.
+  assessment: |-
+    Skriftlig tentamen vid kursens slut (3,5 hp) samt redovisning av laborationer och miniprojekt (1,5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1FA259 Elektronik i extrema
+    miljöer eller 1RF103 Elektronik i rymden.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45834
+  sha256: 282919a0a883f290688f2f73e9f813c2b2d9340897a61b34f113c98589c6241d
+  id: '45834'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

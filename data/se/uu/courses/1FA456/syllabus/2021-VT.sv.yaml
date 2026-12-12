@@ -1,0 +1,121 @@
+course: 1FA456
+institution: uu
+lang: sv
+valid_from: 2021-VT
+title: Reaktorfysik med Python
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-02'
+learning_outcomes:
+- id: LO1
+  text: inom området reaktorfysik och kärnfysik lösa relevanta problem med hjälp av Python och skriftligt
+    redovisa dessa lösningar i form av väl kommenterad kod och rapporter
+- id: LO2
+  text: simulera reaktorfysikaliska förlopp och schematiskt designa kärntekniska system i beräkningsmiljö
+    samt motivera de antaganden och val som gjorts
+- id: LO3
+  text: förklara kärn- och reaktorfysikaliska förlopp av relevans för reaktorapplikationer
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive 30 hp fysik och 5 hp programmering. Kärnfysik eller
+    Modern fysik rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+        - kind: course
+          title: Modern fysik
+          code: 1TE078
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive 30 hp fysik och 5 hp programmering.
+    Kärnfysik eller Modern fysik rekommenderas. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - inom området reaktorfysik och kärnfysik lösa relevanta problem med hjälp av Python och skriftligt redovisa dessa lösningar i form av väl kommenterad kod och rapporter,
+    - simulera reaktorfysikaliska förlopp och schematiskt designa kärntekniska system i beräkningsmiljö samt motivera de antaganden och val som gjorts,
+    - förklara kärn- och reaktorfysikaliska förlopp av relevans för reaktorapplikationer.
+  content: |-
+    Reaktorrelevant kärnfysik: radioaktivt sönderfall, neutrontvärsnitt, neutroninducerade kärnreaktioner, kinematik, reaktionshastighet,fission, transmutation, neutronspektrum
+
+    Reaktorfysik: neutroncykeln, fyrfaktorformeln, kriticitet, reaktivitet, reaktordesign, reaktordynamik inklusive reaktivitetsåterkoppling, kinetik, prompta och fördröjda neutroner, moderering, transienta förlopp, bridning, neutrontransport, neutrondiffusion, reaktorgifter, utbränning
+
+    Numerisk beräkningsmiljö: Python, Jupyter Notebook och Monte Carlo koder (t.ex. OpenMC).
+  instruction: Föreläsningar, handledning av inlämningsuppgifter kopplade till datorlaborationer.
+  assessment: |-
+    Inlämningsuppgifter. Muntligt prov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=43868
+  sha256: 1122048d5c33194fe1d388005e291c7ac682494bf9d75e19a44c578c313ea0b8
+  id: '43868'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.637
+      decision: provisional
+      reasons:
+      - score 0.637 < 0.85 (residual_ratio 0.208)

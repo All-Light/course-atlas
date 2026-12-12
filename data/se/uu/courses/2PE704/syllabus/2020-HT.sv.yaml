@@ -1,0 +1,104 @@
+course: 2PE704
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: 'Barndom: Socialisationsprocesser och vardagspraktiker'
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Pedagogik
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-12-05'
+learning_outcomes:
+- id: LO1
+  text: Kunna jämföra och kritiskt granska olika teorier om barns utveckling och socialisation
+- id: LO2
+  text: Kunna förstå betydelsen av olika sociala och moraliska ordningar för barns socialisationsprocesser
+- id: LO3
+  text: Kunna relatera barns socialisationsprocesser till olika sociala, kulturella och institutionella
+    sammanhang
+- id: LO4
+  text: Kunna definiera och i förhållande till både teori och empiri använda centrala begrepp som socialisation,
+    vardagspraktik, interaktion, agentskap och kontext
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp. Dessutom krävs kunskaper i svenska och engelska motsvarande
+    vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Examen på grundnivå om minst
+          unresolved: true
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp. Dessutom krävs kunskaper i svenska och engelska
+    motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten
+
+    - Kunna jämföra och kritiskt granska olika teorier om barns utveckling och socialisation
+    - Kunna förstå betydelsen av olika sociala och moraliska ordningar för barns socialisationsprocesser
+    - Kunna relatera barns socialisationsprocesser till olika sociala, kulturella och institutionella sammanhang
+    - Kunna definiera och i förhållande till både teori och empiri använda centrala begrepp som socialisation, vardagspraktik, interaktion, agentskap och kontext
+  content: |-
+    - Socialisation och uppfostran i olika samhällsinstitutioner såsom familj, förskola och skola
+    - Socialisationsprocesser i kamratgruppsinteraktion
+    - Språksocialisation i barns vardagsliv
+    - Centrala begrepp såsom barns vardagliga praktiker, socialisationsprocesser, interaktion, kamratkultur och agentskap
+    - Sociala och moraliska ordningar i barns vardagspraktiker
+    - Barns agentskap i socialisationsprocesser
+  instruction: Undervisningen kan bestå av föreläsningar, grupparbeten, workshops och seminarier.
+  assessment: |-
+    Kursen examineras genom skriftligt prov samt muntliga eller skriftliga redovisningar.
+
+    Examination kan förekomma kontinuerligt under kursen. För godkänt betyg fordras att samtliga uppgifter fullgjorts med godkänt resultat. Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42219
+  sha256: 9b9dc3fa40d89bd7fc3e58068612be36072d8422a5de91a1dad6b38fa72b2e6f
+  id: '42219'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.4
+      decision: review
+      reasons:
+      - score 0.4 < 0.85 (residual_ratio 0.333)

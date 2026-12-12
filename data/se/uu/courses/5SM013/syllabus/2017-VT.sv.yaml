@@ -1,0 +1,101 @@
+course: 5SM013
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Samisk kultur och samiskt samhälle II
+credits: 7.5
+level:
+  cycle: first
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-08-31'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade kunskaper om samiska samhällsförhållanden idag
+- id: LO2
+  text: ha grundläggande kunskaper om samtida samisk kultur
+- id: LO3
+  text: kunna sätta in samernas situation i ett minoritets- och urfolksperspektiv
+prerequisites:
+  text: Samisk kultur och samiskt samhälle, 7,5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Samisk kultur och samiskt samhälle
+          code: 5SM000
+          credits: 7.5
+sections:
+  entry_requirements: Samisk kultur och samiskt samhälle, 7,5 hp
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten:
+
+    • ha fördjupade kunskaper om samiska samhällsförhållanden idag
+
+    • ha grundläggande kunskaper om samtida samisk kultur
+
+    • kunna sätta in samernas situation i ett minoritets- och urfolksperspektiv
+  content: Kursen ger en fördjupning i det samiska samhällets nuvarande förhållanden och grundläggande
+    kunskap om nuvarande samisk kultur. Kursen ger också kännedom om samernas situation i ett minoritets-
+    och urfolksperspektiv.
+  instruction: Undervisningen består av föreläsnings-, övnings- och examinationsmoment. Studentens egna
+    lärandeaktiviteter är av avgörande vikt för arbetet på kursen.
+  assessment: |-
+    Examinationen sker både muntligt och skriftligt samt genom fortlöpande bedömning.
+
+    Som betyg används något av uttrycken Väl godkänd, Godkänd eller Underkänd.
+
+    Som fristående kurs ingår ett skriftligt arbete omfattande 2,5 hp.
+
+    Som delkurs i Nordsamiska B ingår 2,5 samisk dialektologi.
+  other_directives: |-
+    Kursen får ej medtas i examen tillsammans med baskurs Nordsamiska B.
+
+    Samiska tillhör ett biområde och kan ej utgöra huvudområde i en kandidatexamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33613
+  sha256: b9eac03f7da0c9f6f88a421777c61f4b437487e409d0b86a9d71bb5fc78db284
+  id: '33613'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 7.5'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

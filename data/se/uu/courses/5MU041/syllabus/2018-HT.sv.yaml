@@ -1,0 +1,85 @@
+course: 5MU041
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Renässanspolyfoni 1
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Musikvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-02-12'
+prerequisites:
+  text: Musikteori 1, 15 hp, eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Musikteori 1
+          code: 5MU026
+          credits: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Musikteori 1, 15 hp, eller motsvarande
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten:
+
+    kunna komponera tvåstämmiga kontrapunktiska stycken i olika 1500-talsstilar,
+
+    ha en grundläggande repertoarkännedom inom 1500-talets vokalpolyfoni
+  content: Grundläggande kurs i kontrapunkt i olika 1500-talsstilar
+  instruction: Undervisningen är webbaserad. Viss personlig handledning kan ges. Kursen kan läsas helt
+    på distans. Kurslitteratur är Peter Schuberts 'Modal Counterpoint, Renaissance Style', 2a utg. (OUP,
+    2008).
+  assessment: |-
+    I denna kurs tillämpas löpande examination i form av inlämningsuppgifter och övningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36225
+  sha256: 00d19b52e6a5b1fae1f39a10e5b5bbc1e71fee42357b24eccb37b78cbcfde13b
+  id: '36225'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

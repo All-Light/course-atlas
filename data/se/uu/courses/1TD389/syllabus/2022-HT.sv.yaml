@@ -1,0 +1,140 @@
+course: 1TD389
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Vetenskaplig visualisering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-02-14'
+learning_outcomes:
+- id: LO1
+  text: karakterisera egenskaper hos datamängder och de grafiska elementen i det visuella displaymediet
+- id: LO2
+  text: beskriva data- och processflödet för transformationen av data och information till visuella representationer
+- id: LO3
+  text: förklara visualiseringsmetoder och -tekniker för grafisk rendering av de vanligaste datatyperna
+- id: LO4
+  text: använda och utveckla interaktiv programvara för olika visualiseringstekniker
+- id: LO5
+  text: bedöma datorgenererade visualiseringar genom att använda designprinciper och teorier om det mänskliga
+    visuella systemet
+- id: LO6
+  text: identifiera lämpliga visualiseringsstrategier och motivera de valda metoderna
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Laborationer och inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Programmeringsteknik, 5 hp, och Beräkningsvetenskap II. Beräkningsvetenskap II
+    kan bytas ut mot Numeriska metoder och simulering, 5 hp, Beräkningsvetenskap, bryggningskurs, 5 hp,
+    eller Beräkningsvetenskap och analys, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Numeriska metoder och simulering
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+        - kind: course
+          title: Beräkningsvetenskap och analys
+          unresolved: true
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Programmeringsteknik, 5 hp, och Beräkningsvetenskap II. Beräkningsvetenskap
+    II kan bytas ut mot Numeriska metoder och simulering, 5 hp, Beräkningsvetenskap, bryggningskurs, 5
+    hp, eller Beräkningsvetenskap och analys, 10 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - karakterisera egenskaper hos datamängder och de grafiska elementen i det visuella displaymediet;
+    - beskriva data- och processflödet för transformationen av data och information till visuella representationer;
+    - förklara visualiseringsmetoder och -tekniker för grafisk rendering av de vanligaste datatyperna;
+    - använda och utveckla interaktiv programvara för olika visualiseringstekniker;
+    - bedöma datorgenererade visualiseringar genom att använda designprinciper och teorier om det mänskliga visuella systemet;
+    - identifiera lämpliga visualiseringsstrategier och motivera de valda metoderna.
+  content: Klassificering av data och grafiska elementen i visuella representationer. Visualiseringsprocessens
+    flödesstruktur inklusive klassiska algoritmer för grafisk rendering. Visualiseringstekniker för diskreta
+    och kontinuerliga data (skalär-, vektor-, tensorfält) i 1D-, 2D- och 3D rumsliga domäner. Visualiseringstekniker
+    för oberoende kvantitativa observationer (mängder, proportioner, frekvenser, associationer), data
+    i flera kategorier och relationer. Relevanta aspekter av mänsklig visuell uppfattning och kognition.
+    Utvärderingsmetoder i visualisering.
+  instruction: Föreläsningar, laborationer och obligatoriska inlämningsuppgifter.
+  assessment: |-
+    Skriftligt prov (3 hp) samt laborationer och inlämningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45954
+  sha256: af604ef557df15453658fb78067f183a181cf24cc9a1a81bf8319ca06a781ca3
+  id: '45954'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.379
+      decision: review
+      reasons:
+      - score 0.379 < 0.85 (residual_ratio 0.314)

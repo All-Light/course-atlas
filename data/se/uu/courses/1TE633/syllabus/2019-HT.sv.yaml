@@ -1,0 +1,125 @@
+course: 1TE633
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Produktutveckling och design I
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva produktutvecklingsprocessen och redogöra för dess förutsättningar och villkor samt tillämpa
+    de vanligaste metoderna för kravhantering och konceptutveckling
+- id: LO2
+  text: utnyttja grundläggande skisstekniker för att kommunicera idéer
+- id: LO3
+  text: planera, genomföra och redovisa ett designprojekt
+- id: LO4
+  text: använda ett CAD-program för att konstruera produkter med rörliga delar och med hjälp av top-down
+    metodik
+- id: LO5
+  text: skapa avancerade solid- och ytmodeller
+- id: LO6
+  text: producera realistiska bilder och enkla animationer av en produkt
+- id: LO7
+  text: utnyttja ett PDM/PLM-system för att konstruera produkter
+modules:
+- name: Delpoäng ges för skissteknik och tillämpad design
+  credits: 3.0
+- name: Datorstödd produktutveckling och design
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+- name: Teoriseminarier
+  credits: 2.0
+prerequisites:
+  text: 45 hp inom ingenjörsutbildning, inklusive Datorstödd konstruktion/3D CAD. Konstruktionsmaterial,
+    Maskinelement, Mekanik och Tillverkningsteknik ska vara genomgångna.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: ingenjörsutbildning
+        - kind: course
+          title: Maskinelement
+          code: 1TE790
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+sections:
+  entry_requirements: 45 hp inom ingenjörsutbildning, inklusive Datorstödd konstruktion/3D CAD. Konstruktionsmaterial,
+    Maskinelement, Mekanik och Tillverkningsteknik ska vara genomgångna.
+  learning_outcomes: |-
+    Kursen syftar till att ge en helhetssyn på produktutvecklingsprocessen, inklusive grundläggande färdigheter i skissteknik samt förståelse för designens betydelse och fördjupade färdigheter i datorstött konstruktionsarbete.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva produktutvecklingsprocessen och redogöra för dess förutsättningar och villkor samt tillämpa de vanligaste metoderna för kravhantering och konceptutveckling,
+    - utnyttja grundläggande skisstekniker för att kommunicera idéer,
+    - planera, genomföra och redovisa ett designprojekt,
+    - använda ett CAD-program för att konstruera produkter med rörliga delar och med hjälp av top-down metodik,
+    - skapa avancerade solid- och ytmodeller,
+    - producera realistiska bilder och enkla animationer av en produkt,
+    - utnyttja ett PDM/PLM-system för att konstruera produkter.
+  content: |-
+    Industriell produktutveckling. Produktutvecklingsprocessen. Produktplanering. Hantering av kundkrav och tekniska specifikationer. Konceptutveckling och konceptval. Produktarkitektur.
+
+    Skissteknik: frihandsteckning, perspektiv, teckning och redigering. Tillämpad design med modellbygge. Avancerad solidmodellering och ytmodellering i 3D-CAD. Mekanisk rörelsesimulering, animering, fotorendering, top-down-design och ritningsgenerering. Tillämpat arbete med PDM/PLM-system. Som programvara används SolidWorks med tillhörande moduler.
+  instruction: Föreläsningar, övningar, inlämningsuppgifter, seminarier och projektarbete.
+  assessment: |-
+    Inlämningsuppgifter, aktivt deltagande i seminarier, praktisk tentamen och projektuppgift. Delpoäng ges för skissteknik och tillämpad design (3 hp), datorstödd produktutveckling och design (3 hp), inlämningsuppgifter (2 hp) samt teoriseminarier (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40435
+  sha256: 6d500763357ad4ff103b632421f622a44f378261a79d41782de32671d1e002e2
+  id: '40435'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.481
+      decision: review
+      reasons:
+      - score 0.481 < 0.85 (residual_ratio 0.312)

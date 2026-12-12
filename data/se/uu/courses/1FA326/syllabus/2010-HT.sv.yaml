@@ -1,0 +1,98 @@
+course: 1FA326
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Digital elektronikkonstruktion med VHDL
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Inbyggda system
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-16'
+learning_outcomes:
+- id: LO1
+  text: redogöra för VHDL-språkets syntax och beteende
+- id: LO2
+  text: använda moderna utvecklingsverktyg för att konstruera komplexa digitala kretsar
+- id: LO3
+  text: simulera och göra en syntes av omfattande konstruktioner i s.k. {två punkter} Field-Programmable
+    Gate Arrays (FPGA:er)
+prerequisites:
+  text: 120 hp inklusive grundläggande kurs i digitalteknik (speciellt tillståndsmaskiner) och programmering.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive grundläggande kurs i digitalteknik (speciellt tillståndsmaskiner)
+    och programmering.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för VHDL-språkets syntax och beteende
+    - använda moderna utvecklingsverktyg för att konstruera komplexa digitala kretsar
+    - simulera och göra en syntes av omfattande konstruktioner i s.k. {två punkter} Field-Programmable Gate Arrays (FPGA:er).
+  content: |-
+    - Introduktion: Genomgång av olika konstruktionsstilar och abstraktionsmetoder.
+    - VHDL: De språkliga aspekterna för modellering och specificering. VHDL-språkets abstraktionsnivåer. Komponenter (entity, architecture). Instansiering. Parallella uttryck (if, case wait, loop). Funktioner och Procedurer.
+    - Konstruktionsverktyg: Från enklare VHDL-editorer till grafiska editorer samt simulatorer och verktyg för syntetisering av VHDL-beskrivningar i FPGA-kretsar.
+    - Laborationer: Relaterade till grundläggande komponenter som används bl.a. i s.k. inbyggda system.
+    - Slutövning: Hur färdiga konstruktionsblock (s.k. IP:n) kan användas för att åstadkomma omfattande kretslösningar i FPGA:er och s.k. System on a Programmable Chip där en avancerad processor sätts samman och testas via programmering i C.
+    - Projekt: Ett relativt omfattande projekt i simulering och syntes för att åstadkomma en icke-trivial (industri-relevant) konstruktion i en FPGA.
+  instruction: Föreläsningar, lektioner, laborationer och projektarbete.
+  assessment: Projektarbete med rapport.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19708
+  sha256: 74ce5e01fb3f68084394eed74b476326a3cf2064a603f90ed73c4e170dcc81b9
+  id: '19708'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

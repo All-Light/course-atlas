@@ -1,0 +1,119 @@
+course: 1MB203
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Biologisk mångfald - mönster och processer
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-04-14'
+learning_outcomes:
+- id: LO1
+  text: exemplifiera organismernas anpassningar till miljöfaktorer
+- id: LO2
+  text: beskriva faktorer och processer som påverkar biologisk mångfald lokalt och globalt
+- id: LO3
+  text: redogöra för grundläggande teorier om artbildning, och exemplifiera organismvärldens mångfald
+    i ett fylogenetiskt perspektiv
+- id: LO4
+  text: redogöra för nyttan med biologisk mångfald och hur mänsklig aktivitet hotar den
+- id: LO5
+  text: diskutera hur bioteknologiska tillämpningar kan påverka den biologiska mångfalden
+- id: LO6
+  text: sammanfatta relevanta tekniska/vetenskapliga texter på ett kortfattat sätt så att medstudenter
+    kan förstå dem
+- id: LO7
+  text: diskutera etiska frågor kring biologisk mångfald
+modules:
+- name: Teori
+  credits: 3.0
+- name: Litteraturprojekt med etik
+  credits: 2.0
+prerequisites:
+  text: Introduktion till bioteknik och bioinformatik. Cellbiologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: bioinformatik
+          code: 3MR103
+      - any_of:
+        - kind: course
+          title: Cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+sections:
+  entry_requirements: Introduktion till bioteknik och bioinformatik. Cellbiologi.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - exemplifiera organismernas anpassningar till miljöfaktorer
+    - beskriva faktorer och processer som påverkar biologisk mångfald lokalt och globalt
+    - redogöra för grundläggande teorier om artbildning, och exemplifiera organismvärldens mångfald i ett fylogenetiskt perspektiv
+    - redogöra för nyttan med biologisk mångfald och hur mänsklig aktivitet hotar den
+    - diskutera hur bioteknologiska tillämpningar kan påverka den biologiska mångfalden
+    - sammanfatta relevanta tekniska/vetenskapliga texter på ett kortfattat sätt så att medstudenter kan förstå dem
+    - diskutera etiska frågor kring biologisk mångfald.
+  content: |-
+    - Anpassningar och nischer
+    - Biologisk mångfald på lokal nivå: spridning, interaktioner och andra processer
+    - Biologisk mångfald på global nivå: biom
+    - Artbildning och fylogeni
+    - Bevarandebiologi och bioteknologiska tillämpningar
+    - Etiska överväganden kring biologisk mångfald.
+  instruction: Föreläsningar, demonstrationer och seminarium. Litteraturprojekt som inkluderar en sammanfattning
+    och etiska överväganden baserade på relevant material. Här ingår även att ge återkoppling på andras
+    texter.
+  assessment: Teoridelen omfattar en skriftlig tentamen i slutet av kursen. Litteraturprojektet redovisas
+    gruppvis muntligen och skriftligen. Teori 3 hp; Litteraturprojekt med etik 2 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31407
+  sha256: ccdecc181a390522e509f195d87501cea41f83810b034268f40b1c129922f115
+  id: '31407'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.5)

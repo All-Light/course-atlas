@@ -1,0 +1,116 @@
+course: 1TE078
+institution: uu
+lang: sv
+valid_from: 2011-HT
+variant: 2
+title: Modern fysik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-06-01'
+learning_outcomes:
+- id: LO1
+  text: klassificera och identifiera enklare kubiska kristallstrukturer
+- id: LO2
+  text: förklara fasta materials termiska och elektriska egenskaper utifrån grundläggande modeller för
+    elektronstruktur och fononer
+- id: LO3
+  text: utifrån bevarandelagar förklara materiens innersta struktur i termer av materiens minsta beståndsdelar
+    och deras växelverkningar
+- id: LO4
+  text: utföra beräkningar av kärnreaktioner och partikelsönderfall och redogöra för hur de uppkommer
+    spontant i naturen eller artificiellt av människan samt förklara hur de kan detekteras
+- id: LO5
+  text: söka efter och redovisa, på en grundläggande nivå, för kursen relevanta publikationer
+- id: LO6
+  text: utföra enklare experiment inom halvledarfysik och kärnfysik
+modules:
+- name: Skriftlig examination vid kursens slut
+  credits: 4.0
+- name: Godkänt projektarbete
+  credits: 1.0
+prerequisites:
+  text: Linjär algebra och geometri I, Mekanik II och Termodynamik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik II
+          code: 1FA102
+      - any_of:
+        - kind: course
+          title: Termodynamik
+          code: 1FA517
+sections:
+  entry_requirements: Linjär algebra och geometri I, Mekanik II och Termodynamik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - klassificera och identifiera enklare kubiska kristallstrukturer,
+    - förklara fasta materials termiska och elektriska egenskaper utifrån grundläggande modeller för elektronstruktur och fononer,
+    - utifrån bevarandelagar förklara materiens innersta struktur i termer av materiens minsta beståndsdelar och deras växelverkningar,
+    - utföra beräkningar av kärnreaktioner och partikelsönderfall och redogöra för hur de uppkommer spontant i naturen eller artificiellt av människan samt förklara hur de kan detekteras,
+    - söka efter och redovisa, på en grundläggande nivå, för kursen relevanta publikationer,
+    - utföra enklare experiment inom halvledarfysik och kärnfysik.
+  content: |-
+    *Fasta tillståndets fysik:
+
+    *Kristallstruktur: kubiska strukturer och deras gitter. Kvantstatistik. Fononer: gitterdynamik och termiska egenskaper. Elektroner: frielektronmodeller, energiband, termiska och elektriska egenskaper.
+
+    *Kärn- och partikelfysik:
+
+    *Struktur: tidiga universum, atomkärnor, baryoner, mesoner, antimateria. Växelverkan: elektrosvaga kraften och bosoner, starka kraften och gluoner. Reaktioner: relativistisk kinematik, kärnreaktioner, tvärsnitt, radioaktivitet.
+  instruction: Föreläsningar, lektioner och projekthandledning.
+  assessment: Skriftlig examination vid kursens slut (4 hp) samt godkänt projektarbete (1 hp).
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE045 - Kvantfysik fortsättningskurs,
+    eller 1TE701 - Kvantfysik II.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23483
+  sha256: 54a9cff9a734643fa6fe969df59b6e12ca1e915733a4d30f923aa4672575f364
+  id: '23483'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

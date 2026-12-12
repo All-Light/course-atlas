@@ -1,0 +1,128 @@
+course: 1KB408
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Biokemi I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G1F
+  - field: Kemi
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-10-18'
+learning_outcomes:
+- id: LO1
+  text: identifiera olika klasser av biomolekyler och strukturer och redogöra för grundläggande samband
+    mellan deras struktur och funktion samt översiktligt beskriva prokaryota och eukaryota cellers organisation
+- id: LO2
+  text: beskriva de molekylära principerna för katalys, transport och signalhantering samt energiomsättning
+    i levande celler
+- id: LO3
+  text: på ett korrekt och säkert sätt utföra proteinseparationer, proteinanalyser och enzymkinetiska
+    mätningar, utföra grundläggande risk- och säkerhetsbedömningar kopplade till dessa experiment, samt
+    dokumentera experimenten i laboratoriejournaler
+- id: LO4
+  text: förklara biokemiska metoder och begrepp samt muntligt/skriftligt redogöra för experimentella resultat
+    individuellt eller i grupp
+- id: LO5
+  text: förklara den kemiska/biologiska bakgrunden till vardagliga biologiska fenomen samt beskriva biokemins
+    roll i människan, miljön och samhället
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen
+  credits: 3.0
+- name: Laborationerna inklusive kemiprofil/inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 5 hp inom teknik/naturvetenskap. Genomgången Allmän kemi eller Kemiska principer I eller Grundläggande
+    kemi 10 hp eller Kemins grunder och principer 15 hp, samt genomgången Organisk kemi I 10 hp (kan läsas
+    parallellt).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Allmän kemi
+          code: 1KB016
+          concurrent_ok: true
+        - kind: course
+          title: Kemiska principer I eller Grundläggande kemi
+          unresolved: true
+          credits: 10.0
+          concurrent_ok: true
+        - kind: course
+          title: Kemins grunder och principer
+          code: 1KB013
+          credits: 15.0
+          concurrent_ok: true
+sections:
+  entry_requirements: 5 hp inom teknik/naturvetenskap. Genomgången Allmän kemi eller Kemiska principer
+    I eller Grundläggande kemi 10 hp eller Kemins grunder och principer 15 hp, samt genomgången Organisk
+    kemi I 10 hp (kan läsas parallellt).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera olika klasser av biomolekyler och strukturer och redogöra för grundläggande samband mellan deras struktur och funktion samt översiktligt beskriva prokaryota och eukaryota cellers organisation
+    - beskriva de molekylära principerna för katalys, transport och signalhantering samt energiomsättning i levande celler
+    - på ett korrekt och säkert sätt utföra proteinseparationer, proteinanalyser och enzymkinetiska mätningar, utföra grundläggande risk- och säkerhetsbedömningar kopplade till dessa experiment, samt dokumentera experimenten i laboratoriejournaler.
+    - förklara biokemiska metoder och begrepp samt muntligt/skriftligt redogöra för experimentella resultat individuellt eller i grupp.
+    - förklara den kemiska/biologiska bakgrunden till vardagliga biologiska fenomen samt beskriva biokemins roll i människan, miljön och samhället.
+  content: 'Prokaryota och eukaryota cellers uppbyggnad. Bioenergetik. Biomolekyler. Centrala dogmat.
+    Enzymer: mekanismer, kinetik. Biologiska membraner. Signalöverföring. Översikt av energimetabolism.
+    Kromatografiska och elektroforetiska metoder för rening och analys av biomolekyler.'
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftliga prov anordnas vid slutet av kursen (3 hp). Laborationerna inklusive kemiprofil/inlämningsuppgifter (2 hp). Slutbetyget erhålles såsom en sammanvägning av resultatet av det skriftliga provet och laborationerna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49193
+  sha256: 9a9da3a1d6753f3ca044304b1f5df457e60a7d32c6aa813574c2fa814ab1342e
+  id: '49193'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.1)
