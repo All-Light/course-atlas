@@ -23,6 +23,7 @@ _TITLE = re.compile(r"<h1[^>]*>(.*?)</h1>", re.S | re.I)
 class GenericHtmlAdapter:
     id = "generic-html"
     version = "1"
+    version_languages = ()
     course_code_re = None
 
     def list_versions(

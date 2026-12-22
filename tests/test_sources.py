@@ -44,7 +44,13 @@ def test_education_record_merges_offerings_and_keeps_syllabi():
         info("20271", "2026-03-01T00:00:00", "Envariabelanalys!"),
     ]
     events = {i["id"]: [event(i["id"], True)] for i in infos}
-    existing = {"syllabi": ["2025-HT"], "offerings": {"first_seen": "2025-HT"}}
+    existing = {
+        "syllabi": ["2025-HT"],
+        "offerings": {"first_seen": "2025-HT"},
+        "published_syllabi": [{"id": "50939"}],
+        "discontinued": False,
+        "discontinued_observed_on": "2026-12-10",
+    }
     rec = education_record("uu", "1MA013", infos, events, existing)
     assert rec["title"] == {"sv": "Envariabelanalys!"}  # latest edit wins
     assert rec["offerings"] == {
@@ -54,7 +60,8 @@ def test_education_record_merges_offerings_and_keeps_syllabi():
         "languages": ["sv"],
     }
     assert rec["cycle"] == "first"
-    assert rec["syllabi"] == ["2025-HT"]  # owned by syllabus extraction, never dropped
+    for key in ("syllabi", "published_syllabi", "discontinued", "discontinued_observed_on"):
+        assert rec[key] == existing[key]
 
 
 def test_delta_sync_accumulates_ids():

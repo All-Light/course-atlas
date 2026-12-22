@@ -119,9 +119,15 @@ class SyncContext:
         """The record currently on disk at `path`, or {} (to merge fields a source does not own)."""
         return read_yaml_or(path, {}) or {}
 
-    def write(self, kind: str, path: Path, record: dict[str, Any]) -> bool:
-        """Write `record` (empty values dropped) if it changed; count it under `kind`."""
-        changed = write_yaml(path, prune(record))
+    def write(
+        self, kind: str, path: Path, record: dict[str, Any], *, keep_empty: tuple[str, ...] = ()
+    ) -> bool:
+        """Prune empty values except fields where empty and unknown differ."""
+        cleaned = prune(record)
+        for key in keep_empty:
+            if key in record and key not in cleaned:
+                cleaned[key] = record[key]
+        changed = write_yaml(path, cleaned)
         if changed:
             self.report.written[kind] += 1
         else:

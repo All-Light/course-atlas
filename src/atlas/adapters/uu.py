@@ -16,7 +16,7 @@ from ..extract.document import STRUCTURED, Document, Section
 from ..http import PoliteClient
 from ..terms import parse_term
 from ..text import clean_text, html_to_markdown
-from .base import RawSyllabus, SyllabusRef
+from .base import RawSyllabus, SyllabusRef, observe_discontinued
 from .generic_html import GenericHtmlAdapter
 
 BASE = "https://www.uu.se"
@@ -28,8 +28,11 @@ SYLLABUS_PAGE = {
     "sv": BASE + "/utbildning/kursplan?query={id}",
     "en": BASE + "/en/study/syllabus?query={id}",
 }
+SOURCE_ID = r"[0-9]+|[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}"
 _LINK = re.compile(
-    r'<a[^>]+href="/(?:utbildning/kursplan|en/study/syllabus)\?query=(\d+)"[^>]*>(.*?)</a>', re.S
+    r'<a[^>]+href="/(?:utbildning/kursplan|en/study/syllabus)\?query='
+    rf'({SOURCE_ID})"[^>]*>(.*?)</a>',
+    re.S,
 )
 _STATE = re.compile(
     r"AppRegistry\.registerInitialState\(\s*['\"][^'\"]+['\"]\s*,\s*(\{.*?\})\s*\);", re.S
@@ -50,13 +53,25 @@ FIELD_MAP = {  # UU JSON key -> canonical section
 
 class UUAdapter:
     id = "uu"
-    version = "1"
+    version = "2"
+    version_languages = ("sv", "en")
     course_code_re = re.compile(r"\b\d[A-Z]{2}\d{3}\b")
 
     def list_versions(
         self, client: PoliteClient, course: dict[str, Any], langs: tuple[str, ...]
     ) -> list[SyllabusRef]:
-        page = client.get(COURSE_PAGE["sv"].format(code=course["code"]), max_age=86400).text
+        listing = client.get(COURSE_PAGE["sv"].format(code=course["code"]), max_age=86400)
+        page = listing.text
+        for blob in _STATE.findall(page):
+            if '"isDiscontinued"' not in blob:
+                continue
+            try:
+                state = json.loads(blob)
+            except json.JSONDecodeError:
+                continue
+            if state.get("typeCode") == "course" and isinstance(state.get("isDiscontinued"), bool):
+                observe_discontinued(course, state["isDiscontinued"], listing.fetched_at)
+                break
         refs: list[SyllabusRef] = []
         seen: set[str] = set()
         for source_id, label_html in _LINK.findall(page):
@@ -78,6 +93,8 @@ class UUAdapter:
                         source_id=source_id,
                     )
                 )
+        if not refs and "Kursplan saknas" not in page:
+            raise ValueError("unrecognised UU syllabus listing")
         return refs
 
     def fetch(self, client: PoliteClient, ref: SyllabusRef) -> RawSyllabus:
@@ -121,6 +138,6 @@ def document_from_json(data: dict[str, Any], lang: str) -> Document:
         text = html_to_markdown(data.get(key))
         if text:
             doc.add(Section(key=canonical, text=text, heading=key, score=1.0))
-    if data.get("discontinued"):
-        doc.meta["discontinued"] = "true"
+    if isinstance(data.get("discontinued"), bool):
+        doc.meta["discontinued"] = str(data["discontinued"]).lower()
     return doc

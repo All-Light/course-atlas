@@ -53,6 +53,8 @@ def _cmd_syllabi(args: argparse.Namespace) -> int:
         offline=args.offline,
         force=args.force,
         changed_since=args.changed_since,
+        backfill=args.backfill,
+        progress=lambda message: print(message, file=sys.stderr, flush=True),
     )
     print(report.summary())
     for err in report.errors[:20]:
@@ -129,6 +131,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("institution")
     p.add_argument("--course", "-c", action="append", help="only these course codes")
     p.add_argument("--limit", type=int, help="at most this many courses")
+    p.add_argument(
+        "--backfill",
+        action="store_true",
+        help="check all listings and fetch missing Swedish and English versions only",
+    )
     p.add_argument("--latest-only", action="store_true", help="only the newest version")
     p.add_argument("--lang", action="append", default=None, help="sv, en (default: sv)")
     p.add_argument("--offline", action="store_true", help="use cached snapshots only")
@@ -158,7 +165,14 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
-    args = build_parser().parse_args(argv)
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if getattr(args, "backfill", False) and (
+        args.latest_only or args.lang or args.force or args.changed_since
+    ):
+        parser.error(
+            "--backfill cannot be combined with --latest-only, --lang, --force or --changed-since"
+        )
     if getattr(args, "lang", "unset") is None:
         args.lang = ["sv"]
     if getattr(args, "status", "unset") is None:

@@ -125,6 +125,52 @@
         ]
       },
       "description": "valid_from terms of the syllabus versions on file, newest first"
+    },
+    "discontinued": {
+      "type": "boolean"
+    },
+    "discontinued_observed_on": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "published_syllabi": {
+      "type": "array",
+      "description": "Versions in the publisher listing, including versions with no local file.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "valid_from": {
+            "type": "string",
+            "pattern": "^(?:\\d{4}-(VT|HT)|undated)$"
+          },
+          "variant": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "languages": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {
+              "pattern": "^[a-z]{2}$"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/language"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "valid_from",
+          "variant",
+          "languages"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [
@@ -133,5 +179,61 @@
     "kind",
     "title"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "dependentRequired": {
+    "discontinued_observed_on": [
+      "discontinued"
+    ]
+  },
+  "$defs": {
+    "language": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "not_fetched"
+            }
+          },
+          "required": [
+            "status"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "failed"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "reason"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "status": {
+              "const": "fetched"
+            },
+            "available": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "status",
+            "available"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
 }

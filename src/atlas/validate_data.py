@@ -8,15 +8,18 @@ error: everything in data/ must come from a known source.
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import Any
 
 from jsonschema import Draft202012Validator
 
+from .adapters.uu import SOURCE_ID
 from .config import Config
 from .sources import Output, all_sources
-from .store import read_yaml
+from .store import read_yaml, syllabus_path
 
 # Written by `atlas syllabi` (institution adapters), not by a source.
 SYLLABUS = Output(
@@ -46,6 +49,9 @@ def validate_all(cfg: Config) -> ValidationReport:
     report = ValidationReport()
     outputs = declared_outputs()
     validators: dict[str, Draft202012Validator] = {}
+    # Compare publisher claims with local files without loading the syllabus corpus twice.
+    listed: dict[Path, tuple[str, bool | None]] = {}
+    local: dict[Path, tuple[str | None, bool]] = {}
     for path in sorted(cfg.data_dir.rglob("*.yaml")):
         rel = path.relative_to(cfg.data_dir)
         out = output_for(rel.as_posix(), outputs)
@@ -61,10 +67,28 @@ def validate_all(cfg: Config) -> ValidationReport:
         except Exception as exc:  # noqa: BLE001
             report.errors.append(f"{rel}: unreadable YAML: {exc}")
             continue
-        for err in validators[out.schema].iter_errors(doc):
+        errors = list(validators[out.schema].iter_errors(doc))
+        for err in errors:
             where = "/".join(str(p) for p in err.absolute_path) or "(root)"
             report.errors.append(f"{rel}: {where}: {err.message}")
+        if errors:
+            continue
         report.errors.extend(f"{rel}: {msg}" for msg in _consistency(out, rel, doc))
+        if out.schema == "course.schema.json":
+            for version in doc.get("published_syllabi", []):
+                for lang, state in version["languages"].items():
+                    file = syllabus_path(
+                        rel.parent, version["valid_from"], lang, version["variant"]
+                    )
+                    listed[file] = (version["id"], state.get("available"))
+        elif out == SYLLABUS:
+            local[rel] = (doc["source"].get("id"), doc["extraction"]["status"] != "untranslated")
+    for file, (source_id, available) in listed.items():
+        if available is None:
+            if file in local and local[file][0] == source_id:
+                report.errors.append(f"{file}: local version not marked fetched")
+        elif local.get(file) != (source_id, available):
+            report.errors.append(f"{file}: missing file or inconsistent source id or availability")
     return report
 
 
@@ -77,12 +101,36 @@ def _consistency(out: Output, rel: Path, doc: dict[str, Any]) -> list[str]:
     if out.schema in ("course.schema.json", "program.schema.json"):
         if doc.get("institution") != rel.parts[1]:
             errs.append(f"institution {doc.get('institution')!r} does not match path")
+    if out.schema == "course.schema.json":
+        if observed := doc.get("discontinued_observed_on"):
+            try:
+                date.fromisoformat(observed)
+            except ValueError:
+                errs.append(f"invalid observation date {observed}")
+        ids = set()
+        slots = set()
+        for version in doc.get("published_syllabi", []):
+            source_id = version["id"]
+            slot = (version["valid_from"], version["variant"])
+            if source_id in ids or slot in slots:
+                errs.append(f"duplicate publication id or term/variant: {source_id} {slot}")
+            ids.add(source_id)
+            slots.add(slot)
+            if doc["institution"] == "uu":
+                if not re.fullmatch(SOURCE_ID, source_id):
+                    errs.append(f"invalid UU syllabus id {source_id!r}")
+                if set(version["languages"]) != {"sv", "en"}:
+                    errs.append(f"expected both UU languages for {source_id}")
     if out.schema == "syllabus.schema.json":
         course = rel.parent.parent.name
         if doc.get("course") != course:
             errs.append(f"course {doc.get('course')!r} does not match directory {course!r}")
-        if rel.name.split(".")[0] != (doc.get("valid_from") or "undated"):
-            errs.append(f"valid_from {doc.get('valid_from')!r} does not match file name")
-        if rel.name.split(".")[-2] != doc.get("lang"):
-            errs.append(f"lang {doc.get('lang')!r} does not match file name")
+        expected_path = syllabus_path(
+            rel.parent.parent, doc.get("valid_from"), doc["lang"], doc.get("variant")
+        )
+        if rel != expected_path:
+            errs.append(f"expected syllabus file name {expected_path.name}")
+        source_id = doc["source"].get("id")
+        if doc["institution"] == "uu" and source_id and not re.fullmatch(SOURCE_ID, source_id):
+            errs.append(f"invalid UU syllabus id {source_id!r}")
     return errs

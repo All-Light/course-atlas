@@ -134,7 +134,12 @@ class SusaNavetSource(SkolverketSource):
                 record = education_record(
                     inst, code, infos, events, ctx.existing(path), delta=bool(since)
                 )
-                ctx.write("course" if kind == "course" else "programme", path, record)
+                ctx.write(
+                    "course" if kind == "course" else "programme",
+                    path,
+                    record,
+                    keep_empty=("published_syllabi",),
+                )
 
 
 # -- mapping (pure) ---------------------------------------------------------------------
@@ -242,7 +247,10 @@ def education_record(
                 "unit": (extent.get("unit") or {}).get("code"),
             }
     else:
-        record["syllabi"] = existing.get("syllabi") or []  # owned by `atlas syllabi`
+        # Owned by `atlas syllabi`, including explicit false observations.
+        for key in ("discontinued", "discontinued_observed_on", "published_syllabi", "syllabi"):
+            if key in existing:
+                record[key] = existing[key]
     previous_ids = set((existing.get("sources") or {}).get("susa_navet", {}).get("info_ids", []))
     record["sources"] = {
         "susa_navet": {

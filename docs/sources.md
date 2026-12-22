@@ -68,6 +68,13 @@ adapter (`src/atlas/adapters/`).
 | `uu` | Uppsala University | course page lists every version since 2007 with its term; each syllabus page embeds the sections as JSON (`structured`) |
 | `generic-html` | everyone else, until someone writes an adapter | fetches the Susa-navet URL, segments by headings (`headings`/`flat`); current version only |
 
+Run `uv run atlas syllabi uu --backfill` to check every UU course page and fetch only
+missing language files, including historical terms and same-term amendments. Use
+`--offline` to replay the snapshots without network access. The weekly refresh also
+runs this pass independently of Susa-navet edits. Existing syllabus files skip HTTP
+entirely in this pass. The usual `--latest-only` and language filters limit extraction
+while preserving the full [publisher inventory](data-model.md#publisher-listings).
+
 See [adding-an-institution.md](adding-an-institution.md).
 
 ## Politeness

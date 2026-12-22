@@ -12,6 +12,9 @@ many records in `needs_review`, or to get older syllabus versions.
 
 2. **Write `src/atlas/adapters/<id>.py`** implementing the `Adapter` protocol in
    `adapters/base.py`:
+   - set `version_languages` to the languages addressable by stable source ID and term
+     (for example `("sv", "en")`), or `()` for current-page-only adapters. Versioned
+     adapters must return one reference per ID and language, including amendments.
    - `list_versions(client, course, langs)` → `SyllabusRef`s with `valid_from` (use
      `terms.parse_term` on the listing label), `variant`, `source_id`, `url`;
    - `fetch(client, ref)` → `RawSyllabus` (use `client.get`, which caches and throttles);

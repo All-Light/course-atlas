@@ -47,6 +47,10 @@ jobs:
             id=$(basename "$(dirname "$file")")
             uv run atlas syllabi "$id" --changed-since "$since" --latest-only
           done
+      # UU can amend historical terms without a change in the Susa catalogue.
+      - name: Check every UU listing and fill missing versions in both languages
+        if: hashFiles('data/se/uu/institution.yaml') != ''
+        run: uv run atlas syllabi uu --backfill
       - name: Validate
         run: uv run atlas validate
       - name: Open pull request

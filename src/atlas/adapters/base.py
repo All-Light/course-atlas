@@ -33,9 +33,23 @@ class RawSyllabus:
         return self.fetch.sha256
 
 
+def observe_discontinued(course: dict[str, Any], value: bool, fetched_at: str) -> None:
+    """Keep the first observation of the current status, even on repeated refreshes."""
+    date = fetched_at[:10]
+    previous = course.get("discontinued_observed_on", "")
+    if date < previous:
+        return
+    if not previous or course.get("discontinued") != value:
+        course["discontinued"] = value
+        if date:
+            course["discontinued_observed_on"] = date
+
+
 class Adapter(Protocol):
     id: str
     version: str
+    # Languages addressable by stable source id and term, if the adapter lists versions.
+    version_languages: tuple[str, ...]
     # Pattern for this institution's course codes (used to resolve prerequisites).
     course_code_re: re.Pattern[str] | None
 

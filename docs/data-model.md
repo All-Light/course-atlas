@@ -34,7 +34,51 @@ gets `.v2`. Versions are never overwritten or deleted, because a student who sta
 an older syllabus is examined against that one. `course.yaml` lists the versions on file
 under `syllabi`, newest first.
 
-Stable references for consumers:
+## Publisher listings
+
+For adapters with stable version identifiers, `course.yaml` also carries the latest
+successful listing in `published_syllabi`. An empty list means the publisher lists no
+versions. A missing field means no inventory is known. Listing failures preserve the
+previous inventory. Removing a link never removes an archived file or its `syllabi` term.
+
+```yaml
+discontinued: false
+discontinued_observed_on: '2026-12-11'
+published_syllabi:
+- id: 0fd19c0a-1c81-11f1-84d1-4c27b6f345b5
+  valid_from: 2026-HT
+  variant: 2
+  languages:
+    sv: {status: fetched, available: true}
+    en: {status: failed, reason: 'HTTPStatusError: 503 Service Unavailable'}
+- id: '52334'
+  valid_from: 2026-HT
+  variant: 1
+  languages:
+    sv: {status: fetched, available: true}
+    en: {status: not_fetched}
+syllabi:
+- 2026-HT
+```
+
+The example shows a partial refresh. Treat each publisher ID as an opaque string. UU
+uses decimal strings and UUIDs. The ID matches the extracted file's `source.id`.
+Variant 1 uses the original filename, and variant 2 uses `2026-HT.v2.sv.yaml` in Swedish.
+A listing without a parseable term uses `undated`.
+
+Each language is tracked separately. A `fetched` file can still need extraction review.
+For a header-only translation (`untranslated`), `available` is false even though the file
+was fetched. Availability is unknown until a file exists. A `failed` attempt retains its
+reason for retry. A language skipped by a filter or absent from the offline cache stays
+`not_fetched` unless an earlier failure is known. An existing file remains fetched if
+revalidation fails.
+
+`discontinued` is optional. Its absence means unknown. The observation date records the
+first snapshot showing the current value, not the effective date of discontinuation.
+UU supplies the flag in the course listing, including when there are no syllabus links.
+A syllabus can supply it when no course observation exists.
+
+## Stable references for consumers
 
 ```
 se/uu/1MA013                     the course
