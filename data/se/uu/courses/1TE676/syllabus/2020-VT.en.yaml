@@ -1,0 +1,122 @@
+course: 1TE676
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Continuum Mechanics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-10-24'
+learning_outcomes:
+- id: LO1
+  text: apply the tensor formalism
+- id: LO2
+  text: treat general stresses and deformations in continuous materials
+- id: LO3
+  text: formulate and solve specific technical problems of displacement, strain and stress
+- id: LO4
+  text: perform experiments with stresses and deformations
+- id: LO5
+  text: numerically model and analyse the stresses and deformations of simple geometries under an arbitrary
+    load in both solids and liquids
+modules:
+- name: Written report on assignments of theoretical, analytical and numerical (computer models) character
+  credits: 5.0
+prerequisites:
+  text: 120 credits within Science/Technology, including Mechanics II/Applied Mechanics I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: Science/Technology
+      - any_of:
+        - kind: course
+          title: Mechanics II
+          code: 1FA102
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+sections:
+  entry_requirements: 120 credits within Science/Technology, including Mechanics II/Applied Mechanics
+    I.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - apply the tensor formalism,
+    - treat general stresses and deformations in continuous materials,
+    - formulate and solve specific technical problems of displacement, strain and stress
+    - perform experiments with stresses and deformations.
+    - numerically model and analyse the stresses and deformations of simple geometries under an arbitrary load in both solids and liquids.
+  content: |-
+    Cartesian tensors. The linear elastic boundary value problem. Boundary conditions. Naviers equations. Plane waves.
+
+    General conservation laws for mass, momentum and angular momentum.
+
+    Deformation of a continuum continuum: Euler and Lagrange descriptions, displacement vector, strain tensor, principal strains, compatibility equations.
+
+    The state of stress in a continuum continuum: stress vector, stress tensor, principal stress, equations of motion.
+
+    Constitutive equations: isotropic and anisotropic linear elastic materials
+
+    Newtonian fluids: compressible and incompressible fluids, Navier-Stokes equations.
+  instruction: Lectures, guest lectures, numerical tutorials as well as laborative work in a computer
+    lab.
+  assessment: |-
+    Written report on assignments of theoretical, analytical and numerical (computer models) character (5 hp).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42417
+  sha256: 2f8b6d7af18a623459d35ab819840376fa2ec340eb7c001728cd58d999115263
+  id: '42417'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

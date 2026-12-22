@@ -1,0 +1,124 @@
+course: 1TD253
+institution: uu
+lang: en
+valid_from: 2014-VT
+title: Finite Element Methods
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2012-04-23'
+learning_outcomes:
+- id: LO1
+  text: explain fundamental concepts in mathematical modelling with partial differential equation, and
+    fundamental properties for elliptic, parabolic and hyperbolic equations
+- id: LO2
+  text: formulate and with a computer solve second order elliptic boundary value problems in one spatial
+    dimension using the finite element method
+- id: LO3
+  text: formulate and with a computer solve second order elliptic boundary value problems in two spatial
+    dimensions with Dirichlet, Neumann, and Robin boundary conditions, using the finite element method
+- id: LO4
+  text: derive a priori and a posteriori error bounds for elliptic equations in one and two spatial dimensions,
+    and be able to use these error bounds to construct adaptive algorithms for local mesh refinement
+- id: LO5
+  text: solve parabolic and hyperbolic partial differential equations using the finite element method
+    in space and finite differences in time, and to compare different time stepping algorithms and choose
+    appropriate algorithms for the problem at hand
+- id: LO6
+  text: use finite element software to solve more complicated problems, such as coupled systems of equations
+- id: LO7
+  text: evaluate different techniques for solving problems and be able to motivate when to use existing
+    software and when to write new code
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Compulsory assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits of which at least 45 credits in mathematics, Computer Programming I and Scientific
+    computing III or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 45 credits in mathematics
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which at least 45 credits in mathematics, Computer Programming I
+    and Scientific computing III or the equivalent.
+  learning_outcomes: |-
+    To pass the course the student shall be able to
+
+    - explain fundamental concepts in mathematical modelling with partial differential equation, and fundamental properties for elliptic, parabolic and hyperbolic equations;
+    - formulate and with a computer solve second order elliptic boundary value problems in one spatial dimension using the finite element method.
+    - formulate and with a computer solve second order elliptic boundary value problems in two spatial dimensions with Dirichlet, Neumann, and Robin boundary conditions, using the finite element method.
+    - derive a priori and a posteriori error bounds for elliptic equations in one and two spatial dimensions, and be able to use these error bounds to construct adaptive algorithms for local mesh refinement.
+    - solve parabolic and hyperbolic partial differential equations using the finite element method in space and finite differences in time, and to compare different time stepping algorithms and choose appropriate algorithms for the problem at hand.
+    - use finite element software to solve more complicated problems, such as coupled systems of equations.
+    - evaluate different techniques for solving problems and be able to motivate when to use existing software and when to write new code.
+  content: Discrete function spaces in one and two spatial dimensions. Variational formulation of elliptic
+    boundary value problems. Finite element methods in one and two spatial dimensions. Error bounds for
+    the finite element approximation of elliptic problems. Adaptive mesh refinement. Time dependent problems
+    where finite elements are used in space and finite differences in time. Use existing FEM-software,
+    such as Comsol-Multiphysics.
+  instruction: Lectures, laboratory work, compulsory assignments. Guest lecture.
+  assessment: Written examination (3 credits) and compulsory assignments (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29131
+  sha256: 596832ea3ee1ef000f686a4b042f8b14b36923ac5fe7038ec9e45181e06a5ff0
+  id: '29131'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

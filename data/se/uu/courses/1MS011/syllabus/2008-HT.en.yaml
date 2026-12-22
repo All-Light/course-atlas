@@ -1,0 +1,93 @@
+course: 1MS011
+institution: uu
+lang: en
+valid_from: 2008-HT
+title: Selected Topics in Mathematical Statistics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: have acquired a profound insight into some delimited area of probability theory, statistics, or
+    some applied area of mathematics
+- id: LO2
+  text: have been introduced to some area of current mathematical statistical research and be able to
+    independently acquire information about literature and problems in the area
+- id: LO3
+  text: be able to prepare and hold a seminar presentation in some area of modern mathematical statistical
+    research
+prerequisites:
+  text: 120 credit points and Mathematical Statistics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mathematical Statistics
+          code: 1MS013
+sections:
+  entry_requirements: 120 credit points and Mathematical Statistics
+  learning_outcomes: |-
+    After completion of the course the student should
+
+    - have acquired a profound insight into some delimited area of probability theory, statistics, or some applied area of mathematics;
+
+    - have been introduced to some area of current mathematical statistical research and be able to independently acquire information about literature and problems in the area;
+
+    - be able to prepare and hold a seminar presentation in some area of modern mathematical statistical research.
+  content: 'The contents of the course varies from one instance to another. Examples of themes: Asymptotic
+    statistics, Brownian motion, Extreme value theory, Network and queuing theory, Risk analysis.'
+  instruction: Lectures and seminars.
+  assessment: Assignments during the course. Presentation of a given subject at a seminar.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=15932
+  sha256: 89e56310269e2e5da88580eaf64c3893af0f580df789835ee21b50cf66f03888
+  id: '15932'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

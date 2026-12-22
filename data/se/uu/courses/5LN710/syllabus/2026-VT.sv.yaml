@@ -1,0 +1,136 @@
+course: 5LN710
+institution: uu
+lang: sv
+valid_from: 2026-VT
+title: Språkteknologi
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Språkteknologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-06-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för viktiga metodologiska överväganden bakom insamling, urval och användning av språkliga
+    data inom språkteknologin
+- id: LO2
+  text: tillämpa och redogöra för grundläggande sannolikhetsteori och principer för statistisk inferens
+    baserat på sådana data
+- id: LO3
+  text: redogöra för och tillämpa statistiska språkmodeller och olika metoder för regularisering
+- id: LO4
+  text: tillämpa reguljära uttryck på språkteknologiska problem
+- id: LO5
+  text: implementera enkla statistiska modeller för klassificering och annotering av symbolsekvenser,
+    särskilt i system för morfologisk analys och taggning av naturligt språk, samt utvärdera sådana system
+- id: LO6
+  text: redogöra för och implementera algoritmer för syntaktisk analys och disambiguering, samt anpassa
+    och utvärdera sådana system för utvalda språk
+- id: LO7
+  text: redogöra för och implementera språkteknologiska metoder som fångar och/eller klassificerar innehållet
+    i texter på naturligt språk, samt redogöra för hur sådana system kan utvärderas
+- id: LO8
+  text: presentera resultatet av språktekniska uppgifter av dessa slag på ett professionellt adekvat sätt,
+    både muntligt och skriftligt
+prerequisites:
+  text: Kandidatexamen samt (1) 60 hp språkteknologi/datorlingvistik, eller (2) 60 hp datavetenskap, eller
+    (3) 60 hp i något språkvetenskapligt ämne, 15 hp programmering och 7,5 hp logik/diskret matematik.
+    Dessutom krävs kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning
+    på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: course
+          title: språkteknologi
+          code: 5LN710
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+        - kind: credits
+          min: 60.0
+          field: något språkvetenskapligt ämne
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logik/diskret matematik
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen samt (1) 60 hp språkteknologi/datorlingvistik, eller (2) 60 hp datavetenskap,
+    eller (3) 60 hp i något språkvetenskapligt ämne, 15 hp programmering och 7,5 hp logik/diskret matematik.
+    Dessutom krävs kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning
+    på grundnivå.
+  learning_outcomes: |-
+    För betyget godkänd ska studenten efter avslutad kurs kunna
+
+    - redogöra för viktiga metodologiska överväganden bakom insamling, urval och användning av språkliga data inom språkteknologin
+    - tillämpa och redogöra för grundläggande sannolikhetsteori och principer för statistisk inferens baserat på sådana data
+    - redogöra för och tillämpa statistiska språkmodeller och olika metoder för regularisering
+    - tillämpa reguljära uttryck på språkteknologiska problem
+    - implementera enkla statistiska modeller för klassificering och annotering av symbolsekvenser, särskilt i system för morfologisk analys och taggning av naturligt språk, samt utvärdera sådana system
+    - redogöra för och implementera algoritmer för syntaktisk analys och disambiguering, samt anpassa och utvärdera sådana system för utvalda språk
+    - redogöra för och implementera språkteknologiska metoder som fångar och/eller klassificerar innehållet i texter på naturligt språk, samt redogöra för hur sådana system kan utvärderas
+    - presentera resultatet av språktekniska uppgifter av dessa slag på ett professionellt adekvat sätt, både muntligt och skriftligt.
+  content: Kursen ger en översikt över området språkteknologi med fokus på grundläggande tekniker samt
+    användning av språkliga data och statistiska modeller inom språkteknologin.
+  instruction: Undervisningen sker i form av lektioner och laborationer under handledning.
+  assessment: |-
+    Kunskapskontroll sker genom redovisning av uppgifter i form av skriftliga inlämningar och seminarier med presentationer och diskussion. Detaljer om examinationen innehåll och utformning samt datum för seminarier, genomförande/inlämning av de skriftliga inlämningarna samt omexamination ges vid kursstart.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=52188
+  sha256: ae5010e1c757fd5a5938955043dfc99ae9a929165f38d8cdde1e5554bc950201
+  id: '52188'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.626
+      decision: provisional
+      reasons:
+      - score 0.626 < 0.85 (residual_ratio 0.216)

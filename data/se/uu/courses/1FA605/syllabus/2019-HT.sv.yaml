@@ -1,0 +1,106 @@
+course: 1FA605
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Fysikprojekt med forskningsanknytning
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: författa en projektplan, regelbundet följa upp utfallet, samt vid behov revidera planen
+- id: LO2
+  text: värdera nya rön genom att kritiskt använda fysikalisk litteratur och databaser
+- id: LO3
+  text: diskutera, tolka och bedöma resultat från ett valt forskningsområde utifrån ett självständigt
+    projektarbete
+- id: LO4
+  text: redogöra för sina resultat och slutsatser i olika former
+modules:
+- name: Delredovisning
+  credits: 2.0
+- name: Slutredovisning
+  credits: 3.0
+prerequisites:
+  text: 30 hp matematik och fysik. För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+sections:
+  entry_requirements: 30 hp matematik och fysik. För antagning krävs av institutionen godkänd projektplan.
+  learning_outcomes: |-
+    Genom att självständigt bedriva ett projekt med anknytning till pågående forskning inom fysik skall studenten tillgodogöra sig en fördjupad förståelse av forskningsområdets fysik och metoder.
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - författa en projektplan, regelbundet följa upp utfallet, samt vid behov revidera planen
+    - värdera nya rön genom att kritiskt använda fysikalisk litteratur och databaser
+    - diskutera, tolka och bedöma resultat från ett valt forskningsområde utifrån ett självständigt projektarbete
+    - redogöra för sina resultat och slutsatser i olika former.
+  content: Inom många områden blir det allt viktigare att från olika håll kunna tolka och bedöma forskningsresultat.
+    För att uppnå målen skall studenten under handledning avgränsa ett vetenskapligt problem anpassat
+    till studentens förkunskaper och nivå inom grundutbildningen, söka, sammanställa, tolka och värdera
+    information relevant för det valda problemet samt presentera resultatet muntligt och skriftligt.
+  instruction: Forskningsanknytningen innebär att deltagarna knyts, med en individuell handledare, till
+    en forskningsgrupp inom fysik, deltar i dess seminarier och ges praktiska råd som anpassas till den
+    nivå inom grundutbildningen där den studerande befinner sig.
+  assessment: |-
+    Delredovisning (2 hp) av det forskningsanknutna projektet, muntligt för forskargruppen eller som en poster i samband med ett annat, vid institutionen arrangerat posterpresentationtillfälle.
+
+    Slutredovisning (3 hp) med skriftlig rapport på engelska samt muntlig presentation för forskargruppen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39671
+  sha256: 3b46b975a7b4a2315386a82daedc23486d76868b3fcc901fa0ff09ff211e3206
+  id: '39671'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.268
+      decision: review
+      reasons:
+      - score 0.268 < 0.85 (residual_ratio 0.455)

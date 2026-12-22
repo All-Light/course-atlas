@@ -1,0 +1,123 @@
+course: 1FA211
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Observationell astrofysik II
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-08'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de experimentella metoder och instrument som används vid moderna astronomiska observationer
+- id: LO2
+  text: redovisa tillräckliga praktiska och teoretiska kunskaper nödvändiga för observationer vid stora
+    internationella observatorier
+- id: LO3
+  text: tillämpa sina praktiska kunskaper i förberedelse för databehandling och analys av observationsdata
+modules:
+- name: Examinationen baseras på på inlämningsuppgifter
+  credits: 3.0
+- name: Datareduktionslabb
+  credits: 6.0
+- name: Klasspresentationer av datalabbresultaten
+  credits: 1.0
+prerequisites:
+  text: 120 hp varav 30 hp matematik och 60 hp fysik inklusive Observationell astrofysik I och Astrofysik
+    I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Observationell astrofysik I
+          code: 1FA203
+      - any_of:
+        - kind: course
+          title: Astrofysik I
+          code: 1FA204
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav 30 hp matematik och 60 hp fysik inklusive Observationell astrofysik
+    I och Astrofysik I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    * redogöra för de experimentella metoder och instrument som används vid moderna astronomiska observationer
+
+    * redovisa tillräckliga praktiska och teoretiska kunskaper nödvändiga för observationer vid stora internationella observatorier
+
+    * tillämpa sina praktiska kunskaper i förberedelse för databehandling och analys av observationsdata
+  content: Teleskop. Koordinatsystemen på himlen. Design av moderna optiska och mekaniska teleskop. Aktiva
+    och adaptiva optiska element. Direktavbildning och fotometri. Digitala detektorer. Spektroskopi. Interferometri.
+    Observationella strategier och databehandling.
+  instruction: Föreläsningar, lektionsövningar och laborationer.
+  assessment: |-
+    Examinationen baseras på på inlämningsuppgifter (3 hp), datareduktionslabb (6 hp) och klasspresentationer av datalabbresultaten (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50294
+  sha256: c7f25539cbc0dc1fa1364d4d034b80ea0247965b6b59a8b0b9b533519bd5a90d
+  id: '50294'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.689
+      decision: provisional
+      reasons:
+      - score 0.689 < 0.85 (residual_ratio 0.174)

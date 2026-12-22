@@ -1,0 +1,105 @@
+course: 1MA192
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Algebraic Topology
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-03-10'
+learning_outcomes:
+- id: LO1
+  text: give an account of the concepts homotopy, homology and cohomology, their basic properties and
+    relationships
+- id: LO2
+  text: compute algebro-topological invariants in specific examples
+- id: LO3
+  text: use the theory to solve elementary topological problems
+- id: LO4
+  text: give an account of fundamental topological examples, e.g. surfaces, knots, classical Lie-groups,
+    Grassmannian manifolds, configuration rooms
+prerequisites:
+  text: Riemannian Geometry. The course Modules and Homological Algebra is highly recommended but not
+    necessary.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Riemannian Geometry
+          candidates:
+          - 1MA093
+          - 1MA196
+          - 1MA335
+      - any_of:
+        - kind: course
+          title: Modules and Homological Algebra
+          code: 1MA036
+sections:
+  entry_requirements: Riemannian Geometry. The course Modules and Homological Algebra is highly recommended
+    but not necessary.
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of the concepts homotopy, homology and cohomology, their basic properties and relationships;
+    - compute algebro-topological invariants in specific examples;
+    - use the theory to solve elementary topological problems;
+    - give an account of fundamental topological examples, e.g. surfaces, knots, classical Lie-groups, Grassmannian manifolds, configuration rooms.
+  content: The fundamental group and covering spaces, singular and cellular homology, the Mayer-Vietoris
+    sequence, cohomology, the universal coefficient theorem, the Künneth theorem, the Cup product, Poincaré
+    duality, homotopy groups, the Hurewicz and Whitehead theorems, Eilenberg-MacLane spaces, obstruction
+    theory.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written and, possibly, oral examination at the end of the course. Moreover, compulsory assignments
+    may be given during the course.
+  other_directives: The course cannot be included in passing degree together with the course Topology
+    II.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21915
+  sha256: b3f3d8db1c106de4271fd47f021a1894382e80933caf64fe1d7ea3644894dfba
+  id: '21915'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.364
+      decision: review
+      reasons:
+      - score 0.364 < 0.85 (residual_ratio 0.357)

@@ -1,0 +1,133 @@
+course: 1DL490
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Network Science
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Data Science
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-02-06'
+learning_outcomes:
+- id: LO1
+  text: measure and analyze networked systems (e.g., social networks) using modern and appropriate mathematical
+    models and methods
+- id: LO2
+  text: combine network-analysis methods into an analysis pipeline
+- id: LO3
+  text: apply these methods using appropriate software
+- id: LO4
+  text: evaluate and compare alternative methods for analysing networks
+- id: LO5
+  text: use networks to study physical, biological, or social systems in a project
+- id: LO6
+  text: discuss ethical aspects of network science and its applications
+- id: LO7
+  text: summarise and discuss recent scientific literature on network science
+modules:
+- name: Laboratory work
+  credits: 5.0
+- name: Written exam combined with oral and written presentation of project
+  credits: 5.0
+prerequisites:
+  text: 120 credits with Linear Algebra I, Single Variable Calculus, Probability and Statistics and a
+    second course in computer programming. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear Algebra I
+          code: 1MA350
+      - any_of:
+        - kind: course
+          title: Single Variable Calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with Linear Algebra I, Single Variable Calculus, Probability and Statistics
+    and a second course in computer programming. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - measure and analyze networked systems (e.g., social networks) using modern and appropriate mathematical models and methods;
+    - combine network-analysis methods into an analysis pipeline;
+    - apply these methods using appropriate software;
+    - evaluate and compare alternative methods for analysing networks;
+    - use networks to study physical, biological, or social systems in a project;
+    - discuss ethical aspects of network science and its applications;
+    - summarise and discuss recent scientific literature on network science.
+  content: Terminology, applications, and fundamental concepts in network science. Roles and positions,
+    centrality measures, graph embeddings, visualization, statistical network models (e.g., Erdős–Rényi,
+    stochastic block models), groups of nodes (e.g., community detection, network motifs), network organization
+    (statistics of local properties, whole-graph descriptors). Processes on graphs (e.g., percolation,
+    epidemic spreading, opinion dynamics). Models of network evolution. Advanced theory (beyond simple,
+    weighted, and directed graphs), e.g., multilayer, temporal, spatial networks, as well as higher-order
+    networks and signed networks. Ethical aspects of network science and its applications.
+  instruction: Lectures, laboratory work (both with and without computer).
+  assessment: |-
+    Laboratory work (5 credits). Written exam combined with oral and written presentation of project (5 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=0ff2ba3f-18a2-11f1-84d1-4c27b6f345b5
+  sha256: beb8f7f8665dd00fc5c00a09cd827ee20693de3d3b4b14a2ccb081abd46bd017
+  id: 0ff2ba3f-18a2-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.536
+      decision: review
+      reasons:
+      - score 0.536 < 0.85 (residual_ratio 0.276)

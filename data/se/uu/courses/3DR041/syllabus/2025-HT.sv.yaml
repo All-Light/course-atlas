@@ -1,0 +1,122 @@
+course: 3DR041
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Examensarbete i radiografi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Radiografi
+    progression: G2E
+grading: U-G
+decision:
+  by: Programkommittén för sjuksköterskeprogrammen
+  'on': '2025-03-20'
+prerequisites:
+  text: Godkända kurser till och med termin 4 samt 15hp från termin 5.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: från termin 5
+sections:
+  entry_requirements: Godkända kurser till och med termin 4 samt 15hp från termin 5.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten kunna:
+
+    1.Tillämpa forskningsprocessen
+
+    2.Identifiera samt kunna använda vetenskapliga artiklar som kunskapskällor
+
+    3.Använda datainsamlingsmetoder inom kvantitativ och kvalitativ forskning
+
+    4.Beskriva forskningsetiska problemställningar
+
+    5.Genomföra en undersökning i enlighet med en godkänd projektplan och författa en vetenskaplig rapport med utgångspunkt från denna
+
+    6.Värdera vetenskapliga publikationer med relevans för radiografi
+
+    7.Försvara en vetenskaplig rapports metod och genomförande samt kritiskt granska och värdera andra studenters rapporter
+
+    8.Analysera och värdera den vetenskapliga rapportens innehåll och relevans med hänsyn till samhälleliga och etiska aspekter
+  content: |-
+    - Forskningsprocessen
+
+    - Kritisk granskning av vetenskapliga publikationer
+
+    - Kvantitativa och kvalitativa forskningsdesigner
+
+    - Forskningsetiska problemställningar
+
+    - Struktur och disposition av vetenskapliga rapporter
+
+    - IPL 3
+  instruction: |-
+    ARBETSFORMER
+
+    Föreläsningar, litteraturstudier, arbete i basgrupper, seminarier
+
+    Examensarbetet är ett självständigt arbete och genomförs i grupp om två med handledningsstöd.
+
+    OBLIGATORISKA MOMENT
+
+    Introduktion till kurs, seminarier och examination.
+
+    Undervisning över nätet kan förekomma som förutsätter tillgång till dator med webbkamera med internetuppkoppling med god prestanda.
+  assessment: |-
+    För godkänt examensarbete krävs av examinator godkänd vetenskaplig rapport och genomförande av arbetet, samt godkänt respondentskap och opponentskap.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+
+    I enlighet med 6 kap. 21-22§§ högskoleförordningen (1993:100) har studenten rätt att på begäran byta examinator efter två underkända tentamina.
+  other_directives: Studenten ska registrera den vetenskapliga rapporten i det Digitala Vetenskapliga
+    Arkivet (DiVA), antingen abstract/sammanfattning eller hela rapporten. Detta måste göras för att registrering
+    av avslutad kurs kan ske.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51787
+  sha256: 289c1667488b64cbf787308c5a65dc8fdc435aa35c0e3bfcc111d74e1eda18c0
+  id: '51787'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

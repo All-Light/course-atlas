@@ -1,0 +1,101 @@
+course: 1KB553
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Kvantdynamik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-04-12'
+learning_outcomes:
+- id: LO1
+  text: analysera vågpaketsdynamik med hjälp av korrelationsfunktioner
+- id: LO2
+  text: beskriva skillnaden mellan kvantdynamiken i harmoniska och i anharmoniska system
+- id: LO3
+  text: använda numeriska metoder för att lösa den tidsberoende Schrödingerekvationen för modellsystem
+    av relevans inom kemi och fysik
+- id: LO4
+  text: beskriva och jämföra olika numeriska metoder för att propagera vågpaket i termer av noggrannhet
+    och effektivitet
+modules:
+- name: Laborationer
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive grundläggande kurs i kvantmekanik eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+sections:
+  entry_requirements: 120 hp inklusive grundläggande kurs i kvantmekanik eller motsv.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - analysera vågpaketsdynamik med hjälp av korrelationsfunktioner
+    - beskriva skillnaden mellan kvantdynamiken i harmoniska och i anharmoniska system
+    - använda numeriska metoder för att lösa den tidsberoende Schrödingerekvationen för modellsystem av relevans inom kemi och fysik
+    - beskriva och jämföra olika numeriska metoder för att propagera vågpaket i termer av noggrannhet och effektivitet
+  content: Tidsberoende Schrödingerekvationen. Vågpaket. Korrelationsfunktioner. Harmonisk och anharmonisk
+    oscillator. Fasrum och Wignertransformationen. Potentialytor. Diabatisk och adiabatisk representation.
+    Tidsberoende störningsteori. Fermis gyllene regel. Numerisk lösning av Schrödingerekvationen. Tillämpningar
+    inom kemisk fysik.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Laborationer, 2 hp och inlämningsuppgifter, 3 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27708
+  sha256: 6e38821b869ae52859faca7ab707f243e9180cd26bc70e69e77b617b23195485
+  id: '27708'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

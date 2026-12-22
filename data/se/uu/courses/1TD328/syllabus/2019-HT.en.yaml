@@ -1,0 +1,141 @@
+course: 1TD328
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Script Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-02-08'
+learning_outcomes:
+- id: LO1
+  text: use scripting languages to solve scientific problems i.e. in bioinformatics or engineering
+- id: LO2
+  text: use modules and write programs with several interacting components
+- id: LO3
+  text: use an integrated development environment
+- id: LO4
+  text: write shell scripts and combine shell scripts with Python
+prerequisites:
+  text: |-
+    Alt 1.120 credits. Computer Programming II or Bioinformatics - Starting Course (the latter can be taken at the same time).
+
+    Alt 2.120 credits.Introduction to Bioinformatics (can be taken at the same time). Introduction to programming, scientific computing and statistics (can be taken at the same time).
+
+    Alt 3.120 credits.Introduction to Bioinformatics (can be taken at the same time). 30 credits in mathematics together with 30 credits
+
+    Computer Science. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 1.12
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+      - any_of:
+        - kind: credits
+          min: 2.12
+      - any_of:
+        - kind: course
+          title: Introduction to Bioinformatics
+          code: 1MB438
+      - any_of:
+        - kind: course
+          title: Introduction to programming, scientific computing and statistics
+          code: 1TD349
+      - any_of:
+        - kind: credits
+          min: 3.12
+      - any_of:
+        - kind: course
+          title: Introduction to Bioinformatics
+          code: 1MB438
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: |-
+            mathematics together with 30 credits
+
+            Computer Science
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Alt 1.120 credits. Computer Programming II or Bioinformatics - Starting Course (the latter can be taken at the same time).
+
+    Alt 2.120 credits.Introduction to Bioinformatics (can be taken at the same time). Introduction to programming, scientific computing and statistics (can be taken at the same time).
+
+    Alt 3.120 credits.Introduction to Bioinformatics (can be taken at the same time). 30 credits in mathematics together with 30 credits
+
+    Computer Science. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - use scripting languages to solve scientific problems i.e. in bioinformatics or engineering;
+    - use modules and write programs with several interacting components;
+    - use an integrated development environment;
+    - write shell scripts and combine shell scripts with Python
+  content: |-
+    The course is intended for students at the masters level interested in using scripting programming language for solving engineering problems, mainly related to bioinformatics and data handling. The course is to a large extent application driven, and the emphasis is on using a scripting language or shell scripts in combination with the scripting language.
+
+    Programming, debugging and execution in Python. Data types, regular expressions, functions and modules in Python. Coding for plotting of data (with matplotlib) and management of numerical data (with numpy), and for analysis of genetic data. Use of a integrated development environment (IDE), and testing, debugging and documentation. Basic use of Linux via Bash (e.g. pipelines and commands like grep, awk and so forth). Shell scripts.
+  instruction: Computer labs. Programming assignments and feedback sessions linked to these assignments.
+  assessment: |-
+    Assignments and mini projects with oral presentation.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: The course cannot be included in the same degree as 1TD046 Programming, bridging course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39032
+  sha256: bea46ce5ef6164d277741ea6982f5683d5b43c1f02247435565277fa7ba9b3c7
+  id: '39032'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

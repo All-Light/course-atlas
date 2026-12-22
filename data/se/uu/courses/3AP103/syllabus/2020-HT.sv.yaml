@@ -1,0 +1,121 @@
+course: 3AP103
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: 'Professionell utveckling 3: Receptarien som granskare av läkemedelsinformation'
+credits: 3.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2019-06-11'
+learning_outcomes:
+- id: LO1
+  text: söka, värdera och skriftligt sammanställa vetenskaplig information kring en läkemedelsrelaterad
+    frågeställning på god svenska på ett målgruppsanpassat sätt
+- id: LO2
+  text: söka, värdera och muntligt redovisa vetenskaplig information kring en läkemedelsrelaterad frågeställning
+    på god svenska och ett målgruppsanpassat sätt
+- id: LO3
+  text: summera och reflektera över egna färdigheter och professionell utveckling, samt identifiera behov
+    av vidare utveckling
+prerequisites:
+  text: 'Allmän och organisk farmaceutisk kemi, modulerna tentamen cellbiologi och laborationer på Farmaceutisk
+    biokemi och molekylär cellbiologi ska vara godkända. Även modulen laborationer och seminarier från
+    Fysiologi samt modulen praktik och IPL från Professionell utveckling 1: Receptarien som läkemedelsspecialist
+    ska vara godkända. Dessutom ska alla kurser på receptarieprogrammets termin 1-2 ha genomgåtts.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: Farmaceutisk biokemi och molekylär cellbiologi
+          code: 3FB102
+      - any_of:
+        - kind: course
+          title: Fysiologi
+          candidates:
+          - 1BG103
+          - 3MC163
+          - 3MC313
+          - 3MC555
+      - any_of:
+        - kind: course
+          title: 'Professionell utveckling 1: Receptarien som läkemedelsspecialist'
+          code: 3AP101
+sections:
+  entry_requirements: 'Allmän och organisk farmaceutisk kemi, modulerna tentamen cellbiologi och laborationer
+    på Farmaceutisk biokemi och molekylär cellbiologi ska vara godkända. Även modulen laborationer och
+    seminarier från Fysiologi samt modulen praktik och IPL från Professionell utveckling 1: Receptarien
+    som läkemedelsspecialist ska vara godkända. Dessutom ska alla kurser på receptarieprogrammets termin
+    1-2 ha genomgåtts.'
+  learning_outcomes: |-
+    Studenten ska efter avslutad kurs kunna:
+
+    - söka, värdera och skriftligt sammanställa vetenskaplig information kring en läkemedelsrelaterad frågeställning på god svenska på ett målgruppsanpassat sätt
+    - söka, värdera och muntligt redovisa vetenskaplig information kring en läkemedelsrelaterad frågeställning på god svenska och ett målgruppsanpassat sätt
+    - summera och reflektera över egna färdigheter och professionell utveckling, samt identifiera behov av vidare utveckling
+  content: I kursen tränas studentens förmåga att tillämpa och integrera kunskaper inom farmakologi, läkemedelskemi,
+    farmakokinetik och toxikologi för att utreda läkemedelsrelaterade frågeställningar. Detta görs genom
+    två individuella muntliga och två individuella skriftliga uppgifter inom de ovan nämnda ämnesområdena.
+  instruction: 'Undervisningen sker i form av seminarier, handledning av litteraturuppgift och muntliga
+    presentationer. Obligatoriska moment: Muntliga och skriftliga redovisningar och reflekterande samtal.'
+  assessment: |-
+    Examinationen sker i form av två obligatoriska individuella skriftliga inlämningsuppgifter (1,5 hp respektive 0,5 hp) samt två obligatoriska muntliga presentationer (0,5 hp respektive 0,5 hp) i samband med terminens övriga kurser. För godkänd kurs krävs godkända skriftliga och muntliga obligatoriska moment samt aktivt deltagande i reflekterande samtal. Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40883
+  sha256: 5fe9119f92c3fe763e49545f8575fdbec0acb53e4c9034ed78823a7ec9dd9f5c
+  id: '40883'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 1.5 vs 3.0'
+    prerequisites:
+      method: rule
+      score: 0.33
+      decision: review
+      reasons:
+      - score 0.33 < 0.85 (residual_ratio 0.347)

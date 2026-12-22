@@ -1,0 +1,107 @@
+course: 1KB553
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Quantum Dynamics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: analyse wave packet dynamics by means of correlation functions
+- id: LO2
+  text: describe the difference between quantum dynamics in harmonic and in anharmonic systems
+- id: LO3
+  text: use numerical methods to solve the time-dependent Schrödinger equation for model systems of relevance
+    within chemistry and physics
+- id: LO4
+  text: describe and compare in terms of accuracy and efficiency different numerical methods for progagating
+    wave packets
+modules:
+- name: Laboratory sessions
+  credits: 2.0
+- name: Written assignments
+  credits: 3.0
+prerequisites:
+  text: 120 credits including basic course in quantum mechanics or equivalent. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including basic course in quantum mechanics or equivalent. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - analyse wave packet dynamics by means of correlation functions
+    - describe the difference between quantum dynamics in harmonic and in anharmonic systems
+    - use numerical methods to solve the time-dependent Schrödinger equation for model systems of relevance within chemistry and physics
+    - describe and compare in terms of accuracy and efficiency different numerical methods for progagating wave packets.
+  content: Time-dependent Schrödinger equation. Wave packets. Correlation functions. Harmonic and anharmonic
+    oscillators. Phase space and Wigner transformation. Potential surfaces. Diabatic and adiabatic representation.
+    Time-dependent perturbation theory. Fermi's Golden Rule. Numerical solution of the Schrödinger equation.
+    Applications to chemical physics.
+  instruction: Lectures, problem solving sessions and laboratory work.
+  assessment: |-
+    Laboratory sessions, 2 credits and written assignments, 3 credits.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38231
+  sha256: eda46f03644168f071b2029ebebade5b7d37e1ee2f12c987168c332de6dfaff1
+  id: '38231'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

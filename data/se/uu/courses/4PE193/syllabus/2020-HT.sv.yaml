@@ -1,0 +1,134 @@
+course: 4PE193
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Pedagogik med inriktning mot vuxna och arbetsliv A
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-12-13'
+learning_outcomes:
+- id: LO1
+  text: Pedagogik i arbetslivet, 7,5 hp
+- id: LO2
+  text: Lärande, kunskap och kompetens, 7,5 hp
+- id: LO3
+  text: beskriva pedagogik i arbetslivet som kunskapsområde, dess framväxt, problemområden samt redogöra
+    för centrala begrepp
+- id: LO4
+  text: redogöra för centrala förutsättningar för lärande i arbetslivet, t ex. ledarskap
+- id: LO5
+  text: identifiera relationer mellan förändringar i arbetslivet, vuxnas studier och anställningsbarhet
+- id: LO6
+  text: redogöra för olika teoretiska perspektiv på lärande
+- id: LO7
+  text: redogöra för olika teoretiska perspektiv på kunskap
+- id: LO8
+  text: identifiera möjligheter och hinder för vuxnas lärande i arbetslivet utifrån olika perspektiv
+- id: LO9
+  text: urskilja olika sätt att värdera kunskap och kompetens i arbetslivet
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  learning_outcomes: |-
+    Kursen består av två delar om vardera 7,5 högskolepoäng:
+
+    - Pedagogik i arbetslivet, 7,5 hp.
+    - Lärande, kunskap och kompetens, 7,5 hp.
+
+    **Pedagogik i arbetslivet 7.5 hp**
+
+    Vad har pedagogik med arbetslivet att göra? Vad menas med ett livslångt lärande? Vad innebär det att vara anställningsbar? Kursen ger en introduktion till kunskapsområdet pedagogik i arbetslivet, dess framväxt, problemområden och centrala begrepp. Inom kursen behandlas centrala förutsättningar för lärande i arbetslivet, däribland ledarskap och arbetsuppgifters utformning. Kursen tar även upp hur förändringar i arbetslivet påverkar behoven av kompetensutveckling och kraven på anställningsbarhet.
+
+    Efter genomgången kurs ska den studerande kunna:
+
+    - beskriva pedagogik i arbetslivet som kunskapsområde, dess framväxt, problemområden samt redogöra för centrala begrepp
+    - redogöra för centrala förutsättningar för lärande i arbetslivet, t ex. ledarskap
+    - identifiera relationer mellan förändringar i arbetslivet, vuxnas studier och anställningsbarhet.
+
+    **Lärande, kunskap och kompetens 7.5 hp**
+
+    Hur går lärande till? Vad är kunskap? Är en viss sorts kunskap mer värd än andra? Kursen ska ge studenterna en grundläggande förståelse för olika teoretiska perspektiv på lärande, kunskap och kompetens samt hur dessa har växt fram i relation till varandra. Perspektiven ska sedan inom ramen för kursen användas i diskussioner av kunskapsbedömning och lärandeprocesser i arbetslivet.
+
+    Efter genomgången kurs ska den studerande kunna:
+
+    - redogöra för olika teoretiska perspektiv på lärande
+    - redogöra för olika teoretiska perspektiv på kunskap
+    - identifiera möjligheter och hinder för vuxnas lärande i arbetslivet utifrån olika perspektiv
+    - urskilja olika sätt att värdera kunskap och kompetens i arbetslivet.
+  content: |-
+    **Pedagogik i arbetslivet 7.5 hp**
+
+    - Pedagogik i arbetslivet som kunskapsområde
+    - Betydelsen av vuxenutbildning och kompetensutveckling för livslångt lärande och anställningsbarhet
+    - Lärande organisationer, lärande i organisationer och organisatoriskt lärande
+
+    **Lärande, kunskap och kompetens 7.5 hp**
+
+    - Perspektiv på lärande som individuell och/eller social utveckling
+    - Lärande och socialisation i arbetslivet
+    - Värdering av olika former av kunskap och kompetens i arbetslivet
+  instruction: Undervisningen består av föreläsningar, seminarier och praktiska övningar.
+  assessment: |-
+    Examination sker skriftligt och/eller muntligt samt genom deltagande i obligatoriska moment.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42313
+  sha256: 3c0a2099b79945ab64f7589339da16284a61248ce7ae38915c902aafb09148a3
+  id: '42313'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.27
+      decision: review
+      reasons:
+      - 'unparsed line: **Pedagogik i arbetslivet 7.5 hp**'
+      - 'unparsed line: Vad har pedagogik med arbetslivet att göra? Vad menas med ett livslångt lärande?'
+      - score 0.27 < 0.85 (unexplained_ratio 0.6)
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''**Pedagogik i arbetslivet'''
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

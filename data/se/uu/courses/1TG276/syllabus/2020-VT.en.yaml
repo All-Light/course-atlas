@@ -1,0 +1,86 @@
+course: 1TG276
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: Degree Project Feasibility Study in Industrial Engineering and Management
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Industrial Engineering and Management
+    progression: G2F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-09-04'
+prerequisites:
+  text: 110 credits including 60 credits in industrial engineering and management including Six Sigma
+    and Leadership for Change
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 110.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: industrial engineering
+      - any_of:
+        - kind: course
+          title: management
+          code: 2FE030
+      - any_of:
+        - kind: course
+          title: Six Sigma
+          code: 1TG294
+sections:
+  entry_requirements: 110 credits including 60 credits in industrial engineering and management including
+    Six Sigma and Leadership for Change
+source:
+  url: https://www.uu.se/en/study/syllabus?query=41545
+  sha256: 14c7ac3b8c6dd9130947b0c4d9bd768ca6b397b01d8b9a10b9118238e32c7e42
+  id: '41545'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

@@ -1,0 +1,120 @@
+course: 1MS013
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Matematisk statistik
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redovisa fördjupade kunskaper i sannolikhetsteori, speciellt avseende flerdimensionella stokastiska
+    variabler och transformationer av dessa, samt visa god förtrogenhet med betingade sannolikheter och
+    väntevärden
+- id: LO2
+  text: redogöra för och utföra beräkningar med den flerdimensionella normalfördelningen
+- id: LO3
+  text: använda transformmetoder som verktyg vid studiet av stokastiska variabler och deras fördelningar
+- id: LO4
+  text: centrala gränsvärdessatser och ett flertal tillämpningar av dessa
+- id: LO5
+  text: redogöra för principer och grundläggande metoder för statistisk inferens
+- id: LO6
+  text: använda ett antal metoder för parameterskattning och redogöra för metodernas teoretiska egenskaper
+    och praktiska tillämplighet
+- id: LO7
+  text: redogöra för den teoretiska basen för hypotestest samt kunna utföra test av hypoteser i ett flertal
+    varianter
+- id: LO8
+  text: redogöra för den linjära modellen, speciellt om metoderna för linjär regression och variansanalys
+prerequisites:
+  text: 120 hp med kursen Inferensteori. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med kursen Inferensteori
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med kursen Inferensteori. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa fördjupade kunskaper i sannolikhetsteori, speciellt avseende flerdimensionella stokastiska variabler och transformationer av dessa, samt visa god förtrogenhet med betingade sannolikheter och väntevärden;
+    - redogöra för och utföra beräkningar med den flerdimensionella normalfördelningen;
+    - använda transformmetoder som verktyg vid studiet av stokastiska variabler och deras fördelningar;
+    - centrala gränsvärdessatser och ett flertal tillämpningar av dessa;
+    - redogöra för principer och grundläggande metoder för statistisk inferens;
+    - använda ett antal metoder för parameterskattning och redogöra för metodernas teoretiska egenskaper och praktiska tillämplighet;
+    - redogöra för den teoretiska basen för hypotestest samt kunna utföra test av hypoteser i ett flertal varianter;
+    - redogöra för den linjära modellen, speciellt om metoderna för linjär regression och variansanalys.
+  content: |-
+    Sannolikhetsteori: flerdimensionella stokastiska variabler och fördelningar, betingning, ordningsvariabler, Poisson-processen, konvergensbegrepp,
+
+    transformer, tillämpningar av transformmetoder, centrala gränsvärdessatser.
+
+    Inferensteori: statistiska modeller; inferensprinciper baserat på likelihood, Fisher-information och tillräcklighet; skattning och skattningsmetoder, Cramér-Raos olikhet, optimalitet; hypotestest, Neyman Pearson test, likformigt starkaste test; linjära modeller, Gauss-Markovs sats och minstakvadratmetodik.
+  instruction: Föreläsningar och räkneövningar
+  assessment: |-
+    Separata skriftliga prov i sannolikhetsteori (8 poäng) och inferensteori (7 poäng) vid kursens slut. Inlämningsuppgifter som kan tillgodoräknas som en del av de skriftliga proven kan förekomma under kursens gång enligt anvisningar som i så fall lämnas vid kursstarten.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38322
+  sha256: a4c461ad9f521f685f1e869ce1ee560612682e3a1fabb495a54468e19d1f0df2
+  id: '38322'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

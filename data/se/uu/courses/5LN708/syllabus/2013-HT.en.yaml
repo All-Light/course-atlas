@@ -1,0 +1,114 @@
+course: 5LN708
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Machine Learning in Natural Language Processing
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Language Technology
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2011-11-25'
+prerequisites:
+  text: Bachelor's degree and at least 60 credits in language technology/computational linguistics; or
+    at least 60 credits in computer science; or at least 60 credits in a linguistic subject along with
+    15 credits in programming and 7.5 credits logic/discrete mathematics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: language technology/computational linguistics
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logic/discrete mathematics
+sections:
+  entry_requirements: Bachelor's degree and at least 60 credits in language technology/computational linguistics;
+    or at least 60 credits in computer science; or at least 60 credits in a linguistic subject along with
+    15 credits in programming and 7.5 credits logic/discrete mathematics.
+  learning_outcomes: |-
+    In order to pass the course, a student must be able to
+
+    (1) apply basic principles of machine learning to natural language data,
+
+    (2) use standard software packages for machine learning,
+
+    (3) implement linear models for simple and structured classification,
+
+    (4) apply clustering techniques to natural language data,
+
+    with a certain degree of independent creativity, clearly stating and critically discussing methodological assumptions, applying state-of-the-art methods for evaluation, and presenting the result in a professionally adequate manner.
+  instruction: The teaching is given as lectures and laboratory sessions under supervision.
+  assessment: |-
+    The course is examined by means of three assignments:
+
+    - Decision trees and nearest neighbour classification
+
+    - Perceptron learning
+
+    - Clustering
+
+    In order to pass the course, a student must pass each of one of these. In order to pass the course with distinction (Väl godkänt), a student must pass at least two assignments with distinction.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=28019
+  sha256: dad69a4ec9a3d594eaba7b5645f3750506f9109051f43eded0ac1a49282f1c95
+  id: '28019'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''apply clustering techniques to natural language data with
+        a certain degree of in'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.828
+      decision: provisional
+      reasons:
+      - score 0.828 < 0.85 (residual_ratio 0.081)

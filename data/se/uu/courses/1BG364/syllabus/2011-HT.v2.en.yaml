@@ -1,0 +1,109 @@
+course: 1BG364
+institution: uu
+lang: en
+valid_from: 2011-HT
+variant: 2
+title: Research Training in Biology
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-09-06'
+learning_outcomes:
+- id: LO1
+  text: in extent and time delimit and plan for implementation of the training period
+- id: LO2
+  text: carry out a compilation of the literature in the field
+- id: LO3
+  text: give a correct oral and written presentation of the work training period
+prerequisites:
+  text: Bachelor's degree including alt 1) 60 credits biology and 30 credits chemistry or 30 credits earth
+    sciences. alt 2) 90 credits biology. For admission, a project plan approved by the department is required
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: Bachelor's degree including alt 1) 60 credits biology and 30 credits chemistry or
+    30 credits earth sciences. alt 2) 90 credits biology. For admission, a project plan approved by the
+    department is required
+  learning_outcomes: |-
+    After the course, the student should have relevant working experience After completing the course, the student should be able to
+
+    - in extent and time delimit and plan for implementation of the training period
+    - carry out a compilation of the literature in the field
+    - give a correct oral and written presentation of the work training period
+  content: The student participates in regular activities within industry, public administration or academic
+    research. The student should under supervision or independently participate in work relevant to the
+    subject.
+  instruction: The student is given private tuition at the working place
+  assessment: Written and oral presentation of the work training period
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23763
+  sha256: d50ab0b3b7ae305574552ae3152297eba4770cc981f14c04868d02d4b695d28d
+  id: '23763'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.682
+      decision: provisional
+      reasons:
+      - score 0.682 < 0.85 (residual_ratio 0.179)

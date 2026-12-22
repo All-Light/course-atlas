@@ -1,0 +1,93 @@
+course: 1BG229
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Bibliografiskt projekt i biologi
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-13'
+learning_outcomes:
+- id: LO1
+  text: söka, värdera och sammanställa relevant vetenskaplig litteratur inom ett valt forskningsområde
+- id: LO2
+  text: med korrekt språk skriftligt presentera den vetenskapliga sammanställningen
+prerequisites:
+  text: Biologi, 80 hp motsvarande basblocket i biologi inom Kandidatprogrammet i biologi samt Floristik
+    och faunistik 7,5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: motsvarande basblocket i biologi inom Kandidatprogrammet i biologi
+      - any_of:
+        - kind: course
+          title: Floristik och faunistik
+          candidates:
+          - 1BG106
+          - 1BG607
+          credits: 7.5
+    equivalent_ok: true
+sections:
+  entry_requirements: Biologi, 80 hp motsvarande basblocket i biologi inom Kandidatprogrammet i biologi
+    samt Floristik och faunistik 7,5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - söka, värdera och sammanställa relevant vetenskaplig litteratur inom ett valt forskningsområde.
+    - med korrekt språk skriftligt presentera den vetenskapliga sammanställningen.
+  content: En självständig genomgång och sammanställning av vetenskaplig litteratur inom ett valt forskningsområde
+    genom litteratursök i databaser och bibliotek.
+  instruction: Kursen ges i form av individuell handledning.
+  assessment: Skriftlig presentation av litteraturprojektet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29215
+  sha256: 55bec9777823c704f59e282bb8b760f29afd50b2b5f7de3fead01868e4d7c966
+  id: '29215'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.067)

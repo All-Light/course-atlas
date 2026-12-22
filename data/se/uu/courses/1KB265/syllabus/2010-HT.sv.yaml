@@ -1,0 +1,127 @@
+course: 1KB265
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Avancerad materialsyntes
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-16'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika syntesprincipers möjligheter och begränsningar
+- id: LO2
+  text: argumentera för valet av lösning till ett visst syntesproblem med hänsyn till randvillkor
+- id: LO3
+  text: redogöra för olika ugnskonstruktioner inkl. temperaturmätningsprinciper
+- id: LO4
+  text: kritiskt läsa och analysera vetenskapliga artiklar inom materialkemiområdet
+- id: LO5
+  text: planera för praktiskt utförande av anvisat syntesprojekt och utföra det under begränsad handledning
+- id: LO6
+  text: i tal och skrift redovisa det egna syntesarbetet inklusive karakteriseringsaspekter och riskanalys
+- id: LO7
+  text: kritiskt bedöma och diskutera andras förslag och arbeten vid seminarier och redovisningar
+modules:
+- name: 'Obligatoria: Seminarier'
+  credits: 2.0
+- name: Utförande av och muntlig och skriftlig redogörelse för projekten med intern opposition
+  credits: 3.0
+prerequisites:
+  text: Fasta tillståndets kemi, 5 hp, Materialkemi, 10 hp, Materialtillverkning II, 5 hp, samt Materialanalys,
+    10 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets kemi
+          code: 1KB211
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+          - 1KB254
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Materialtillverkning II
+          unresolved: true
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Materialanalys
+          unresolved: true
+          credits: 10.0
+sections:
+  entry_requirements: Fasta tillståndets kemi, 5 hp, Materialkemi, 10 hp, Materialtillverkning II, 5 hp,
+    samt Materialanalys, 10 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för olika syntesprincipers möjligheter och begränsningar
+    - argumentera för valet av lösning till ett visst syntesproblem med hänsyn till randvillkor
+    - redogöra för olika ugnskonstruktioner inkl. temperaturmätningsprinciper
+    - kritiskt läsa och analysera vetenskapliga artiklar inom materialkemiområdet
+    - planera för praktiskt utförande av anvisat syntesprojekt och utföra det under begränsad handledning
+    - i tal och skrift redovisa det egna syntesarbetet inklusive karakteriseringsaspekter och riskanalys
+    - kritiskt bedöma och diskutera andras förslag och arbeten vid seminarier och redovisningar
+  content: Planering och genomförande av syntesuppdrag att redovisas i projektform. Ugnsteknik och temperaturmätning.
+    Rietveldanalys av pulverdiffraktogram.
+  instruction: Föreläsningar, seminarier, självplanerade laborationer (projekt).
+  assessment: 'Obligatoria: Seminarier (2 hp); Utförande av och muntlig och skriftlig redogörelse för
+    projekten med intern opposition (3 hp).'
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20730
+  sha256: e1c3059cb88bb60768545f131c336446b80a0dfb021186da0a1987e15285763f
+  id: '20730'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85

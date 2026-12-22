@@ -1,0 +1,94 @@
+course: 1MS020
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Icke-parametriska metoder
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för de vanligaste icke-parametriska metoderna för dataanalys
+- id: LO2
+  text: självständigt kunna tillämpa de vanligaste icke-parametriska metoderna praktiskt vid statistisk
+    dataanalys, i synnerhet i medicinska tillämpningar
+- id: LO3
+  text: kunna avgöra när en icke-parametrisk metod är lämpligare än en parametrisk
+- id: LO4
+  text: kunna använda statistisk programvara för att genomföra permutationstest och bootstrap på datamaterial
+prerequisites:
+  text: 120 högskolepoäng samt Regressions- och variansanalys
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 högskolepoäng samt Regressions- och variansanalys
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - kunna redogöra för de vanligaste icke-parametriska metoderna för dataanalys;
+
+    - självständigt kunna tillämpa de vanligaste icke-parametriska metoderna praktiskt vid statistisk dataanalys, i synnerhet i medicinska tillämpningar;
+
+    - kunna avgöra när en icke-parametrisk metod är lämpligare än en parametrisk;
+
+    - kunna använda statistisk programvara för att genomföra permutationstest och bootstrap på datamaterial.
+  content: Teckentest, rangsummetest, icke-parametriska konfidensintervall, korrelations- och regressionsanalys,
+    envägs- och flervägsjämförelser, samt bootstrap.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer
+  assessment: Skriftligt prov vid kursens slut och obligatoriska inlämningsuppgifter och datorlaborationer
+    under kursens gång enligt anvisningar som lämnas vid kursstarten.
+  other_directives: Kursen ingår i det med Stockholms universitet gemensamma biostatistikprogrammet
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15934
+  sha256: a4181cb447cb89b44c9c9f0402bb9b24fe4555f86d979877ab436bfb88a80c51
+  id: '15934'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

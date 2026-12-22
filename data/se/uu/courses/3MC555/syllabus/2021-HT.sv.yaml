@@ -1,0 +1,137 @@
+course: 3MC555
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Fysiologi
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2020-10-20'
+modules:
+- name: För godkänd kurs krävs, förutom godkänd tentamen
+  credits: 6.5
+- name: Godkänt resultat på obligatoriska moment
+  credits: 1.0
+prerequisites:
+  text: |-
+    Professionell utveckling 1: Apotekare - samhällets läkemedelsexpert,
+
+    Allmän och organisk kemi med läkemedelsinriktning,
+
+    "Tentamen 1" från Farmaceutisk cellbiologi,
+
+    Modulen "Säkerhet och dokumentation" från Professionell utveckling 2: Apotekare - vetenskaplig metodik och kommunikation
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: 'Professionell utveckling 1: Apotekare - samhällets läkemedelsexpert'
+          code: 3AP001
+      - any_of:
+        - kind: course
+          title: Allmän och organisk kemi med läkemedelsinriktning
+          code: 3FK036
+      - any_of:
+        - kind: course
+          title: Farmaceutisk cellbiologi
+          code: 3FI000
+      - any_of:
+        - kind: course
+          title: 'Professionell utveckling 2: Apotekare - vetenskaplig metodik och kommunikation'
+          code: 3AP002
+sections:
+  entry_requirements: |-
+    Professionell utveckling 1: Apotekare - samhällets läkemedelsexpert,
+
+    Allmän och organisk kemi med läkemedelsinriktning,
+
+    "Tentamen 1" från Farmaceutisk cellbiologi,
+
+    Modulen "Säkerhet och dokumentation" från Professionell utveckling 2: Apotekare - vetenskaplig metodik och kommunikation
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    -beskriva och förklara hur enskilda vävnader/organ i människokroppen fungerar.
+
+    -förklara hur människokroppens vävnader/organ samverkar för att upprätthålla en stabil inre miljö, den så kallade homeostasen, i vila och vid belastning.
+
+    -förklara hur obalans i den inre miljön kan leda till sjukdom.
+
+    -diskutera och presentera funktionen av organsystemen i kroppen; under vila och vid belastning.
+
+    -genomföra tester och redovisa resultaten av mätningar av grundläggande fysiologiska parametrar såsom hjärtfrekvens, blodtryck och syrgasupptagningsförmåga i vila och under fysiskt arbete.
+
+    -bestämma lungvolymer och lungkapacitet samt mäta blodets syra-basstatus.
+
+    -föra laborationsjournal och redovisa resultaten av utförda tester i form av ett laborationsprotokoll.
+  content: |-
+    Fysiologi är läran om organismens funktion. Kursen fokuserar på den friska människan och behandlar funktionen av organsystemen i kroppen.
+
+    I kursen behandlas funktionen hos centrala och perifera nervsystemet, hjärtat, cirkulations- samt respirationssystemen, det endokrina systemet inklusive könsorgan och reproduktion, urinvägssystemet, mag-tarmkanalen samt de system som reglerar kroppens muskelaktivitet och temperatur.
+
+    Samverkan mellan ovanstående organs fysiologiska processer diskuteras för att belysa hur kroppen som helhet upprätthåller en stabil inre miljö.
+
+    Studenterna får möjlighet att i grupp diskutera fysiologiska frågeställningar.
+
+    Praktiska färdigheter övas under laborationer då fysiologiska parametrar mäts såsom hjärtfrekvens, blodtryck, syrgasupptagningsförmåga i vila och under fysiskt arbete samt lungvolymer, lungkapacitet och blodets syra-basstatus.
+  instruction: |-
+    Undervisningen bygger på föreläsningar, seminarier samt laborationer.
+
+    Obligatoriska moment: laborationer. Laborationerna genomförs i grupp.
+  assessment: |-
+    Individuell skriftlig tentamen sker i slutet av kursen. För godkänd kurs krävs, förutom godkänd tentamen (6.5 hp), godkänt resultat på obligatoriska moment (1 hp). Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa kurstillfälle och endast i mån av plats.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i samma examen som 3FF222 samt 3MC222 på grund av överlapp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44843
+  sha256: e4f0af6c5355cb49bf3493269d19db82a6f771de5e0989682f5afc6a8734c6a2
+  id: '44843'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.728
+      decision: provisional
+      reasons:
+      - score 0.728 < 0.85 (residual_ratio 0.148)

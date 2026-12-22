@@ -1,0 +1,124 @@
+course: 1RT880
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Systemidentifiering
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-06'
+learning_outcomes:
+- id: LO1
+  text: beskriva de olika stegen som ingår vid modellbygge, från identifieringsexperiment till modellvalidering
+- id: LO2
+  text: redogöra för och tillämpa de stokastiska begrepp som används vid analys av systemidentifieringsmetoder
+    och de modeller som erhålls
+- id: LO3
+  text: förklara praktisk användning av olika identifieringsmetoder och modellstrukturer
+- id: LO4
+  text: beskriva och motivera grundläggande egenskaper hos identifieringsmetoder såsom minsta-kvadratmetoden,
+    prediktionfelsmetoden och instrumentvariabelmetoden
+- id: LO5
+  text: förklara fördelar och utmaningar vid identifiering i sluten krets
+- id: LO6
+  text: beskriva principerna bakom rekursiv identifiering och dess användningsområden
+- id: LO7
+  text: förklara hur realisationsteori kan användas inom systemidentifiering, och hur det utnyttjas vid
+    identifiering med s k subspace-tekniker
+- id: LO8
+  text: visa praktiska färdigheter för analys av verkliga data, ha praktisk erfarenhet av tillgängliga
+    verktyg och programvaror, samt resonera om hur man väljer identifieringsmetod och modellstruktur i
+    praktiska tillämpningar
+prerequisites:
+  text: 120 hp inklusive kurserna Sannolikhet och statistik, Signaler och system och Reglerteknik II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Signaler och system
+          code: 1TE661
+      - any_of:
+        - kind: course
+          title: Reglerteknik II
+          code: 1RT495
+sections:
+  entry_requirements: 120 hp inklusive kurserna Sannolikhet och statistik, Signaler och system och Reglerteknik
+    II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de olika stegen som ingår vid modellbygge, från identifieringsexperiment till modellvalidering
+    - redogöra för och tillämpa de stokastiska begrepp som används vid analys av systemidentifieringsmetoder och de modeller som erhålls
+    - förklara praktisk användning av olika identifieringsmetoder och modellstrukturer
+    - beskriva och motivera grundläggande egenskaper hos identifieringsmetoder såsom minsta-kvadratmetoden, prediktionfelsmetoden och instrumentvariabelmetoden
+    - förklara fördelar och utmaningar vid identifiering i sluten krets
+    - beskriva principerna bakom rekursiv identifiering och dess användningsområden
+    - förklara hur realisationsteori kan användas inom systemidentifiering, och hur det utnyttjas vid identifiering med s k subspace-tekniker
+    - visa praktiska färdigheter för analys av verkliga data, ha praktisk erfarenhet av tillgängliga verktyg och programvaror, samt resonera om hur man väljer identifieringsmetod och modellstruktur i praktiska tillämpningar
+  content: |-
+    Systemidentifieringsproblemet - hur man går från data till modell. Modellstrukturer och insignaler. Minsta-kvadrat-, prediktionsfels- och instrumentvariabelansatserna. Det stokastiska ramverket. Modellvalidering och praktiska aspekter. Identifiering av återkopplade system. Rekursiva identifieringsmetoder. Tillståndsrepresentationen. Deterministisk realisationsteori. Identifiering av flervariabla (MIMO) system med s k subspace-metoder. Stokastisk realisation och s k subspace-metoder.
+
+    Laborationer.
+
+    Projektarbete: Den genomgångna teorin tillämpas i ett projektarbete baserat på realistiska fallstudier. Särskild vikt läggs vid praktisk övning, implementering av algoritmer, behandling av data och kritisk värdering av resultat, och arbetet ska redovisas i en skriftlig rapport.
+  instruction: Föreläsningar, laborationer, projektarbete.
+  assessment: Skriftligt prov (5 hp), laborationer (1 hp) samt projektarbete (4 hp).
+  other_directives: Kursen har till stor del överlappande innehåll med kursen Systemidentifiering (1RT875)
+    och kan inte tillgodoräknas i en examen tillsammans med den.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27759
+  sha256: 7ded648bf5239a45170b94471b47f550f4344d70fcca154b450de5debc8e9928
+  id: '27759'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 5.0 vs 10.0'
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

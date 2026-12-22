@@ -1,0 +1,134 @@
+course: 1DT086
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Introduktion till studier i inbyggda system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-16'
+learning_outcomes:
+- id: LO1
+  text: hantera sin utbildningssituation som masterstudent i inbyggda system i Uppsala
+- id: LO2
+  text: redogöra för begreppet inbyggda system och kopplingen till programmets kursutbud
+- id: LO3
+  text: redogöra för planering av sina studier
+- id: LO4
+  text: redogöra för utbildningssystemet
+- id: LO5
+  text: arbeta i grupp
+- id: LO6
+  text: skriva rapporter
+- id: LO7
+  text: redogöra för vad som menas med plagiering
+- id: LO8
+  text: göra presentationer
+prerequisites:
+  text: Examen på grundnivå omfattande lägst 180 hp inom något av huvudområdena teknik, matematik, datavetenskap
+    eller motsvarande, inklusive 30 hp i matematik och 30 hp i datavetenskap, inklusive programmering,
+    datorarkitektur och operativsystem.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: något av huvudområdena teknik
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå omfattande lägst 180 hp inom något av huvudområdena teknik,
+    matematik, datavetenskap eller motsvarande, inklusive 30 hp i matematik och 30 hp i datavetenskap,
+    inklusive programmering, datorarkitektur och operativsystem.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - hantera sin utbildningssituation som masterstudent i inbyggda system i Uppsala
+    - redogöra för begreppet inbyggda system och kopplingen till programmets kursutbud
+    - redogöra för planering av sina studier
+    - redogöra för utbildningssystemet
+    - arbeta i grupp
+    - skriva rapporter
+    - redogöra för vad som menas med plagiering
+    - göra presentationer.
+  content: |-
+    Kursen tar upp:
+
+    Olika typer av inbyggda system, dess egenskaper och koppling till programmets olika kurser.
+
+    Etik, självständigt arbete, rapportskrivning (inklusive att skriva korrekta referenser), samarbete och kollaborativt lärande, samt fusk.
+
+    Studieorientering, studieteknik i datavetenskap och utbildningssystemet i Sverige.
+
+    Praktiska frågor om studier i Uppsala, användning av datorsystem, samt svensk kultur och samhällsliv med tonvikt på praktiska frågor som t.ex. sjukvård.
+  instruction: Föreläsningar, seminarier, rapporter, laborationer och projektarbete. Vissa gästföreläsningar.
+  assessment: Kursen examineras med projekt, diskussioner, presentationer och uppgifter.
+  other_directives: Kursen vänder sig till internationella studenter som läser masterprogrammet i datavetenskap.
+    Den kan inte tillgodoräknas i en examen för studenter som har en svensk kandidatexamen med datavetenskap
+    som huvudområde.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20903
+  sha256: 5bbf9e0546c7e03a46bc66827725c0916055968f32bbaa586354c0d209004d1e
+  id: '20903'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.629
+      decision: provisional
+      reasons:
+      - score 0.629 < 0.85 (residual_ratio 0.214)

@@ -1,0 +1,105 @@
+course: 5LN713
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Syntactic Parsing (Master's Level)
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Language Technology
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2016-11-03'
+prerequisites:
+  text: A Bachelor's degree and at least 60 credits in language technology/computational linguistics;
+    or at least 60 credits in computer science; or at least 60 credits in a linguistic subject, along
+    with 15 credits in programming and 7.5 credits logic/discrete mathematics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: language technology/computational linguistics
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: a linguistic subject
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logic/discrete mathematics
+sections:
+  entry_requirements: A Bachelor's degree and at least 60 credits in language technology/computational
+    linguistics; or at least 60 credits in computer science; or at least 60 credits in a linguistic subject,
+    along with 15 credits in programming and 7.5 credits logic/discrete mathematics.
+  learning_outcomes: |-
+    In order to pass the course, a student must be able to:
+
+    1. explain the standard models and algorithms used in phrase structure and dependency parsing;
+    2. implement and evaluate some of these techniques;
+    3. critically evaluate scientific publications in the field of syntactic parsing;
+    4. design, evaluate, or theoretically analyse the syntactic component of an NLP system,
+
+    with a certain degree of independent creativity, clearly stating and critically discussing methodological assumptions, applying state-of-the-art methods for evaluation, and presenting the result in a professionally adequate manner.
+  content: See the Learning Outcomes.
+  instruction: The teaching consists of lectures and laboratory sessions under supervision.
+  assessment: The course is examined by means of a series of assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33907
+  sha256: e959c40deae31d401b4db15ed84375bbc68e742bfd723edf8597b814611b7ced
+  id: '33907'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''design, evaluate, or theoretically analyse the syntactic
+        component of an NLP sys'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.911
+      decision: accept

@@ -1,0 +1,104 @@
+course: 1MA344
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Fördjupningskurs i matematik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: uppvisa fördjupade kunskaper inom ett avgränsat område av matematik eller något matematiskt tillämpningsområde
+- id: LO2
+  text: självständigt orientera sig avseende litteratur och problemställningar inom området
+- id: LO3
+  text: förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde av
+    matematik
+prerequisites:
+  text: 120 hp samt 30 hp matematik på avancerad nivå. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik på avancerad nivå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp samt 30 hp matematik på avancerad nivå. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - uppvisa fördjupade kunskaper inom ett avgränsat område av matematik eller något matematiskt tillämpningsområde;
+
+    - självständigt orientera sig avseende litteratur och problemställningar inom området;
+
+    - förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde av matematik.
+  content: Fördjupning inom något område inom matematiken som väljs i samråd med lärare.
+  instruction: Handledning vid inläsning av litteratur. Föreläsningar och seminarier kan förekomma.
+  assessment: |-
+    Inlämningsuppgifter, muntlig presentation i seminarieform.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Fördjupningskurs i matematik
+    1MA045
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=49393
+  sha256: fbb400cf48dec4a0c6dac722dd0dc8d868215161decd592a7cd3fb0723f63025
+  id: '49393'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

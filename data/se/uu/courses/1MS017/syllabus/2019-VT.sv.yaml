@@ -1,0 +1,109 @@
+course: 1MS017
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Bayesianska metoder
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: kunna definiera Bayes formel och härleda a posteriori-fördelningar
+- id: LO2
+  text: ha förmåga att välja lämpliga informativa och icke-informativa a priori-fördelningar
+- id: LO3
+  text: kunna använda stokastisk simulering för att uppskatta a posteriori-fördelningar
+- id: LO4
+  text: kunna dra korrekta slutsatser från teoretiska och uppskattade a posteriori-fördelningar
+- id: LO5
+  text: ha förmåga att avgöra vilken modell som är mest lämplig för analys av ett praktiskt problem
+prerequisites:
+  text: 120 hp med kursen Regressions- och variansanalys. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med kursen Regressions-
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med kursen Regressions- och variansanalys. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - kunna definiera Bayes formel och härleda a posteriori-fördelningar;
+
+    - ha förmåga att välja lämpliga informativa och icke-informativa a priori-fördelningar;
+
+    - kunna använda stokastisk simulering för att uppskatta a posteriori-fördelningar;
+
+    - kunna dra korrekta slutsatser från teoretiska och uppskattade a posteriori-fördelningar;
+
+    - ha förmåga att avgöra vilken modell som är mest lämplig för analys av ett praktiskt problem.
+  content: Bayes formel. Informativa och icke-informativa à priorifördelningar. À posteriorifördelningar.
+    Hierarkiska modeller. Linjära modeller. Bayesiansk inferens. Modellanpassningsmått. Markov Chain Monte
+    Carlo-metoder.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: |-
+    Skriftligt prov vid kursens slut och obligatoriska inlämningsuppgifter och datorlaborationer under kursens gång enligt anvisningar som lämnas vid kursstarten.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen ingår i det med Stockholms universitet gemensamma biostatistikprogrammet
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38287
+  sha256: 70861b2d1b4721c76cacd3122b7bdcd7b2e221583dc337f60041d905e719eb0e
+  id: '38287'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

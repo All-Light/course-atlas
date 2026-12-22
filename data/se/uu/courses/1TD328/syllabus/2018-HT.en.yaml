@@ -1,0 +1,137 @@
+course: 1TD328
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Script Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-02-07'
+learning_outcomes:
+- id: LO1
+  text: describe the strengths, weaknesses, and applicabilty of scripting languages
+- id: LO2
+  text: use scripting languages to solve scientific problems i.e. in bioinformatics or engineering
+- id: LO3
+  text: glue the scripting language Python together with other software components
+- id: LO4
+  text: write shell scripts and combine shell scripts with Python
+prerequisites:
+  text: |-
+    Alt 1.120 credits. Computer Programming II or Bioinformatics - Starting Course (the latter can be taken at the same time).
+
+    Alt 2.120 credits.Introduction to Bioinformatics (can be taken at the same time). Introduction to programming, scientific computing and statistics (can be taken at the same time).
+
+    Alt 3.120 credits.Introduction to Bioinformatics (can be taken at the same time). 30 credits Mathematics together with 30 credits
+
+    Computer Science
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 1.12
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+      - any_of:
+        - kind: credits
+          min: 2.12
+      - any_of:
+        - kind: course
+          title: Introduction to Bioinformatics
+          code: 1MB438
+      - any_of:
+        - kind: course
+          title: Introduction to programming, scientific computing and statistics
+          code: 1TD349
+      - any_of:
+        - kind: credits
+          min: 3.12
+      - any_of:
+        - kind: course
+          title: Introduction to Bioinformatics
+          code: 1MB438
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: |-
+            Mathematics together with 30 credits
+
+            Computer Science
+sections:
+  entry_requirements: |-
+    Alt 1.120 credits. Computer Programming II or Bioinformatics - Starting Course (the latter can be taken at the same time).
+
+    Alt 2.120 credits.Introduction to Bioinformatics (can be taken at the same time). Introduction to programming, scientific computing and statistics (can be taken at the same time).
+
+    Alt 3.120 credits.Introduction to Bioinformatics (can be taken at the same time). 30 credits Mathematics together with 30 credits
+
+    Computer Science
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    - describe the strengths, weaknesses, and applicabilty of scripting languages;
+    - use scripting languages to solve scientific problems i.e. in bioinformatics or engineering;
+    - glue the scripting language Python together with other software components;
+    - write shell scripts and combine shell scripts with Python
+  content: |-
+    The course is intended for students at the masters level interested in using scripting programming language for solving engineering problems, mainly related to bioinformatics and data handling. The course is to a large extent application driven, and the emphasis is on using a scripting language or shell scripts in combination with the scripting language.
+
+    Programming, debugging and execution in Python. Data types, regular expressions, functions and modules in Python for example Biopython. Introduction to Linux and shell scripting in combination with Python. Python as a glue between software components.
+  instruction: Computer labs. Programming assignments and feedback sessions linked to these assignments.
+  assessment: Assignments and mini projects with oral presentation.
+  other_directives: The course cannot be included in the same degree as 1TD046 Programming, bridging course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35881
+  sha256: 42dd97e401f5d1e2f367276e26f71907cda676b13cc1b1e48a6d4a851a6f57e7
+  id: '35881'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

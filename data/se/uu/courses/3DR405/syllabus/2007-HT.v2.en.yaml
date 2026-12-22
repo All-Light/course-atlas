@@ -1,0 +1,132 @@
+course: 3DR405
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Nuclide Diagnostics and Therapy
+credits: 12.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medical Nuclide Techniques
+    progression: A1F
+grading: U-G
+decision:
+  by: The Master Programmes Board of the Faculty of Medicine
+  'on': '2018-04-12'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university in life sciences (e.g. physics, radiophysics, chemistry or biology), medicine, pharmacy,
+    nursing, or other relevant university education. Radiation Protection and Medical Effects, 6 credits,
+    Nuclide Production and Radiochemistry, 9 credits, and Detection Techniques and Dosimetry, 12 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+        - kind: course
+          title: Radiation Protection and Medical Effects
+          code: 3DR401
+          credits: 6.0
+      - any_of:
+        - kind: course
+          title: Nuclide Production and Radiochemistry
+          code: 3DR402
+          credits: 9.0
+      - any_of:
+        - kind: course
+          title: Detection Techniques and Dosimetry
+          code: 3DR403
+          credits: 12.0
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university in life sciences (e.g. physics, radiophysics, chemistry or biology), medicine,
+    pharmacy, nursing, or other relevant university education. Radiation Protection and Medical Effects,
+    6 credits, Nuclide Production and Radiochemistry, 9 credits, and Detection Techniques and Dosimetry,
+    12 credits.
+  learning_outcomes: |-
+    On completion of the course, the student should
+
+    - describe and explain the principles of radionuclide-based pharmacokinetics, diagnostics and imaging for analysis of experimental research and for clinical analysis of disease
+    - understand and be able to explain the knowledge that is gained with radionuclide-based pharmacokinetics, diagnostics and imaging
+    - analyse and interpret results from radionuclide based investigations
+    - describe how to design radionuclide-based pharmacokinetics, diagnostics and imaging as support for surgery
+    - describe and explain the principles of radionuclide-based therapy of tumours
+    - understand how radiation doses are calculated in radionuclide-based therapy of tumours.
+
+    In addition the student should demonstrate an understanding of a scientific approach, how to evaluate scientific
+
+    investigations, how ethical considerations are applied on research and how scientific results are communicated.
+  content: |-
+    - Analysis of pharmacokinetics and compound biodistribution
+    - Molecular imaging in physiology, pharmacology and oncology
+    - Cardiology (perfusion, viability, function)
+    - Neurology and radiolabelled tracers for neuropharmacology
+    - Radionuclide based diagnostics and imaging as support for treatment of patients
+    - Radiolabelled tracers and development of new drugs
+    - Developmental trends in diagnostics and imaging
+    - Radioactive nuclides for diagnostics and therapy
+    - Tumours suitable for treatment with nuclides
+    - Targeting principles: tumour targets and targeting agents
+    - Pharmacokinetics and cellular processing of targeting agents
+    - Radionuclide therapy in clinics: well-tried methods and new ideas
+  instruction: |-
+    The teaching is given as lectures, seminars, laborations and project work. Special focus is directed to stimulate the students to independently solve problems.
+
+    Compulsory parts of the course: All parts in connection with seminars, laboratory sessions and project work.
+  assessment: |-
+    Written examination, seminars (oral and written presentation), laborations (oral and written presentation) and project work (oral and written presentation). For a pass on the course, passed examination, passed seminars, passed laborations and passed project work are required.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26710
+  sha256: d1a018b97505bc0b17a9b9d4f580b956de51a4875493ac41a284768ab45fc943
+  id: '26710'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.653
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''understand how radiation doses are calculated in radionuclide-based
+        therapy of t'''
+      - 'unparsed line: In addition the student should demonstrate an understanding of a scientific appr'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.43
+      decision: review
+      reasons:
+      - score 0.43 < 0.85 (residual_ratio 0.347)

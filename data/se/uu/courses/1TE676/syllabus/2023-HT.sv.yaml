@@ -1,0 +1,123 @@
+course: 1TE676
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Kontinuummekanik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-03'
+learning_outcomes:
+- id: LO1
+  text: tillämpa tensorformalism
+- id: LO2
+  text: behandla allmänna spännings- och deformationstillstånd i kontinuerliga material
+- id: LO3
+  text: formulera och lösa specifika tekniska problem för förskjutning, töjning och spänning
+- id: LO4
+  text: utföra experiment med spännings- och deformationstillstånd
+- id: LO5
+  text: numeriskt modellera och analysera spännings- och deformationstillstånd hos enkla geometrier under
+    godtycklig belastning i både fasta kroppar och vätskor
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap inklusive Mekanik II/Tillämpad mekanik I. Engelska 6. (Med en
+    svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Mekanik II
+          code: 1FA102
+        - kind: course
+          title: mekanik
+          code: 1FA104
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap inklusive Mekanik II/Tillämpad mekanik I. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - tillämpa tensorformalism,
+    - behandla allmänna spännings- och deformationstillstånd i kontinuerliga material,
+    - formulera och lösa specifika tekniska problem för förskjutning, töjning och spänning,
+    - utföra experiment med spännings- och deformationstillstånd,
+    - numeriskt modellera och analysera spännings- och deformationstillstånd hos enkla geometrier under godtycklig belastning i både fasta kroppar och vätskor.
+  content: |-
+    Kartesiska tensorer. Det linjärt elastiska randvärdesproblemet. Randvillkor. Naviers ekvationer. Plana vågor.
+
+    Allmänna konserveringslagar för massa, rörelsemängd och rörelsemängdsmoment.
+
+    *Deformationstillståndet i ett kontinuum:* Eulerbeskrivning och Lagrangebeskrivning, förskjutningsvektor, töjningstensor, huvudtöjningar, kompatibilitetsekvationer.
+
+    *Spänningstillståndet i ett kontinuum :* spänningsvektor, spänningstensor, huvudspänningar, rörelseekvationer.
+
+    *Konstitutiva ekvationer:* isotropt och anisotropt linjärt elastiskt material.
+
+    *Newtonska vätskor:* kompressibla och inkompressibla vätskor, Navier-Stokes ekvationer.
+  instruction: Föreläsningar, gästföreläsningar, räkneövningar och laborationer i datorsal.
+  assessment: |-
+    Rapport över inlämningsuppgifter av teoretisk, analytisk och numerisk (datormodeller) karaktär.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48482
+  sha256: 01b68a5f67b337050dbbca36dc9c25b4c8e6ad1f696a9cc0c3cc6bd0e216b12f
+  id: '48482'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

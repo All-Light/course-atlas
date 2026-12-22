@@ -1,0 +1,116 @@
+course: 1TD248
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Tillämpad beräkningsvetenskap
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva hur tredimensionell geometri representeras i datorn
+- id: LO2
+  text: identifiera lämpliga matematiska modeller inom strukturmekanik och strömningsmekanik
+- id: LO3
+  text: identifiera lämpliga numeriska metoder för att beräkna lösningar till dessa modeller
+- id: LO4
+  text: välja lämplig programvara för att lösa problemen
+- id: LO5
+  text: generera beräkningsnät och hantera avancerad programvara samt pre- och postprocessing
+- id: LO6
+  text: värdera beräkningsresultat med hjälp av den matematiska och numeriska teorin och därmed identifiera
+    eventuella osäkerheter i resultaten
+- id: LO7
+  text: tolka beräkningsresultaten
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Godkända inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Flerdimensionell analys, Linjär algebra, Programmeringsteknik II och Beräkningsvetenskap
+    III eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Flerdimensionell analys, Linjär algebra, Programmeringsteknik II
+    och Beräkningsvetenskap III eller motsvarande.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - beskriva hur tredimensionell geometri representeras i datorn
+    - identifiera lämpliga matematiska modeller inom strukturmekanik och strömningsmekanik
+    - identifiera lämpliga numeriska metoder för att beräkna lösningar till dessa modeller
+    - välja lämplig programvara för att lösa problemen
+    - generera beräkningsnät och hantera avancerad programvara samt pre- och postprocessing
+    - värdera beräkningsresultat med hjälp av den matematiska och numeriska teorin och därmed identifiera eventuella osäkerheter i resultaten
+    - tolka beräkningsresultaten
+  content: 'Innehållet är kopplat till två olika tillämpningsområden: strömningsmekanik och strukturmekanik.
+    De moment som ingår är nätgenerering och gränssnitt mot CAD, praktiska aspekter på FEM (finita elementmetoder)
+    och FVM (finita volymmetoder), val av matematisk modell och justering av modellen, visualisering och
+    postprocessning.'
+  instruction: Föreläsningar, laborationer och inlämningsuppgifter.
+  assessment: Skriftligt prov (3 hp) och godkända inlämningsuppgifter (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19731
+  sha256: 9f29bec3c16d797abaebadf9b81685899f9bbc82e22bde24c7126dd64e4261c5
+  id: '19731'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.258
+      decision: review
+      reasons:
+      - score 0.258 < 0.85 (residual_ratio 0.462)

@@ -1,0 +1,67 @@
+course: 5HA600
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Introduktion till modern historia
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Historia
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2018-05-09'
+prerequisites:
+  text: Behörig är den som antagits till masterprogrammet i modern historia.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Behörig är den som antagits till masterprogrammet i modern historia.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37009
+  sha256: 99677ca3247ae132ff70fe4becc93c49dff258604cea94fa87cc4d6681a3cb3e
+  id: '37009'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.7)

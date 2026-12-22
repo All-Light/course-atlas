@@ -1,0 +1,104 @@
+course: 1MA329
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Orienteringskurs i matematik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-05-14'
+learning_outcomes:
+- id: LO1
+  text: uppvisa fördjupade kunskaper inom några av de områden av matematiken som behandlas under första
+    terminens universitetsstudier
+- id: LO2
+  text: självständigt söka matematisk information
+- id: LO3
+  text: redogöra översiktligt för något aktuellt forskningsområde vid institutionen
+- id: LO4
+  text: förbereda och genomföra en muntlig presentation av ett ämne med matematiskt innehåll
+prerequisites:
+  text: Grundläggande behörighet och Matematik fortsättning nivå 2 alternativt Matematik 4/Matematik D.
+    Deltagarna förutsätts samtidigt läsa annan matematikkurs i början av sin utbildning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+    - all_of:
+      - any_of:
+        - kind: school_course
+          code: MATMAT04
+          name: Matematik 4
+        - kind: school_course
+          name: Matematik D
+sections:
+  entry_requirements: Grundläggande behörighet och Matematik fortsättning nivå 2 alternativt Matematik
+    4/Matematik D. Deltagarna förutsätts samtidigt läsa annan matematikkurs i början av sin utbildning.
+  learning_outcomes: |-
+    Kursen har tre syften: för det första att ge studenterna tillfälle att inhämta fördjupade kunskaper i matematik i anslutning till den första terminens studier, dvs. i bl.a. algebra och kombinatorik, matematisk analys och linjär algebra; för det andra att studenterna förvärvar kännedom om informationssökning och biblioteksresurser inom de matematiska vetenskaperna; för det tredje att studenterna får möjlighet att samverka med aktiva forskare inom de matematiska vetenskaperna och därigenom förvärva kännedom om forskningsprocessen och om samhälleliga aspekter av matematisk forskning.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - uppvisa fördjupade kunskaper inom några av de områden av matematiken som behandlas under första terminens universitetsstudier
+    - självständigt söka matematisk information
+    - redogöra översiktligt för något aktuellt forskningsområde vid institutionen
+    - förbereda och genomföra en muntlig presentation av ett ämne med matematiskt innehåll.
+  content: Kardinaltal, kombinatorik, algebra, linjär algebra, differential- och integralkalkyl I en variabel,
+    topologi. Informationssökning lokalt och globalt. Intervjuer och samtal med forskare inom någon av
+    de matematiska vetenskaperna.
+  instruction: Föreläsningar, lektioner och seminarier.
+  assessment: |-
+    Muntlig och skriftlig redovisning av uppgifter som delas ut under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Specialkurs i matematik 1MA005
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=4e923bf9-a4f3-11f0-a55c-2965f29b40d5
+  sha256: a57d1db6a7baf3c38d1c05a6827eb25e2f374018d77add5c2f566c5011c91235
+  id: 4e923bf9-a4f3-11f0-a55c-2965f29b40d5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.164
+      decision: review
+      reasons:
+      - score 0.164 < 0.85 (residual_ratio 0.524)

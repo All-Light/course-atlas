@@ -1,0 +1,100 @@
+course: 3AP003
+institution: uu
+lang: sv
+valid_from: 2017-HT
+title: 'Professionell utveckling 3: Apotekare - utredare av läkemedelseffekter'
+credits: 3.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2016-12-14'
+learning_outcomes:
+- id: LO1
+  text: utnyttja inom utbildningen förvärvade kunskaper för att analysera läkemedelsrelaterade effekter,
+    problem och individuell variation
+- id: LO2
+  text: söka, värdera och sammanställa vetenskaplig information
+- id: LO3
+  text: uttrycka sig skriftligt och muntligt om läkemedelsrelaterade frågeställningar på god svenska
+- id: LO4
+  text: tillämpa grundläggande kunskaper i fysiologi, molekylärbiologi och farmakologi för att analysera
+    verklighetsnära situationer samt kunna diskutera och reflektera över frågeställningar av betydelse
+    för läkemedelsområdet
+prerequisites:
+  text: Samtliga kurser på apotekarprogrammets termin 1 är godkända, med undantag av ett kursmoment och
+    en tentamen, samt att alla kurser på termin 2 har genomgåtts.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Samtliga kurser på apotekarprogrammets termin 1 är godkända, med undantag av ett
+    kursmoment och en tentamen, samt att alla kurser på termin 2 har genomgåtts.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - utnyttja inom utbildningen förvärvade kunskaper för att analysera läkemedelsrelaterade effekter, problem och individuell variation
+    - söka, värdera och sammanställa vetenskaplig information
+    - uttrycka sig skriftligt och muntligt om läkemedelsrelaterade frågeställningar på god svenska
+    - tillämpa grundläggande kunskaper i fysiologi, molekylärbiologi och farmakologi för att analysera verklighetsnära situationer samt kunna diskutera och reflektera över frågeställningar av betydelse för läkemedelsområdet.
+  content: |-
+    I kursen tränas studentens förmåga att tillämpa och integrera kunskaper inom fysiologi, farmakologi och molekylärbiologi för utredning av läkemedelsrelaterade frågeställningar. Detta görs genom grupparbete med yrkesrelaterade problem samt en individuell litteraturuppgift. Dessa redovisas såväl muntligt som skriftligt.
+
+    Litteraturuppgiften omfattar 1 hp farmakologi och 1 hp fysiologi. Grupparbetet omfattar 0,5 hp molekylärbiologi/cellbiologi och 0,5 hp farmakologi.
+  instruction: 'Undervisningen sker i form av seminarier, grupparbete och handledning av litteraturuppgift.
+    Obligatoriska moment: kursstart, seminarier och litteraturuppgift. Kursen ges parallellt med kursen
+    Integrativ molekylärbiologi, fysiologi och farmakologi (kurskod), samt kurserna Fysiologi (kurskod)
+    och Farmakologi (kurskod).'
+  assessment: Examination sker i form av en obligatorisk individuell skriftlig litteraturuppgift och en
+    individuell muntlig presentation samt redovisning av uppgifter på obligatoriska seminarier. För godkänd
+    kurs krävs godkända skriftliga och muntliga obligatoriska moment (provkod) samt godkänt seminarium
+    (provkod). Möjlighet att komplettera icke godkända obligatoriska moment kan beredas tidigast vid nästa
+    kurstillfälle och endast i mån av plats. Varje student har rätt till sammanlagt sex provtillfällen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34333
+  sha256: e9ea1be357b64a57c0dd975590dbd99e2296a4f9971e140b5982227a925a46d5
+  id: '34333'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Litteraturuppgiften omfattar'''
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.478)

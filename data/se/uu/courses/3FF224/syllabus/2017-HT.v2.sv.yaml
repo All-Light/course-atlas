@@ -1,0 +1,133 @@
+course: 3FF224
+institution: uu
+lang: sv
+valid_from: 2017-HT
+variant: 2
+title: Masterprojekt i läkemedelsanvändning
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Läkemedelsanvändning
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2017-02-15'
+prerequisites:
+  text: För studerande inom masterprogrammet i läkemedelsanvändning krävs att kurser om minst 60 högskolepoäng
+    inom programmet är genomförda med godkänt resultat, varav minst 30 högskolepoäng på avancerad nivå,
+    eller att kurser om minst 45 högskolepoäng inom huvudområdet är godkända, inklusive godkänd kurs i
+    Läkemedelsanvändning 3FF475 7,5 hp. Specifika förkunskapskrav fastställs av examinator med hänsyn
+    till projektets inriktning. Kunskaper i svenska och engelska motsvarande vad som krävs för grundläggande
+    behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: läkemedelsanvändning
+          code: 3FF475
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: programmet är genomförda med godkänt resultat
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+        - kind: credits
+          min: 45.0
+          field: huvudområdet är godkända
+      - any_of:
+        - kind: course
+          title: Läkemedelsanvändning
+          code: 3FF475
+      - any_of:
+        - kind: course
+          code: 3FF475
+          credits: 7.5
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: För studerande inom masterprogrammet i läkemedelsanvändning krävs att kurser om
+    minst 60 högskolepoäng inom programmet är genomförda med godkänt resultat, varav minst 30 högskolepoäng
+    på avancerad nivå, eller att kurser om minst 45 högskolepoäng inom huvudområdet är godkända, inklusive
+    godkänd kurs i Läkemedelsanvändning 3FF475 7,5 hp. Specifika förkunskapskrav fastställs av examinator
+    med hänsyn till projektets inriktning. Kunskaper i svenska och engelska motsvarande vad som krävs
+    för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Studenten ska visa fördjupad kunskap om aktuellt forsknings- och utvecklingsarbete inom projektets ämnesområde samt kunskap om vad ett vetenskapligt förhållningssätt innebär
+
+    Studenten ska visa god kunskap om metoder inom projektets ämnesområde
+
+    Studenten ska med stöd av handledaren kunna kritiskt formulera en frågeställning samt självständigt, och under givna tidsramar, kunna planera, genomföra och utvärdera sitt projekt
+
+    Studenten ska kunna söka, kritiskt värdera och analysera information samt integrera och sammanställa denna på vetenskaplig nivå
+
+    Studenten ska kunna redovisa sitt arbete muntligt, på engelska, samt skriftligt, på god svenska eller engelska
+
+    Studenten ska kunna diskutera resultat och slutsatser, särskilt i relation till forskning inom det farmaceutiska området
+
+    Studenten ska visa förmåga att identifiera behovet av ytterligare forskning inom ämnesområdet
+  content: |-
+    Ett självständigt projekt som genomförs under ledning av handledare i nära anslutning till pågående forsknings- eller utvecklingsprojekt.
+
+    Under masterprojektet får studenten tillfälle att tillämpa kunskaper som har förvärvats under tidigare studier. Arbetet skall belysa de samband som råder mellan grundutbildning, forskning
+
+    och utvecklingsarbete.
+  instruction: |-
+    Undervisning meddelas i form av individuell handledning, seminarier och litteraturstudier.
+
+    Obligatoriska moment: Kursstart, skriftlig redovisning av fördjupningsprojektet, muntlig presentation av arbetet genom deltagande i ett av institutionen allmänt utlyst seminarium samt deltagande med poster eller föredrag i det symposium som anordnas i slutet av terminen.
+  assessment: |-
+    Fördjupningsprojektet redovisas såväl muntligt som skriftligt. Den skriftliga rapporten ska ha formen av en vetenskaplig uppsats, inklusive en populärvetenskaplig sammanfattning.
+
+    För godkänt betyg krävs godkänd muntlig redovisning, godkänd skriftlig rapport samt deltagande i övriga obligatoriska moment.
+  other_directives: Kurslitteratur anges av examinator efter samråd med student och handledare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35049
+  sha256: b0cf1611d7972c375a518ebf003af4c99c6e07cbaaf231518d3a7ff12bffa0c2
+  id: '35049'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.465
+      decision: review
+      reasons:
+      - score 0.465 < 0.85 (residual_ratio 0.324)

@@ -1,0 +1,130 @@
+course: 1TD268
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Large Datasets for Scientific Applications
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: use state-of-the art software platforms for management and processing of massive scientific datasets
+- id: LO2
+  text: analyse the characteristics of a data-intensive scientific application and propose suitable strategies
+    to handle the data analytics aspects of the application
+- id: LO3
+  text: implement software to address an application’s data analysis needs using the technology presented
+    in the course
+- id: LO4
+  text: critically analyse, discuss and present solutions and implementations in writing and orally
+prerequisites:
+  text: 120 credits in science/engineering including Scientific Computing I, Database Design I and a second
+    course in computer programming (programming in Java and/or Python). Scientific Computing I may be
+    replaced by Scientific Computing, Bridging Course, 5 credits, or Numerical Methods and Simulation
+    5 credits, or Scientific Computing and Calculus, 10 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Database Design I
+          candidates:
+          - 1DL300
+          - 1DL301
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programming in Java
+          code: 2IS245
+      - any_of:
+        - kind: credits
+          min: 5.0
+        - kind: course
+          title: Numerical Methods and Simulation
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 10.0
+sections:
+  entry_requirements: 120 credits in science/engineering including Scientific Computing I, Database Design
+    I and a second course in computer programming (programming in Java and/or Python). Scientific Computing
+    I may be replaced by Scientific Computing, Bridging Course, 5 credits, or Numerical Methods and Simulation
+    5 credits, or Scientific Computing and Calculus, 10 credits.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - use state-of-the art software platforms for management and processing of massive scientific datasets.
+    - analyse the characteristics of a data-intensive scientific application and propose suitable strategies to handle the data analytics aspects of the application.
+    - implement software to address an application’s data analysis needs using the technology presented in the course.
+    - critically analyse, discuss and present solutions and implementations in writing and orally.
+  content: How to develop scientific applications utilizing methods and key concepts of large scale data
+    processing platforms. Distributed file systems and cloud containers such as OpenStack Swift. Batch
+    data processing with MapReduce based infrastructures such as Hadoop. Effective use of query languages
+    such as Hive for scientific applications. Effective use of indexing. Array databases such as SciDB,
+    data stream processing platforms such as Storm. Overview of techniques, concepts and tools for analysing
+    massive data, such as NoSQL, NoDB, flat namespaces and ontology based data.
+  instruction: Lectures, guest lectures, laboratory work, seminars and group supervision.
+  assessment: Active participation in seminars. Written and oral presentation of assignments, a software
+    project and research papers.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32215
+  sha256: e5e1a5201dec99e3ae24e20a495094d5e47c27c5873c3fdd981b205c6fa596c1
+  id: '32215'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.431
+      decision: review
+      reasons:
+      - score 0.431 < 0.85 (residual_ratio 0.312)

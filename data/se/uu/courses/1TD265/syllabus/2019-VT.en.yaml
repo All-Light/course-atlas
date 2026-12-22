@@ -1,0 +1,127 @@
+course: 1TD265
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Applied Cloud Computing
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: use public and private cloud solutions for computational science and engineering applications
+- id: LO2
+  text: discuss key concepts of cloud computing services, such as Infrastructure as a Service (IaaS),
+    Platform as a Service (PaaS) and Software as a Service (SaaS)
+- id: LO3
+  text: asses the suitability of cloud computing infrastructures for different scientific applications
+- id: LO4
+  text: implement software for cloud-based distributed computing using the technology presented in the
+    course
+- id: LO5
+  text: critically analyse and present solutions and implementations in writing and orally
+prerequisites:
+  text: 120 credits including Scientific Computing I. Computer Programming II or Imperative and Object-oriented
+    Programming Methodology (programming in Java or Python). Also recommended are courses in parallel
+    computing/programming, distributed systems and web applications. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+          concurrent_ok: true
+        - kind: course
+          title: Imperative and Object-oriented Programming Methodology
+          code: 1DL221
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: programming in Java
+          code: 2IS245
+          concurrent_ok: true
+        - kind: course
+          title: programming
+          code: 1DL042
+          concurrent_ok: true
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Scientific Computing I. Computer Programming II or Imperative
+    and Object-oriented Programming Methodology (programming in Java or Python). Also recommended are
+    courses in parallel computing/programming, distributed systems and web applications. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - use public and private cloud solutions for computational science and engineering applications;
+    - discuss key concepts of cloud computing services, such as Infrastructure as a Service (IaaS), Platform as a Service (PaaS) and Software as a Service (SaaS);
+    - asses the suitability of cloud computing infrastructures for different scientific applications;
+    - implement software for cloud-based distributed computing using the technology presented in the course;
+    - critically analyse and present solutions and implementations in writing and orally.
+  content: An application oriented introduction to cloud computing. Basics of Service Oriented Architectures
+    (SOA). Basic concepts of cloud computing such as virtualisation and the service layers IaaS, PaaS
+    and SaaS, dynamic provisioning, elasticity. Practical use of available public and private cloud stacks.
+    Introduction to cloud security. Task based programming in cloud environments, distributed task queues
+    such as Celery. Message brokers such as RabbitMQ.
+  instruction: Lectures and tutorials, guest lectures, laboratory work. Participants work in groups as
+    well as on individual basis.
+  assessment: |-
+    Written assignments with oral presentation. Written and oral presentation of a software project. Active participation in seminars. Written and oral discussion of assignments and research papers.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38404
+  sha256: 4a78d7be7ef0599b265f597d7ae16dd1bec6a5aa297cd7e0802eef665c01f95c
+  id: '38404'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

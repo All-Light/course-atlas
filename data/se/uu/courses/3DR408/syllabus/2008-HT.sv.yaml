@@ -1,0 +1,67 @@
+course: 3DR408
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Examensarbete
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk nuklidteknik
+    progression: A2E
+grading: U-G
+decision:
+  by: Medicinska fakultetens grundutbildningskommitté/ordförandebeslut
+  'on': '2008-10-28'
+prerequisites:
+  text: Godkänd på samtliga föregående kurser inom masterprogrammet i medicinsk nuklidteknik
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Godkänd på samtliga föregående kurser inom masterprogrammet i medicinsk nuklidteknik
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10723
+  sha256: c297eaf5b84f7a785e20afe80d1050dffcbc062026642a23380626197e87a0a3
+  id: '10723'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.5)

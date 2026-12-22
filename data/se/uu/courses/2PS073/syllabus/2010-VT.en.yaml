@@ -1,0 +1,90 @@
+course: 2PS073
+institution: uu
+lang: en
+valid_from: 2010-VT
+title: Psychology C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Psychology
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2009-11-27'
+prerequisites:
+  text: Completion of Psychology B or equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Psychology B
+          code: 2PS082
+    equivalent_ok: true
+sections:
+  entry_requirements: Completion of Psychology B or equivalent.
+  learning_outcomes: This course is intended to provide a deeper understanding of various components involved
+    in empirical psychology research and scientific writing. It covers relevant research methodology and
+    statistical analyses, and serves as a preparation for empirical work.
+  content: This course consists of three parts a) Methodology and statistical analyses (7.5 ECTS credits)
+    provide deeper knowledge of research methodology and its application within psychology, as well the
+    use of descriptive, inferential, and multivariate statistical analyses, library skills and writing
+    reports which gives knowledge about content and disposition of scientific reports and experience in
+    library use; b) Scientific project (15 ECTS credits). At the beginning of the course, students choose
+    an area of study for an independent scientific project, which they plan and carry out under supervision.
+    This part runs parallel with other parts and includes planning and project seminars; c) Elective course
+    (7.5 ECTS credits) given at the department to be chosen individually by each student.
+  instruction: Full-class lectures, group discussions, seminars and tutorials.
+  assessment: Written examination, participation and completion of tasks, oral defence of scientific project
+    and report, serving as an opponent at another student's project seminar, participation in all planning
+    and project seminars.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20748
+  sha256: 5b37ec0e5a3768ed21db33ab2d10962b23bb3edc0e55c52b472e9047ee3085cc
+  id: '20748'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.62
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''This course consists of three parts a) Methodology and
+        statistical analyses'''
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

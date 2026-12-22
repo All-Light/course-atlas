@@ -1,0 +1,117 @@
+course: 1FA421
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Reaktorfysik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-02'
+modules:
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Laborationsrapport
+  credits: 2.0
+- name: Tentamen
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom fysik/teknik. Grundkurs i funktionslära/envariabelanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik/teknik
+        - kind: course
+          title: envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: 60 hp inom fysik/teknik. Grundkurs i funktionslära/envariabelanalys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    -
+
+    beskriva och utföra beräkningar av fysikaliska storheter som är relevanta för reaktorfysik,
+
+    -
+
+    använda reaktorfysikaliska begrepp för att beskriva dynamiken i en lättvattenreaktor,
+
+    -
+
+    använda reaktorfysikaliska begrepp för att beskriva neutronflödets energi- och rumsfördelning i en lättvattenreaktor,
+
+    -
+
+    jämföra och värdera hur olika parametrar påverkar reaktordesignen utifrån neutronekonomi och säkerhet,
+
+    -
+
+    i grupp utföra experiment vid en forskningsreaktor och redovisa resultaten i en teknisk rapport.
+  content: Kursen ger en översikt över de kärnfysikaliska principerna för lättvattenreaktorer och behandlar
+    begrepp så som fission, tvärsnitt, neutronflöde och radioaktivitet. Vidare behandlas tekniska termer
+    så som kriticitet, reaktivitet och femfaktorformeln och hur dessa påverkar dynamiska skeenden i en
+    lättvattenreaktor. Kursen behandlar hur olika material i reaktorns delar används för att styra neutronflödets
+    energi- och rumsfördelning samt hur detta påverkar den termiska effekten. Slutligen ges en överblick
+    över andra reaktortyper och hur dessa skiljer sig från en lättvattenreaktor.
+  instruction: |-
+    Föreläsningar, räkneövningar och datorövningar.
+
+    Obligatorisk laboration vid forskningsreaktor.
+  assessment: |-
+    Inlämningsuppgifter (1 hp), laborationsrapport (2 hp) och tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50298
+  sha256: a7ed794374d5944f4947d4dfa7d4d948c25496418bf8542738ad1916f7efa07f
+  id: '50298'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

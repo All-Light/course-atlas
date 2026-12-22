@@ -1,0 +1,121 @@
+course: 1FA403
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Energifysik II med kärnkraft
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-20'
+modules:
+- name: Muntlig tentamen
+  credits: 5.0
+- name: Hemuppgifter och konceptkartor
+  credits: 3.0
+- name: Studiebesök och datorlaboration
+  credits: 1.0
+- name: Muntlig och skritlig presentation och opponering
+  credits: 1.0
+prerequisites:
+  text: 120 hp. Genomgångna kurser i Kärnfysik och Energifysik I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: course
+          title: Energifysik I
+          candidates:
+          - 1FA402
+          - 1FA404
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp. Genomgångna kurser i Kärnfysik och Energifysik I. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för de fysikaliska och tekniska principerna för kärnkraft med särskild hänsyn till
+    - effektutvecklingen i reaktorn,
+    - diskutera framtida nukleära energitekniker som Generation-IV reaktorer,
+
+    termonukleär (magnetisk) fusion,
+    - övergripande redogöra för reaktorsäkerhet för olika reaktortyper,
+    - beskriva urancykeln från brytning till geologiskt slutförsvar,
+    - förklara och värdera olika energikällors roll i dagens och framtidens energiförsörjning samt beskriva konsekvenserna av att täcka elektricitetsbehovet med dessa energikällor.
+  content: 'Reaktorfysik, neutroncykeln, kriticitet, effektutveckling, kylning, reaktorsäkerhet. Reaktordynamik,
+    grunderna för PWR (Pressurized Water Reactor) och BWR (Boiling Water Reactor). Urancykeln. Olika reaktortyper,
+    kärnkraften i världen. Generation IV: bridning och förbränning i snabba reaktorer, avancerade bränslecykler.
+    Fusion: fusionsreaktioner, plasmafysik, magnetisk inneslutning, tokamakfysik, fusionsteknik. Eldistribution
+    och integration av stor- och småskalig produktion i kraftnätet. Olika energikällors roll i elsystemet:
+    fossila bränslen, biobränsle, vattenkraft, vindkraft, solkraft, kärnkraft.'
+  instruction: Föreläsningar, lektioner, gruppdiskussioner, hemuppgifter, projektarbete, datorlaboration,
+    studiebesök.
+  assessment: |-
+    Muntlig tentamen (5 hp). Hemuppgifter och konceptkartor (3 hp). Studiebesök och datorlaboration (1 hp). Muntlig och skritlig presentation och opponering (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47826
+  sha256: fd644345bbe9c899114c7b859bd4a5574a64ee5e820c63ce070a98d4ebaec1ec
+  id: '47826'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''diskutera framtida nukleära energitekniker som Generation-IV
+        reaktorer termonukl'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.547
+      decision: review
+      reasons:
+      - score 0.547 < 0.85 (residual_ratio 0.235)

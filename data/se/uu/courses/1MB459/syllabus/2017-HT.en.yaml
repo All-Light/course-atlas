@@ -1,0 +1,115 @@
+course: 1MB459
+institution: uu
+lang: en
+valid_from: 2017-HT
+title: Statistical Inference for Bioinformatics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: account for and apply classical statistical inference based on Bayesian and frequentist methods,
+    traditional computer-based methods, as well as computer-intensive methods, for analysis one variable
+    alone and several variables at the same time
+- id: LO2
+  text: choose and apply the appropriate among above-mentioned methods and technologies for statistical
+    inference for a given set of biological and biomedical molecular data and their associated biomedical
+    questions
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Computer exercises
+  credits: 2.0
+prerequisites:
+  text: Alt. 1) 120 credits in the engineering programme in molecular biotechnology including Multivariate
+    data analysis and experimental design. Alt. 2) 120 credits. Bioinformatics - starting course (can
+    be read in parallel).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: the engineering programme in molecular biotechnology
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: Alt. 1) 120 credits in the engineering programme in molecular biotechnology including
+    Multivariate data analysis and experimental design. Alt. 2) 120 credits. Bioinformatics - starting
+    course (can be read in parallel).
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    - account for and apply classical statistical inference based on Bayesian and frequentist methods, traditional computer-based methods, as well as computer-intensive methods, for analysis one variable alone and several variables at the same time
+    - choose and apply the appropriate among above-mentioned methods and technologies for statistical inference for a given set of biological and biomedical molecular data and their associated biomedical questions.
+  content: 'Classical inference: Frequentist and Bayesian inference, maximum likelihood estimation. Traditional
+    computer-based methods: Empirical Bayes, ridge regression, generalized linear models, regression trees,
+    survival analysis and the EM-algorithm. Computer-intensive methods as resampling, resampling based
+    confidence intervals, cross validation, large-scale hypothesis testing, sparse regression models,
+    random forests, and boosting. Bioinformatic application examples.'
+  instruction: Lectures, calculation exercises and computer exercises.
+  assessment: Written examination (3 credits), computer exercises (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33779
+  sha256: 31e0c647fe5af54ea0264a8c509e55edbd523a9e0f59175abc2692ddc1a3b407
+  id: '33779'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

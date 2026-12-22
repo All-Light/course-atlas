@@ -1,0 +1,116 @@
+course: 1MA082
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Wavelettransformer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-13'
+learning_outcomes:
+- id: LO1
+  text: kunna använda den diskreta Fouriertransformen
+- id: LO2
+  text: kunna beskriva sambandet mellan den diskreta Fouriertransformen och den kontinuerliga
+- id: LO3
+  text: kunna använda den snabba Fouriertransformen för att beräkna Fouriertransformer
+- id: LO4
+  text: kunna konstruera olika waveletbaser och använda dem för att analysera funktioner
+- id: LO5
+  text: kunna beskriva egenskaperna hos några olika waveletbaser
+- id: LO6
+  text: kunna beskriva multiresolutionsanalys
+- id: LO7
+  text: kunna beskriva beräkningsmässiga aspekter hos Fourier- och wavelettransformer
+- id: LO8
+  text: känna till något om tillämpningar
+prerequisites:
+  text: 120 högskolepoäng samt Matematik 60 högskolepoäng med kurser motsvarande grundkurserna Komplex
+    analys, allmän kurs och Transformmetoder.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Matematik 60
+      - any_of:
+        - kind: course
+          title: Komplex analys, allmän kurs
+          code: 1MA021
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 högskolepoäng samt Matematik 60 högskolepoäng med kurser motsvarande grundkurserna
+    Komplex analys, allmän kurs och Transformmetoder.
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - kunna använda den diskreta Fouriertransformen;
+    - kunna beskriva sambandet mellan den diskreta Fouriertransformen och den kontinuerliga;
+    - kunna använda den snabba Fouriertransformen för att beräkna Fouriertransformer;
+    - kunna konstruera olika waveletbaser och använda dem för att analysera funktioner;
+    - kunna beskriva egenskaperna hos några olika waveletbaser;
+    - kunna beskriva multiresolutionsanalys;
+    - kunna beskriva beräkningsmässiga aspekter hos Fourier- och wavelettransformer;
+    - känna till något om tillämpningar.
+  content: Den diskreta Fouriertransformen. Den snabba Fouriertransformen. Waveletbaser för diskret och
+    kontinuerlig variabel. Haarbasen. Differentierbara waveletbaser. Kompakta waveletbaser. Multiresolutionsanalys.
+    Något om tillämpningar.
+  instruction: Föreläsningar och laborationer.
+  assessment: Skriftligt och eventuellt muntligt prov vid kursens slut. För godkännande krävs även godkända
+    laborationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15112
+  sha256: 3e462a375529f964d633adc797aba4b7f4d9dfe8592af773b369d9da02ccbeca
+  id: '15112'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

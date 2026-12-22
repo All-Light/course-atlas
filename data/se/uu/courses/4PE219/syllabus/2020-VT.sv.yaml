@@ -1,0 +1,124 @@
+course: 4PE219
+institution: uu
+lang: sv
+valid_from: 2020-VT
+title: VFU I, ämneslärare
+credits: 15.0
+level:
+  cycle: second
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2019-09-05'
+learning_outcomes:
+- id: LO1
+  text: visa kunskaper i det ämne/de ämnen som utbildningen avser och ämnesdidaktik inklusive metodik
+- id: LO2
+  text: planera, genomföra och dokumentera undervisning utifrån aktuella styrdokument
+- id: LO3
+  text: observera och reflektera över elevers lärande och progression
+- id: LO4
+  text: observera och reflektera över formativ och summativ bedömning
+- id: LO5
+  text: tillämpa ett medvetet ledarskap och reflektera över dess teoretiska grund
+- id: LO6
+  text: observera och reflektera över sociala relationer och konflikthantering i olika lärmiljöer
+- id: LO7
+  text: visa kommunikativ förmåga i kontakt och dialog med elever och kollegor
+- id: LO8
+  text: reflektera över det egna lärandet och den egna utvecklingen inom yrket
+prerequisites:
+  text: 120 hp inklusive 90 hp ämnesstudier i undervisningsämne relevant för grundskolans årskurs 7-9
+    och/eller gymnasieskolan, och kurserna för ämneslärare Lärande och utveckling, Specialpedagogik och
+    Ledarskap.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: ämnesstudier i undervisningsämne relevant för grundskolans årskurs 7-9
+sections:
+  entry_requirements: 120 hp inklusive 90 hp ämnesstudier i undervisningsämne relevant för grundskolans
+    årskurs 7-9 och/eller gymnasieskolan, och kurserna för ämneslärare Lärande och utveckling, Specialpedagogik
+    och Ledarskap.
+  learning_outcomes: |-
+    Syftet med den verksamhetsförlagda utbildningen är att studenten ska tillägna sig, tillämpa och integrera teoretiska kunskaper och praktiska färdigheter samt utveckla ett professionellt och vetenskapligt förhållningssätt till undervisning, ledarskap, lärande och utveckling.
+
+    Efter avslutad kurs ska de studerande
+
+    - visa kunskaper i det ämne/de ämnen som utbildningen avser och ämnesdidaktik inklusive metodik
+    - planera, genomföra och dokumentera undervisning utifrån aktuella styrdokument
+    - observera och reflektera över elevers lärande och progression
+    - observera och reflektera över formativ och summativ bedömning
+    - tillämpa ett medvetet ledarskap och reflektera över dess teoretiska grund
+    - observera och reflektera över sociala relationer och konflikthantering i olika lärmiljöer
+    - visa kommunikativ förmåga i kontakt och dialog med elever och kollegor
+    - reflektera över det egna lärandet och den egna utvecklingen inom yrket.
+  content: |-
+    - Undervisning, didaktik och metodik.
+    - Ledarskap, sociala relationer och lärandemiljö.
+    - Lärande och utveckling samt specialpedagogik.
+    - Professionell utveckling och professionell kommunikation i läraryrket.
+  instruction: Kursen genomförs i form av auskultationer och handledd undervisning samt deltagande i övrigt
+    lärararbete, självstudier, dokumentation och seminarier.
+  assessment: |-
+    Den studerande examineras av en av universitetet utsedd examinator.
+
+    Underlag för examination utgörs av:
+
+    - skriftliga och eventuellt muntliga bedömningsunderlag från VFU-handledare,
+    - studentens dokumentation och redovisning av uppgifter under kursen
+    - bedömningsunderlag från besökande lärarutbildare i de fall då VFU-besök genomförs.
+
+    Kursen har obligatorisk närvaro och kräver aktivt deltagande.
+
+    Student som underkänts på verksamhetsförlagd utbildning erbjuds möjlighet till ytterligare verksamhetsförlagd utbildning vid ett tillfälle. Om synnerliga skäl föreligger kan Fakultetsnämnden för utbildningsvetenskaper efter anhållan bevilja den studerande ytterligare ett tillfälle.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40859
+  sha256: 0217fc768c0a10f50991491e464c94f9749f38e29ab2bc6390be25b47df9abda
+  id: '40859'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.493
+      decision: review
+      reasons:
+      - score 0.493 < 0.85 (residual_ratio 0.304)

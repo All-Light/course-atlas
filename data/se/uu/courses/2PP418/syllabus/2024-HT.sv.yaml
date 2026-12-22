@@ -1,0 +1,121 @@
+course: 2PP418
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Professionsförberedande kurs III
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Psykologi
+    progression: G2F
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-04-26'
+learning_outcomes:
+- id: LO1
+  text: uppvisa färdigheter i motiverande samtalsmetodik
+- id: LO2
+  text: visa fördjupad förståelse för hur motiverande samtalsmetodik kan användas i olika sammanhang där
+    psykologer är verksamma
+- id: LO3
+  text: leda samtal som är kopplade till svåra och känsloladdade ämnen
+- id: LO4
+  text: visa förmåga att reflektera över hur kunskaper och färdigheter från tidigare terminer kan vara
+    till praktisk nytta i det framtida arbetet som psykolog
+- id: LO5
+  text: visa förmåga till, och reflektera kring, professionellt förhållningssätt gentemot klienter och
+    deras närstående
+- id: LO6
+  text: diskutera såväl behandlar- som klientperspektiv i psykologiskt arbete samt intersektionella perspektiv
+    som är relevanta för psykologiskt arbete
+- id: LO7
+  text: reflektera kring hur egen stress och sårbarhet kan påverka psykologers yrkesutövning
+- id: LO8
+  text: reflektera kring egna förmågor, begränsningar och utvecklingsbehov
+- id: LO9
+  text: tillämpa presentationsteknik vid muntlig presentation
+prerequisites:
+  text: Studenten ska vara antagen till Psykologprogrammet. För tillträde till kursen skall minst 112,5
+    hp vara fullgjorda på Psykologprogrammets kurser 1-15. Eventuellt resterande poäng skall härröra från
+    termin 4.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 112.5
+          field: vara fullgjorda på Psykologprogrammets kurser 1-15
+sections:
+  entry_requirements: Studenten ska vara antagen till Psykologprogrammet. För tillträde till kursen skall
+    minst 112,5 hp vara fullgjorda på Psykologprogrammets kurser 1-15. Eventuellt resterande poäng skall
+    härröra från termin 4.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna
+
+    - uppvisa färdigheter i motiverande samtalsmetodik
+    - visa fördjupad förståelse för hur motiverande samtalsmetodik kan användas i olika sammanhang där psykologer är verksamma
+    - leda samtal som är kopplade till svåra och känsloladdade ämnen
+    - visa förmåga att reflektera över hur kunskaper och färdigheter från tidigare terminer kan vara till praktisk nytta i det framtida arbetet som psykolog
+    - visa förmåga till, och reflektera kring, professionellt förhållningssätt gentemot klienter och deras närstående
+    - diskutera såväl behandlar- som klientperspektiv i psykologiskt arbete samt intersektionella perspektiv som är relevanta för psykologiskt arbete
+    - reflektera kring hur egen stress och sårbarhet kan påverka psykologers yrkesutövning
+    - reflektera kring egna förmågor, begränsningar och utvecklingsbehov
+    - tillämpa presentationsteknik vid muntlig presentation.
+  content: |-
+    Kursen består av tre delar:
+
+    1. Moment *samtalsmetod *(2 hp): Fördjupning och breddning av färdigheter i motiverande samtal och förmåga att hålla samtal om svåra och känsloladdade ämnen.
+    2. Moment *integrera kunskap och professionell utveckling *(4 hp): Sammanfattning och integration av kunskap från tidigare kurser på utbildningen samt reflektion kring hur denna kunskap kan vara hjälpsam i det framtida arbetet som psykolog. Medvetenhet om maktperspektiv i psykologiskt arbete, medvetenhet om egna attityder och värderingar, utveckla självkännedom och förmåga att hantera egna reaktioner.
+    3. Moment *presentationsteknik* (1,5 hp): Momentet omfattar muntliga presentationer av befintliga kunskaper inom ämnesområdet psykologi. Studenten tränar, planerar och genomför muntlig presentation för en utomstående målgrupp.
+  instruction: Undervisningen omfattar en blandning av lärarledda föreläsningar, seminarier och kliniska
+    verkstäder.
+  assessment: Examinationerna på kursen omfattar (1) inspelade motiverande samtal som kodas av MIC-labbet,
+    (2) skriftliga reflektionsuppgifter, (3) aktivt deltagande på seminarier och kliniska verkstäder,
+    (4) skriftlig uppgift och (5) muntlig presentation av eget valt ämne från tidigare kurser.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50595
+  sha256: 64cb4a2bd23198537b720c5e1e4dce361c8ee0236d45897f49b81c938fbb80b7
+  id: '50595'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Moment *samtalsmetod *'''
+    prerequisites:
+      method: rule
+      score: 0.23
+      decision: review
+      reasons:
+      - score 0.23 < 0.85 (residual_ratio 0.48)

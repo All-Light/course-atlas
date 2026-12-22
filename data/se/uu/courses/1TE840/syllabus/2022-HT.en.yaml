@@ -1,0 +1,101 @@
+course: 1TE840
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Degree Project in Renewable Electricity Production
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2021-03-26'
+prerequisites:
+  text: A Bachelor´s degree, in addition, 15 credits in the Major fields of study Renewable Energy Production
+    at Master's level. Particiaption in Thematic Studies in Renewable Electricity Production. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: the Major fields of study Renewable Energy Production at Master's level
+      - any_of:
+        - kind: course
+          title: Thematic Studies in Renewable Electricity Production
+          code: 1TE677
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor´s degree, in addition, 15 credits in the Major fields of study Renewable
+    Energy Production at Master's level. Particiaption in Thematic Studies in Renewable Electricity Production.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - search, collect, evaluate and in a critical way interpret and compile scientific literature relevant information in a problem within the field of Renewable Energy Production as well as critically discuss related phenomena, issues and situations,
+    - independently identify, formulate and solve problems even with limited information, as well as plan and carry out advanced tasks using appropriate methods within given time frames,
+    - orally and in writing clearly present and discuss problems, solutions and conclusions,
+
+    for different target groups both in scientific and in popular form
+    - work independently with advanced tasks within the field of Renewable Energy Production,
+    - show a scientific approach.
+  content: In the thesis the student is expected to apply the knowledge acquired during his/her studies
+    by independently solving and presenting a task within the given timeframe. The task should be selected
+    so that the knowledge gained from previous studies can be applied, broadened and deepened.
+  instruction: An independent research or development work, report writing, individual instructions and
+    seminars.
+  assessment: |-
+    Oral and written presentation of the degree project (further information under Other Directives). Opposition on another degree project (normally within the same programme), or equivalent (defined by the course examiner).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+  other_directives: Guidelines and instructions for degree projects are available at www.teknat.uu.se.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45832
+  sha256: 734eb0456788526468b8d5af28ea59d76637d0b05b4ea180e20dace60277e1c3
+  id: '45832'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''orally and in writing clearly present and discuss problems,
+        solutions and conclu'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.565
+      decision: review
+      reasons:
+      - score 0.565 < 0.85 (residual_ratio 0.256)

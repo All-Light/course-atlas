@@ -1,0 +1,137 @@
+course: 1TD349
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Introduction to Programming, Scientific Computing and Statistics
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-03-06'
+learning_outcomes:
+- id: LO1
+  text: describe the key concepts covered in scientific computing and statistics, and perform tasks that
+    require knowledge of these concepts
+- id: LO2
+  text: describe and apply algorithms and methods covered in the course
+- id: LO3
+  text: analyse properties of the computational algorithms, mathematical and statistical models, by using
+    the analytical tools presented in the course
+- id: LO4
+  text: apply basic experimental design methods
+- id: LO5
+  text: solve computational problems in a structured way (by breaking down the problem into sub-problems)
+    and implement in Matlab
+- id: LO6
+  text: write programs in C for solving scientific problems in the areas of biology and computational
+    science
+modules:
+- name: Part 1
+  credits: 3.0
+- name: Part 2
+  credits: 4.0
+- name: Part 3
+  credits: 3.0
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 45 credits in biology with 30 credits in molecular biology, cell biology,
+    evolution and/or genetics; and 15 credits in mathematics/statistics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: biology with 30 credits in molecular biology
+      - any_of:
+        - kind: course
+          title: cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: genetics
+          code: 1BG604
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics/statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 45 credits in biology with 30 credits in molecular biology,
+    cell biology, evolution and/or genetics; and 15 credits in mathematics/statistics.
+  learning_outcomes: |-
+    To pass, the student should be able to:
+
+    - describe the key concepts covered in scientific computing and statistics, and perform tasks that require knowledge of these concepts;
+    - describe and apply algorithms and methods covered in the course;
+    - analyse properties of the computational algorithms, mathematical and statistical models, by using the analytical tools presented in the course;
+    - apply basic experimental design methods;
+    - solve computational problems in a structured way (by breaking down the problem into sub-problems) and implement in Matlab;
+    - write programs in C for solving scientific problems in the areas of biology and computational science.
+  content: |-
+    The course has three parts: scientific computing and basig programming, statistics and multivariate data analysis, programming in C.
+
+    Part 1(3 credits): Matrices, vectors and solution to linear equation systems through LU-factorisation. numerical solution to intgerals, introduction to Monte Carlo methods. Matlab and fundamentals in programming, e.g. control stuctures (if, for, while) and functions.
+
+    Part 2 (4 credits): Statistics and multivariate data analysis: fundamentals i statistics (distributions, expected value, varians, standard deviation etc.). Principal component analysis. Predictive multivariate data analysis.
+
+    Part 3 (3 credits): Programming: programming, testing and debugging in C. Data types, regular experssions, functions and modules. The content is to a high extent application driven, where problems in biology are used in assignments.
+  instruction: Lectures, problem solving classes, computer lab, assignments.
+  assessment: Written exam (part 1 and 2). Assignments (part 1, part 2 and part 3).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35909
+  sha256: b36f6f2ffacb08dddfa072266404307c34956f9353db1a3b0932e718370ef889
+  id: '35909'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.692
+      decision: provisional
+      reasons:
+      - score 0.692 < 0.85 (residual_ratio 0.139)

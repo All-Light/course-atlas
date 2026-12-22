@@ -1,0 +1,112 @@
+course: 1DL230
+institution: uu
+lang: en
+valid_from: 2009-HT
+title: Algorithms and Data Structures II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: have a clear understanding of the notation of asymptotic growth of functions and be able to use
+    this notation to describe the complexity of computational problems
+- id: LO2
+  text: describe equations for the complexity of algorithms and solve such equations
+- id: LO3
+  text: work with common algorithmic techniques such as dynamic programming, greedy algorithms, etc
+- id: LO4
+  text: deal with basic problems in areas such as graph algorithms, string matching, computational geometry
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Assignments
+  credits: 2.0
+prerequisites:
+  text: Mathematics, 15 credits, and Computer Science, 30 credits, including Algorithms and data structures
+    I or the equivalent.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Algorithms and data structures I
+          code: 1DL210
+    equivalent_ok: true
+sections:
+  entry_requirements: Mathematics, 15 credits, and Computer Science, 30 credits, including Algorithms
+    and data structures I or the equivalent.
+  learning_outcomes: |-
+    In order to pass, the student must be able to
+
+    - have a clear understanding of the notation of asymptotic growth of functions and be able to use this notation to describe the complexity of computational problems
+    - describe equations for the complexity of algorithms and solve such equations
+    - work with common algorithmic techniques such as dynamic programming, greedy algorithms, etc.
+    - deal with basic problems in areas such as graph algorithms, string matching, computational geometry.
+  content: |-
+    Asymptotic notation and recurrence equations.
+
+    Dynamic programming, including Strassen's algorithm for matrix multiplication.
+
+    Greedy Algorithms.
+
+    Basic Graph algorithms.
+
+    Application areas such as String Matching, computational geometry, data compression.
+  instruction: Lectures, lessons, and exercises.
+  assessment: Written exam (3 credits). Assignments (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=17877
+  sha256: 38bf89705e54e542d3a64e0afb458100ec4a4c3e4e8f336852f96a4772e988e4
+  id: '17877'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

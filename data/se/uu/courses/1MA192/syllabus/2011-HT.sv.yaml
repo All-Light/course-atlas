@@ -1,0 +1,100 @@
+course: 1MA192
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Algebraisk topologi
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-03-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för begreppen homotopi, homologi och kohomologi, deras grundläggande egenskaper och samband
+- id: LO2
+  text: beräkna algebro-topologiska invarianter i konkreta fall
+- id: LO3
+  text: tillämpa teorin för att lösa elementära topologiska problem
+- id: LO4
+  text: redogöra för grundläggande topologiska exempel, t.ex. ytor, knutar, klassiska Lie-grupper, Grassmannska
+    mångfalder, konfigurationsrum
+prerequisites:
+  text: Riemanngeometri. Kursen Moduler och homologisk algebra rekommenderas men är ej nödvändig.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Riemanngeometri
+          candidates:
+          - 1MA093
+          - 1MA196
+          - 1MA335
+      - any_of:
+        - kind: course
+          title: Moduler och homologisk algebra
+          code: 1MA036
+sections:
+  entry_requirements: Riemanngeometri. Kursen Moduler och homologisk algebra rekommenderas men är ej nödvändig.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för begreppen homotopi, homologi och kohomologi, deras grundläggande egenskaper och samband;
+    - beräkna algebro-topologiska invarianter i konkreta fall;
+    - tillämpa teorin för att lösa elementära topologiska problem;.
+    - redogöra för grundläggande topologiska exempel, t.ex. ytor, knutar, klassiska Lie-grupper, Grassmannska mångfalder, konfigurationsrum.
+  content: Fundamentalgruppen och övertäckningsrum, singulär och cellulär homologi, Mayer-Vietoris-sekvensen,
+    kohomologi, det universella koefficientteoremet, Künneth-teoremet, Cup-produkten, Poincaré-dualitet,
+    homotopigrupper, Hurewicz- och Whitehead-teoremen, Eilenberg-MacLane-rum, obstruktionsteorin.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt och eventuellt muntligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter
+    under kursen.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med Topologi II.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21915
+  sha256: 64d85926d8ed8d97a90235a764cec0dfbcbdb60aade806c1218d1eee412621aa
+  id: '21915'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.491
+      decision: review
+      reasons:
+      - score 0.491 < 0.85 (residual_ratio 0.273)

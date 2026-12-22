@@ -1,0 +1,107 @@
+course: 1GV053
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Fältkurs i geovetenskap II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: 'identifiera, insamla, klassificera och analysera fältdata som är relevanta för ett eller flera
+    av följande av geovetenskapens huvudområden: kvartärgeologi, paleobiologi, sedimentologi och hydrologi'
+- id: LO2
+  text: bearbeta och tolka insamlade data och presentera en analys anpassad efter arbetsmarknadens eller
+    forskarsamhällets behov
+prerequisites:
+  text: Sedimentologi, stratigrafi och paleobiologi, 10 hp. Hydrologi och vattenresursförvaltning, 10
+    hp, och Landskapsutveckling, 10 hp, rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Sedimentologi, stratigrafi och paleobiologi
+          candidates:
+          - 1GV001
+          - 1GV206
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Hydrologi och vattenresursförvaltning
+          code: 1HY141
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Landskapsutveckling
+          code: 1GE143
+          credits: 10.0
+sections:
+  entry_requirements: Sedimentologi, stratigrafi och paleobiologi, 10 hp. Hydrologi och vattenresursförvaltning,
+    10 hp, och Landskapsutveckling, 10 hp, rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - identifiera, insamla, klassificera och analysera fältdata som är relevanta för ett eller flera av följande av geovetenskapens huvudområden: kvartärgeologi, paleobiologi, sedimentologi och hydrologi
+    - bearbeta och tolka insamlade data och presentera en analys anpassad efter arbetsmarknadens eller forskarsamhällets behov
+  content: Kartering eller annat fältarbete i lämpliga geovetenskapliga miljöer för valda inriktningarna.
+    Sammanställning av kartor, eventuella profiler och tolkningar i rapportform. På kursen förekommer
+    ämnesintegrerad kommunikationsträning med återkoppling och självvärdering.
+  instruction: Föreläsningar, övningar och fältarbete.
+  assessment: |-
+    Två skriftliga rapporter på 2,5 hp var.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Fältkursen är förenad med rese- och boendekostnader för studenten.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40037
+  sha256: 6300fb0d1513bccef070b313a9979c61e04cd3caa6e41781b3693a587a84bdf2
+  id: '40037'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.785
+      decision: provisional
+      reasons:
+      - score 0.785 < 0.85 (residual_ratio 0.077)

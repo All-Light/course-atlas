@@ -1,0 +1,120 @@
+course: 1MS013
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Mathematical Statistics
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: give an account of important concepts and definitions in the area of the course
+- id: LO2
+  text: exemplify and interpret important concepts in specific cases
+- id: LO3
+  text: use the theory, methods and techniques of the course to solve mathematical statistical problems
+- id: LO4
+  text: express problems from relevant areas of applications in a form suitable for further mathematical
+    statistical analysis, choose suitable models and solution techniques
+- id: LO5
+  text: interpret and asses results obtained
+- id: LO6
+  text: present mathematical statistical arguments to others
+modules:
+- name: Separate written examinations in Probability Theory
+  credits: 7.0
+- name: Points) and Inference Theory
+  credits: 7.0
+- name: Points) at the end of the course, and an oral examination in Probability Theory
+  credits: 1.0
+prerequisites:
+  text: BSc, Inference Theory
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Inference
+          code: 2ST120
+sections:
+  entry_requirements: BSc, Inference Theory
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of important concepts and definitions in the area of the course;
+
+    - exemplify and interpret important concepts in specific cases;
+
+    - use the theory, methods and techniques of the course to solve mathematical statistical problems;
+
+    - express problems from relevant areas of applications in a form suitable for further mathematical statistical analysis, choose suitable models and solution techniques;
+
+    - interpret and asses results obtained;
+
+    - present mathematical statistical arguments to others.
+
+    Higher grades, 4 or 5, require a higher level of proficiency. The student should be able to treat and solve problems of greater complexity, i.e. problems requiring a combination of ideas and methods for their solution, and be able to give a more detailed account of the proofs of important theorems and by examples and counter-examples be able to motivate the scope of various results.
+
+    Requirements concerning the student's ability to present arguments and reasoning are greater.
+  content: |-
+    Probability theory: multidimensional stochastic variables and distributions, conditioning, ordering variables, concepts of convergence in probability theory, multidimensional normal distribution, transforms and their use, central limit theorems and their applications.
+
+    Inference theory: statistical models; principles of inference based on likelihood, Fisher information and sufficiency; estimation and estimation methodology, Cramér–Rao's inequality, optimality; test of hypothesis, Neyman Pearson test, uniformly most powerful tests; linear models, the Gauss– Markov theorem, least squares methods.
+  instruction: Lectures and problem solving sessions.
+  assessment: Separate written examinations in Probability Theory (7 credit points) and Inference Theory
+    (7 credit points) at the end of the course, and an oral examination in Probability Theory (1 credit
+    point). Assignments given during the course may be credited as parts of the final written tests.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10202
+  sha256: 546befe4df32933bcb68e089b5d34d47d858c4e712ce89a68811bae25520f6ad
+  id: '10202'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.586
+      decision: review
+      reasons:
+      - 'unparsed line: Higher grades, 4 or 5, require a higher level of proficiency. The student should'
+      - 'unparsed line: Requirements concerning the student''s ability to present arguments and reasoning'
+      - score 0.586 < 0.85 (unexplained_ratio 0.455)
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)

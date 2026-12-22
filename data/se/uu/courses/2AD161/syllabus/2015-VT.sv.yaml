@@ -1,0 +1,129 @@
+course: 2AD161
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Informations- och IT-säkerhet
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Data- och systemvetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2013-10-16'
+prerequisites:
+  text: Data- och systemvetenskap 15 hp eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+    equivalent_ok: true
+sections:
+  entry_requirements: Data- och systemvetenskap 15 hp eller motsvarande
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs
+
+    - vara insatt i informationssäkerhetsaspekterna samt grundkraven för ett ledningssystem
+
+    och dess säkerhetsåtgärder
+
+    - känna till det väsentliga i Standardserien 2700
+
+    - ha kännedom om hur incidenter och kriser kan hanteras
+
+    - ha kännedom om hur information kan skyddas i IT-system (behörighetsaspekter m m)
+
+    Vad gäller färdigheter och förmåga förväntas studenten efter genomgången kurs
+
+    - kunna genomföra en riskanalys
+
+    - kunna upprätta styrdokument för informationssäkerheten
+
+    - delvis kunna utforma regelverk för informationssäkerhet
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången
+
+    kurs
+
+    - kunna analysera och värdera hotbilder mot verksamheter
+
+    - ha kännedom om författningsläget inom området
+  content: |-
+    Grunderna i informationssäkerhet.
+
+    Säkrande av informationskapitalet – Ledningssystem för informationssäkerhet –
+
+    Standardserien 2700.
+
+    Verksamhetens beroende av IT-stödet.
+
+    Klassificering av tillgångar och affärsberoendeanalys (BIA).
+
+    Grunderna i författningskrav.
+
+    Möjliga hot och risker. Aktörer.
+
+    Grunderna i riskanalys.
+
+    Logiska skyddsåtgärder: kryptotekniker, certifikathantering och systemsäkerhetsåtgärder.
+
+    Regelverket: policy, riktlinjer, anvisningar och instruktioner.
+
+    Förebyggande och hantering av avbrott i verksamheten – incidenthantering och
+
+    kontinuitetsplanering.
+
+    Skapande av engagemang för informationssäkerhet.
+  instruction: Föreläsningar och seminarier
+  assessment: Tentamen och projektuppgift
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28730
+  sha256: 0ca142d628812dd0bc5d9de5c17456b07af5896f7922e1a59f5a04a04e2f1d37
+  id: '28730'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.784
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''delvis kunna utforma regelverk för informationssäkerhet kurs'''
+      - 'unparsed line: Vad gäller färdigheter och förmåga förväntas studenten efter genomgången kurs'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

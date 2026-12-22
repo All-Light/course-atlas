@@ -1,0 +1,120 @@
+course: 2PS114
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Programmering i R för psykologisk forskning - en introduktion
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psykologi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2023-03-31'
+learning_outcomes:
+- id: LO1
+  text: Visa förståelse för principerna för datorprogrammering och centrala komponenter som gäller för
+    olika programmeringsspråk
+- id: LO2
+  text: Kunna utveckla, implementera och testa kod för datahantering, med fokus på användningen av R-programmeringsspråket
+    för psykologisk forskning
+prerequisites:
+  text: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik. Dessutom
+    krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp psykologi
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: metod
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik.
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    - Visa förståelse för principerna för datorprogrammering och centrala komponenter som gäller för olika programmeringsspråk.
+    - Kunna utveckla, implementera och testa kod för datahantering, med fokus på användningen av R-programmeringsspråket för psykologisk forskning.
+  content: |-
+    Detta är en introduktionskurs i programmering riktad till studenter utan eller med begränsad föregående kunskap om programmering. Kursen lär ut allmänna programmeringsprinciper som gäller för olika programmeringsspråk och kan flexibelt anpassas till mer specifik användning i vetenskaplig analys. Studenten får tillämpa programmeringsspråket R inom ramen för en forskningsuppgift.
+
+    Kursen inkluderar följande delar:
+
+    - Programdesign: abstraktion, sekvensering och algoritmer.
+    - IDE och kodmiljöer: Rstudio.
+    - Variabler, matriser och operatörer.
+    - Datatyper och strukturer.
+    - Grundläggande syntax, objekt och formler.
+    - Flödeskontroll: villkorliga instruktioner och loopar.
+    - Laddning och spara data.
+    - Funktionell programmering: funktioner, argument och parametrar.
+    - Datavisualisering.
+    - Goda vanor och effektiv kodning.
+    - Felsökning.
+  instruction: Undervisningen för denna kurs integrerar föreläsningar med interaktiva workshopar för implementering
+    av kodningsuppgifter.
+  assessment: Studentens kunskaper examineras genom aktivt deltagande i workshops, muntliga presentationer
+    och hemuppgifter (skriftliga och kodning). Slutprovet sker genom en hemuppgift i två steg där studenten
+    skapar och optimerar en kod för dataanalys baserad på ett exempelprojekt som studenten väljer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48991
+  sha256: 2143065609218fc754e9ed15b820c6d865f69c129674f4834f2a1e4ee5cd8eeb
+  id: '48991'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

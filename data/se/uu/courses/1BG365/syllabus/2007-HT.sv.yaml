@@ -1,0 +1,104 @@
+course: 1BG365
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Forskningspraktik i biologi
+credits: 20.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-05-10'
+prerequisites:
+  text: Kandidatexamen, inklusive alt. 1) 60 hp biologi samt 30 hp kemi eller 30 hp geovetenskap. alt.
+    2) 90 hp biologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biologi
+sections:
+  entry_requirements: Kandidatexamen, inklusive alt. 1) 60 hp biologi samt 30 hp kemi eller 30 hp geovetenskap.
+    alt. 2) 90 hp biologi.
+  learning_outcomes: Efter kursen ska studenten ha erfarenhet av för utbildningen relevant yrkesverksamhet.
+  content: |-
+    Studenten deltar i den ordinarie verksamheten inom industri, på myndighet eller akademisk institution. Under handledning ska studenten under överinseende eller självständigt delta i arbete som är relevant för den aktuella utbildningen.
+
+    För att uppnå målen skall studenten i samråd med handledare
+
+    - identifiera lämpligt arbete som ger relevant arbetslivserfarenhet.
+
+    - i omfattning och tid avgränsa och planera för arbetets genomförande.
+
+    - genomföra en översiktlig litteratursammanställning för det aktuella arbetsområdet.
+
+    - med korrekt språk presentera litteratursammanställningen och det genomförda arbetet skriftligt och eventuellt muntligt.
+  instruction: Undervisning ges genom individuell handledning.
+  assessment: För godkänt betyg fordras en godkänd skriftlig och eventuell muntlig presentation av praktikarbetet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14487
+  sha256: 3abf47c80c35c6c468e1fb35ef90677331aa07734afe7bfd0e4f6e4755a16307
+  id: '14487'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

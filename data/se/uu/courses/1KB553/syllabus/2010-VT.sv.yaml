@@ -1,0 +1,97 @@
+course: 1KB553
+institution: uu
+lang: sv
+valid_from: 2010-VT
+title: Kvantdynamik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-11-14'
+learning_outcomes:
+- id: LO1
+  text: beskriva och analysera vågpaketsdynamik med korrelationsfunktioner
+- id: LO2
+  text: använda numeriska metoder för att lösa Schrödingerekvationen för enkla modellsystem av relevans
+    inom kemi och fysik
+- id: LO3
+  text: beskriva Fermis gyllene regel
+modules:
+- name: Laborationer
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive grundläggande kurs i kvantmekanik eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+sections:
+  entry_requirements: 120 hp inklusive grundläggande kurs i kvantmekanik eller motsv.
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna
+
+    - beskriva och analysera vågpaketsdynamik med korrelationsfunktioner
+    - använda numeriska metoder för att lösa Schrödingerekvationen för enkla modellsystem av relevans inom kemi och fysik
+    - beskriva Fermis gyllene regel.
+  content: Tidsberoende Schrödingerekvationen. Vågpaket. Korrelationsfunktioner. Fasrum och Wigner-transformationen.
+    Potentialytor. Diabatisk och adiabatisk reresentation. Tidsberoende störningsteori. Fermis gyllene
+    regel. Magnus approximationen. Fotodissociation och pump-probe spektroskopi. Numerisk lösning v Schrödinger
+    ekvationen.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Laborationer, 3 hp och inlämningsuppgifter, 2 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22505
+  sha256: e53ae7f168b6153575bb588700e0644ab8575f8b6216bea043d88fa96b62034a
+  id: '22505'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

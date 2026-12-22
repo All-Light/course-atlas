@@ -1,0 +1,104 @@
+course: 1DT100
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Öppen fördjupningskurs i inbyggda system
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Inbyggda system
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-03-10'
+learning_outcomes:
+- id: LO1
+  text: tillgodogöra sig nytt material på avancerad nivå genom betydande andel självstudier
+- id: LO2
+  text: sammanfatta och utvärdera innehållet i det valda specialområdet
+- id: LO3
+  text: identifiera, införskaffa och använda nyckelkunskap associerad med uppgiften
+- id: LO4
+  text: integrera, generalisera och kombinera tidigare tillägnad kunskap inom inbyggda system
+prerequisites:
+  text: Kandidatexamen, samt därutöver kurser inom huvudområdet inbyggda system om minst 30 hp på avancerad
+    nivå. För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: på avancerad nivå
+sections:
+  entry_requirements: Kandidatexamen, samt därutöver kurser inom huvudområdet inbyggda system om minst
+    30 hp på avancerad nivå. För antagning krävs av institutionen godkänd projektplan.
+  learning_outcomes: |-
+    Syftet med denna kurs är att ge en fördjupning inom inbyggda system, utöver det som erbjuds i det ordinarie kursutbudet. Det kan t.ex. ske genom studier av forskningsrapporter, böcker, genom ett individuellt projekt eller genom att följa en kurs inom forskarutbildningen.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - tillgodogöra sig nytt material på avancerad nivå genom betydande andel självstudier
+    - sammanfatta och utvärdera innehållet i det valda specialområdet
+    - identifiera, införskaffa och använda nyckelkunskap associerad med uppgiften
+    - integrera, generalisera och kombinera tidigare tillägnad kunskap inom inbyggda system
+  content: Det exakta innehållet fastställs vid varje enskilt tillfälle. Innehållet ska vara på fördjupningsnivå
+    inom inbyggda system och deras tillämpningar.
+  instruction: Fastställs vid varje enskilt kurstillfälle.
+  assessment: Muntlig och skriftlig redovisning samt i tillämpliga fall demonstration av projektet.
+  other_directives: Kursens projekttitel och handledare registreras i UPPDOK för varje enskild student.
+    Denna kurs skiljer sig från 1DT101 Öppen fördjupningskurs i inbyggda system, 10 hp enbart ifråga om
+    omfattning, och inte ifråga om nivå. Båda kurserna kan räknas in i en masterexamen förutsatt att innehållet
+    inte överlappar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30303
+  sha256: fc463ee6afa1cb38a55f21915c8606c6994ddb0690938d0f0151dff16f7a6374
+  id: '30303'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

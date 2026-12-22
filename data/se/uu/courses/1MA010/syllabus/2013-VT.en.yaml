@@ -1,0 +1,79 @@
+course: 1MA010
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Basic Course in Mathematics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-05-06'
+prerequisites:
+  text: General entry requirements and Physics 2, Mathematics 4 or Physics B, Mathematics E
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Physics 2, Mathematics 4 or Physics B, Mathematics
+    E
+  learning_outcomes: In order to pass the course (grade 3) the student should
+  content: |-
+    Arithmetic for rational and real numbers, inequalities, absolute value. Permutations and combinations. Induction. Polynomials: factorisation and division, completing squares, simple algebraic equations. The binomial theorem. Complex numbers: real and imaginary part, polar form, the complex plane, second degree equations and binomial equations. The function concept.
+
+    Elementary functions: the exponential function, logarithms (in different bases), logarithmic rules, and trigonometric functions. Trigonometric formulas. Simple exponential, logarithmic and trigonometric equations.
+
+    Coordinate systems in the plane. The distance formula. Equations for the line and the circle. Equations for the ellipse, hyperbola and parabola in standard form.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written examination at the end of the course and assignments during the course. .
+source:
+  url: https://www.uu.se/en/study/syllabus?query=26581
+  sha256: 561eb7c9dd539091d58467c18e816435affa3de29d9eedd587ffd8da8790c497
+  id: '26581'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

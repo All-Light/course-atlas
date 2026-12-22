@@ -1,0 +1,121 @@
+course: 1MS009
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Computer-Intensive Statistics and Data Mining
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: have a thorough knowledge about statistical techniques that have been developed during the last
+    decades due to increasing computer capacity
+- id: LO2
+  text: understand the theoretical foundation of Markov Chain Monte Carlo methods and be able to use such
+    techniques
+- id: LO3
+  text: understand the principles behind random number generators
+- id: LO4
+  text: be able to use simulation methods such as Bootstrap and SIMEX
+- id: LO5
+  text: be able to use computer-intensive non-linear statistical methods
+- id: LO6
+  text: be familiar with EM methods
+- id: LO7
+  text: be able to use non-parametric statistical models
+- id: LO8
+  text: have some experience of applications from image analysis and financial mathematics
+- id: LO9
+  text: be able to use statistical software, preferably R
+modules:
+- name: Written and, possibly, oral examination
+  credits: 4.0
+- name: Assignments and laboratory work
+  credits: 6.0
+prerequisites:
+  text: BSc, Analysis of Regression and Variance
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: BSc, Analysis of Regression and Variance
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - have a thorough knowledge about statistical techniques that have been developed during the last decades due to increasing computer capacity;
+
+    - understand the theoretical foundation of Markov Chain Monte Carlo methods and be able to use such techniques;
+
+    - understand the principles behind random number generators;
+
+    - be able to use simulation methods such as Bootstrap and SIMEX;
+
+    - be able to use computer-intensive non-linear statistical methods;
+
+    - be familiar with EM methods;
+
+    - be able to use non-parametric statistical models;
+
+    - have some experience of applications from image analysis and financial mathematics;
+
+    - be able to use statistical software, preferably R.
+  content: Resampling techniques, Jack-knife, bootstrap. Non-linear statistical methods. EM algorithms.
+    SIMEX methodology. Markov Chain Monte Carlo (MCMC) methods. Random number generators. Smoothing techniques.
+    Kernel estimators, nearest neighbour estimators, orthogonal and local polynomial estimators, wavelet
+    estimators. Splines. Choice of bandwidth and other smoothing parameters. Applications. Use of statistical
+    software.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: Written and, possibly, oral examination (4 credit points) at the end of the course. Assignments
+    and laboratory work (6 credit points) during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14346
+  sha256: 019716254fea66bb6fcb25f1e9552430e0191daaec6435eaef8e324a109ca900
+  id: '14346'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.667)

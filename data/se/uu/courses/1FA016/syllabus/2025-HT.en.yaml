@@ -1,0 +1,118 @@
+course: 1FA016
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: The Physics of Waves with Optics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physics
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-02-03'
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Laboratory exercises with written and oral reports
+  credits: 1.0
+prerequisites:
+  text: 40 credits in science/engineering. Participation in one of the courses Mechanics KF and Mechanics
+    Basic Course. Participation in Electromagnetism or the course may be taken in parallel.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mechanics KF
+          code: 1FA602
+          concurrent_ok: true
+        - kind: course
+          title: Mechanics Basic Course
+          code: 1FA105
+          concurrent_ok: true
+        - kind: course
+          title: Electromagnetism
+          code: 1FA603
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: science/engineering
+sections:
+  entry_requirements: 40 credits in science/engineering. Participation in one of the courses Mechanics
+    KF and Mechanics Basic Course. Participation in Electromagnetism or the course may be taken in parallel.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - account for fundamental quantities for waves and optics.
+    - identify, illustrate and explain physical concepts in waves and optics.
+    - explain and analyze wave propagation in media, especially solid materials, liquids and the earth's crust.
+    - describe and discuss technical applications of simple optical instruments.
+    - demonstrate analytic problem solving ability by using suitable models, assumptions and approximations,
+
+    as well as be able to assess the results.
+    - plan and conduct simple experiments and give an oral and a written presentation of the results.
+  content: |-
+    Mechanical/acoustical waves: wave functions, the wave equation, superposition, standing waves, beats, mechanical waves in different media, Doppler effect.
+
+    Electromagnetic waves and optics: wave functions for plane waves, wave equations for E- and B-fields for propagating waves. The propagation of electromagnetic waves with reflection, refraction, dispersion, and phase velocity.
+
+    Optical phenomena such as polarisation, birefringence, coherence, interference and Fraunhofer diffraction.
+
+    Geometrical optics: calculations of beam paths in thin lenses. Differences between beam optics (including matrix methods to describe ray paths) and wave optics. Overview of optical instruments.
+
+    Laboratory exercises in polarisation, wave optics and ray optics.
+  instruction: Lectures, exercise groups, laboratory exercises.
+  assessment: |-
+    Written examination at the end of the course (4 credits ). Laboratory exercises with written and oral reports (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51177
+  sha256: dfe3ea4aafccd072eff9172ac06d142663d6f595dda9b3b55456ff2158f42e86
+  id: '51177'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''demonstrate analytic problem solving ability by using suitable
+        models, assumptio'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

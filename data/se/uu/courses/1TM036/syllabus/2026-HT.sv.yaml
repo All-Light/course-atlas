@@ -1,0 +1,130 @@
+course: 1TM036
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Introduktion till medicinsk teknik
+credits: 5.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-05'
+learning_outcomes:
+- id: LO1
+  text: översiktligt beskriva några vanliga arbetsuppgifter för en medicinteknisk ingenjör
+- id: LO2
+  text: redogöra för några vanliga medicintekniska metoder som används inom sjukvården för diagnostik
+    och behandling
+- id: LO3
+  text: ge exempel på utmaningar som sjuk- och hälsovården står inför
+- id: LO4
+  text: översiktlig diskutera etiska frågeställningar kopplade till yrkesroll som medicinteknisk ingenjör
+- id: LO5
+  text: redogöra för grundläggande begrepp, utmaningar och möjligheter som relaterar till konceptet hållbar
+    utveckling
+- id: LO6
+  text: redogöra för lika villkor/lika behandling avseende olika diskrimineringsgrunder
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Aktivt deltagande på gästföreläsningar, studiebesök och seminarier
+  credits: 2.0
+prerequisites:
+  text: Grundläggande behörighet och Fysik nivå 2, Kemi nivå 1, Matematik fortsättning nivå 1c alternativt
+    Fysik 2, Kemi 1, Matematik 3c/Matematik D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          name: Fysik nivå 2
+      - any_of:
+        - kind: school_course
+          name: Kemi nivå 1
+      - any_of:
+        - kind: school_course
+          name: Kemi 1c
+          quote: 1c
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Fysik 2
+      - any_of:
+        - kind: school_course
+          name: Kemi 1
+      - any_of:
+        - kind: school_course
+          code: MATMAT03c
+          name: Matematik 3c
+        - kind: school_course
+          name: Matematik D
+sections:
+  entry_requirements: Grundläggande behörighet och Fysik nivå 2, Kemi nivå 1, Matematik fortsättning nivå
+    1c alternativt Fysik 2, Kemi 1, Matematik 3c/Matematik D
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:'
+
+    - översiktligt beskriva några vanliga arbetsuppgifter för en medicinteknisk ingenjör,
+    - redogöra för några vanliga medicintekniska metoder som används inom sjukvården för diagnostik och behandling,
+    - ge exempel på utmaningar som sjuk- och hälsovården står inför,
+    - översiktlig diskutera etiska frågeställningar kopplade till yrkesroll som medicinteknisk ingenjör
+    - redogöra för grundläggande begrepp, utmaningar och möjligheter som relaterar till konceptet hållbar utveckling,
+    - redogöra för lika villkor/lika behandling avseende olika diskrimineringsgrunder.
+  content: Översikt om programmets mål och innehåll. Den framtida yrkesrollen som medicintekniskingenjör.
+    Översiktlig beskrivning av vanligt förekommande medicintekniska metoder samt hur dessa används för
+    diagnostik och behandling av olika sjukdomar. Exempel på hur arbetsmarknaden ser ut för medicintekniker,
+    olika karriärvägar och fortbildningsmöjligheter. Etiska frågeställningar som rör yrkesrollen. Lika
+    villkor/lika behandling avseende samtliga diskrimineringsgrunder.
+  instruction: Föreläsningar, studiebesök och seminarier.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och aktivt deltagande på gästföreläsningar, studiebesök och seminarier (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=b21473a6-189e-11f1-84d1-4c27b6f345b5
+  sha256: 039a152b9cb9c2eaa246441c4d560efda1f41e46dba21a4a8893c5207d6deadc
+  id: b21473a6-189e-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

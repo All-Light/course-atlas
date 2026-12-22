@@ -1,0 +1,105 @@
+course: 4PE305
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Läroplansteori och skolväsendets historia, ämneslärare
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1N
+  - field: Pedagogik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2024-01-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och diskutera det svenska utbildningssystemets framväxt i relation till samhällets
+    utveckling
+- id: LO2
+  text: beskriva och jämföra läro- och kursplaner med avseende på innehåll, funktion och framväxt
+- id: LO3
+  text: kritiskt granska utbildning ur ett utbildningspolitiskt, historiskt samt internationellt perspektiv
+- id: LO4
+  text: analysera och diskutera sociala, könsrelaterade och etniska skillnaders strukturella betydelse
+    i relation till skolans värdegrund i såväl ett historiskt som ett samtida perspektiv
+- id: LO5
+  text: kritiskt reflektera över undervisning, inklusive läromedel, i grundskolans senare år och gymnasiet
+prerequisites:
+  text: Ämnesstudier om 30 hp i ett för grundskolans årskurs 7-9 och/eller gymnasieskolan relevant undervisningsämne.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: ett för grundskolans årskurs 7-9
+sections:
+  entry_requirements: Ämnesstudier om 30 hp i ett för grundskolans årskurs 7-9 och/eller gymnasieskolan
+    relevant undervisningsämne.
+  learning_outcomes: |-
+    Kursen ger en överblick över utbildningssystemets historia, organisation och villkor samt skolans värdegrund. Kursens syfte är att problematisera undervisningens grunder utifrån ett läroplansteoretiskt och historiskt perspektiv. Avsikten är att utveckla kunskap om konsekvenserna av dessa grunder för lärares arbete.
+
+    Efter avslutad kurs ska de studerande kunna:
+
+    - redogöra för och diskutera det svenska utbildningssystemets framväxt i relation till samhällets utveckling
+    - beskriva och jämföra läro- och kursplaner med avseende på innehåll, funktion och framväxt
+    - kritiskt granska utbildning ur ett utbildningspolitiskt, historiskt samt internationellt perspektiv
+    - analysera och diskutera sociala, könsrelaterade och etniska skillnaders strukturella betydelse i relation till skolans värdegrund i såväl ett historiskt som ett samtida perspektiv
+    - kritiskt reflektera över undervisning, inklusive läromedel, i grundskolans senare år och gymnasiet.
+  content: |-
+    - Utbildningssystemets struktur i Sverige och några centrala förklaringar till dess uppkomst och aktuella utformning.
+    - Styrning av skola i historiskt, läroplansteoretiskt och internationellt perspektiv.
+    - Analys av läroplaner och kursplaner inklusive skolans värdegrund.
+    - Lärares roll i utbildningssystemet inklusive urval och nyttjande av läromedel.
+  instruction: Undervisningen består av föreläsningar, seminarier och workshops.
+  assessment: |-
+    Kursen examineras muntligt och skriftligt, exempelvis genom skriftlig tentamen och muntlig prestation.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att studenten får examineras på andra sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50215
+  sha256: 84eefb9da169fd965d8817f1d713cc5772503fe9c3d28886808d2a6d349ac461
+  id: '50215'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

@@ -1,0 +1,147 @@
+course: 1MA057
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Semantiska metoder
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: behärska gitterteoretiska begrepp
+- id: LO2
+  text: kunna redogöra för olika fixpunktsatser, samt deras samband med rekursiva procedurer
+- id: LO3
+  text: kunna redogöra för olika kategorier av domäner och för vanliga konstruktioner av domäner såsom
+    funktionsrum, produkt och summa inom olika kategorier
+- id: LO4
+  text: känna till och förstå tolkning av enkel typad lambdakalkyl i kartesiskt slutna kategorier
+- id: LO5
+  text: förstå det intuitiva sambandet mellan beräkningsbarhet och kontinuitet
+- id: LO6
+  text: kunna resonera i en abstrakt kategori om begrepp som produkt, exponent och monader
+- id: LO7
+  text: ha förståelse för datastrukturer som lösningen till domänekvationer eller som initiala eller finala
+    algebror
+- id: LO8
+  text: ha kännedom om grundläggande aspekter av spelsemantik
+- id: LO9
+  text: kunna lösa domänekvationer och ge en modell för otypad lambdakalkyl
+- id: LO10
+  text: ha kännedom om semantik för linjär logik
+- id: LO11
+  text: ha kännedom om formalism för kvantberäkningar
+prerequisites:
+  text: Kandidatexamen samt 90 högskolepoäng i matematik och datavetenskap. Vana vid algebraiska strukturer
+    motsvarande Algebra II. Algebraiska strukturer och Logik II eller Mängdlära är en fördel. Bakgrund
+    inom programsemantik eller beräkningsteori kan underlätta förståelsen.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: algebraiska strukturer
+          code: 1MA007
+      - any_of:
+        - kind: course
+          title: Algebraiska strukturer
+          code: 1MA007
+      - any_of:
+        - kind: course
+          title: Mängdlära
+          code: 1MA031
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen samt 90 högskolepoäng i matematik och datavetenskap. Vana vid algebraiska
+    strukturer motsvarande Algebra II. Algebraiska strukturer och Logik II eller Mängdlära är en fördel.
+    Bakgrund inom programsemantik eller beräkningsteori kan underlätta förståelsen.
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - behärska gitterteoretiska begrepp;
+
+    - kunna redogöra för olika fixpunktsatser, samt deras samband med rekursiva procedurer;
+
+    - kunna redogöra för olika kategorier av domäner och för vanliga konstruktioner av domäner såsom funktionsrum, produkt och summa inom olika kategorier;
+
+    - känna till och förstå tolkning av enkel typad lambdakalkyl i kartesiskt slutna kategorier;
+
+    - förstå det intuitiva sambandet mellan beräkningsbarhet och kontinuitet;
+
+    - kunna resonera i en abstrakt kategori om begrepp som produkt, exponent och monader;
+
+    - ha förståelse för datastrukturer som lösningen till domänekvationer eller som initiala eller finala algebror;
+
+    - ha kännedom om grundläggande aspekter av spelsemantik;
+
+    - kunna lösa domänekvationer och ge en modell för otypad lambdakalkyl;
+
+    - ha kännedom om semantik för linjär logik;
+
+    - ha kännedom om formalism för kvantberäkningar.
+  content: |-
+    Fixpunkter. Olika domänbegrepp: cpo, algebraisk cpo, Scott–Ershovdomäner. Domänkonstruktioner, domänekvationer och teorin för deras lösningar. Något om topologiska begrepp med anknytning till domänteori. Alternativa sätt att presentera domäner: omgivningssystem, informationssystem. Något om beräkningsbara domäner, potensdomäner, universaldomäner eller formella topologiska rum.
+
+    Kategoriteoretiska begrepp: Adjunktioner, initiala och finala algebror, monader, monoidala kategorier och funktorkategorier.
+
+    Modeller för lambdakalkyl. Spelsemantik och modeller för linjär logik. Semantik för kvantprogrammeringsspråk.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt och eventuellt muntligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter
+    under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10283
+  sha256: a6bd634f0a4269c89f567846fe7db4b3ce6c0105bf722841caebd2b9def6c655
+  id: '10283'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

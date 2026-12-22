@@ -1,0 +1,150 @@
+course: 1KB431
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Beräkningskemi för biologiska makromolekyler
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-30'
+learning_outcomes:
+- id: LO1
+  text: beskriva de nyckelprinciper som ligger till grund för de vanligaste aktuella teknikerna för simulering
+    av makromolekyler
+- id: LO2
+  text: utföra simuleringar av makromolekyler, såsom klassisk molekyldynamik och Monte Carlo-simuleringar,
+    samt analysera resultatet för att beskriva biomolekylär funktion
+- id: LO3
+  text: tillämpa förbättrade samplingsmetoder
+- id: LO4
+  text: tillämpa multi scale-modeller för att beskriva biokemisk reaktivitet i enzymer
+- id: LO5
+  text: kritiskt värdera och välja lämpligt beräkningsverktyg för att undersöka en given biokemisk frågeställning
+modules:
+- name: Skriftlig tentamen
+  credits: 5.0
+- name: Övningar och seminarier
+  credits: 5.0
+prerequisites:
+  text: 120 hp inklusive 60 hp kemi varav antingen (1) 10 hp biokemi samt Biofysikalisk kemi eller (2)
+    5 hp biokemi samt Kemisk bindning med beräkningskemi eller (3) Inom civilingenjörsprogrammet i kemiteknik,
+    Biokemi I, Fysikalisk kemi och Kvantmekanik och kemisk bindning I, samt 5 hp på avancerad nivå. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: Biofysikalisk kemi
+          code: 1KB468
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: Kemisk bindning med beräkningskemi
+          code: 1KB550
+        - kind: course
+          title: Biokemi I
+          code: 1KB408
+      - any_of:
+        - kind: course
+          title: Fysikalisk kemi
+          candidates:
+          - 1KB301
+          - 1KB308
+      - any_of:
+        - kind: course
+          title: Kvantmekanik och kemisk bindning I
+          code: 1KB501
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 60 hp kemi varav antingen (1) 10 hp biokemi samt Biofysikalisk
+    kemi eller (2) 5 hp biokemi samt Kemisk bindning med beräkningskemi eller (3) Inom civilingenjörsprogrammet
+    i kemiteknik, Biokemi I, Fysikalisk kemi och Kvantmekanik och kemisk bindning I, samt 5 hp på avancerad
+    nivå. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de nyckelprinciper som ligger till grund för de vanligaste aktuella teknikerna för simulering av makromolekyler
+    - utföra simuleringar av makromolekyler, såsom klassisk molekyldynamik och Monte Carlo-simuleringar, samt analysera resultatet för att beskriva biomolekylär funktion
+    - tillämpa förbättrade samplingsmetoder
+    - tillämpa multi scale-modeller för att beskriva biokemisk reaktivitet i enzymer
+    - kritiskt värdera och välja lämpligt beräkningsverktyg för att undersöka en given biokemisk frågeställning.
+  content: Beräkningsmetoder för att studera biomolekylära system. Grundläggande kvantkemi, statistisk
+    termodynamik, molekyldynamik och Monte Carlo-simuleringar för makromolekylära system, avancerade samplingsmetoder.
+    Statistisk analys, beräkningsenzymologi, beräkningsläkemedelsdesign.
+  instruction: Föreläsningar, seminarier samt dataövningar.
+  assessment: |-
+    Skriftlig tentamen (5 hp), övningar och seminarier (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47682
+  sha256: f8b0a7426fbc0982f6fa146daa65803e6fc97033b530edfa90d9561af2946ae6
+  id: '47682'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.681
+      decision: provisional
+      reasons:
+      - score 0.681 < 0.85 (residual_ratio 0.146)

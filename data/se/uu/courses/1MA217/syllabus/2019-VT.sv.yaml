@@ -1,0 +1,112 @@
+course: 1MA217
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Dynamiska system
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: beräkna invarianta mångfalder samt avgöra stabiliteten hos dessa
+- id: LO2
+  text: beräkna bifurkationsdiagram för familjer av dynamiska system
+- id: LO3
+  text: redogöra för hyperbolicitet, invarianta mångfalder, homo- och heterokliniska fenomen samt strukturell
+    stabilitet
+- id: LO4
+  text: analysera dynamiska system via symbolisk dynamik
+- id: LO5
+  text: beskriva konstruktionen av några vanliga sällsamma attraktorer
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik med Reell analys. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Reell analys
+          candidates:
+          - 1MA088
+          - 1MA362
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik med Reell analys. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beräkna invarianta mångfalder samt avgöra stabiliteten hos dessa;
+    - beräkna bifurkationsdiagram för familjer av dynamiska system;
+    - redogöra för hyperbolicitet, invarianta mångfalder, homo- och heterokliniska fenomen samt strukturell stabilitet;
+    - analysera dynamiska system via symbolisk dynamik;
+    - beskriva konstruktionen av några vanliga sällsamma attraktorer.
+  content: Flöden och avbildningar, invarianta mångfalder , linearisering, stabilitet , fasporträtt, ,
+    Poincaré-avbildningar, strukturell stabilitet, symbolisk dynamik, hästskor och invarianta hyperboliska
+    mängder, Sharkovskys sats, konjugering, bifurkationsteori, stabila och instabila mångfalder, homo-
+    och heterokliniska fenomen, hyperbolicitet, kaos och känsligt beroende av begynnelsedata, sällsamma
+    attraktorer.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftlig examination vid kursens slut kombinerat med inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38290
+  sha256: 87da1b7861fc1c82e0ade78acf4c06b0ca78ded0616a4689d9ffdeda23a97179
+  id: '38290'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.431
+      decision: review
+      reasons:
+      - score 0.431 < 0.85 (residual_ratio 0.312)

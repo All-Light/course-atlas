@@ -1,0 +1,112 @@
+course: 2PS101
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Psykologiska mätmetoder med mätteori
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psykologi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-03-28'
+learning_outcomes:
+- id: LO1
+  text: redogöra för teoribildningen för psykologisk mätning med avseende på centrala psykologiska datainsamlingsmetoder
+    och modelltestning
+- id: LO2
+  text: diskutera och värdera tillförlitligheten i olika typer av psykologiska datainsamlingsmetoder
+- id: LO3
+  text: kunna välja datainsamlingsmetod och bedöma dess tillämplighet för olika psykologiska problemställningar
+prerequisites:
+  text: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik. Dessutom
+    krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp psykologi
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: metod
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik.
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna
+
+    - redogöra för teoribildningen för psykologisk mätning med avseende på centrala psykologiska datainsamlingsmetoder och modelltestning
+
+    - diskutera och värdera tillförlitligheten i olika typer av psykologiska datainsamlingsmetoder
+
+    - kunna välja datainsamlingsmetod och bedöma dess tillämplighet för olika psykologiska problemställningar
+  content: Kursen presenterar några centrala mätmetoder inom psykologin - teori och tillämpning - för
+    närvarande kvalitativ metod, item responsteori, enkät, implicit mätning, observation, psykofysik,
+    hjärnavbildning, och rörelsemätning. I kursen ingår även ett moment i ämnet forskningsetik.
+  instruction: Undervisningen ges i form av lektioner, seminarier och demonstrationer. Undervisningen
+    ges på engelska.
+  assessment: Studentens kunskaper examineras med skriftliga individuella prov. I övrigt förutsätts aktivt
+    deltagande i seminarier och demonstrationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51921
+  sha256: 4242fa3fc72049709c3fadf30619a6e253eb4d03978b89044f2463ddd0f229cc
+  id: '51921'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

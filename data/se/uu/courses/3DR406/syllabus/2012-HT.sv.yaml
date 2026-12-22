@@ -1,0 +1,67 @@
+course: 3DR406
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Projektarbete
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk nuklidteknik
+    progression: A1E
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2014-03-28'
+prerequisites:
+  text: Samtliga tidigare kurser inom Masterprogram i medicinsk nuklidteknik.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Samtliga tidigare kurser inom Masterprogram i medicinsk nuklidteknik.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=26853
+  sha256: 9d8c9881053f5e312b2b136ee189cdbaacc7fa11b432fe2dbe594736b87c14b0
+  id: '26853'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.625)

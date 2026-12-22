@@ -1,0 +1,120 @@
+course: 4PE213
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: VFU I, ämneslärare
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Didaktik
+    progression: G1F
+  - field: Pedagogik
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2024-05-23'
+learning_outcomes:
+- id: LO1
+  text: visa kunskaper i det ämne/de ämnen som utbildningen avser
+- id: LO2
+  text: planera, genomföra och dokumentera undervisning utifrån aktuella styrdokument
+- id: LO3
+  text: observera och reflektera över elevers lärande och progression
+- id: LO4
+  text: tillämpa ett medvetet ledarskap och reflektera över dess teoretiska grund
+- id: LO5
+  text: observera och reflektera över sociala relationer och konflikthantering i olika lärmiljöer
+- id: LO6
+  text: visa kommunikativ förmåga i kontakt och dialog med elever och kollegor
+- id: LO7
+  text: reflektera över det egna lärandet och den egna utvecklingen inom yrket
+prerequisites:
+  text: Ämnesstudier om 30 hp i ett för grundskolans årskurs 7-9 och/eller gymnasieskolan relevant undervisningsämne.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: ett för grundskolans årskurs 7-9
+sections:
+  entry_requirements: Ämnesstudier om 30 hp i ett för grundskolans årskurs 7-9 och/eller gymnasieskolan
+    relevant undervisningsämne.
+  learning_outcomes: |-
+    Syftet med den verksamhetsförlagda utbildningen är att studenten ska tillägna sig, tillämpa och integrera teoretiska kunskaper och praktiska färdigheter samt utveckla ett professionellt och vetenskapligt förhållningssätt till undervisning, ledarskap, lärande och utveckling.
+
+    Efter avslutad kurs ska den studerande kunna
+
+    - visa kunskaper i det ämne/de ämnen som utbildningen avser
+    - planera, genomföra och dokumentera undervisning utifrån aktuella styrdokument
+    - observera och reflektera över elevers lärande och progression
+    - tillämpa ett medvetet ledarskap och reflektera över dess teoretiska grund
+    - observera och reflektera över sociala relationer och konflikthantering i olika lärmiljöer
+    - visa kommunikativ förmåga i kontakt och dialog med elever och kollegor
+    - reflektera över det egna lärandet och den egna utvecklingen inom yrket.
+  content: |-
+    - Undervisning, didaktik och metodik.
+    - Ledarskap, sociala relationer och lärandemiljö.
+    - Professionell utveckling.
+    - Professionell kommunikation i läraryrket.
+  instruction: Kursen genomförs i form av auskultationer och undervisning med stöd från VFU-handledare,
+    deltagande i övrigt lärararbete, självstudier, dokumentation och seminarier.
+  assessment: |-
+    Den studerande examineras av en av universitetet utsedd examinator.
+
+    Underlag för examination utgörs av
+
+    - skriftliga och eventuellt muntliga bedömningsunderlag från VFU-handledare
+    - studentens dokumentation och redovisning av uppgifter under kursen
+    - bedömningsunderlag från besökande lärarutbildare i de fall då VFU-besök genomförs.
+
+    Kursen har obligatorisk närvaro och kräver aktivt deltagande.
+
+    En student har rätt att genomgå och examineras på VFU vid två tillfällen för att uppnå godkänt betyg. Underkänt betyg får sättas om studentens VFU avbryts i förtid.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att studenten får examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50763
+  sha256: f42a0288ae943886ef9b5b402acd1721dc0b4d6073ea443a1ddb95988f45c5c1
+  id: '50763'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

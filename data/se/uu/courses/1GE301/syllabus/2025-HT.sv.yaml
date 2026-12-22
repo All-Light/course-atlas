@@ -1,0 +1,117 @@
+course: 1GE301
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Geografiska informationssystem och geodesi
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G2F
+  - field: Samhällsbyggnads- och fastighetsvetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-01-28'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp om geografiska informationssystem samt rumsliga datamodeller
+    och deras egenskaper
+- id: LO2
+  text: hantera olika typer av geografiska data och beskriva vanligt förekommande rumsliga analyser
+- id: LO3
+  text: förklara grundläggande felteori och felpropagering i geografiska analyser
+- id: LO4
+  text: redogöra för grunderna i geodesi och egenskaper hos kartprojektioner och referenssystem samt hur
+    dessa påverkar informationskvalité
+- id: LO5
+  text: redogöra för och bedöma kvalitetsaspekter hos geografiska data och attribut samt beskriva standarder
+    gällande geografiska data
+- id: LO6
+  text: beskriva olika användningsområden för GIS inom lantmäteri samt grundläggande kartografisk visualisering
+    och kommunikation
+modules:
+- name: Examinationen är uppdelad på övningar
+  credits: 2.5
+- name: Skriftlig projektrapport
+  credits: 2.5
+- name: Skriftlig examen
+  credits: 2.5
+prerequisites:
+  text: Vara antagen till Lantmäteriprogrammet, juridisk inriktning. Introduktion till geodetisk mätningsteknik
+    rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till geodetisk mätningsteknik
+          code: 1GE302
+sections:
+  entry_requirements: Vara antagen till Lantmäteriprogrammet, juridisk inriktning. Introduktion till geodetisk
+    mätningsteknik rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för grundläggande begrepp om geografiska informationssystem samt rumsliga datamodeller och deras egenskaper
+    - hantera olika typer av geografiska data och beskriva vanligt förekommande rumsliga analyser
+    - förklara grundläggande felteori och felpropagering i geografiska analyser
+    - redogöra för grunderna i geodesi och egenskaper hos kartprojektioner och referenssystem samt hur dessa påverkar informationskvalité
+    - redogöra för och bedöma kvalitetsaspekter hos geografiska data och attribut samt beskriva standarder gällande geografiska data
+    - beskriva olika användningsområden för GIS inom lantmäteri samt grundläggande kartografisk visualisering och kommunikation
+  content: Under kursen behandlas olika aspekter inom geografiska informationssystem såsom rumsliga data
+    och deras uppbyggnad, kartprojektioner, geografisk visualisering, rumsliga analyser, kvalitetsaspekter
+    och felpropagering i geografiska analyser. Regler och standarder gällande geografiska data.
+  instruction: Föreläsningar, datorlaborationer där GIS används för rumsliga analyser och bedömning av
+    informationskvalité. Till övningarna tillhör inlämnadet av skrivna rapporter. Kursen innehåller problembaserat
+    projektarbete som redovisas skriftligt och diskuteras vid ett seminarium. Deltagande i all undervisning
+    förutom föreläsningar är obligatoriskt.
+  assessment: |-
+    Examinationen är uppdelad på övningar (2,5 hp), skriftlig projektrapport (2,5hp) och skriftlig examen (2,5 hp). För att kursen som helhet skall bedömas som godkänd fordras att tentamen, övningar och projekt godkänts.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51471
+  sha256: ae80c4c87aedac3b4cc7359f7b4b73d1eb98c540bcf675b5018601a64b0ce177
+  id: '51471'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

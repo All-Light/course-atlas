@@ -1,0 +1,76 @@
+course: 4PE193
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Adult and Working Life Education A
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Education
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2018-02-01'
+modules:
+- name: Working life education
+  credits: 7.5
+- name: Learning, knowledge and competence
+  credits: 7.5
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+  content: |-
+    - Working life education 7,5 ECTS
+    - Learning, knowledge and competence 7,5 ECTS
+source:
+  url: https://www.uu.se/en/study/syllabus?query=36079
+  sha256: 77adf9e340ae499c44edb815c0bd7f19b0995d3d52258db7ce71a409af5dd48c
+  id: '36079'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

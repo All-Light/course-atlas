@@ -1,0 +1,155 @@
+course: 1MB459
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Statistisk slutledning för bioinformatik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och tillämpa klassisk statistisk slutledning baserat på Bayesianska och frekventistiska
+    metoder, traditionella datorbaserade metoder samt datorintensiva metoder vid analys av en och flera
+    variabler samtidigt
+- id: LO2
+  text: välja och tillämpa lämpliga ovan nämnda metoder och tekniker för statistisk slutledning på givna
+    frågeställningar för biologiska och biomedicinska molekylära data
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Datorlaborationer
+  credits: 2.0
+prerequisites:
+  text: |-
+    Alt. 1) 120 hp inom civilingenjörsprogrammet i molekylär bioteknik.
+
+    Alt. 2) 120 hp inklusive Introduktion till bioinformatik och Introduktion till programmering, beräkningsvetenskap och statistik.
+
+    Alt 3. 120 hp inklusive 30 hp matematik tillsammans med 30 hp datavetenskap och Introduktion till bioinformatik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik tillsammans med 30 hp datavetenskap
+      - any_of:
+        - kind: course
+          title: Introduktion till bioinformatik
+          code: 1MB438
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: civilingenjörsprogrammet i molekylär bioteknik
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik tillsammans med 30 hp datavetenskap
+      - any_of:
+        - kind: course
+          title: Introduktion till bioinformatik
+          code: 1MB438
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Introduktion till bioinformatik
+          code: 1MB438
+      - any_of:
+        - kind: course
+          title: Introduktion till programmering, beräkningsvetenskap och statistik
+          code: 1TD349
+sections:
+  entry_requirements: |-
+    Alt. 1) 120 hp inom civilingenjörsprogrammet i molekylär bioteknik.
+
+    Alt. 2) 120 hp inklusive Introduktion till bioinformatik och Introduktion till programmering, beräkningsvetenskap och statistik.
+
+    Alt 3. 120 hp inklusive 30 hp matematik tillsammans med 30 hp datavetenskap och Introduktion till bioinformatik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för och tillämpa klassisk statistisk slutledning baserat på Bayesianska och frekventistiska metoder, traditionella datorbaserade metoder samt datorintensiva metoder vid analys av en och flera variabler samtidigt
+    - välja och tillämpa lämpliga ovan nämnda metoder och tekniker för statistisk slutledning på givna frågeställningar för biologiska och biomedicinska molekylära data.
+  content: 'Klassisk slutledning: Frekventistisk och Bayesiansk slutledning, maximum likelihood estimering.
+    Traditionella datorbaserade metoder: Empirisk Bayes, ridge regression, generaliserade linjära modeller,
+    regressionsträd, överlevnadsanalys och EM-algoritmen. Datorintensiva metoder som återsampling, återsamplingsbaserade
+    konfidensintervall, korsvalidering, storskalig hypotestestning, glesa regressionsmodeller, random
+    forests och boosting. Bioinformatiska tillämpningsexempel.'
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: |-
+    Skriftligt prov (3 hp), datorlaborationer (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45164
+  sha256: c9751a65c805996a684ab2554b0718992c46f94b8dc5bed32e927d660b34ca61
+  id: '45164'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.807
+      decision: provisional
+      reasons:
+      - score 0.807 < 0.85 (residual_ratio 0.095)

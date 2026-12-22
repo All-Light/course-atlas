@@ -1,0 +1,96 @@
+course: 1BA213
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Matematik baskurs fortsättning nivå 2
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-28'
+prerequisites:
+  text: Grundläggande behörighet och Matematik fortsättning nivå 1b eller nivå 1c alternativt Matematik
+    3b eller 3c/Matematik C alternativt genomgången kurs Matematik baskurs fortsättning nivå 1c varav
+    godkända moment om minst 1,5 vecka.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+    - all_of:
+      - any_of:
+        - kind: school_course
+          code: MATMAT03b
+          name: Matematik 3b
+        - kind: school_course
+          name: Matematik 3c
+          quote: 3c
+        - kind: school_course
+          name: Matematik C
+      - any_of:
+        - kind: course
+          title: Matematik baskurs fortsättning nivå 1c
+          code: 1BA207
+sections:
+  entry_requirements: Grundläggande behörighet och Matematik fortsättning nivå 1b eller nivå 1c alternativt
+    Matematik 3b eller 3c/Matematik C alternativt genomgången kurs Matematik baskurs fortsättning nivå
+    1c varav godkända moment om minst 1,5 vecka.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    Efter godkänd kurs skall studenten uppfylla målen för gymnasieskolans kurs Matematik fortsättning nivå 2.
+  content: Innehåll följer gymnasieskolans kursplan för Matematik fortsättning nivå 2.
+  instruction: Lektioner, föreläsningar, laborationer och räkneövningar.
+  assessment: |-
+    Skriftlig tentamen, laborationer med muntliga och skriftliga redovisningar.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=07adfeec-16f8-11f1-9ed1-51bcbc0e4a82
+  sha256: 60752ba47434200e50e0182d2d60d645c5484b5fdc64f98f1a3f4a2f8ae5591f
+  id: 07adfeec-16f8-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.708
+      decision: provisional
+      reasons:
+      - score 0.708 < 0.85 (residual_ratio 0.161)

@@ -1,0 +1,106 @@
+course: 1MA093
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Riemanngeometri
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: definiera de olika geometriska och algebraiska begrepp som införs i kursen och kunna tillämpa
+    och tolka dem i konkreta exempel
+- id: LO2
+  text: formulera och tillämpa centrala satser inom Riemanngeometri och topologi samt kunna redogöra för
+    deras bevis
+- id: LO3
+  text: använda kursens teori, metoder och tekniker vid problemlösning
+prerequisites:
+  text: Reell analys, Ordinära differentialekvationer I. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Reell analys
+          candidates:
+          - 1MA088
+          - 1MA362
+      - any_of:
+        - kind: course
+          title: Ordinära differentialekvationer I
+          code: 1MA032
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Reell analys, Ordinära differentialekvationer I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - definiera de olika geometriska och algebraiska begrepp som införs i kursen och kunna tillämpa och tolka dem i konkreta exempel;
+    - formulera och tillämpa centrala satser inom Riemanngeometri och topologi samt kunna redogöra för deras bevis;
+    - använda kursens teori, metoder och tekniker vid problemlösning.
+  content: 'Parallelltransport: konnektioner, covariant derivata, krökning, Yang-Millfunktionalen, Levi-Civita-konnektioner.
+    Geodeter: Första och andra variationen av båglängd, Jacobifält, konjugerade punkter, jämförelsesatser.
+    Fundamentalgruppen, Seifert-van Kampens sats, existenssatser för geodeter, rum av kurvor på Riemannmångfalder.'
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter enligt anvisningar vid kursstart.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38352
+  sha256: a65142227d0b2df40e59da6980f12fa22034b2f11bf70a34faf41dcdffd2e26f
+  id: '38352'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.471
+      decision: review
+      reasons:
+      - score 0.471 < 0.85 (residual_ratio 0.286)

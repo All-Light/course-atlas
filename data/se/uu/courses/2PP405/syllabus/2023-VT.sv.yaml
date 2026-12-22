@@ -1,0 +1,97 @@
+course: 2PP405
+institution: uu
+lang: sv
+valid_from: 2023-VT
+title: Professionsförberedande kurs I
+credits: 1.5
+level:
+  cycle: first
+  main_fields:
+  - field: Psykologi
+    progression: G1F
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-10-28'
+learning_outcomes:
+- id: LO1
+  text: Tillämpa samtalsfärdigheter med fokus på aktivt lyssnande
+- id: LO2
+  text: Få ökade professionskunskaper gällande psykologers roll i olika typer av arbetsplatser och deras
+    arbetsuppgifter
+prerequisites:
+  text: Studenten skall vara antagen till Psykologprogrammet. För tillträde till kursen skall minst 22,5
+    högskolepoäng vara fullgjorda på Psykologprogrammet från Termin 1.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: vara fullgjorda på Psykologprogrammet från Termin 1
+sections:
+  entry_requirements: Studenten skall vara antagen till Psykologprogrammet. För tillträde till kursen
+    skall minst 22,5 högskolepoäng vara fullgjorda på Psykologprogrammet från Termin 1.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna:
+
+    - Tillämpa samtalsfärdigheter med fokus på aktivt lyssnande.
+
+    - Få ökade professionskunskaper gällande psykologers roll i olika typer av arbetsplatser och deras arbetsuppgifter.
+  content: Kursens syfte är att ge en introduktion till samtalsmetod och bidra till färdighetsträning
+    i aktivt lyssnande. Vidare ges en inblick i psykologens roll och arbetsuppgifter i olika organisationer
+    genom att studenten auskulterar en psykolog under en heldag, alternativt två halvdagar, och sedan
+    rapporterar och diskuterar sina erfarenheter vid ett seminarium.
+  instruction: Undervisning ges i form av lektioner, gruppövningar och seminarium.
+  assessment: Bedömning av studentens kunskaper och färdigheter sker vid muntliga och skriftliga prov,
+    genom skriftliga rapporter och vid redovisning och presentation av dessa. Bedömning sker också genom
+    deltagande i gruppövningar. Vid examinationen används betygsgraderna godkänd och underkänd. Innehållet
+    i undervisningstillfällena kan utgöra grund för examination även i de fall undervisningstillfällena
+    inte kräver obligatorisk närvaro.
+  other_directives: Övriga krav, förutsättningar och villkor för deltagande i och fullgörandet av kursen,
+    t.ex. obligatorisk närvaro, utformning av egna arbeten m.m. framgår av information vid kursstarten.
+    Student som ej uppfyller föreskrivna krav för betyget godkänd ges vanligen tillfälle att ta igen resterande
+    moment nästkommande termin och/eller förelägger kursledaren ersättningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48273
+  sha256: 440cb5c17d4a7be9467d540b73034749d81768604bda78cd6d90696bc78ce93a
+  id: '48273'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.397
+      decision: review
+      reasons:
+      - score 0.397 < 0.85 (residual_ratio 0.368)

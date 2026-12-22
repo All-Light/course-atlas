@@ -1,0 +1,122 @@
+course: 1TG286
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Statistisk kvalitetsstyrning
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Industriell teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-08'
+learning_outcomes:
+- id: LO1
+  text: redogöra för sannolikhetsbegreppet
+- id: LO2
+  text: tillämpa olika läges- och spridningsmått
+- id: LO3
+  text: presentera statistisk information i olika former
+- id: LO4
+  text: kritiskt analysera användningen av statistik och diagram
+- id: LO5
+  text: utföra grundläggande sannolikhetsberäkningar och analyser på normal-, binomial-, poisson- och
+    exponentialfördelad data
+- id: LO6
+  text: identifiera och hantera olika typer av variation
+- id: LO7
+  text: tillämpa styrdiagram för normalfördelad data
+- id: LO8
+  text: redogöra för syftet med försöksplanering och kunna genomföra fullständiga faktorförsök
+modules:
+- name: Skriftliga inlämningsuppgifter och laborationer
+  credits: 3.0
+- name: Skriftligt prov
+  credits: 2.0
+prerequisites:
+  text: 15 hp genomgångna kurser i industriell teknik. Genomgången kurs Kvalitetsteknik 10 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: genomgångna kurser i industriell teknik
+      - any_of:
+        - kind: course
+          title: Kvalitetsteknik
+          candidates:
+          - 1TG243
+          - 1TG285
+          - 1TS336
+          credits: 10.0
+sections:
+  entry_requirements: 15 hp genomgångna kurser i industriell teknik. Genomgången kurs Kvalitetsteknik
+    10 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för sannolikhetsbegreppet,
+    - tillämpa olika läges- och spridningsmått,
+    - presentera statistisk information i olika former,
+    - kritiskt analysera användningen av statistik och diagram,
+    - utföra grundläggande sannolikhetsberäkningar och analyser på normal-, binomial-, poisson- och exponentialfördelad data,
+    - identifiera och hantera olika typer av variation,
+    - tillämpa styrdiagram för normalfördelad data,
+    - redogöra för syftet med försöksplanering och kunna genomföra fullständiga faktorförsök.
+  content: Läges- och spridningsmått, sannolikheter, visualisering med hjälp av olika diagram. Normal-,
+    binomial-, poisson- och exponentialfördelning. Statistisk kvalitetsstyrning, styrdiagram, kapabilitet
+    och grunderna i försöksplanering, samt hantering av data och beräkningar med datorstöd.
+  instruction: Föreläsningar, övningar, seminarier och laborationer.
+  assessment: |-
+    Skriftliga inlämningsuppgifter och laborationer (3 hp). Skriftligt prov (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TG259 Tillämpad variation
+    och statistik inom kvalitetsutveckling.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45869
+  sha256: 3a95d416cdc5ec70e087449184f7f6986f7c23b5c9a22e82b68e8a74442363c1
+  id: '45869'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.1)

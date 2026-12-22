@@ -1,0 +1,122 @@
+course: 1MB514
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Populationsgenetisk analys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1F
+  - field: Biologi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: lösa biologiska problem med hjälp av populationsgenetiska principer
+- id: LO2
+  text: förklara principerna för populationsgenetiken
+- id: LO3
+  text: identifiera relevanta populationsgenetiska problemställningar och formulera strategier för att
+    lösa problemen
+- id: LO4
+  text: utnyttja tidigare kvantitativa kunskaper (matematik, statistik, programmering) för att lösa genetiska
+    problem
+modules:
+- name: Skriftligt prov
+  credits: 4.0
+- name: Redovisade analysuppgifter
+  credits: 1.0
+prerequisites:
+  text: 120 hp samt (1) Molekylär evolution, eller (2) Evolutionära processer, eller (3) Genetisk och
+    molekylär växtbiologi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Molekylär evolution
+          code: 1MB461
+        - kind: course
+          title: Evolutionära processer
+          code: 1BG373
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp samt (1) Molekylär evolution, eller (2) Evolutionära processer, eller (3)
+    Genetisk och molekylär växtbiologi. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursen syftar till att ge kunskap om teori och analysmetoder inom populationsgenetiken.
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - lösa biologiska problem med hjälp av populationsgenetiska principer.
+    - förklara principerna för populationsgenetiken.
+    - identifiera relevanta populationsgenetiska problemställningar och formulera strategier för att lösa problemen.
+    - utnyttja tidigare kvantitativa kunskaper (matematik, statistik, programmering) för att lösa genetiska problem.
+  content: |-
+    Kursen börjar med en introduktion där baskunskaper repeteras (nedärvning och mendelsk genetik), därefter följer kursens två huvudblock:
+
+    - Populationsgenetikens principer: allelfrekvenser, allelefrekvensspektrum, kopplingsojämvikt, genetisk diversitet och mått på diversitet, Wright-Fisher-modellen, koalescensteori, inavel, populationsstruktur och selektion.
+    - Populationsgenetisk analys: koalescensteori och simuleringar, skattning av parametrar (mutationstakt, rekombinationstakt) och neutralitetstest. Exempel på komplexa modeller.
+  instruction: Undervisningen ges i form av föreläsningar, räkneövningar och datorövningar.
+  assessment: |-
+    Skriftligt prov 4 hp; redovisade analysuppgifter 1 hp..
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45051
+  sha256: be1bf297353b0138ff3d30850591d59c3682d29a67bef538dbf1501ea59d55aa
+  id: '45051'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

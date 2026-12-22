@@ -1,0 +1,123 @@
+course: 1TD399
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Beräkningsvetenskap KF
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1N
+  - field: Matematik
+    progression: G1N
+  - field: Teknik
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-05-15'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och kunna utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen
+- id: LO2
+  text: beskriva och använda de algoritmer som ingår i kursen
+- id: LO3
+  text: undersöka egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden
+    som ingår i kursen
+- id: LO4
+  text: förklara vad ett MATLAB-program resulterar i efter exekvering, samt överföra en mindre problemställning
+    till en enkel algoritm eller ett program, vilket inkluderar att överföra ett matematiskt uttryck till
+    en MATLAB-funktion
+- id: LO5
+  text: strukturera och dela upp beräkningsproblem i underproblem, formulera algoritm för lösning av problemet,
+    samt implementera i MATLAB
+- id: LO6
+  text: förklara och sammanfatta lösningsmetoder och resultat på ett överskådligt sätt i en mindre rapport
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Miniprojekt som redovisas skriftligt
+  credits: 2.0
+prerequisites:
+  text: Fysik 2 och Matematik 4 alternativt Fysik B och Matematik D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Fysik 2
+      - any_of:
+        - kind: school_course
+          code: MATMAT04
+          name: Matematik 4
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Fysik B
+      - any_of:
+        - kind: school_course
+          name: Matematik D
+sections:
+  entry_requirements: Fysik 2 och Matematik 4 alternativt Fysik B och Matematik D
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och kunna utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen;
+    - beskriva och använda de algoritmer som ingår i kursen;
+    - undersöka egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden som ingår i kursen;
+    - förklara vad ett MATLAB-program resulterar i efter exekvering, samt överföra en mindre problemställning till en enkel algoritm eller ett program, vilket inkluderar att överföra ett matematiskt uttryck till en MATLAB-funktion;
+    - strukturera och dela upp beräkningsproblem i underproblem, formulera algoritm för lösning av problemet, samt implementera i MATLAB;
+    - förklara och sammanfatta lösningsmetoder och resultat på ett överskådligt sätt i en mindre rapport.
+  content: |-
+    Kursen hanterar numeriska algoritmer för funktioner av en variabel, och programvara och grundläggande programmering relaterat till detta. Innehållet är indelat i tre huvudområden: numerisk integration, lösning av icke-linjära ekvationer, och approximation av data. Numerisk integration: Simpsons metod och Trapetsregeln. Lösning av icke-linjära ekvationer: Bisektion, Newton-Raphsons metod och kombinationer av dessa. Approximation av data: polynominterpolation baserad på olika ansatser, bl a Newtons interpolationspolynom, och styckvisa polynom (splines). Minsta kvadratapproximation med lösning baserad på normalekvationerna. Dessutom ingår konvergensanalys för olika algoritmer, diskretiseringsfel, avrundningsfel och IEEE-standard för flyttalsrepresentation.
+
+    Grundläggande hantering och operationer på matriser och vektorer. Överföring av linjära ekvationssystem på matrisform. Matriser och vektorer som matematiska objekt respektive datastrukturer.
+
+    MATLAB och programmering i MATLAB: hantering av vektorer och matriser, grundläggande programmeringsstrukturer (if-satser, for, while etc.), funktioner och underprogram, parameteröverföring. Struktur på program. Problemlösningsmetodik. Uppdelning av ett problem i underproblem, utformning av en algoritm och överföring av denna till MATLAB-program.
+
+    Viktiga nyckelbegrepp som ingår i kursen är bl.a. algoritm, numerisk metod, diskretisering och diskretiseringsfel, maskinepsilon, overflow, underflow, kancellation, flyttal, avrundningsfel, noggrannhet och noggrannhetsordning, iteration och iterativ metod, effektivitet, adaptivitet och adaptiv metod, konvergens hos iterativ metod, konvergenshastighet, , ansats.
+  instruction: Föreläsningar, lektioner/workouts, laborationer, miniprojekt.
+  assessment: Skriftligt prov (3 hp) samt miniprojekt som redovisas skriftligt (2 hp).
+  other_directives: Kursen kan inte räknas i examen tillsammans med 1TD393 Beräkningsvetenskap I.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=34483
+  sha256: fc70042d101b3cbbae955113d49ba994f8af83fe3913038cf6903ad5ba10043a
+  id: '34483'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

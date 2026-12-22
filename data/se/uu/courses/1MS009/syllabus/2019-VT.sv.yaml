@@ -1,0 +1,116 @@
+course: 1MS009
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Datorintensiv statistik och informationsutvinning
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den teoretiska grunden för Markov Chain Monte Carlo-metoder och använda sådana tekniker
+    för valda statistiska problem
+- id: LO2
+  text: redogöra för principerna för slumptalsgeneratorer
+- id: LO3
+  text: använda simuleringsmetoder som Bootstrap och SIMEX
+- id: LO4
+  text: använda EM-metoder
+- id: LO5
+  text: självständigt använda icke-parametriska statistiska modeller
+- id: LO6
+  text: använda statistisk programvara, företrädesvis R
+modules:
+- name: Ett skriftligt prov
+  credits: 8.0
+- name: Vid kursens slut samt genom inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp med Regressionsanalys eller motsvarande. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Regressionsanalys
+          code: 1MS555
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp med Regressionsanalys eller motsvarande. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för den teoretiska grunden för Markov Chain Monte Carlo-metoder och använda sådana tekniker för valda statistiska problem;
+    - redogöra för principerna för slumptalsgeneratorer;
+    - använda simuleringsmetoder som Bootstrap och SIMEX;
+    - använda EM-metoder;
+    - självständigt använda icke-parametriska statistiska modeller;
+    - använda statistisk programvara, företrädesvis R.
+  content: Syftet med kursen är att studenterna ska få en god överblick och kunskap om ett flertal statistiska
+    tekniker som utvecklats de senaste åren i takt med att datorernas kapacitet ökat. Återsamplingsmetodik,
+    Jack-knife, bootstrap. EM-algoritmen, SIMEX-metodik. Markov Chain Monte Carlo. Slumptalsgeneratorer.
+    Smoothing-tekniker. Kernelskattningar, närmaste granne-skattningar, ortogonala och lokala polynomiella
+    skattningar, wavelet-skattning. Splines. Val av bandbredd och andra parametrar. Tillämpningar och
+    användning av statistisk programvara.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: |-
+    Kursen examineras genom ett skriftligt prov (8 hp) vid kursens slut samt genom inlämningsuppgifter (2 hp) under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38288
+  sha256: 163adda19eed9c94b9b62de102ffe13f3ddb7da23e36fc76e9e0f4f74ff928f0
+  id: '38288'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

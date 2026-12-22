@@ -1,0 +1,85 @@
+course: 1FA161
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: String Theory I
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-03-10'
+prerequisites:
+  text: Quantum Field Theory. Advanced Quantum Field Theory is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Quantum Field Theory
+          code: 1SV037
+      - any_of:
+        - kind: course
+          title: Advanced Quantum Field Theory
+          candidates:
+          - 1FA159
+          - 1FA166
+sections:
+  entry_requirements: Quantum Field Theory. Advanced Quantum Field Theory is recommended.
+  learning_outcomes: |-
+    After completing the course the student should be able to appreciate what questions/problems string
+
+    theory is an answer to and get the general idea when reading the basic research papers that introduced and developed the bosonic string theory.
+  content: Relativistic point particle. Relativistic string. World sheet currents. Light cone formulations.
+    Basic string quantisation.
+  instruction: Lectures
+  assessment: Written exam at the end of the course and/or hand in assignments during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=22137
+  sha256: 61824b380e299bf108cd0ce1ef0fe386d8bc1ed36578aa468d728f01aae21e11
+  id: '22137'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.733
+      decision: provisional
+      reasons:
+      - score 0.733 < 0.85 (residual_ratio 0.111)

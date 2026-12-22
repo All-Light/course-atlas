@@ -1,0 +1,101 @@
+course: 3PS058
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Psykiatri och psykiska symptom
+credits: 3.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Programkommittén för fysioterapeutprogrammet
+  'on': '2016-02-04'
+prerequisites:
+  text: För tillträde till termin 5 krävs att samtliga obligatoriska moment/tentamen/examinationer från
+    termin 1,2,3 och 4 är godkända förutom ett obligatoriskt moment/tentamen/examination från termin 4,
+    dock inte VFU.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: För tillträde till termin 5 krävs att samtliga obligatoriska moment/tentamen/examinationer
+    från termin 1,2,3 och 4 är godkända förutom ett obligatoriskt moment/tentamen/examination från termin
+    4, dock inte VFU.
+  learning_outcomes: |-
+    Kursen ska ge grundläggande kunskaper i ämnet psykiatri som grund för senare verksamhet som sjukgymnast
+
+    Den studerande skall efter genomgången kurs
+
+    Ha övergripande kunskap och förståelse för:
+
+    -Förekomst och klassifikation av psykiatriska syndrom
+
+    -Metoder för bedömning och behandling av psykiska störningar
+
+    -Samspelet mellan fysisk och psykisk ohälsa
+
+    Ha färdighet och förmåga att:
+
+    -Identifiera ätstörning, missbruks- och beroendeproblematik
+
+    -Igenkänna förstämningssyndrom, ångestsyndrom samt psykossjukdom
+
+    Värderingsförmåga och förhållningssätt:
+
+    -Ha beredskap att möta individer med psykisk ohälsa och suicidalt beteende.
+  content: Introduktion till psykiatri; Klassifikation och översikt av psykiatriska syndrom; Förstämningssyndrom;
+    Ångestsyndrom; Psykossjukdom; Personlighetsstörningar; Missbruk och beroende; Ätstörningar; Barn-
+    och ungdomspsykiatri; Psykosomatik och långvarig smärta; Funktionella tillstånd
+  instruction: Föreläsningar, webbföreläsningar och seminarier
+  assessment: Individuell webbaserad tentamen med muntlig uppföljning i grupp i anslutning till examinationstillfället.
+    Studerande som underkänts på tentamensprov har rätt att genomgå tentamensprov ytterligare 4 gånger
+    (= totalt 5 tentamensprov) Om synnerliga skäl finns kan programkommittén medge ytterligare tentamenstillfälle.
+    Som tentamenstillfälle räknas de gånger studenten deltagit i tentamen. Inlämning av s.k. blank skrivning
+    räknas som ett tentamenstillfälle. Den studerande har rätt att på begäran byta examinator efter två
+    underkända tentamina.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32940
+  sha256: 70132ba625345ff20dbec7a816257c83527136d4e73b57dc41f37968643ff497
+  id: '32940'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.741)

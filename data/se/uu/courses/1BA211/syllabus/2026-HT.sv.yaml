@@ -1,0 +1,119 @@
+course: 1BA211
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Fysik baskurs nivå 2
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-28'
+prerequisites:
+  text: Grundläggande behörighet och Matematik nivå 2a eller nivå 2b eller nivå 2c, Fysik nivå 1b eller
+    nivå 1a2 alternativt Matematik 2a eller 2b eller 2c, Fysik 1a eller 1b2 alternativt genomgången kurs
+    Fysik baskurs nivå 1a2 varav godkända moment om minst 1,5 vecka.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          code: MATE2A00X
+          name: Matematik nivå 2a
+        - kind: school_course
+          name: Matematik 2b
+          quote: 2b
+        - kind: school_course
+          name: Matematik 2c
+          quote: 2c
+      - any_of:
+        - kind: school_course
+          name: Fysik nivå 1b
+        - kind: school_course
+          name: Fysik 1a2
+          quote: 1a2
+    - all_of:
+      - any_of:
+        - kind: school_course
+          code: MATMAT02a
+          name: Matematik 2a
+        - kind: school_course
+          name: Matematik 2b
+          quote: 2b
+        - kind: school_course
+          name: Matematik 2c
+          quote: 2c
+      - any_of:
+        - kind: school_course
+          name: Fysik 1a
+        - kind: school_course
+          name: Fysik 1b2
+          quote: 1b2
+      - any_of:
+        - kind: course
+          title: Fysik baskurs nivå 1a2
+          code: 1BA210
+sections:
+  entry_requirements: Grundläggande behörighet och Matematik nivå 2a eller nivå 2b eller nivå 2c, Fysik
+    nivå 1b eller nivå 1a2 alternativt Matematik 2a eller 2b eller 2c, Fysik 1a eller 1b2 alternativt
+    genomgången kurs Fysik baskurs nivå 1a2 varav godkända moment om minst 1,5 vecka.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    Efter godkänd kurs skall studenten kunna uppfylla målen för gymnasieskolans kurs Fysik nivå 2.
+  content: Kursens innehåll följer gymnasieskolans kursplan för Fysik nivå 2.
+  instruction: Lektioner, föreläsningar, praktiska övningar och laborationer.
+  assessment: |-
+    Skriftlig tentamen, laborationer med skriftlig redovisning, och skriftliga inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=c3c6e17b-16f7-11f1-9ed1-51bcbc0e4a82
+  sha256: 3aa546c718a30ad39832df2b5734501a5e712f4cb629a7ece037459dbbb133f2
+  id: c3c6e17b-16f7-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)

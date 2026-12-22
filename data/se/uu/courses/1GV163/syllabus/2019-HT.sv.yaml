@@ -1,0 +1,87 @@
+course: 1GV163
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Öppen fördjupningskurs i geovetenskap I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för djupa kunskaper inom något specialområde av geovetenskapen där kurs saknas i det
+    ordinarie kursutbudet
+- id: LO2
+  text: redovisa kunskaper motsvarande kursens huvudsakliga innehåll
+prerequisites:
+  text: Minst 30 hp godkända kurser i geovetenskap på avancerad nivå och av institutionen godkänd kursplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: godkända kurser i geovetenskap på avancerad nivå
+sections:
+  entry_requirements: Minst 30 hp godkända kurser i geovetenskap på avancerad nivå och av institutionen
+    godkänd kursplan.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för djupa kunskaper inom något specialområde av geovetenskapen där kurs saknas i det ordinarie kursutbudet.
+    - redovisa kunskaper motsvarande kursens huvudsakliga innehåll.
+  content: Fastställs av programrådet för varje enskilt tillfälle
+  instruction: Fastställs av programrådet för varje enskilt tillfälle
+  assessment: |-
+    Fastställs av programrådet för varje enskilt tillfälle.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40186
+  sha256: 4e51a2f088893a1fb6b02aac23f65b21302c7185044d209e21220c981dc7bd63
+  id: '40186'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

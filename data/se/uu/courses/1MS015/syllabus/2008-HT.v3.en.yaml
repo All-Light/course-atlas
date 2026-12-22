@@ -1,0 +1,91 @@
+course: 1MS015
+institution: uu
+lang: en
+valid_from: 2008-HT
+variant: 3
+title: Life Insurance Mathematics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-12-15'
+learning_outcomes:
+- id: LO1
+  text: give an account of issues of mathematical, statistical and economic nature that are important
+    for the life insurance business
+- id: LO2
+  text: give an account of basic methods in the area of life insurance mathematics
+- id: LO3
+  text: carry out insurance calculations and interpret, asses and present results obtained
+prerequisites:
+  text: 120 credit points including Markov Processes
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Markov Processes
+          code: 1MS012
+sections:
+  entry_requirements: 120 credit points including Markov Processes
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - give an account of issues of mathematical, statistical and economic nature that are important for the life insurance business;
+
+    - give an account of basic methods in the area of life insurance mathematics;
+
+    - carry out insurance calculations and interpret, asses and present results obtained.
+  content: The probabilistic foundations for life insurance. Statistical analysis of life length and mortality.
+    Calculation of premium and premium reserve. Other topics in basic life insurance.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: Written and, possibly, oral examination at the end of the course. Compulsory assignments
+    and laboratory work during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=18475
+  sha256: e4507d06206cd47ca463a31cdd2b2df43e19efb85cc71e035d69a9c6e828dba6
+  id: '18475'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

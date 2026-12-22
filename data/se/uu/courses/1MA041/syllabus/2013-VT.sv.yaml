@@ -1,0 +1,95 @@
+course: 1MA041
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Finansiell matematik II
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-28'
+learning_outcomes:
+- id: LO1
+  text: konstruera modeller för prissättning av finansiella derivat
+- id: LO2
+  text: prissätta enkla finansiella derivat med riskneutral värdering
+- id: LO3
+  text: presentera finansiella modeller och prissättning för olika användare av finansiella instrument
+- id: LO4
+  text: använda stokastisk kalkyl inom olika tillämpningsområden
+- id: LO5
+  text: använda Feynman–Kacs representationsformel för att hitta lösningar till paraboliska partiella
+    differentialekvationer
+prerequisites:
+  text: 120 högskolepoäng med kursen Financial Theory
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Financial Theory
+          code: 2NE831
+sections:
+  entry_requirements: 120 högskolepoäng med kursen Financial Theory
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - konstruera modeller för prissättning av finansiella derivat;
+    - prissätta enkla finansiella derivat med riskneutral värdering;
+    - presentera finansiella modeller och prissättning för olika användare av finansiella instrument;
+    - använda stokastisk kalkyl inom olika tillämpningsområden;
+    - använda Feynman–Kacs representationsformel för att hitta lösningar till paraboliska partiella differentialekvationer.
+  content: Diffusionsprocesser, stokastisk integration och Itos formel. Arbitrageteori i kontinuerlig
+    tid. Black–Scholes ekvation för prissättning av finansiella instrument. Feynman–Kacs representationsformel.
+    Riskneutral värdering och hedging. Fullständiga och icke fullständiga marknader. Tillämpningar på
+    finansiella instrument såsom optioner, forwards, futures, swaps och ränte- och valutaderivat.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt prov vid kursens slut.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27370
+  sha256: 2e273d359c76c4410be0258ed499277bc9fd066761b1d2477780aec849f5d32f
+  id: '27370'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

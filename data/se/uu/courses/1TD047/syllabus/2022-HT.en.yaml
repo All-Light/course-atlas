@@ -1,0 +1,126 @@
+course: 1TD047
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Computational Methods for Scientific Applications
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: describe the key concepts covered in the course and perform tasks that require knowledge about
+    these concepts
+- id: LO2
+  text: explain and be able to use algorithms for solving least squares problems, ordinary differential
+    equations and for Monte Carlo simulations
+- id: LO3
+  text: discuss suitable methods and algorithms given a application problem
+- id: LO4
+  text: given a mathematical model, solve problems in science and engineering by structuring the problem,
+    choose appropriate numerical method and generate solution using software and by writing programming
+    code
+- id: LO5
+  text: explain, summarise, evaluate and discuss solution methods and results
+modules:
+- name: Assignments
+  credits: 2.0
+- name: Final written exam
+  credits: 3.0
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university, and 15 credits in mathematics and/or statistics as well as participation in 5 credits
+    programming (Python recommended). Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university, and 15 credits in mathematics and/or statistics as well as participation in
+    5 credits programming (Python recommended). Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - describe the key concepts covered in the course and perform tasks that require knowledge about these concepts;
+    - explain and be able to use algorithms for solving least squares problems, ordinary differential equations and for Monte Carlo simulations;
+    - discuss suitable methods and algorithms given a application problem;
+    - given a mathematical model, solve problems in science and engineering by structuring the problem, choose appropriate numerical method and generate solution using software and by writing programming code;
+    - explain, summarise, evaluate and discuss solution methods and results.
+  content: |-
+    Fundamentals in computational science: representation pf floating point numbers, IEEE floating point standard, overflow/underflow, machine epsilon, rounding errors and its effect on computations. Programming for computations in Python.
+
+    Bisic methods för data analysis: regression analysis, least squares approximations, and solutions to overdermined equation systems. Ordinary differetial equations and numerical solutions to initial value problems using commonly used numerical methods.
+
+    Monte Carlo methods and methods based on stochastic simulation: stochastic in comparison with deterministic methods. Brownian motion, Markov processes. Gillespes algorithm.
+
+    Important key concepts in the course include, e.g., rounding errors, machine psilon, overflow and underflow, cancellation, floating point number, accuracy and order of accuracy, discretization and discretization errors, stability and instability, adaptivity, stochastic / deterministic model and method.
+  instruction: Laboratory work, lectures, problem solving classes.
+  assessment: Assignments (2 credits) and final written exam (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46010
+  sha256: d352900a9b4efb9285dc31b48e88447c42483ae27a12805f6bb6303581027c98
+  id: '46010'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.401
+      decision: review
+      reasons:
+      - score 0.401 < 0.85 (residual_ratio 0.366)

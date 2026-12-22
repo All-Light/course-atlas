@@ -1,0 +1,107 @@
+course: 3ME027
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Invärtesmedicin
+credits: 3.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Ordförandebeslut
+  'on': '2007-04-04'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för vanliga hjärt/kärlsjukdomar och dess medicinska behandling
+- id: LO2
+  text: kunna redogöra för lungsjukdomar och dess medicinska behandling
+- id: LO3
+  text: kunna redogöra för diabetes och endokrinologi och dess medicinska behandling
+- id: LO4
+  text: kunna redogöra för njur- och mag-tarmsjukdomar och dess medicinska behandling
+- id: LO5
+  text: kunna redogöra för blodsjukdomar och dess medicinska behandling
+- id: LO6
+  text: Kunna redogöra för akut omhändertagande
+- id: LO7
+  text: kunna redogöra för reumatologiska sjukdomar och deras behandling
+prerequisites:
+  text: |-
+    För tillträde till kursen krävs 35 godkända poäng. Samtliga muntliga, skriftliga och praktiska tentamina i sjukgymnastik från tidigare terminer måste vara godkända. Om examination består av en rapport ska denna vara inlämnad före
+
+    terminsslut i den termin kursen ingår och måste vara godkänd senast efterföljande termin.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: |-
+    För tillträde till kursen krävs 35 godkända poäng. Samtliga muntliga, skriftliga och praktiska tentamina i sjukgymnastik från tidigare terminer måste vara godkända. Om examination består av en rapport ska denna vara inlämnad före
+
+    terminsslut i den termin kursen ingår och måste vara godkänd senast efterföljande termin.
+  learning_outcomes: |-
+    Kursen ska ge grundläggande kunskaper om lung-, hjärt- och kärlsjukdomar samt om medicinsk behandling av dessa sjukdomar.
+
+    Efter avslutad kurs ska den studerande:
+
+    - kunna redogöra för vanliga hjärt/kärlsjukdomar och dess medicinska behandling
+
+    - kunna redogöra för lungsjukdomar och dess medicinska behandling
+
+    - kunna redogöra för diabetes och endokrinologi och dess medicinska behandling
+
+    - kunna redogöra för njur- och mag-tarmsjukdomar och dess medicinska behandling
+
+    - kunna redogöra för blodsjukdomar och dess medicinska behandling
+
+    - Kunna redogöra för akut omhändertagande
+
+    - kunna redogöra för reumatologiska sjukdomar och deras behandling
+  content: Invärtesmedicinens utveckling, förekomst, orsaker, patologiska förändringar, symtom och funktionsstörningar,
+    diagnostik, prognos och medicinsk behandling vid de vanligast förekommande lung-, hjärt- och kärlsjukdomarna.
+    Kortfattat angående de övriga invärtesmedicinska sjukdomarna.
+  instruction: Undervisningen ges i form av föreläsningar, patientdemonstrationer, patientfallsseminarier.
+  assessment: Godkänd skriftlig tentamen. Aktiv medverkan i patientfallsseminarium.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14529
+  sha256: 62b6e9bc40cde01a8d2cd8b9e9c1f443a7988d6723adc14c26c65d992400f35c
+  id: '14529'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.578)

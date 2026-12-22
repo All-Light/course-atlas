@@ -1,0 +1,83 @@
+course: 1FA162
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: String Theory II
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-03-10'
+prerequisites:
+  text: String Theory I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: String Theory I
+          code: 1FA161
+sections:
+  entry_requirements: String Theory I
+  learning_outcomes: |-
+    After completing the course the student should be able to appreciate what questions/problems string
+
+    theory is an answer to and get the general idea when reading research papers in the subject.
+  content: |-
+    D-branes
+
+    T-duality
+
+    Electromagnetic fields on D-branes
+
+    Covariant string quantisation
+  instruction: Lectures
+  assessment: Written exam at the end of the course and/or hand in assignments during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=22139
+  sha256: 00529fb011208359c5a0a2723af198070c3558c1c82670676f44e1995a10be4f
+  id: '22139'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

@@ -1,0 +1,87 @@
+course: 1MB381
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Öppen fördjupningskurs i molekylär bioteknik och bioinformatik I
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+prerequisites:
+  text: För tillträde till kursen krävs genomgångna 120 hp poäng inom programmet Molekylär Bioteknik eller
+    programmet Bioinformatik eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: poäng inom programmet Molekylär Bioteknik
+        - kind: course
+          title: Bioinformatik
+          code: 3MR103
+    equivalent_ok: true
+sections:
+  entry_requirements: För tillträde till kursen krävs genomgångna 120 hp poäng inom programmet Molekylär
+    Bioteknik eller programmet Bioinformatik eller motsvarande kunskaper.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten ha djupa kunskaper inom något specialområde av molekylär bioteknik och bioinformatik där kurs saknas i det ordinarie kursutbudet.
+
+    Studenten ska kunna redovisa kunskaper motsvarande kursens huvudsakliga innehåll.
+  content: Fastställs av programrådet för varje enskilt kurstillfälle.
+  instruction: Fastställs av programrådet för varje enskilt kurstillfälle.
+  assessment: |-
+    Fastställs av programrådet för varje enskilt kurstillfälle.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39332
+  sha256: 4ee14cc57f72cccbd7839fdf84c5ad4f5799a3f5592ff9ef4785b143fd953292
+  id: '39332'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

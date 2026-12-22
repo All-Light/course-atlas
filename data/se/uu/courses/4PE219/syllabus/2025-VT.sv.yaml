@@ -1,0 +1,124 @@
+course: 4PE219
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: VFU I, ämneslärare
+credits: 15.0
+level:
+  cycle: second
+grading: U-G-VG
+decision:
+  by: Fakultetsnämnden för utbildningsvetenskaper
+  'on': '2024-05-23'
+learning_outcomes:
+- id: LO1
+  text: visa kunskaper i det ämne/de ämnen som utbildningen avser och ämnesdidaktik inklusive metodik
+- id: LO2
+  text: planera, genomföra och dokumentera undervisning utifrån aktuella styrdokument
+- id: LO3
+  text: observera och reflektera över elevers lärande och progression
+- id: LO4
+  text: observera och reflektera över formativ och summativ bedömning
+- id: LO5
+  text: tillämpa ett medvetet ledarskap och reflektera över dess teoretiska grund
+- id: LO6
+  text: observera och reflektera över sociala relationer och konflikthantering i olika lärmiljöer
+- id: LO7
+  text: visa kommunikativ förmåga i kontakt och dialog med elever och kollegor
+- id: LO8
+  text: reflektera över det egna lärandet och den egna utvecklingen inom yrket
+prerequisites:
+  text: 120 hp inklusive 90 hp ämnesstudier i undervisningsämne relevant för grundskolans årskurs 7-9
+    och/eller gymnasieskolan, och kurserna för ämneslärare Lärande och utveckling och Specialpedagogik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: ämnesstudier i undervisningsämne relevant för grundskolans årskurs 7-9
+sections:
+  entry_requirements: 120 hp inklusive 90 hp ämnesstudier i undervisningsämne relevant för grundskolans
+    årskurs 7-9 och/eller gymnasieskolan, och kurserna för ämneslärare Lärande och utveckling och Specialpedagogik.
+  learning_outcomes: |-
+    Syftet med den verksamhetsförlagda utbildningen är att studenten ska tillägna sig, tillämpa och integrera teoretiska kunskaper och praktiska färdigheter samt utveckla ett professionellt och vetenskapligt förhållningssätt till undervisning, ledarskap, lärande och utveckling.
+
+    Efter avslutad kurs ska de studerande
+
+    - visa kunskaper i det ämne/de ämnen som utbildningen avser och ämnesdidaktik inklusive metodik
+    - planera, genomföra och dokumentera undervisning utifrån aktuella styrdokument
+    - observera och reflektera över elevers lärande och progression
+    - observera och reflektera över formativ och summativ bedömning
+    - tillämpa ett medvetet ledarskap och reflektera över dess teoretiska grund
+    - observera och reflektera över sociala relationer och konflikthantering i olika lärmiljöer
+    - visa kommunikativ förmåga i kontakt och dialog med elever och kollegor
+    - reflektera över det egna lärandet och den egna utvecklingen inom yrket.
+  content: |-
+    - Undervisning, didaktik och metodik.
+    - Ledarskap, sociala relationer och lärandemiljö.
+    - Lärande och utveckling samt specialpedagogik.
+    - Professionell utveckling och professionell kommunikation i läraryrket.
+  instruction: Kursen genomförs i form av auskultationer och handledd undervisning samt deltagande i övrigt
+    lärararbete, självstudier, dokumentation och seminarier.
+  assessment: |-
+    Den studerande examineras av en av universitetet utsedd examinator.
+
+    Underlag för examination utgörs av
+
+    - skriftliga och eventuellt muntliga bedömningsunderlag från VFU-handledare
+    - studentens dokumentation och redovisning av uppgifter under kursen
+    - bedömningsunderlag från besökande lärarutbildare i de fall då VFU-besök genomförs.
+
+    Kursen har obligatorisk närvaro och kräver aktivt deltagande.
+
+    En student har rätt att genomgå och examineras på VFU vid två tillfällen för att uppnå godkänt betyg. Underkänt betyg får sättas om studentens VFU avbryts i förtid.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50759
+  sha256: 3d2b6b1ca8c039b82df812935d8a83e01a2d329bf6a8ffc7d50b66fe7d417c95
+  id: '50759'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

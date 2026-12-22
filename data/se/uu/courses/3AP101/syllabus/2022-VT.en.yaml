@@ -1,0 +1,75 @@
+course: 3AP101
+institution: uu
+lang: en
+valid_from: 2022-VT
+title: 'Professional Development 1: The Pharmaceutical Specialist'
+credits: 3.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pharmaceutical Chemistry
+    progression: G1N
+  - field: Pharmaceutical Sciences
+    progression: G1N
+grading: U-G
+decision:
+  by: The Educational Board of Pharmacy
+  'on': '2021-10-21'
+prerequisites:
+  text: General entry requirements and Biology 2, Physics 1a/1b1+1b2, Chemistry 2, Mathematics 4 or Biology
+    B, Physics A, Chemistry B, Mathematics D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Biology 2, Physics 1a/1b1+1b2, Chemistry 2, Mathematics
+    4 or Biology B, Physics A, Chemistry B, Mathematics D
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46022
+  sha256: c3822c064682bbf528302e95282cfde3d7be10bee91fa715f5719b8ba545e784
+  id: '46022'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

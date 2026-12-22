@@ -1,0 +1,111 @@
+course: 2PS103
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Statistical Design and Analysis
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psychology
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2022-02-25'
+learning_outcomes:
+- id: LO1
+  text: demonstrate in-depth knowledge of the strengths and weaknesses of experimental and non-experimental
+    research designs
+- id: LO2
+  text: Explain the principles behind common statistical analysis methods in psychology, and be able to
+    apply these using statistical software
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 90 credits in psychology with at least 7.5 credits in methods and statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psychology with at least 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: methods
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 90 credits in psychology with at least 7.5 credits in methods
+    and statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    After completion of the course, the student should be able to:
+
+    1. demonstrate in-depth knowledge of the strengths and weaknesses of experimental and non-experimental research designs
+
+    2. Explain the principles behind common statistical analysis methods in psychology, and be able to apply these using statistical software
+  content: |-
+    The course aims to prepare the students for the thesis work and for later use of psychological research/statistical methods in various settings. The course consists of 2 parts:
+
+    1. Research methods focusing on experimental and quasi-experimental designs (2,3 hp).
+
+    2. Statistics (5,2 hp) - analytic methods common in the field of psychology, with a focus on inferential statistics.
+  instruction: Teaching is given in the form of lectures, seminars and group exercises.
+  assessment: The students' knowledge is assessed via written exams, written reports (and via oral presentations
+    thereof) as well as active participation during applied statistics workshops.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=47108
+  sha256: 277dc00c8d93b966bed5bc379aab6013af47b1dfd5cb2ea4de3a527c37c41a8e
+  id: '47108'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Research methods focusing on experimental and quasi-experimental
+        designs'''
+    prerequisites:
+      method: rule
+      score: 0.527
+      decision: review
+      reasons:
+      - score 0.527 < 0.85 (residual_ratio 0.282)

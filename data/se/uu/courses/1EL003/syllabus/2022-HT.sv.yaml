@@ -1,0 +1,117 @@
+course: 1EL003
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Introduktion till elektromobilitet
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Batteriteknik
+    progression: A1N
+  - field: Elektroteknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-03-02'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika typer av elfordon och bedömma deras fördelar och nackdelar
+- id: LO2
+  text: planera och värdera olika scenarier med elfordon för transport i samhället samt adressera hållbarhetsfrågor
+    gällande miljö, samhälle och ekonomi hos elfordonen
+- id: LO3
+  text: redogöra för tekniken i elfordon och vilka komponenter som ingår i en drivlina
+- id: LO4
+  text: bedöma aktuella och identifiera framtida krav för elektriska nät i förhållande till elfordonens
+    laddningsbehov
+modules:
+- name: Aktivt deltagande i seminarier
+  credits: 1.0
+- name: Grupprojekt
+  credits: 1.0
+- name: Skriftlig tentamen
+  credits: 3.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, varav minst 20 hp matematik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, varav minst 20 hp matematik. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för olika typer av elfordon och bedömma deras fördelar och nackdelar,
+    - planera och värdera olika scenarier med elfordon för transport i samhället samt adressera hållbarhetsfrågor gällande miljö, samhälle och ekonomi hos elfordonen,
+    - redogöra för tekniken i elfordon och vilka komponenter som ingår i en drivlina,
+    - bedöma aktuella och identifiera framtida krav för elektriska nät i förhållande till elfordonens laddningsbehov.
+  content: Introduktion till elektromobilitet och olika typer av elfordon. Fördelar och nackdelar med
+    elfordon i förhållande till andra transportsystem. Elbilar, eldrift av båtar, bussar och flygplan.
+    Elfordonets drivlinor, komponenter och tillhörande infrastruktur. Integration med batteriteknik. Hållbarhet,
+    miljö, samhälleliga, ekonomiska och etiska aspekter av elfordon.
+  instruction: Föreläsningar, seminarier, grupprojekt.
+  assessment: |-
+    Aktivt deltagande i seminarier (1 hp), grupprojekt (1 hp), skriftlig tentamen (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45752
+  sha256: 86d946b16668435c120fdd5740ad36440e16c5cdee9af85610c172f477f4efb7
+  id: '45752'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

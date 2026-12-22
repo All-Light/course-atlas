@@ -1,0 +1,122 @@
+course: 1TD253
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Finita elementmetoder
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: formulera och med dator lösa andra ordningens elliptiska randvärdesproblem i en rumsdimension
+    med finita elementmetoden
+- id: LO2
+  text: formulera och med dator lösa andra ordningens elliptiska partiella differentialekvationer i två
+    rumsdimensioner med finita elementmetoden. Detta för Dirichlet-, Neumann- och Robinrandvillkor
+- id: LO3
+  text: härleda a priori och a posteriori feluppskattningar för elliptiska ekvationer i en och två rumsdimensioner
+    samt kunna konstruera en adaptiv algoritm där lokal nätförfining styrs av feluppskattningen
+- id: LO4
+  text: lösa paraboliska och hyperboliska partiella differentialekvationer med finita elementmetoden i
+    rummet och finita differenser i tiden, samt värdera olika tidstegningsmetoder givet olika problem
+- id: LO5
+  text: använda vanligt förekommande programvara för att lösa mer komplicerade problem, såsom kopplade
+    system av ekvationer
+- id: LO6
+  text: värdera olika lösningsmetoder och kunna motivera vid vilka tillfällen det är mer fruktbart att
+    skriva egna program och när det är bättre att använda färdiga programvaror
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp inklusive Matematik 45 hp och kurserna Programmeringsteknik I och Beräkningsvetenskap III
+    eller motsvarande (t ex Beräkningsvetenskap, bryggningskurs).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Matematik 45
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Matematik 45 hp och kurserna Programmeringsteknik I och Beräkningsvetenskap
+    III eller motsvarande (t ex Beräkningsvetenskap, bryggningskurs).
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - formulera och med dator lösa andra ordningens elliptiska randvärdesproblem i en rumsdimension med finita elementmetoden.
+    - formulera och med dator lösa andra ordningens elliptiska partiella differentialekvationer i två rumsdimensioner med finita elementmetoden. Detta för Dirichlet-, Neumann- och Robinrandvillkor.
+    - härleda a priori och a posteriori feluppskattningar för elliptiska ekvationer i en och två rumsdimensioner samt kunna konstruera en adaptiv algoritm där lokal nätförfining styrs av feluppskattningen.
+    - lösa paraboliska och hyperboliska partiella differentialekvationer med finita elementmetoden i rummet och finita differenser i tiden, samt värdera olika tidstegningsmetoder givet olika problem.
+    - använda vanligt förekommande programvara för att lösa mer komplicerade problem, såsom kopplade system av ekvationer.
+    - värdera olika lösningsmetoder och kunna motivera vid vilka tillfällen det är mer fruktbart att skriva egna program och när det är bättre att använda färdiga programvaror.
+  content: Diskreta funktionsrum i en och två dimensioner. Variationsformulering av elliptiska randvärdesproblem.
+    Finita element metoden i en och två dimensioner. Feluppskattningar för approximation med finita elementmetoder
+    av elliptiska problem. Adaptiv nätförfining. Tidsberoende problem där finita element används i rummet
+    och finita differenser i tiden, inklusive implementation av dessa finita elementmetoder. Användning
+    av FEM-programvara, t.ex. Comsol Multiphysics.
+  instruction: Föreläsningar, laborationer, obligatoriska inlämningsuppgifter.
+  assessment: Skriftligt prov (3 hp) samt inlämningsuppgifter (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=19724
+  sha256: 59560c79d7258130c12666d1070a4ac1f5b7cbbe3c1ccfc7d18d8e115c58b388
+  id: '19724'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

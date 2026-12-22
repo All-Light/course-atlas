@@ -1,0 +1,119 @@
+course: 1MS009
+institution: uu
+lang: sv
+valid_from: 2008-HT
+variant: 2
+title: Datorintensiv statistik och informationsutvinning
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-11-03'
+learning_outcomes:
+- id: LO1
+  text: ha god överblick och kunskap om ett flertal statistiska tekniker som utvecklats de senaste decennierna
+    i takt med att datorernas kapacitet ökat
+- id: LO2
+  text: förstå den teoretiska grunden för Markov Chain Monte Carlo-metoder och kunna använda sådana tekniker
+    för valda statistiska problem
+- id: LO3
+  text: förstå principerna för slumptalsgeneratorer
+- id: LO4
+  text: ha förmåga att använda simuleringsmetoder som Bootstrap och SIMEX
+- id: LO5
+  text: kunna använda datorintensiva icke-linjära statistiska metoder
+- id: LO6
+  text: ha kunskap om EM-metoder
+- id: LO7
+  text: ha kunskaper och färdigheter att självständigt använda icke-parametriska statistiska modeller
+- id: LO8
+  text: ha viss erfarenhet av tillämpningar inom bildanalys och finansiell matematik
+- id: LO9
+  text: kunna använda statistisk programvara, företrädesvis R
+prerequisites:
+  text: 120 högskolepoäng med kursen Regressions- och variansanalys eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med kursen Regressions-
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 högskolepoäng med kursen Regressions- och variansanalys eller motsvarande
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - ha god överblick och kunskap om ett flertal statistiska tekniker som utvecklats de senaste decennierna i takt med att datorernas kapacitet ökat;
+
+    - förstå den teoretiska grunden för Markov Chain Monte Carlo-metoder och kunna använda sådana tekniker för valda statistiska problem;
+
+    - förstå principerna för slumptalsgeneratorer;
+
+    - ha förmåga att använda simuleringsmetoder som Bootstrap och SIMEX;
+
+    - kunna använda datorintensiva icke-linjära statistiska metoder;
+
+    - ha kunskap om EM-metoder;
+
+    - ha kunskaper och färdigheter att självständigt använda icke-parametriska statistiska modeller;
+
+    - ha viss erfarenhet av tillämpningar inom bildanalys och finansiell matematik;
+
+    - kunna använda statistisk programvara, företrädesvis R.
+  content: Återsamplingsmetodik, Jack-knife, bootstrap. Icke-linjära statistiska metoder. EM-algoritmen,
+    SIMEX-metodik. Markov Chain Monte Carlo. Slumptalsgeneratorer. Smoothing-tekniker. Kernelskattningar,
+    närmaste granne-skattningar, ortogonala och lokala polynomiella skattningar, wavelet-skattning. Splines.
+    Val av bandbredd och andra parametrar. Tillämpningar och användning av statistisk programvara.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: Skriftligt och eventuellt muntligt prov (4 poäng) vid kursens slut samt inlämningsuppgifter
+    och datorlaborationer (6 poäng) under kursen enligt anvisningar som lämnas vid kursstarten.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18012
+  sha256: 58b5b3307a9166ba1e1060aa5e7bf4bbea83a18ba43066534afbeab19208c1c1
+  id: '18012'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

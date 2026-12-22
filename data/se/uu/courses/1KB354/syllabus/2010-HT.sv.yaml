@@ -1,0 +1,105 @@
+course: 1KB354
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Statistisk termodynamik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den fysikaliska tolkningen av tillståndssummor samt kunna beräkna termodynamiska
+    egenskaper hos modellsystem med användning av Boltzmann-, Fermi-Dirac- och Bose-Einsteinstatistik
+- id: LO2
+  text: redogöra för den fysikaliska tolkningen av fördelningsfunktioner samt diskutera och visa hur dessa
+    kan användas för beräkning av grundläggande termodynamiska egenskaper
+- id: LO3
+  text: beräkna fysikaliska egenskaper hos icke-ideala gaser och vätskor med användning av de vanligaste
+    modellerna för fluider
+- id: LO4
+  text: redogöra för de fundamentala idéerna i Debye-Hückelteorin samt använda teorin vid beräkningar
+    av egenskaper hos elektrolytlösningar
+prerequisites:
+  text: 120 hp med 60 p/90 hp kemi alt. fysik, Termodynamiska principer, Kemisk bindning med beräkningskemi
+    eller motsv. Flerdimensionell analys rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 p/90 hp kemi alt
+      - any_of:
+        - kind: course
+          title: Termodynamiska principer
+          code: 1KB009
+      - any_of:
+        - kind: course
+          title: Kemisk bindning med beräkningskemi
+          code: 1KB550
+sections:
+  entry_requirements: 120 hp med 60 p/90 hp kemi alt. fysik, Termodynamiska principer, Kemisk bindning
+    med beräkningskemi eller motsv. Flerdimensionell analys rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för den fysikaliska tolkningen av tillståndssummor samt kunna beräkna termodynamiska egenskaper hos modellsystem med användning av Boltzmann-, Fermi-Dirac- och Bose-Einsteinstatistik.
+    - redogöra för den fysikaliska tolkningen av fördelningsfunktioner samt diskutera och visa hur dessa kan användas för beräkning av grundläggande termodynamiska egenskaper.
+    - beräkna fysikaliska egenskaper hos icke-ideala gaser och vätskor med användning av de vanligaste modellerna för fluider.
+    - redogöra för de fundamentala idéerna i Debye-Hückelteorin samt använda teorin vid beräkningar av egenskaper hos elektrolytlösningar.
+  content: Boltzmann-, Fermid-Dirac- och Bose-Einsteinstatistik; Klassisk statistisk termodynamik; Fördelningsfunktioner;
+    Virialutvecklingar; Debye-Hückelteorin för elektrolytlösningar; Gittermodeller för vätskor; Bragg-Williamsapproximationen.
+  instruction: Föreläsningar eller seminarier samt lektioner.
+  assessment: Inlämningsuppgifter samt skriftligt och/eller muntligt prov vid kursens slut.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20261
+  sha256: 8413a0e37f1c9dd1196bfa9f80963c5abc134da3085eb6d2da4166ce9a26bc99
+  id: '20261'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.533
+      decision: review
+      reasons:
+      - score 0.533 < 0.85 (residual_ratio 0.278)

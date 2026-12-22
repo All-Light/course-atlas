@@ -1,0 +1,87 @@
+course: 4PE175
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Pedagogik A
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Pedagogik
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2017-10-17'
+modules:
+- name: 'Människan i samhället: Introduktion till pedagogik som vetenskap'
+  credits: 7.5
+- name: 'Från Platon till Piaget: Pedagogikens historia från antiken till nutid'
+  credits: 7.5
+- name: 'Socialisation, fostran och identitetsformering: Sociala påverkansprocesser i praktiken'
+  credits: 7.5
+- name: Litteraturstudie i pedagogik
+  credits: 7.5
+prerequisites:
+  text: Grundläggande behörighet
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: Grundläggande behörighet
+  content: |-
+    Kursen består av fyra delar om vardera 7,5 högskolepoäng
+
+    - Människan i samhället: Introduktion till pedagogik som vetenskap, 7,5 hp.
+    - Från Platon till Piaget: Pedagogikens historia från antiken till nutid, 7,5 hp.
+    - Socialisation, fostran och identitetsformering: Sociala påverkansprocesser i praktiken, 7,5 hp.
+    - Litteraturstudie i pedagogik, 7,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35175
+  sha256: 13f0e620efba71c0391a0510ef92a8481b81b1ef5be95716c4c51a949b242113
+  id: '35175'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.846
+      decision: provisional
+      reasons:
+      - overview paragraph used; later paragraphs break it down
+      - score 0.846 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

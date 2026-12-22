@@ -1,0 +1,132 @@
+course: 1TD243
+institution: uu
+lang: en
+valid_from: 2013-VT
+title: Analysis of Numerical Methods
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-03-10'
+learning_outcomes:
+- id: LO1
+  text: analyse linear systems of partial differential equations
+- id: LO2
+  text: analyse finite difference approximations of systems of partial differential equations
+- id: LO3
+  text: analyse nonlinear partial differential equations and finite difference equations
+- id: LO4
+  text: apply the methodology in Finite difference methods, Finite Volume methods, Spectralmethods and
+    the Fast Fourier Transform (FFT)
+- id: LO5
+  text: choose and implement suitable numerical methods for solving scientific and engineering problems
+    described by partial differential equations
+- id: LO6
+  text: interpret, analyse and evaluate numrical methods and numerical results
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Approved assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits of which at least 60 credits in mathematics (linear algebra, vector calculus, complex
+    analysis, Fourier analysis must be covered), Computer Programming I and Scientific Computing III or
+    the equivalent is included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which at least 60 credits in mathematics
+      - any_of:
+        - kind: course
+          title: complex analysis
+          candidates:
+          - 1MA021
+          - 1MA022
+      - any_of:
+        - kind: course
+          title: Fourier analysis
+          code: 1MA211
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which at least 60 credits in mathematics (linear algebra, vector
+    calculus, complex analysis, Fourier analysis must be covered), Computer Programming I and Scientific
+    Computing III or the equivalent is included.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - analyse linear systems of partial differential equations;
+    - analyse finite difference approximations of systems of partial differential equations;
+    - analyse nonlinear partial differential equations and finite difference equations;
+    - apply the methodology in Finite difference methods, Finite Volume methods, Spectralmethods and the Fast Fourier Transform (FFT);
+    - choose and implement suitable numerical methods for solving scientific and engineering problems described by partial differential equations;
+    - interpret, analyse and evaluate numrical methods and numerical results.
+  content: 'Basic properties of numerical methods for partial differential equations: consistency, convergence,s
+    tability, efficiency. Applying stability theory for multi-step and Runge-Kutta methods on initial
+    value problems for ordinary differential equations. Fourier methods for analysing stability, dissipation
+    and dispersion of finite difference methods for linear hyperbolic and parabolic systems with periodic
+    boundary conditions. Energy methods for analysing stability and well-posedness for simple initial-boundary-value
+    problems and corresponding finite difference methods. Analysing properties of non-linear scalar partial
+    differential equations and corresponding finite difference methods, such as hyperbolicity, parabolicity,
+    Rankine-Hugoniot condition, conservation, total variation diminishing. Spectral methods, Finite Volume
+    methods and fast Fourier transform (FFT).'
+  instruction: Lectures, problem solving classes and compulsory assignments.
+  assessment: Written exam (3 credits) and approved assignments (2 credits) .
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27777
+  sha256: 0ac4fcb60806949dbf3ee258031181c96782d7d8798a9ba2edc085d77cde0d14
+  id: '27777'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.465
+      decision: review
+      reasons:
+      - score 0.465 < 0.85 (residual_ratio 0.29)

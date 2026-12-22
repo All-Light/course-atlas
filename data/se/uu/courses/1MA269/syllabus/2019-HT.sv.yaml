@@ -1,0 +1,110 @@
+course: 1MA269
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Transformteori med tillämpningar
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp och satser inom transformteorin
+- id: LO2
+  text: uppvisa grundläggande räknefärdighet avseende begreppen i föregående punkt
+- id: LO3
+  text: lösa såväl matematiska som fysikaliska/tekniska problem genom att tillämpa teorin för transformer
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 4.0
+- name: Genomförande samt skriftlig redovisning av laborationer
+  credits: 1.0
+prerequisites:
+  text: 60 hp teknik/naturvetenskap. 30 hp matematik, inklusive linjär algebra och flervariabelanalys.
+    Kretsteori.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: flervariabelanalys
+          code: 1MA016
+sections:
+  entry_requirements: 60 hp teknik/naturvetenskap. 30 hp matematik, inklusive linjär algebra och flervariabelanalys.
+    Kretsteori.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    * redogöra för grundläggande begrepp och satser inom transformteorin,
+
+    * uppvisa grundläggande räknefärdighet avseende begreppen i föregående punkt,
+
+    * lösa såväl matematiska som fysikaliska/tekniska problem genom att tillämpa teorin för transformer.
+  content: 'Grundläggande teori och egenskaper hos Fourierserier, Fouriertransformen, Laplacetransformen,
+    och z-transformen. Tillämpningar på ordinära och partiella differentialekvationer samt differensekvationer.
+    Kontinuerliga och diskreta linjära tidsinvarianta system: kausalitet och tidsinvarians. Stabilitetsvillkor.
+    Laborationer med syfte att fördjupa förståelsen av transformteorin och dess tillämpningar av relevans
+    för masterprogrammet i förnybar elgenerering.'
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: |-
+    Skriftligt prov vid kursens slut (4 hp). Genomförande samt skriftlig redovisning av laborationer (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Får ej ingå i samma examen som Transformmetoder 1MA034.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39308
+  sha256: 9f7379b523d881674842e476dd626ef23d867d6870f60585bc04090d98b02c4f
+  id: '39308'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

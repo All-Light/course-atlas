@@ -1,0 +1,203 @@
+code: MIB2M
+institution: uu
+kind: program
+valid_from: 2019-HT
+variant: 1
+decided_on: '2019-05-28'
+status: structured
+method: rule
+source:
+  url: https://www.uu.se/utbildning/studieplan?query=1781
+  sha256: 9fdda823eb74ead259d3b647a87f596c457c22eafe14ab0d2c0cd25f94458953
+  type: studieplan
+  id: '1781'
+english_source:
+  url: https://www.uu.se/en/study/outline?query=1781
+  sha256: 94acc92c4965e69828076150155582d2af3632865edc7549a6efadd86eed11de
+text:
+  sv: |-
+    Termin 1
+
+    Termin 2
+
+    Period 1
+
+    Period 2
+
+    Under termin 2 och/eller 3 kan kurs/kurser bytas ut mot forskningsprojektkurs inom infektionsbiologi om 15 eller 30 Hp.
+
+    Termin 3
+
+    Period 1
+
+    Period 2
+
+    Under termin 2 och/eller 3 kan kurs/kurser bytas ut mot forskningsprojektkurs inom infektionsbiologi om 15 eller 30 Hp.
+
+    Under termin 3 finns möjlighet att påbörja ett examensarbete om 45 hp i infektionsbiologi, denna kurs ersätter i så fall den obligatoriska 30 hp masterprojektkursen.
+
+    Period 2
+
+    Termin 4
+  en: |-
+    Semester 1
+
+    Semester 2
+
+    Period 1
+
+    Period 2
+
+    During semester 2 and/or 3 course/courses may be exchanged for a research project course in infection biology corresponding to 15 or 30 credits
+
+    Semester 3
+
+    Period 1
+
+    Period 2
+
+    During semester 2 and/or 3 course/courses may be exchanged for a research project course in infection biology corresponding to 15 or 30 credits
+
+    During the third semester a Master's degree project in infection biology of 45 credits may be started, this course will in this case replace the mandatory 30 credits Master's degree project course.
+
+    Period 2
+
+    Semester 4
+groups:
+- semester: 1
+  heading:
+    sv: Termin 1
+    en: Semester 1
+  entries:
+  - code: 3MK000
+    title:
+      sv: Mikrobiologi och immunologi
+      en: Microbiology and Immunology
+    credits:
+      value: 30.0
+      system: hp
+    status: compulsory
+    order: 1
+    location: outline.semesters[0].content[0].courses[0]
+    kind: course
+    ref: se/uu/3MK000
+- semester: 2
+  period: Period 1
+  heading:
+    sv: Termin 2
+    en: Semester 2
+  entries:
+  - code: 3MK012
+    title:
+      sv: Parasitologi, mykologi och klinisk infektionsbiologi
+      en: Parasitology, Mycology and Clinical Infection Biology
+    credits:
+      value: 15.0
+      system: hp
+    status: unspecified
+    order: 1
+    location: outline.semesters[1].content[0].content[0].courses[0]
+    kind: course
+    ref: se/uu/3MK012
+- semester: 2
+  period: Period 2
+  heading:
+    sv: Termin 2
+    en: Semester 2
+  entries:
+  - code: 3MK013
+    title:
+      sv: Antimikrobiotika, resistens, epidemiologi och evolution
+      en: Antimicrobials, Resistance, Epidemiology and Evolution
+    credits:
+      value: 15.0
+      system: hp
+    status: unspecified
+    order: 1
+    location: outline.semesters[1].content[1].content[0].courses[0]
+    kind: course
+    ref: se/uu/3MK013
+- semester: 3
+  period: Period 1
+  heading:
+    sv: Termin 3
+    en: Semester 3
+  entries:
+  - code: 3MK014
+    title:
+      sv: Infektionsbiologi i ett globalt perspektiv
+      en: Infection Biology in a Global Perspective
+    credits:
+      value: 15.0
+      system: hp
+    status: unspecified
+    order: 1
+    location: outline.semesters[2].content[0].content[0].courses[0]
+    kind: course
+    ref: se/uu/3MK014
+- semester: 3
+  period: Period 2
+  heading:
+    sv: Termin 3
+    en: Semester 3
+  entries:
+  - code: 3MK015
+    title:
+      sv: Avancerad vetenskaplig forskning och metodologi
+      en: Advanced Scientific Research and Methodology
+    credits:
+      value: 15.0
+      system: hp
+    status: unspecified
+    order: 1
+    location: outline.semesters[2].content[1].content[0].courses[0]
+    kind: course
+    ref: se/uu/3MK015
+- semester: 3
+  period: Period 2
+  heading:
+    sv: Termin 3
+    en: Semester 3
+  entries:
+  - code: 3MK011
+    title:
+      sv: Masterprojekt i infektionsbiologi
+      en: Master's Degree Project in Infection Biology
+    credits:
+      value: 45.0
+      system: hp
+    status: unspecified
+    order: 1
+    location: outline.semesters[2].content[4].content[0].courses[0]
+    allocated: 15.0
+    kind: course
+    ref: se/uu/3MK011
+- semester: 4
+  heading:
+    sv: Termin 4
+    en: Semester 4
+  entries:
+  - code: 3MK007
+    title:
+      sv: Masterprojekt i infektionsbiologi
+      en: Master's Degree Project in Infection Biology
+    credits:
+      value: 30.0
+      system: hp
+    status: compulsory
+    order: 1
+    location: outline.semesters[3].content[0].courses[0]
+    kind: course
+    ref: se/uu/3MK007
+  - code: 3MK011
+    title:
+      sv: Masterprojekt i infektionsbiologi
+      en: Master's Degree Project in Infection Biology
+    credits:
+      value: 45.0
+      system: hp
+    status: unspecified
+    order: 2
+    location: outline.semesters[3].content[0].courses[1]
+    kind: course
+    ref: se/uu/3MK011

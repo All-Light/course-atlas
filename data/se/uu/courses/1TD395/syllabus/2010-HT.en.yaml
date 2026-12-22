@@ -1,0 +1,109 @@
+course: 1TD395
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Scientific Computing II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-05-03'
+learning_outcomes:
+- id: LO1
+  text: describe the fundamental concepts discretisation, accuracy and order of accuracy, efficiency,
+    stability, discretisation errors (truncation error), ansatz, adaptivity
+- id: LO2
+  text: in general terms explain the idea behind the algorithms that are presented in the course
+- id: LO3
+  text: describe the fundamental difference between stochastic and deterministic methods and models
+- id: LO4
+  text: analyse the order of accuracy and stability properties for basic numerical methods and understand
+    how such an analysis is employed
+- id: LO5
+  text: evaluate methods with respect to accuracy, stability properties and efficiency
+- id: LO6
+  text: based on such evaluation, discuss the suitability of methods given different different applications
+- id: LO7
+  text: given a mathematical model, solve problems in science and engineering by structuring the problem,
+    choose appropriate numerical method and generate solution using software and by writing programming
+    code
+- id: LO8
+  text: present, explain, summarise, evaluate and discuss solution methods and results in a short report
+prerequisites:
+  text: Scientific computing I. Mathematical Statistics is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mathematical Statistics
+          code: 1MS013
+sections:
+  entry_requirements: Scientific computing I. Mathematical Statistics is recommended.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - describe the fundamental concepts discretisation, accuracy and order of accuracy, efficiency, stability, discretisation errors (truncation error), ansatz, adaptivity;
+    - in general terms explain the idea behind the algorithms that are presented in the course;
+    - describe the fundamental difference between stochastic and deterministic methods and models;
+    - analyse the order of accuracy and stability properties for basic numerical methods and understand how such an analysis is employed;
+    - evaluate methods with respect to accuracy, stability properties and efficiency;
+    - based on such evaluation, discuss the suitability of methods given different different applications;
+    - given a mathematical model, solve problems in science and engineering by structuring the problem, choose appropriate numerical method and generate solution using software and by writing programming code;
+    - present, explain, summarise, evaluate and discuss solution methods and results in a short report.
+  content: |-
+    Continued programming in MATLAB. Continued problem solving methodology. Data analysis: least squares problems with solution based on the normal equations. Interpolation with an emphasis on piecewise interpolation (including cubic spines). Solution to ordinary differential equations (initial-value problem). Adaptivity. Stability. Explicit and implicit methods and in connection with this solution to non-linear equation systems. Monte Carlometoder and methods based on random number, stochastic models, stochastic simulation, inverse transform sampling.
+
+    Key concepts covered in the course: discretisation and discretisation error (truncation error), accuracy and order of accuracy, efficiency, stability, ansatz, adaptivity.
+  instruction: Lectures, problem classes, laboratory work, compulsory assignments.
+  assessment: Written examination at the end of the course and compulsory assignments/mini projects.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21116
+  sha256: b3e15dd00bd41d483846e0dff8d456817ada27b84a2b5688c9a24a0ca6cb093a
+  id: '21116'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

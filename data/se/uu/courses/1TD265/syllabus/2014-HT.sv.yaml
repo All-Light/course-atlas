@@ -1,0 +1,123 @@
+course: 1TD265
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Datormoln med tillämpningar
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-03-12'
+learning_outcomes:
+- id: LO1
+  text: använda publika och privata molnlösningar lämpade för beräkningar och ingenjörstillämpningar
+- id: LO2
+  text: diskutera nyckelbegrepp inom området molntjänster (cloud computing), såsom Infrastructure as a
+    Service (IaaS), Platform as a service (PaaS) och Software as a Service (SaaS)
+- id: LO3
+  text: bedöma lämpligheten för molntjänst-infrastruktur inom olika vetenskapliga tillämpningar
+- id: LO4
+  text: implementera programvara som använder molnbaserade distribuerade beräkningar genom att använda
+    de tekniker som presenteras i kursen
+- id: LO5
+  text: kritiskt analysera och presentera lösningar och implementationer, skriftligt och muntligt
+prerequisites:
+  text: 120 hp inklusive Beräkningsvetenskap I. Programmeringsteknik II eller Imperativ och objektorienterad
+    programmeringsmetodik (programmering i Java eller Python). Dessutom rekommenderas kurser i parallellprogrammering,
+    distribuerade system och webbapplikationer (exempelvis Programmering av parallelldatorer, Programvaruarkitektur
+    med Java, Distribuerade system).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+        - kind: course
+          title: Imperativ och objektorienterad programmeringsmetodik
+          code: 1DL221
+      - any_of:
+        - kind: course
+          title: programmering i Java
+          code: 2IS245
+      - any_of:
+        - kind: course
+          title: Programmering
+          code: 1DL042
+sections:
+  entry_requirements: 120 hp inklusive Beräkningsvetenskap I. Programmeringsteknik II eller Imperativ
+    och objektorienterad programmeringsmetodik (programmering i Java eller Python). Dessutom rekommenderas
+    kurser i parallellprogrammering, distribuerade system och webbapplikationer (exempelvis Programmering
+    av parallelldatorer, Programvaruarkitektur med Java, Distribuerade system).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - använda publika och privata molnlösningar lämpade för beräkningar och ingenjörstillämpningar;
+    - diskutera nyckelbegrepp inom området molntjänster (cloud computing), såsom Infrastructure as a Service (IaaS), Platform as a service (PaaS) och Software as a Service (SaaS);
+    - bedöma lämpligheten för molntjänst-infrastruktur inom olika vetenskapliga tillämpningar;
+    - implementera programvara som använder molnbaserade distribuerade beräkningar genom att använda de tekniker som presenteras i kursen;
+    - kritiskt analysera och presentera lösningar och implementationer, skriftligt och muntligt.
+  content: Kursen är en tillämpningsorienterad introduktion till molntjänster (cloud computing). Grunderna
+    i Service Oriented Architectures (SOA), och grundläggande begrepp inom molntjänstområdet, såsom virtualisering
+    (virtualisation) och Service Layers laaS, PaaS och SaaS, Dynamic Provisioning, elasticitet (elasticity).
+    Praktisk användning av privata molnlösningar (private cloud stacks). Introduktion till molnsäkerhet.
+    Åtgärdsbaserad (task based) programmering i molnmiljöer, distribuerade åtgärdsköer (task queues) såsom
+    Celery. Message Brokers såsom RabbitMQ.
+  instruction: Föreläsningar och tutorials, gästföreläsningar och laborationer. Kursdeltagarna arbetar
+    både i grupp och individuellt.
+  assessment: Skriftliga inlämningsuppgifter med muntlig redovisning. Muntlig och skriftlig redovisning
+    av programvaruprojekt. Aktivt deltagande i seminarier. Muntlig och skriftlig diskussion kring forskningsartiklar
+    och inlämningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28447
+  sha256: 1ab5ccc897688ba27ba629cfde737e29bb3ca5d130ea52d8259bbb68bf9649b8
+  id: '28447'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.376
+      decision: review
+      reasons:
+      - score 0.376 < 0.85 (residual_ratio 0.382)

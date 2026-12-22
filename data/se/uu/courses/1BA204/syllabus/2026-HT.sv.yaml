@@ -1,0 +1,99 @@
+course: 1BA204
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Biologi baskurs nivå 1
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-28'
+prerequisites:
+  text: Grundläggande behörighet och Matematik nivå 2a eller nivå 2b eller nivå 2c alternativt Matematik
+    2a eller 2b eller 2c
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          code: MATE2A00X
+          name: Matematik nivå 2a
+        - kind: school_course
+          name: Matematik 2b
+          quote: 2b
+        - kind: school_course
+          name: Matematik 2c
+          quote: 2c
+    - all_of:
+      - any_of:
+        - kind: school_course
+          code: MATMAT02a
+          name: Matematik 2a
+        - kind: school_course
+          name: Matematik 2b
+          quote: 2b
+        - kind: school_course
+          name: Matematik 2c
+          quote: 2c
+sections:
+  entry_requirements: Grundläggande behörighet och Matematik nivå 2a eller nivå 2b eller nivå 2c alternativt
+    Matematik 2a eller 2b eller 2c
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    Efter godkänd kurs skall studenten uppfylla målen för gymnasieskolans kurs Biologi nivå 1.
+  content: Innehåll följer gymnasieskolans kursplan för Biologi nivå 1.
+  instruction: Lektioner, föreläsningar, exkursioner, praktiska övningar, seminarier och laborationer.
+  assessment: |-
+    Skriftlig tentamen (4 veckor), exkursioner och laborationer med muntlig och skriftlig redovisning, aktivt deltagande i praktiska övningar och seminarier samt muntliga och skriftliga inlämningsuppgifter (2 veckor). Studenten kan välja att byta ut tentamen mot kontinuerlig examination genom delprov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=ed2cca28-16f5-11f1-9ed1-51bcbc0e4a82
+  sha256: bcbba7bbab7b26599345f5ebfaf0186f81ebcc21fefee758377510758b0fa1be
+  id: ed2cca28-16f5-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

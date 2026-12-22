@@ -1,0 +1,145 @@
+course: 1FA523
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Projekt i fysik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2009-03-12'
+learning_outcomes:
+- id: LO1
+  text: tillämpa tidigare kunskaper i fysik för att utföra ett projekt med en simulering, ett experiment
+    eller en litteraturstudie inom fysikområdet
+- id: LO2
+  text: använda kunskap från angränsande vetenskapliga områden för att fördjupa förståelsen för fysiska
+    fenomen
+- id: LO3
+  text: värdera egna och andras mätningar och resultat inom fysik
+- id: LO4
+  text: värdera nya rön genom att kritiskt använda teknisk och fysikalisk litteratur och databaser
+- id: LO5
+  text: författa en projektplan, regelbundet följa upp utfallet, samt vid behov revidera planen
+- id: LO6
+  text: redogöra för sina resultat och slutsatser i olika former
+prerequisites:
+  text: Mekanik I-III, Elektromagnetism I, Vågor och optik, Termodynamik, Kvantfysik eller motsvarande.
+    Beroende på projekt krävs även Fasta tillståndets fysik eller Kärn- och partikelfysik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mekanik
+          code: 1FA104
+      - any_of:
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+      - any_of:
+        - kind: course
+          title: Vågor och optik
+          code: 1FA522
+      - any_of:
+        - kind: course
+          title: Termodynamik
+          code: 1FA517
+      - any_of:
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: course
+          title: partikelfysik
+          code: 1FA347
+    equivalent_ok: true
+sections:
+  entry_requirements: Mekanik I-III, Elektromagnetism I, Vågor och optik, Termodynamik, Kvantfysik eller
+    motsvarande. Beroende på projekt krävs även Fasta tillståndets fysik eller Kärn- och partikelfysik.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - tillämpa tidigare kunskaper i fysik för att utföra ett projekt med en simulering, ett experiment eller en litteraturstudie inom fysikområdet
+    - använda kunskap från angränsande vetenskapliga områden för att fördjupa förståelsen för fysiska fenomen
+    - värdera egna och andras mätningar och resultat inom fysik
+    - värdera nya rön genom att kritiskt använda teknisk och fysikalisk litteratur och databaser
+    - författa en projektplan, regelbundet följa upp utfallet, samt vid behov revidera planen
+    - redogöra för sina resultat och slutsatser i olika former.
+  content: |-
+    Inledande orientering om hur projekt med flera personer planeras, organiseras, genomförs och redovisas.
+
+    Två projekt med utveckling av en simulering, ett experiment eller en bedömning av ett givet fysikalisk arbete / litteratur skall utföras inom två av följande områden:
+
+    1) Klassisk fysik
+
+    2) Kvantfysik med inriktning mot atom och molekylfysik
+
+    3) Kvantfysik med inriktning mot fasta tillståndets fysik
+
+    4) Kvantfysik med inriktning mot Kärn- och partikelfysik
+
+    5) Astrofysik
+
+    6) Energi
+
+    7) Kosmologi
+
+    8) Meteorologi eller Geofysik
+
+    Studenterna ges stor frihet att realisera egna idéer. Ansvarig lärare godkänner projektförslaget efter bedömning av svårighetsgrad och resurstillgång
+
+    Projekten utföres tidsmässigt efter varandra med en projektredovisning av det första arbetet efter halva kurstiden.
+  instruction: Projektarbete under handledning av lärare eller forskare.
+  assessment: Såväl utförande i relation till arbetets komplexitet och upprättad projektplan som projektredovisningen
+    är betygsgrundande, med samma vikt. Varje projekt motsvarar ett kursmoment om 2,5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=17775
+  sha256: 2656c697fab8ca5832e36856963fb1e4030d072f828a4467a30350c2f0767e5d
+  id: '17775'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.5 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.512
+      decision: review
+      reasons:
+      - score 0.512 < 0.85 (residual_ratio 0.292)

@@ -1,0 +1,81 @@
+course: 1KB001
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Chemical Principles II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: Basic chemistry/Chemical principles I, 10 credits or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Basic chemistry
+          candidates:
+          - 1KB007
+          - 1KB018
+        - kind: credits
+          min: 10.0
+          field: or equivalent
+    equivalent_ok: true
+sections:
+  entry_requirements: Basic chemistry/Chemical principles I, 10 credits or equivalent
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38477
+  sha256: 525030c189b6dbbb7e3458867ee8ed18793d7751dab3bc723d24fa13981e3b80
+  id: '38477'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

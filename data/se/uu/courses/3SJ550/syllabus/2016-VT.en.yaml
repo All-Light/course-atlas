@@ -1,0 +1,97 @@
+course: 3SJ550
+institution: uu
+lang: en
+valid_from: 2016-VT
+title: Degree Project in the Nursing Programme
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Caring Sciences
+    progression: G2E
+grading: U-G
+decision:
+  by: The Board of the Nursing Programmes
+  'on': '2016-05-03'
+prerequisites:
+  text: Passed courses from the terms 1, 2 and 3 and 7.5 credits from term 4 (total 97.5 credits).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: term 4
+      - any_of:
+        - kind: credits
+          min: 97.5
+sections:
+  entry_requirements: Passed courses from the terms 1, 2 and 3 and 7.5 credits from term 4 (total 97.5
+    credits).
+  content: |-
+    In the degree project is included:
+
+    - preparation of a project plan
+
+    - implementation of project work and compilation/documentation of a scientific report based on passed project plan
+
+    - to defend and discuss own work and review and discuss critically another student's scientific work at a seminar
+
+    - presentation of the scientific work in poster or oral seminar
+  instruction: |-
+    WORKING METHOD
+
+    The degree project is an individual assignment and is carried out in a group of two or independently with supervision support. It should appear what each of the students have contributed with during the implementation of the work.
+  assessment: To pass the degree project the examiner requires passed project plan, passed scientific
+    report and implementation of the scientific work, passed reviewing another student's degree project
+    and passed poster or oral presentation of the scientific work.
+  other_directives: A complete, unbound and single sided copy of the approved thesis must be submitted
+    to the course administrator for archiving. You should also register your essay in the Digital Scientific
+    Archive (DIVA), either abstract/summary or the full essay. These two things must be done before registration
+    of the course can be done.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=32841
+  sha256: ff72d62f9454bd570aea04b23b8f2e2637491a1104962f8f3e64ab224fbe3249
+  id: '32841'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

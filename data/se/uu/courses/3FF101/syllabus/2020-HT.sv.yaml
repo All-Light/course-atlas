@@ -1,0 +1,99 @@
+course: 3FF101
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Farmakologi I
+credits: 4.0
+level:
+  cycle: first
+  main_fields:
+  - field: Farmaceutisk vetenskap
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid farmaceutiska fakulteten
+  'on': '2019-06-11'
+learning_outcomes:
+- id: LO1
+  text: redogöra för principer för läkemedlets rörelse i kroppen och förklara grundläggande farmakokinetiska
+    processer
+- id: LO2
+  text: redogöra för farmakodynamiska begrepp
+- id: LO3
+  text: redogöra för olika typer av målproteiner
+- id: LO4
+  text: förklara hur läkemedel kan interagera med sina målproteiner och beskriva olika signalvägar
+- id: LO5
+  text: redogöra för perifera nervsystemets funktion och farmakologi
+modules:
+- name: För godkänd kurs krävs godkänd tentamen
+  credits: 4.0
+prerequisites:
+  text: Alla kurser på receptarieprogrammets termin 1 ska ha genomgåtts.
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Alla kurser på receptarieprogrammets termin 1 ska ha genomgåtts.
+  learning_outcomes: |-
+    Studenten ska efter avslutad kurs kunna:
+
+    - redogöra för principer för läkemedlets rörelse i kroppen och förklara grundläggande farmakokinetiska processer
+    - redogöra för farmakodynamiska begrepp
+    - redogöra för olika typer av målproteiner
+    - förklara hur läkemedel kan interagera med sina målproteiner och beskriva olika signalvägar
+    - redogöra för perifera nervsystemets funktion och farmakologi.
+  content: Kursen behandlar farmakologiska principer som ligger till grund för läkemedels verkningsmekanismer
+    och rörelse genom kroppen. Vidare omfattar kursen receptorfarmakologi, intracellulära signalvägar
+    samt perifera nervsystemets funktion och farmakologi.
+  instruction: Undervisningen sker i form av föreläsningar och seminarier.
+  assessment: |-
+    Individuell skriftlig tentamen sker i slutet av kursen.
+
+    För godkänd kurs krävs godkänd tentamen (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+  other_directives: Kursen kan inte ingå i samma examen som Farmakologi 3FF102 eller 3FF213 på grund av
+    överlapp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39261
+  sha256: 18b717104836203a22da7e9e3b10b2ca361cf5c5ff91fa583567e490edd6682a
+  id: '39261'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,84 @@
+course: 1GV174
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Öppen fördjupningskurs i geovetenskap II
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-03-08'
+learning_outcomes:
+- id: LO1
+  text: redogöra för djupa kunskaper inom något specialområde av geovetenskapen där kurs saknas i det
+    ordinarie kursutbudet
+- id: LO2
+  text: redovisa kunskaper motsvarande kursens huvudsakliga innehåll
+prerequisites:
+  text: Minst 30 hp godkända kurser i geovetenskap på avancerad nivå och av institutionen godkänd kursplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: godkända kurser i geovetenskap på avancerad nivå
+sections:
+  entry_requirements: Minst 30 hp godkända kurser i geovetenskap på avancerad nivå och av institutionen
+    godkänd kursplan.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för djupa kunskaper inom något specialområde av geovetenskapen där kurs saknas i det ordinarie kursutbudet.
+    - redovisa kunskaper motsvarande kursens huvudsakliga innehåll.
+  content: Fastställs av programrådet för varje enskilt tillfälle
+  instruction: Fastställs av programrådet för varje enskilt tillfälle
+  assessment: Fastställs av programrådet för varje enskilt tillfälle
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35740
+  sha256: e010dc746db3df4f119e32b32545387c2ba8da8b7a85fa7b29d42a4fbccf1127
+  id: '35740'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

@@ -1,0 +1,97 @@
+course: 1MS017
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Bayesian Methods
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: be able to define Bayes formula and to derive a posteriori distributions
+- id: LO2
+  text: be able to choose suitable informative and non-informative a priori distributions
+- id: LO3
+  text: know how to use stochastic simulation to estimate a posteriori distributions
+- id: LO4
+  text: be able to make correct inferenes from theoretical and estimated a posteriori distributions
+- id: LO5
+  text: be able to choose the most suitable model for a given practical problem
+prerequisites:
+  text: 120 credits including Analysis of Regression and Variance. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Analysis of Regression and Variance. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - be able to define Bayes formula and to derive a posteriori distributions;
+    - be able to choose suitable informative and non-informative a priori distributions;
+    - know how to use stochastic simulation to estimate a posteriori distributions;
+    - be able to make correct inferenes from theoretical and estimated a posteriori distributions;
+    - be able to choose the most suitable model for a given practical problem.
+  content: Bayes formula. Informative and non-informative á priori distributions. Á posteriori distributions.
+    Hierarchical models. Linear models. Bayesian inference. Markov Chain Monte Carlo (MCMC) methods.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: |-
+    Written examination at the end of the course. Compulsory assignments and laboratory work during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38287
+  sha256: de977c15fa1dc75eee0dc301a5afd91bfa5005fe107aff3bc23fa4f49d2a6aa4
+  id: '38287'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,78 @@
+course: 1MS007
+institution: uu
+lang: en
+valid_from: 2013-HT
+title: Stochastic Modelling
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+  - field: Sociotechnical Systems
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-05-06'
+prerequisites:
+  text: Probability and Statistics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+sections:
+  entry_requirements: Probability and Statistics
+  learning_outcomes: In order to pass the course (grade 3) the student should
+  content: Stochastic processes, the Poisson process, life length models. Stochastic simulation. Markov
+    chains in discrete and continuous time. Stationary and asymptotic distribution. Absorption probability,
+    absorption time. Selected examples of applications of stochastic modelling, depending on study programme.
+  instruction: Lectures, problem solving sessions and computer simulations.
+  assessment: Written examination at the end of the course combined with assignments given during the
+    course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=27455
+  sha256: 71cbf306ab39f34f6d803acf35c383221defbfd9c5c23437fc0f7d441d91748c
+  id: '27455'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

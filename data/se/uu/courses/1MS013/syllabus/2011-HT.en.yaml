@@ -1,0 +1,117 @@
+course: 1MS013
+institution: uu
+lang: en
+valid_from: 2011-HT
+title: Mathematical Statistics
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-04-27'
+learning_outcomes:
+- id: LO1
+  text: possess a deeper knowledge in probability theory, in particular regarding multidimensional stochastic
+    variables and their transforms, and display thorough experiences of conditional probabilities and
+    expectations
+- id: LO2
+  text: be able to give an account of and perform computations with the multidimensional normal distribution
+- id: LO3
+  text: be able to use transform methods as a tool for studying stochastic variables and their distributions
+- id: LO4
+  text: be familiar with central limit theorems and several of their applications
+- id: LO5
+  text: possess a deeper knowledge of principles and basic methods for statistical inference
+- id: LO6
+  text: be able to use a number of methods for parameter estimation and to give an account of their theoretical
+    properties and practical applicability
+- id: LO7
+  text: give an account of the theoretical basis for hypothesis testing and be able to perform several
+    variants of hypothesis tests
+- id: LO8
+  text: possess a deeper knowledge of the linear model, in particular linear regression and analysis of
+    variance
+modules:
+- name: Separate written examinations in Probability Theory
+  credits: 8.0
+- name: Points) and Inference Theory
+  credits: 7.0
+prerequisites:
+  text: 120 credit points including Inference Theory
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Inference
+          code: 2ST120
+sections:
+  entry_requirements: 120 credit points including Inference Theory
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - possess a deeper knowledge in probability theory, in particular regarding multidimensional stochastic variables and their transforms, and display thorough experiences of conditional probabilities and expectations;
+    - be able to give an account of and perform computations with the multidimensional normal distribution;
+    - be able to use transform methods as a tool for studying stochastic variables and their distributions;
+    - be familiar with central limit theorems and several of their applications;
+    - possess a deeper knowledge of principles and basic methods for statistical inference;
+    - be able to use a number of methods for parameter estimation and to give an account of their theoretical properties and practical applicability;
+    - give an account of the theoretical basis for hypothesis testing and be able to perform several variants of hypothesis tests;
+    - possess a deeper knowledge of the linear model, in particular linear regression and analysis of variance.
+  content: |-
+    Probability theory: multidimensional stochastic variables and distributions, conditioning, ordering variables, the Poisson process, concepts of convergence, transforms and their usage, central limit theorems and their applications.
+
+    Inference theory: statistical models; principles of inference based on likelihood, Fisher information and sufficiency; estimation and estimation methodology, Cramér-Rao's inequality, optimality; test of hypothesis, Neyman Pearson test, uniformly most powerful tests; linear models, the Gauss-Markov theorem, least squares methods.
+  instruction: Lectures and problem solving sessions.
+  assessment: Separate written examinations in Probability Theory (8 credit points) and Inference Theory
+    (7 credit points) at the end of the course. Assignments given during the course may be credited as
+    parts of the final written tests.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23136
+  sha256: 14538667e7ef280f440d1e15563cd8b2af658f254327f71f8b169ef10e48629d
+  id: '23136'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - score 0.05 < 0.85 (residual_ratio 0.6)

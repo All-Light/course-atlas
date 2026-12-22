@@ -1,0 +1,128 @@
+course: 1BG358
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Degree Project in Biology
+credits: 60.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-03-07'
+learning_outcomes:
+- id: LO1
+  text: demonstrate deep knowledge in an individually chosen field of biology
+- id: LO2
+  text: search and in a critical way interpret and compile relevant scientific literature
+- id: LO3
+  text: delimit a scientific question, plan an academic study of the chosen question, choose appropriate
+    methods, carry out the study, interpret and evaluate results, and if applicable, generate testable
+    hypotheses to explain the observations, all within given time frames
+- id: LO4
+  text: present the results with a correct and relevant language for different target groups both in scientific
+    and in popular form
+- id: LO5
+  text: give constructive criticism to others' texts in the main field of study
+- id: LO6
+  text: design a research plan
+prerequisites:
+  text: A Bachelor's degree, and in addition at least 30 credits of courses in biology at Master's level,
+    including courses at Master's level that are necessary for the project. Admission requires a project
+    plan accepted by the department. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: of courses in biology at Master's level
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, and in addition at least 30 credits of courses in biology at
+    Master's level, including courses at Master's level that are necessary for the project. Admission
+    requires a project plan accepted by the department. Proficiency in English equivalent to the Swedish
+    upper secondary course English 6.
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    - demonstrate deep knowledge in an individually chosen field of biology
+    - search and in a critical way interpret and compile relevant scientific literature
+    - delimit a scientific question, plan an academic study of the chosen question, choose appropriate methods, carry out the study, interpret and evaluate results, and if applicable, generate testable hypotheses to explain the observations, all within given time frames
+    - present the results with a correct and relevant language for different target groups both in scientific and in popular form
+    - give constructive criticism to others' texts in the main field of study
+    - design a research plan
+  content: |-
+    An individual assignment is carried out, where the knowledge from previously completed courses is applied. The work is carried out under guidance of a supervisor in close connection with ongoing research or development projects.
+
+    To achieve the aims, the student should
+
+    - under supervision and according to instruction delimit a scientific question and compile a research plan
+    - examine the research question, interpret and evaluate the results as well as present the work orally and in writing
+    - search, evaluate and compile information relevant to the chosen research question
+    - participate actively in seminars and other activities at the workplace where the work is carried out
+    - comment and give constructive criticism (act as an opponent) on other students' projects
+
+    Module 1: Planning 5 credits
+
+    Module 2: Midterm report 25 credits
+
+    Module 3: Final report 30 credits
+  instruction: The teaching is designed individually depending on the specialisation of the project. Supervision
+    is given individually or in groups.
+  assessment: |-
+    Module 1 is assessed by the presentation of a complete research plan to the supervisor. Module 2 is assessed by the presentation of an oral and/or written report, module 3 through oral and written final reports. To pass, a passed oral and written presentation of the degree project is required. The written presentation should consist of a scientific report, a popular summary and a summary in English. To pass, the student should also have acted as an opponent on another degree project in the same main field of study or have participated actively at a research seminar.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38206
+  sha256: c6fde90f5beea0143137c4e269e33d79dd51d22cdfeb0e9f7556018e2bb22d8e
+  id: '38206'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Module 1: Planning'''
+    prerequisites:
+      method: rule
+      score: 0.38
+      decision: review
+      reasons:
+      - score 0.38 < 0.85 (residual_ratio 0.38)

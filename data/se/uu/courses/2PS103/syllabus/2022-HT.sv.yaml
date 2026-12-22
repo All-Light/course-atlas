@@ -1,0 +1,113 @@
+course: 2PS103
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Statistisk design och analys
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psykologi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2022-02-25'
+learning_outcomes:
+- id: LO1
+  text: Demonstrera djupgående kunskap om styrkorna och svagheterna med experimentell respektive icke-experimentell
+    forskningsdesign
+- id: LO2
+  text: Förklara principerna bakom vanlig statistisk analysmetod i psykologi och kunna applicera dessa
+    med hjälp av statistikprogram
+prerequisites:
+  text: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik. Dessutom
+    krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp psykologi
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: metod
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med 90 hp psykologi varav minst 7,5 hp metod och statistik.
+    Dessutom krävs kunskaper i engelska motsvarande Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna:
+
+    1. Demonstrera djupgående kunskap om styrkorna och svagheterna med experimentell respektive icke-experimentell forskningsdesign.
+
+    2. Förklara principerna bakom vanlig statistisk analysmetod i psykologi och kunna applicera dessa med hjälp av statistikprogram.
+  content: |-
+    Kursen syftar till att förbereda studenten inför eget examensarbete samt för senare användning av psykologisk forskning/ statistiska metoder i olika sammanhang. Kursen består av två delar:
+
+    1. Forskningsmetoder (2,3 hp) - med fokus på experimentell och kvasiexperimentell design.
+
+    2. Statistik (5,2 hp) - Inom psykologin vanligt förekommande analysmetoder, med ett fokus på inferensstatistik.
+  instruction: Undervisningen ges i form av lektioner, seminarier och gruppuppgifter.
+  assessment: Bedömning av studentens kunskaper sker genom skriftliga prov, skriftliga rapporter, muntliga
+    presentationer och vid aktivt deltagande under statistiska datorövningar.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47108
+  sha256: 400f1385dbef3f25e6de27f56b797d19320d7f33b5e989c905986efe79eb74a3
+  id: '47108'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Forskningsmetoder'''
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

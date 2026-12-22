@@ -1,0 +1,76 @@
+course: 3DR415
+institution: uu
+lang: en
+valid_from: 2023-VT
+variant: 2
+title: Radiography IV
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Radiography
+    progression: G2F
+grading: U-G
+decision:
+  by: The Board of the Nursing Programmes
+  'on': '2023-12-13'
+prerequisites:
+  text: Passed courses from semester 1 and 2, 15 credits from semester 3 including passed clinical practice
+    from semester 3.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: semester 3
+sections:
+  entry_requirements: Passed courses from semester 1 and 2, 15 credits from semester 3 including passed
+    clinical practice from semester 3.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=50039
+  sha256: a130aa09f63b22ea37ba5c86c6ea846fc4b1f45c6f4c0aa438bb5604054b9663
+  id: '50039'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

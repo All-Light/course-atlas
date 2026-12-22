@@ -1,0 +1,108 @@
+course: 1BA203
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Introduktionskurs för basår
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-28'
+learning_outcomes:
+- id: LO1
+  text: reflektera över sitt eget lärande
+- id: LO2
+  text: tillämpa kunskaper och färdigheter från kursen vid planering och genomförande av studier på högskolenivå
+- id: LO3
+  text: översiktligt redogöra för universitetets historia, organisation och kultur
+prerequisites:
+  text: Grundläggande behörighet och Matematik nivå 2a eller nivå 2b eller nivå 2c alternativt Matematik
+    2a eller 2b eller 2c
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+      - any_of:
+        - kind: school_course
+          code: MATE2A00X
+          name: Matematik nivå 2a
+        - kind: school_course
+          name: Matematik 2b
+          quote: 2b
+        - kind: school_course
+          name: Matematik 2c
+          quote: 2c
+    - all_of:
+      - any_of:
+        - kind: school_course
+          code: MATMAT02a
+          name: Matematik 2a
+        - kind: school_course
+          name: Matematik 2b
+          quote: 2b
+        - kind: school_course
+          name: Matematik 2c
+          quote: 2c
+sections:
+  entry_requirements: Grundläggande behörighet och Matematik nivå 2a eller nivå 2b eller nivå 2c alternativt
+    Matematik 2a eller 2b eller 2c
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - reflektera över sitt eget lärande.
+    - tillämpa kunskaper och färdigheter från kursen vid planering och genomförande av studier på högskolenivå.
+    - översiktligt redogöra för universitetets historia, organisation och kultur.
+  content: Introduktion till studier vid Uppsala universitet. Praktiska övningar i studieplanering, studieteknik
+    och studievanor. Inblickar i universitetets historia, organisation och kultur samt vanligt förekommande
+    undervisnings- och examinationsformer.
+  instruction: Lektioner, praktiska övningar.
+  assessment: |-
+    Skriftlig tentamen och skriftlig inlämningsuppgift.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=a3d8ed17-16f4-11f1-9ed1-51bcbc0e4a82
+  sha256: eb4a73eedac73560a5d0c225bd2ec21b9c32f220784e4fc4b90cf1e57eee4022
+  id: a3d8ed17-16f4-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'credits_present: failed'
+      - no credit amount found
+    level:
+      method: rule
+      score: 0.0
+      decision: provisional
+      reasons:
+      - not stated in source
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

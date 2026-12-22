@@ -1,0 +1,101 @@
+course: 1MA181
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Examensarbete D i finansiell matematik
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Finansiell matematik
+    progression: A1E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2011-09-06'
+learning_outcomes:
+- id: LO1
+  text: att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver
+    djupa kunskaper i finansiell matematik och att studenten tar del av vetenskaplig originallitteratur
+    eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur
+- id: LO2
+  text: att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig
+    som populärvetenskaplig form
+prerequisites:
+  text: Kandidatexamen samt därutöver kurser i finansiell matematik om minst 15 hp på avancerad nivå.
+    För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: på avancerad nivå
+sections:
+  entry_requirements: Kandidatexamen samt därutöver kurser i finansiell matematik om minst 15 hp på avancerad
+    nivå. För antagning krävs av institutionen godkänd projektplan.
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten visa förmåga
+
+    - att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver djupa kunskaper i finansiell matematik och att studenten tar del av vetenskaplig originallitteratur eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur;
+    - att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig som populärvetenskaplig form.
+  content: |-
+    Det självständiga arbetet kan beroende på studentens inriktning och intresse vara av olika karaktär. Det kan exempelvis bestå i
+
+    - att studenten bidrar till forskningen i finansiell matematik med originalresultat;
+
+    - att studenten studerar en annan forskares originalpapper och kompletterar detta med detaljerade bevis och exempel;
+
+    - att studenten genomför en matematisk analys och behandling av något problemområde inom finansiell matematik;
+
+    - att studenten genomför en utredning av en finansiell problemställning som är hämtad från näringsliv eller offentlig förvaltning och där matematiska och statistiska metoder spelar en betydelsefull roll.
+  instruction: Examensarbetet genomförs under ledning av en handledare, som lämnar närmare anvisningar.
+  assessment: För godkänt betyg fordras en godkänd muntlig och skriftlig presentation vid ett seminarium
+    av examensarbetet. Den skriftliga presentationen skall bestå av en vetenskaplig rapport, en populärvetenskaplig
+    sammanfattning och en sammanfattning på engelska.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=23807
+  sha256: f4b306921fdd9aacce1a45eb9df2ea07dc132febb2bf690cb63b0ec1391ef947
+  id: '23807'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.5
+      decision: review
+      reasons:
+      - score 0.5 < 0.85 (residual_ratio 0.3)

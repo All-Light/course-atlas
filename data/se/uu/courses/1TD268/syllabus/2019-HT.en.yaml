@@ -1,0 +1,170 @@
+course: 1TD268
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Large Datasets for Scientific Applications
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-10-26'
+learning_outcomes:
+- id: LO1
+  text: use state-of-the art software platforms for management and processing of massive scientific datasets
+- id: LO2
+  text: analyse the characteristics of a data-intensive scientific application and propose suitable strategies
+    to handle the data analytics aspects of the application
+- id: LO3
+  text: implement software to address an application's data analysis needs using the technology presented
+    in the course
+- id: LO4
+  text: critically analyse, discuss and present solutions and implementations in writing and orally
+prerequisites:
+  text: |-
+    Alt 1. 120 credits in science/engineering including Scientific computing I, Database design I and a second course in computer programming (programming in Java and/or Python). Scientific computing I may be replaced by Scientific computing and calculus, 10 credits, Numerical methods and simulation 5 credits, Scientific computing bridging course, 5 credits.
+
+    Alt 2. 120 credits including Introduction to programming, scientific computing and statistics, Database design and Programming in Python.
+
+    Alt 3. 120 credits including 30 credits in mathematics and 30 credits in computer science including 5 credits in database design. Script Programming. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Database design I
+          candidates:
+          - 1DL300
+          - 1DL301
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: programming in Java
+          code: 2IS245
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Numerical methods and simulation
+          code: 1TD403
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Introduction to programming, scientific computing and statistics
+          code: 1TD349
+      - any_of:
+        - kind: course
+          title: Programming in Python
+          candidates:
+          - 1TD327
+          - 2IS244
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: database design
+      - any_of:
+        - kind: course
+          title: Script Programming
+          code: 1TD328
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Alt 1. 120 credits in science/engineering including Scientific computing I, Database design I and a second course in computer programming (programming in Java and/or Python). Scientific computing I may be replaced by Scientific computing and calculus, 10 credits, Numerical methods and simulation 5 credits, Scientific computing bridging course, 5 credits.
+
+    Alt 2. 120 credits including Introduction to programming, scientific computing and statistics, Database design and Programming in Python.
+
+    Alt 3. 120 credits including 30 credits in mathematics and 30 credits in computer science including 5 credits in database design. Script Programming. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - use state-of-the art software platforms for management and processing of massive scientific datasets.
+    - analyse the characteristics of a data-intensive scientific application and propose suitable strategies to handle the data analytics aspects of the application.
+    - implement software to address an application's data analysis needs using the technology presented in the course.
+    - critically analyse, discuss and present solutions and implementations in writing and orally.
+  content: How to develop scientific applications utilizing methods and key concepts of large scale data
+    processing platforms. Distributed file systems and cloud containers such as OpenStack Swift. Batch
+    data processing with MapReduce based infrastructures such as Hadoop. Effective use of query languages
+    such as Hive for scientific applications. Effective use of indexing. Array databases such as SciDB,
+    data stream processing platforms such as Storm. Overview of techniques, concepts and tools for analysing
+    massive data, such as NoSQL, NoDB, flat namespaces and ontology based data.
+  instruction: Lectures, guest lectures, laboratory work, seminars and group supervision.
+  assessment: |-
+    Active participation in seminars. Written and oral presentation of assignments, a software project and research papers.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=37809
+  sha256: 92034ee28ff19c834c1e9014c86d8cf04d68b640e31e1d4422d4b5947ceabaf7
+  id: '37809'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.475
+      decision: review
+      reasons:
+      - score 0.475 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,117 @@
+course: 1TE305
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Introduktion till elkraftteknik - bryggningskurs
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2020-02-25'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande växelström (AC)- teori
+- id: LO2
+  text: redogöra för trefassystemets funktion och uppbyggnad, däri ingående komponenter och deras funktion
+- id: LO3
+  text: beräkna utvecklade aktiva och reaktiva effekter i elektriska nät
+- id: LO4
+  text: utföra beräkningar på förluster och effektflöden i transmissionsledningar
+- id: LO5
+  text: beräkna förluster och effektflöden i enfas- och trefastransformatorer
+- id: LO6
+  text: beräkna förluster och effektflöden för synkrongeneratorer
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Skriftlig och muntlig redovisning av inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: '60 hp inom teknik/naturvetenskap, inklusive grundkurs i ellära, t.ex. Elektronik I eller Elektromagnetism
+    II med elkretsteknik, Elektroteknikens grunder II: Kretsteori.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+        - kind: course
+          title: Elektromagnetism II
+          code: 1TE626
+      - any_of:
+        - kind: course
+          title: 'Elektroteknikens grunder II: Kretsteori'
+          code: 1TE667
+sections:
+  entry_requirements: '60 hp inom teknik/naturvetenskap, inklusive grundkurs i ellära, t.ex. Elektronik
+    I eller Elektromagnetism II med elkretsteknik, Elektroteknikens grunder II: Kretsteori.'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande växelström (AC)- teori,
+    - redogöra för trefassystemets funktion och uppbyggnad, däri ingående komponenter och deras funktion,
+    - beräkna utvecklade aktiva och reaktiva effekter i elektriska nät,
+    - utföra beräkningar på förluster och effektflöden i transmissionsledningar,
+    - beräkna förluster och effektflöden i enfas- och trefastransformatorer,
+    - beräkna förluster och effektflöden för synkrongeneratorer.
+  content: 'Elkraftsystemet: trefassystem, AC-teori, AC-transmission av elkraft, ekvivalenter av ingående
+    komponenter såsom synkrongeneratorer, transformatorer, roterande maskiner, transmissionslinjer (kablar,
+    luftledningar) och laster.'
+  instruction: Föreläsningar.
+  assessment: |-
+    Skriftlig tentamen (4 hp) samt skriftlig och muntlig redovisning av inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42198
+  sha256: bb6786c86236b4122255e4d11184878197a08bf367774f889b2beee03ab5da19
+  id: '42198'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

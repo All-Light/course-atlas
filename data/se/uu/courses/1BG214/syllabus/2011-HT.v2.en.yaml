@@ -1,0 +1,105 @@
+course: 1BG214
+institution: uu
+lang: en
+valid_from: 2011-HT
+variant: 2
+title: Degree Project C in Biology
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-09-06'
+prerequisites:
+  text: The basic course in biology 80 credits within the Bachelor programme in biology. For admission,
+    a project plan approved by the department is required
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 80.0
+          field: the Bachelor programme in biology
+sections:
+  entry_requirements: The basic course in biology 80 credits within the Bachelor programme in biology.
+    For admission, a project plan approved by the department is required
+  learning_outcomes: |-
+    After the course, the student shall:
+
+    <ul>
+
+    <li>be able to search for relevant scientific literature and critically summarise and interpret it </li>
+
+    <li>be able to generate hypotheses to explain the observations made in the chosen area of specialisation </li>
+
+    <li>be able to present his/her knowledge in Swedish, and to some extent in English, to different target groups, both in scientific and popular scientific styles </li>
+
+    <li>have a good ability to handle text and present data (figures, tables), references, etc. according to the format specified for the particular genre </li>
+
+    <li>be able to give constructive criticism of other students' manuscript drafts </li>
+
+    <li>be able to present his/her knowledge in a poster in a pedagogic manner </li>
+
+    </ul>
+  content: |-
+    An individual assignment is carried out, where the knowledge from previously completed courses is applied. The work is carried out guided by a supervisor in close connection with ongoing research or development projects.
+
+    To achieve the aims, the student should
+
+    - under supervision delimit a scientific problem, examine this, interpret and evaluate the results and present the work oral and written
+    - search, evaluate and compile information relevant to the chosen problem
+    - participate actively in seminars and other activities on the workplace where the work is carried out
+  instruction: The teaching is designed individually depending on the specialisation of the project.
+  assessment: |-
+    To pass, a passed oral and written presentation of the degree project at a seminar is required. The written presentation should consist of a scientific report, a popular summary and a summary in English.
+
+    To pass it is required, apart from passed presentations, that the student has participated actively in seminars drafts to the three presentations are discussed.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23768
+  sha256: 8423de2d8c218af1fe9e0907b03a6b4e5bd33670d0ff4440cc7e8a0d0da5b60a
+  id: '23768'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.493
+      decision: review
+      reasons:
+      - score 0.493 < 0.85 (residual_ratio 0.304)

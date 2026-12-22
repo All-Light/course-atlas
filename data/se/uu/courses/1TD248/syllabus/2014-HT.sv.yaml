@@ -1,0 +1,125 @@
+course: 1TD248
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Tillämpad beräkningsvetenskap
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Teknik
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-06-03'
+learning_outcomes:
+- id: LO1
+  text: beskriva hur tredimensionell geometri representeras och hur beräkningsnät genereras i datorn
+- id: LO2
+  text: beskriva, föreslå och motivera lämpliga matematiska modeller inom strömningsmekanik
+- id: LO3
+  text: beskriva, föreslå och motivera lämpliga numeriska metoder för att beräkna lösningar till dessa
+    modeller
+- id: LO4
+  text: välja lämplig programvara för att lösa problemen
+- id: LO5
+  text: generera beräkningsnät och hantera avancerad programvara samt pre- och postprocessing
+- id: LO6
+  text: värdera beräkningsresultat med hjälp av den matematiska och numeriska teorin och därmed identifiera
+    eventuella osäkerheter i resultaten
+- id: LO7
+  text: tolka beräkningsresultaten
+modules:
+- name: Skriftligt prov
+  credits: 2.0
+- name: Inlämningsuppgifter
+  credits: 3.0
+prerequisites:
+  text: 120 hp inklusive flervariabelanalys, linjär algebra (Linjär algebra II), Programmeringsteknik
+    II och Beräkningsvetenskap III eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: flervariabelanalys
+          code: 1MA016
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive flervariabelanalys, linjär algebra (Linjär algebra II), Programmeringsteknik
+    II och Beräkningsvetenskap III eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beskriva hur tredimensionell geometri representeras och hur beräkningsnät genereras i datorn
+    - beskriva, föreslå och motivera lämpliga matematiska modeller inom strömningsmekanik
+    - beskriva, föreslå och motivera lämpliga numeriska metoder för att beräkna lösningar till dessa modeller
+    - välja lämplig programvara för att lösa problemen
+    - generera beräkningsnät och hantera avancerad programvara samt pre- och postprocessing
+    - värdera beräkningsresultat med hjälp av den matematiska och numeriska teorin och därmed identifiera eventuella osäkerheter i resultaten
+    - tolka beräkningsresultaten
+  content: Innehållet är kopplat till tillämpningsområdet strömningsmekanik . De moment som ingår är nätgenerering
+    och gränssnitt mot CAD, praktiska aspekter på FEM (finita elementmetoder) och FVM (finita volymmetoder)
+    inom strömningsmekaniken, val av matematiska modeller t.ex. turbulensmodeller. Lösning av ickelinjära
+    ekvationssystem, visualisering och postprocessning.
+  instruction: Föreläsningar, laborationer och inlämningsuppgifter.
+  assessment: Skriftligt prov (2 hp) och inlämningsuppgifter (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29713
+  sha256: 5e1b8b421c19abeed2fd981b55335a1ab5fd6dbf2b713f8258dc0953080a3561
+  id: '29713'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

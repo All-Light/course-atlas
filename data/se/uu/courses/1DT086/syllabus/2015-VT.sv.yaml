@@ -1,0 +1,132 @@
+course: 1DT086
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Introduktion till studier i inbyggda system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-04-27'
+learning_outcomes:
+- id: LO1
+  text: hantera sin utbildningssituation som masterstudent i inbyggda system i Uppsala
+- id: LO2
+  text: redogöra för begreppet inbyggda system och kopplingen till programmets kursutbud
+- id: LO3
+  text: redogöra för planering av sina studier
+- id: LO4
+  text: redogöra för utbildningssystemet
+- id: LO5
+  text: arbeta i grupp
+- id: LO6
+  text: skriva rapporter
+- id: LO7
+  text: skriva datornära C-program
+- id: LO8
+  text: redogöra för vad som menas med plagiering
+- id: LO9
+  text: göra presentationer
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp med teknik, matematik, datavetenskap eller motsvarande som
+    huvudområde , inklusive 30 hp matematik och 30 hp datavetenskap, inklusive programmering, datorarkitektur
+    och operativsystem.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med teknik
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp med teknik, matematik, datavetenskap eller motsvarande
+    som huvudområde , inklusive 30 hp matematik och 30 hp datavetenskap, inklusive programmering, datorarkitektur
+    och operativsystem.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - hantera sin utbildningssituation som masterstudent i inbyggda system i Uppsala
+    - redogöra för begreppet inbyggda system och kopplingen till programmets kursutbud
+    - redogöra för planering av sina studier
+    - redogöra för utbildningssystemet
+    - arbeta i grupp
+    - skriva rapporter
+    - skriva datornära C-program
+    - redogöra för vad som menas med plagiering
+    - göra presentationer.
+  content: |-
+    Olika typer av inbyggda system, dess egenskaper och koppling till programmets olika kurser.
+
+    Etik, självständigt arbete, rapportskrivning (inklusive att skriva korrekta referenser), interkulturell kommunikation och samarbete , samt fusk.
+
+    Studieorientering, studieteknik i datavetenskap och utbildningssystemet i Sverige.
+
+    Färdigheter i programmering, speciellt i C, som är relevanta för senare kurser i programmet.
+  instruction: Föreläsningar, seminarier, rapporter, laborationer och projektarbete. Vissa gästföreläsningar.
+  assessment: Skriftlig och muntlig redovisning av projekt; diskussioner; skriftliga uppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31086
+  sha256: ea1bf57da0cfd3e9f30e81ea790d727f0817dac2fcc0503d6caaff5897efcaa0
+  id: '31086'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.53
+      decision: review
+      reasons:
+      - score 0.53 < 0.85 (residual_ratio 0.28)

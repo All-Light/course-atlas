@@ -1,0 +1,109 @@
+course: 1MA049
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Mått- och integrationsteori I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: använda begreppet mätbarhet hos funktioner och mängder
+- id: LO2
+  text: använda begreppet ''nästan överallt''
+- id: LO3
+  text: redogöra för konstruktionen av Lebesgue-integralen och kunna använda denna
+- id: LO4
+  text: använda satserna om monoton och dominerad konvergens och Fatous lemma
+- id: LO5
+  text: beskriva konstruktionen av produktmått
+- id: LO6
+  text: använda Fubinis sats
+prerequisites:
+  text: 120 hp varav minst 90 hp i matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav minst 90 hp i matematik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda begreppet mätbarhet hos funktioner och mängder;
+    - använda begreppet ''nästan överallt'';
+    - redogöra för konstruktionen av Lebesgue-integralen och kunna använda denna;
+    - använda satserna om monoton och dominerad konvergens och Fatous lemma;
+    - beskriva konstruktionen av produktmått;
+    - använda Fubinis sats;
+  content: Sigmaalgebror. Mått och yttre mått. Lebesguemått i en och flera dimensioner. Mätbarhet hos
+    funktioner. Lebesgue-integralen. Samband med Riemann-integralen. Produktmått och Fubinis sats.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38329
+  sha256: 8084c2e75a647812a4a0f7fd57a20aa15f64088506d80b133b2d38447766f79b
+  id: '38329'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

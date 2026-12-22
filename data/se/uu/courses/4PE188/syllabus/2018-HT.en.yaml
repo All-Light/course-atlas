@@ -1,0 +1,75 @@
+course: 4PE188
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: The Public Function of Preschool
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Curriculum Studies
+    progression: G1N
+  - field: Education
+    progression: G1N
+grading: U-G-VG
+decision:
+  by: The Faculty Board of Educational Sciences
+  'on': '2018-01-12'
+prerequisites:
+  text: General entry requirements and Science Studies 1b/1a1+1a2, Social Studies 1b/1a1+1a2 or Science
+    Studies A, Civics A
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Science Studies 1b/1a1+1a2, Social Studies 1b/1a1+1a2
+    or Science Studies A, Civics A
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35800
+  sha256: 31613fe0bb5f2477bea424a31f59ada8f9e3307efe0dd2dee5246ec26543c830
+  id: '35800'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

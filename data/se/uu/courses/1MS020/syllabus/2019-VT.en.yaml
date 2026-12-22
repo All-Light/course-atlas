@@ -1,0 +1,97 @@
+course: 1MS020
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Non-parametric Methods
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: give an account of the most common non-parametric methods for analysis of data
+- id: LO2
+  text: apply the most common non-parametric methods in practice, in particular in medical applications
+- id: LO3
+  text: decide when a non-parametric method is more suitable than a parametric method
+- id: LO4
+  text: use statistical software in order to perform permutation tests and bootstrap on data sets
+prerequisites:
+  text: 120 credits including Analysis of Regression and Variance. Proficiency in English equivalent to
+    the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Analysis of Regression and Variance. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of the most common non-parametric methods for analysis of data;
+
+    - apply the most common non-parametric methods in practice, in particular in medical applications;
+
+    - decide when a non-parametric method is more suitable than a parametric method;
+
+    - use statistical software in order to perform permutation tests and bootstrap on data sets.
+  content: Sign tests. Rank-sum tests. Non-parametric confidence intervals. Correlation and regression
+    analysis. One-way and two-way comparison. Bootstrap.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: |-
+    Written examination at the end of the course. Compulsory assignments and laboratory work during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38307
+  sha256: 941bfda5e251e485097ce14d5c6db9e6456e71216bb32a88d4e9e2d5de30a5da
+  id: '38307'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

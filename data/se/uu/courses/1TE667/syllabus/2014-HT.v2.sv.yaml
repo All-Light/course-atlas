@@ -1,0 +1,101 @@
+course: 1TE667
+institution: uu
+lang: sv
+valid_from: 2014-HT
+variant: 2
+title: 'Elektroteknikens grunder II: Kretsteori'
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-10-15'
+learning_outcomes:
+- id: LO1
+  text: analysera och utföra beräkningar på enklare elektriska kretsar för AC i stationärtillstånd
+- id: LO2
+  text: använda ett Spice-baserat simuleringsprogram för analys och konstruktion av elektriska AC kretsar
+- id: LO3
+  text: analysera och utföra beräkningar på magnetiska kretsar
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Individuell laborativ tentamen
+  credits: 2.0
+prerequisites:
+  text: 'Genomgångna kurser i Elektroteknikens grunder I: Komponenter och kretsar samt Algebra och vektorgeometri/Algebra
+    och geometri.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: 'Elektroteknikens grunder I: Komponenter och kretsar'
+          code: 1TE704
+      - any_of:
+        - kind: course
+          title: Algebra och geometri
+          code: 1MA090
+sections:
+  entry_requirements: 'Genomgångna kurser i Elektroteknikens grunder I: Komponenter och kretsar samt Algebra
+    och vektorgeometri/Algebra och geometri.'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - analysera och utföra beräkningar på enklare elektriska kretsar för AC i stationärtillstånd,
+    - använda ett Spice-baserat simuleringsprogram för analys och konstruktion av elektriska AC kretsar,
+    - analysera och utföra beräkningar på magnetiska kretsar.
+  content: Komplexa tal och växelström/spänning, impedans, induktiv- och kapacitiv reaktans, aktiv och
+    reaktiv effekt. Spice-baserad mjukvara. Magnetiska kretsar. Reluktansberäkningar, magnetiska storheter,
+    magnetiska krafter, transformatorer. Laborationer utgör en betydande del av kursen.
+  instruction: Föreläsningar, räkneövningar och laborationer. Studiebesök med undervisning vid elkraftindustri.
+  assessment: Skriftlig tentamen (3 hp) samt individuell laborativ tentamen (2 hp) vid kursens slut .
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med 1TE644, Elektroteknikens grunder
+    I.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30422
+  sha256: 10cf3d0cefeaf6f98951cb176e9aa5ee6eff992b8c36c97467a10cd9f6031930
+  id: '30422'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

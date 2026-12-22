@@ -1,0 +1,79 @@
+course: 1FA556
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Fasta tillståndets teori
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+prerequisites:
+  text: Kandidatexamen i fysik med kurser i Kvantmekanik och Fasta tillståndets fysik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Kvantmekanik
+          code: 1FA352
+sections:
+  entry_requirements: Kandidatexamen i fysik med kurser i Kvantmekanik och Fasta tillståndets fysik.
+  learning_outcomes: Efter avslutad kurs skall studenten känna till och kunna använda olika teoretiska
+    modeller för elektronstrukturer, gittervibrationer och transport hos fasta material samt kunna värdera
+    modellernas giltighet, applicerbarhet och begränsningar.
+  content: Rymdgruppssymmetri. Fermiytor. Elektroner och fononer i kristaller. Metallteori. Bortom en-elektron-modellen.
+    Harmoniska och anharmoniska effekter i kristaller. Elektrisk och termisk transport hos fasta material.
+  instruction: Föreläsningar och lektionsövningar.
+  assessment: I anslutning till kursen ges inlämningsuppgifter med problem och beräkningsuppgifter. Kursen
+    avslutas med ett muntligt förhör som tillsammans med inlämningsuppgifterna är betygsgrundande.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10178
+  sha256: 36be49a4868f6bcf7df1c5d9f33710864b4fcf2c2a7d616c12c41a71db520fa7
+  id: '10178'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.268
+      decision: review
+      reasons:
+      - score 0.268 < 0.85 (residual_ratio 0.455)

@@ -1,0 +1,137 @@
+course: 1FA403
+institution: uu
+lang: sv
+valid_from: 2012-VT
+variant: 2
+title: Energifysik II med kärnkraft
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-02-20'
+modules:
+- name: Obligatoriska studiebesök
+  credits: 1.0
+- name: Obligatorisk datorlaboration
+  credits: 1.0
+- name: Problemredovisning och opposition
+  credits: 2.0
+- name: Muntlig tentamen
+  credits: 6.0
+prerequisites:
+  text: 120 hp inklusive Kärnfysik och Energifysik I eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: course
+          title: Energifysik I
+          candidates:
+          - 1FA402
+          - 1FA404
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Kärnfysik och Energifysik I eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - förklara och värdera olika energikällors roll i dagens och framtidens energiförsörjning
+
+    samt beskriva konsekvenserna av att täcka elektricitetsbehovet med dessa energikällor,
+    - redogöra för de fysikaliska och tekniska principerna för kärnkraft med särskild hänsyn till
+
+    effektutvecklingen i reaktorn,
+    - diskutera framtida nukleära energitekniker som Generation-IV reaktorer,
+
+    termonukleär (magnetisk) fusion och fusion-fissionshybrider
+    - övergripande redogöra för reaktorsäkerhet för olika reaktortyper
+    - beskriva urancykeln från brytning till geologiskt slutförsvar
+  content: 'Potential hos olika energikällor: fossila bränslen, biobränsle, vattenkraft, vindkraft, solkraft,
+    kärnkraft. Reaktorfysik, neutroncykeln, kriticitet, effektutveckling, kylning, reaktorsäkerhet. Reaktordesign,
+    reaktordynamik, grunderna för PWR (Pressurized Water Reactor) och BWR (Boiling Water Reactor). Uranbrytning.
+    Avfallshantering. Olika reaktortyper, kärnkraften i världen. Generation IV: bridning och förbränning
+    i snabba reaktorer, avancerade bränslecykler. Fusion: grunderna, introduktion till plasmafysik, magnetisk
+    inneslutning, tokamakfysik. Fusion-fissionshybrider Eldistribution och integration av stor- och småskalig
+    produktion i kraftnätet. Biologiska effekter av strålning.'
+  instruction: |-
+    Föreläsningar: Kursinnehållet täcks av föreläsningar och projektarbeten.
+
+    Hemuppgifter: om föreläsningars innehåll.
+
+    Problembaserat projektarbete: Redovisas i en rapport som presenteras och försvaras.
+
+    Studenterna opponerar på varandras arbeten.
+
+    Datorlaboration: Studenterna gör analyser av avancerade bränslecykler
+
+    Studiebesök: Oskarshamn (2 dagar). Besök vid CLAB (Centralt lager för använt kärnbränsle),
+
+    Äspö (laboratorium 500 m ned i berget för utveckling av slutförvar) samt Kapsellaboratoriet
+
+    (utveckling av slutförvarskapslar).
+
+    Alfvenlaboratoriet (1/2 dag): besök vid fusionsanläggningen.
+  assessment: |-
+    Obligatoriska studiebesök (1 hp)
+
+    Obligatorisk datorlaboration (1 hp)
+
+    Problemredovisning och opposition (2 hp)
+
+    Muntlig tentamen (6 hp)
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25107
+  sha256: 377ba7bf778554d3336ece2a7d01e67a385695b26891fc40f31896a5cb89d6bd
+  id: '25107'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''diskutera framtida nukleära energitekniker som Generation-IV
+        reaktorer termonukl'''
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

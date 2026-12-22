@@ -1,0 +1,132 @@
+course: 1MA056
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Representationsteori för ändliga grupper
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-10-08'
+learning_outcomes:
+- id: LO1
+  text: redogöra för centrala begrepp och definitioner inom representationsteorin för ändliga grupper
+- id: LO2
+  text: exemplifiera och tolka viktiga begrepp i konkreta situationer
+- id: LO3
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO4
+  text: beskriva huvuddragen i viktigare satsers bevis
+- id: LO5
+  text: använda kursens teori, metoder och tekniker för problemlösning
+prerequisites:
+  text: 120 hp inklusive 90 hp matematik eller 60 hp matematik och 60 hp fysik. Algebraiska strukturer
+    eller Symmetri och gruppteori genomgången. Linjär algebra III eller Kvantfysik genomgången. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: matematik
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik
+      - any_of:
+        - kind: course
+          title: Algebraiska strukturer
+          code: 1MA007
+        - kind: course
+          title: Symmetri och gruppteori
+          code: 1FA353
+      - any_of:
+        - kind: course
+          title: Linjär algebra III
+          code: 1MA357
+        - kind: course
+          title: Kvantfysik
+          code: 1FA521
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp matematik eller 60 hp matematik och 60 hp fysik. Algebraiska
+    strukturer eller Symmetri och gruppteori genomgången. Linjär algebra III eller Kvantfysik genomgången.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för centrala begrepp och definitioner inom representationsteorin för ändliga grupper;
+    - exemplifiera och tolka viktiga begrepp i konkreta situationer;
+    - formulera viktigare resultat och satser inom kursens område;
+    - beskriva huvuddragen i viktigare satsers bevis;
+    - använda kursens teori, metoder och tekniker för problemlösning.
+  content: 'Grupper. Linjära representationer av grupper. Moduler. Schurs lemma. Maschkes sats. Karaktärteori.
+    Klassifikation av irreducibla representationer. Inskränkta och inducerade representationer. Frobenius
+    reciprocitet. Fouriertransformationen, Fouriers inversionsformel, Plancherels formel. Representationer
+    för den symmetriska gruppen: Youngdelgrupper, Spechtmoduler, Youngrepresentation. Robinson-Schensteds
+    algoritm och hakformel.'
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Muntligt prov kombinerat med inlämningsuppgifter under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50947
+  sha256: ceba6aefe74e2d753c9609908943227ab0613053b68fc70a35206347533a585f
+  id: '50947'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

@@ -1,0 +1,151 @@
+course: 1MS007
+institution: uu
+lang: en
+valid_from: 2007-HT
+variant: 2
+title: Stochastic Modelling
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1F
+  - field: Sociotechnical Systems
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: be able to demonstrate a deeper knowledge of probability theory concerning conditional distributions
+    and expectations
+- id: LO2
+  text: have a knowledge of Poisson processes and life length models and know how to use these in order
+    to assess risks and errors
+- id: LO3
+  text: understand how to simulate stochastic outcomes using computers
+- id: LO4
+  text: understand the basics of modelling using Markov chains in discrete and continuous time
+- id: LO5
+  text: be able to calculate probabilities and expectations for finite Markov chains using the principle
+    of conditioning with respect to the first jump
+- id: LO6
+  text: understand the meaning of equilibrium for a Markov chain and know how to calculate stationary
+    distributions in simple cases
+- id: LO7
+  text: have a knowledge of fundamental models for time series, in particular those based on moving averages
+    (the MA-model) and autoregression (the AR-model), and be able to make covariance calculations for
+    those
+- id: LO8
+  text: be able to give an account of the basic model in renewal theory
+- id: LO9
+  text: have encountered examples of stochastic modelling of real world phenomena that are of relevance
+    with respect to the profile of the program
+- id: LO10
+  text: be able to give an account of the Wright–Fisher model and its population dynamical consequences
+    with respect to fixation of genes, effects of mutations and inherited genetic similarity
+- id: LO11
+  text: understand the structure of coalescence trees and be able to calculate expected time to nearest
+    common ancestor
+- id: LO12
+  text: have a knowledge of Markov chain models of DNA chains, in particular models of nucleotide substitution
+    in evolutionary analyses
+- id: LO13
+  text: be familiar with methods of linearizing protein chains and DNA sequences
+prerequisites:
+  text: Probability and Statistics
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+sections:
+  entry_requirements: Probability and Statistics
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should
+
+    - be able to demonstrate a deeper knowledge of probability theory concerning conditional distributions and expectations;
+
+    - have a knowledge of Poisson processes and life length models and know how to use these in order to assess risks and errors;
+
+    - understand how to simulate stochastic outcomes using computers;
+
+    - understand the basics of modelling using Markov chains in discrete and continuous time;
+
+    - be able to calculate probabilities and expectations for finite Markov chains using the principle of conditioning with respect to the first jump;
+
+    - understand the meaning of equilibrium for a Markov chain and know how to calculate stationary distributions in simple cases.
+
+    Students belonging to the STS program should in addition
+
+    - have a knowledge of fundamental models for time series, in particular those based on moving averages (the MA-model) and autoregression (the AR-model), and be able to make covariance calculations for those;
+
+    - be able to give an account of the basic model in renewal theory;
+
+    - have encountered examples of stochastic modelling of real world phenomena that are of relevance with respect to the profile of the program.
+
+    Students belonging to the bioinformatics program should in addition
+
+    - be able to give an account of the Wright–Fisher model and its population dynamical consequences with respect to fixation of genes, effects of mutations and inherited genetic similarity;
+
+    - understand the structure of coalescence trees and be able to calculate expected time to nearest common ancestor;
+
+    - have a knowledge of Markov chain models of DNA chains, in particular models of nucleotide substitution in evolutionary analyses;
+
+    - be familiar with methods of linearizing protein chains and DNA sequences.
+
+    Student belonging to the Bachelor of science program in mathematics may choose any variant of the course.
+  content: Stochastic processes, the Poisson process, life length models. Stochastic simulation. Markov
+    chains in discrete and continuous time. Stationary and asymptotic distribution. Absorption probability,
+    absorption time. Selected examples of applications of stochastic modelling, depending on study programme.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written examination at the end of the course. Moreover, compulsory assignments may be given
+    during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14456
+  sha256: 25d54b6bab4a99b64924559f04817d64f00785f4fded35f55d6498734533c8b6
+  id: '14456'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.653
+      decision: provisional
+      reasons:
+      - 'unparsed line: Students belonging to the STS program should in addition'
+      - 'unparsed line: Students belonging to the bioinformatics program should in addition'
+      - score 0.653 < 0.85 (unexplained_ratio 0.122)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

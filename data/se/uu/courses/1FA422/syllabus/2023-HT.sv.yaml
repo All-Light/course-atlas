@@ -1,0 +1,120 @@
+course: 1FA422
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Nukleär termohydraulik och ångturbinteknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-10'
+learning_outcomes:
+- id: LO1
+  text: beskriva termiska och termodynamiska processer i ett kärnkraftverk
+- id: LO2
+  text: utföra värmebalansberäkningar för lättvattenreaktorprocessen
+- id: LO3
+  text: analysera och lösa problem inom strömningsteknik avseende tryckfall vid en- och tvåfasflöden
+- id: LO4
+  text: analysera och lösa problem inom värmetransport i termiska system med relevans för lättvattenreaktorer
+    (LWR)
+- id: LO5
+  text: reflektera över voidens betydelse i LWR, tillämpa olika voidmodeller och förklara de voidåterkopplingar
+    som olika driftparametrar i en LWR kan ge upphov till
+- id: LO6
+  text: förklara och reflektera över termiska begränsningar i ett kärnkraftverk under normal drift
+- id: LO7
+  text: förklara uppbyggnad av och funktion hos ångturbiner för LWR
+- id: LO8
+  text: reflektera över begränsningar i ångturbiners prestanda och verkningsgrad
+modules:
+- name: Inlämningsuppgifter
+  credits: 2.0
+- name: Datorlaborationer
+  credits: 1.0
+- name: Muntlig tentamen
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom fysik/teknik inklusive grundkurs i funktionslära/envariabelanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik/teknik
+        - kind: course
+          title: envariabelanalys
+          code: 1MA013
+sections:
+  entry_requirements: 60 hp inom fysik/teknik inklusive grundkurs i funktionslära/envariabelanalys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva termiska och termodynamiska processer i ett kärnkraftverk
+    - utföra värmebalansberäkningar för lättvattenreaktorprocessen
+    - analysera och lösa problem inom strömningsteknik avseende tryckfall vid en- och tvåfasflöden
+    - analysera och lösa problem inom värmetransport i termiska system med relevans för lättvattenreaktorer (LWR)
+    - reflektera över voidens betydelse i LWR, tillämpa olika voidmodeller och förklara de voidåterkopplingar som olika driftparametrar i en LWR kan ge upphov till
+    - förklara och reflektera över termiska begränsningar i ett kärnkraftverk under normal drift
+    - förklara uppbyggnad av och funktion hos ångturbiner för LWR
+    - reflektera över begränsningar i ångturbiners prestanda och verkningsgrad.
+  content: |-
+    Termohydraulik för lättvattenreaktortillämpningar inklusive tvåfasströmning samt ångturbinteknik.
+
+    Termodynamik: värmebalanser för lättvattenreaktorer, ånghalt och void, voidkorrelationer. Värmeteknik: mekanismer för värmeöverföring (ledning, konvektion och strålning), kritiskt värmeflöde, kokning, dryout och departure from nucleate boiling. Inkompressibel strömningsmekanik: enfas- och tvåfasströmning, laminär och turbulent strömning, flödesregimer, tryckfall vid enfas- och tvåfaströmning, kritisk utströmning. Ångturbinteknik: anläggningskännedom, ångturbiner för LWR, förvärmning, mellanöverhettning, fukthalt.
+  instruction: Föreläsningar, lektioner och obligatoriskt studiebesök.
+  assessment: |-
+    Inlämningsuppgifter (2 hp), datorlaborationer (1 hp) och muntlig tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48581
+  sha256: 7d7a4728e18243a3be353441ff43c481d9b785d2c0b37489a7c81b4217410d79
+  id: '48581'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

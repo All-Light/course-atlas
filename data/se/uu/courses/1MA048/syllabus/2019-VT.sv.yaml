@@ -1,0 +1,130 @@
+course: 1MA048
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Liegrupper
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för begreppen deriverbar mångfald, vektorfält och Lieparentes
+- id: LO2
+  text: förklara begreppen topologisk grupp och Liegrupp och ge exempel på sådana grupper
+- id: LO3
+  text: använda Baker-Campbell-Hausdorffs formel
+- id: LO4
+  text: beskriva Liealgebran till en given Liegrupp
+- id: LO5
+  text: översätta egenskaper hos Liealgebran till egenskaper för den tillhörande Liegruppen
+- id: LO6
+  text: definiera begreppen nilpotent, lösbar och halvenkel Liegrupp och exemplifiera dem
+- id: LO7
+  text: förklara sambandet mellan å ena sidan allmänna Liegrupper och å andra sidan nilpotenta, lösbara
+    och halvenkla Liegrupper
+prerequisites:
+  text: 120 hp inklusive Algebraiska strukturer, Linjär algebra II och Grundläggande topologi eller motsvarande.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Algebraiska strukturer
+          code: 1MA007
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Grundläggande topologi
+          code: 1MA358
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp inklusive Algebraiska strukturer, Linjär algebra II och Grundläggande topologi
+    eller motsvarande. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för begreppen deriverbar mångfald, vektorfält och Lieparentes;
+
+    - förklara begreppen topologisk grupp och Liegrupp och ge exempel på sådana grupper;
+
+    - använda Baker-Campbell-Hausdorffs formel;
+
+    - beskriva Liealgebran till en given Liegrupp;
+
+    - översätta egenskaper hos Liealgebran till egenskaper för den tillhörande Liegruppen;
+
+    - definiera begreppen nilpotent, lösbar och halvenkel Liegrupp och exemplifiera dem;
+
+    - förklara sambandet mellan å ena sidan allmänna Liegrupper och å andra sidan nilpotenta, lösbara och halvenkla Liegrupper.
+  content: Deriverbara mångfalder och Liegrupper, i synnerhet slutna undergrupper till reella och komplexa
+    allmänna linjära grupper. Klassiska familjer av enkelt sammanhängande kompakta grupper. Vektorfält
+    och Liealgebra till en Liegrupp, exponentialfunktionen, Baker-Campbell-Hausdorffs formel. Samband
+    mellan Liegrupper och den tillhörande Liealgebran. Nilpotenta, lösbara och halvenkla Liegrupper. Representationer
+    av Liegrupper.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38313
+  sha256: d2a81b7ce861c144396502dd6af02065b018dd1b930ad346aa81b5964f10a65b
+  id: '38313'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.664
+      decision: provisional
+      reasons:
+      - score 0.664 < 0.85 (residual_ratio 0.19)

@@ -1,0 +1,99 @@
+course: 2NE814
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Macroeconomic Theory
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2019-05-14'
+prerequisites:
+  text: |-
+    A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised university.
+
+    Also required is 60 credits in economics and 15 credits in statistics (or closely related subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised university.
+
+    Also required is 60 credits in economics and 15 credits in statistics (or closely related subject).
+  learning_outcomes: After completing the course, the student is expected to be able to conduct advanced
+    and independent analyses of important real world macroeconomic issues.
+  content: 'The course covers four major areas: (i) economic growth, (ii) fiscal policy, (iii) monetary
+    policy, (iv) the open economy. Questions addressed include the following: Why are some countries richer
+    than others? What is the role of fiscal and monetary policy and how can policy affect economic fluctuations?
+    How do trade and international financial markets affect the macro economy and what is the role of
+    policy and exchange rates in the open economy?'
+  instruction: The course material will be presented in lectures.
+  assessment: The course will be concluded by a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42881
+  sha256: 30d6696a1f5b312b7e4b731cef22e73da9263373b62ba3fc792875adce5e2def
+  id: '42881'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

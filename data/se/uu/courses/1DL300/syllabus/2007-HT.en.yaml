@@ -1,0 +1,86 @@
+course: 1DL300
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Database Design I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Sociotechnical Systems
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2007-03-15'
+prerequisites:
+  text: Mathematics 15 credits and Computer Science 22.5 credits including basic programming, data structures
+    and basic logic.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: and Computer Science 22
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+sections:
+  entry_requirements: Mathematics 15 credits and Computer Science 22.5 credits including basic programming,
+    data structures and basic logic.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=12140
+  sha256: aeb3ef405fdc76d002273e3f61cb9ab5a41b60c7dfe57d55823e65980c1844dd
+  id: '12140'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

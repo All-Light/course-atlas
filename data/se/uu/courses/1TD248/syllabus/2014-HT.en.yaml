@@ -1,0 +1,119 @@
+course: 1TD248
+institution: uu
+lang: en
+valid_from: 2014-HT
+title: Applied Scientific Computing
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computational Science
+    progression: A1F
+  - field: Computer Science
+    progression: A1F
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2014-06-03'
+learning_outcomes:
+- id: LO1
+  text: describe how 3D geometry is represented and how computational meshes are generated in a computer
+- id: LO2
+  text: describe, propose and argue for suitable mathematical models in fluid mechanics
+- id: LO3
+  text: describe, propose and argue for suitable numerical methods to compute the solutions to these mathematical
+    models
+- id: LO4
+  text: choose suitable software tools to solve these problems
+- id: LO5
+  text: generate computational meshes and handle advanced software, pre and post processing
+- id: LO6
+  text: evaluate simulation results based on the mathematical and numerical theory and identify possible
+    shortcomings in the results
+- id: LO7
+  text: interpret computed solutions
+modules:
+- name: Written exam
+  credits: 2.0
+- name: Assignments
+  credits: 3.0
+prerequisites:
+  text: 120 credits of which vector analysis, linear algebra, Computer programming II and Scientific Computing
+    III or the equivalent is included.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: of which vector analysis
+      - any_of:
+        - kind: course
+          title: Computer programming II
+          code: 1TD722
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits of which vector analysis, linear algebra, Computer programming II and
+    Scientific Computing III or the equivalent is included.
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    - describe how 3D geometry is represented and how computational meshes are generated in a computer,
+    - describe, propose and argue for suitable mathematical models in fluid mechanics,
+    - describe, propose and argue for suitable numerical methods to compute the solutions to these mathematical models,
+    - choose suitable software tools to solve these problems,
+    - generate computational meshes and handle advanced software, pre and post processing,
+    - evaluate simulation results based on the mathematical and numerical theory and identify possible shortcomings in the results,
+    - interpret computed solutions.
+  content: The contents are related to the area of computational fluid dynamics. The contents include
+    mesh generation and interfaces to computer aided design (CAD), practical aspects of finite element
+    methods (FEM) and finite volume methods (FVM) in the computational fluid dynamics area, choice of
+    mathematical models, such as turbulence models. Solution to systems of nonlinear equations, visualisation
+    and post-processing.
+  instruction: Lectures, laboratory work and assignments.
+  assessment: Written exam (2 credits) and assignments (3 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=29713
+  sha256: 6e72e6196bc9c997072538b0d8b4b5cec654f2b472e777fba4466beeeda33ee3
+  id: '29713'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.476
+      decision: review
+      reasons:
+      - score 0.476 < 0.85 (residual_ratio 0.316)

@@ -1,0 +1,100 @@
+course: 1MA041
+institution: uu
+lang: sv
+valid_from: 2007-HT
+variant: 2
+title: Finansiell matematik II
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: kunna konstruera modeller för prissättning av finansiella derivat
+- id: LO2
+  text: kunna prissätta enkla finansiella derivat med riskneutral värdering
+- id: LO3
+  text: kunna presentera finansiella modeller och prissättning för olika användare av finansiella instrument
+- id: LO4
+  text: kunna använda stokastisk kalkyl inom olika tillämpningsområden
+- id: LO5
+  text: känna till Feynman–Kacs representationsformel och kunna använda den för att hitta lösningar till
+    paraboliska partiella differentialekvationer
+prerequisites:
+  text: Kandidatexamen samt Finans I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen samt Finans I
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - kunna konstruera modeller för prissättning av finansiella derivat;
+
+    - kunna prissätta enkla finansiella derivat med riskneutral värdering;
+
+    - kunna presentera finansiella modeller och prissättning för olika användare av finansiella instrument;
+
+    - kunna använda stokastisk kalkyl inom olika tillämpningsområden;
+
+    - känna till Feynman–Kacs representationsformel och kunna använda den för att hitta lösningar till paraboliska partiella differentialekvationer.
+  content: Diffusionsprocesser, stokastisk integration och Itos formel. Arbitrageteori i kontinuerlig
+    tid. Black–Scholes ekvation för prissättning av finansiella instrument. Feynman–Kacs representationsformel.
+    Riskneutral värdering och hedging. Fullständiga och icke fullständiga marknader. Tillämpningar på
+    finansiella instrument såsom optioner, forwards, futures, swaps och ränte- och valutaderivat.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt och eventuellt muntligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter
+    under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14380
+  sha256: 0f485aae358653bccefa58aba7d5c2241bcfca78c90344275398c1bff20d7a5d
+  id: '14380'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,122 @@
+course: 2AD332
+institution: uu
+lang: sv
+valid_from: 2009-HT
+title: Data mining och data warehousing
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Data- och systemvetenskap
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2009-06-05'
+learning_outcomes:
+- id: LO1
+  text: ha en djupare förståelse av databassystem och sådana systems underliggande teori för att kunna
+    förbättra beslutsprocesser
+- id: LO2
+  text: förstå teknologin för "data warehousing"
+- id: LO3
+  text: förstå begrepp och tekniker inom "data mining"
+- id: LO4
+  text: kunna utveckla applikationer för högre ordningens databassystem
+prerequisites:
+  text: Data- och systemvetenskap 52,5 hp eller motsvarande, varav minst 7,5 hp databaser
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+        - kind: credits
+          min: 7.5
+          field: databaser
+    equivalent_ok: true
+sections:
+  entry_requirements: Data- och systemvetenskap 52,5 hp eller motsvarande, varav minst 7,5 hp databaser
+  learning_outcomes: |-
+    Studenten ska efter genomgången kurs
+
+    - ha en djupare förståelse av databassystem och sådana systems underliggande teori för att kunna förbättra beslutsprocesser
+
+    - förstå teknologin för "data warehousing"
+
+    - förstå begrepp och tekniker inom "data mining"
+
+    - kunna utveckla applikationer för högre ordningens databassystem
+  content: |-
+    Koncept inom "data warehousing"
+
+    Jämförelse mellan databaser och "data warehouses"
+
+    "Data Warehousing"-system och komponenter
+
+    Data Warehousing system and components
+
+    Processfunktioner för datatransformation
+
+    "Online analytical processing" (OLAP) och OLAP-verktyg
+
+    Applikationer inom "data warehousing"
+
+    Koncept och tekniker inom "data mining"
+
+    Klassificering
+
+    Associationsanalys
+
+    Klusteranalys
+
+    Sökning efter avvikelser
+
+    Webb-mining
+
+    Applikationer inom "data mining"
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Tentamen, inlämningsuppgifter och laborationer.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12376
+  sha256: 7bf5f2060c81f3890dccb795bfe8bdc561650ab2f61e0d09ffca8e4c8ebd0f7a
+  id: '12376'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

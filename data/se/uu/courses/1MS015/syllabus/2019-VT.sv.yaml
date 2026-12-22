@@ -1,0 +1,106 @@
+course: 1MS015
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Livförsäkringsmatematik
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: kunna redogöra för viktiga frågeställningar av matematisk, statistisk och ekonomisk natur inom
+    livförsäkringsrörelse
+- id: LO2
+  text: kunna redogöra för grundläggande metoder inom livförsäkringsmatematiken
+- id: LO3
+  text: kunna utföra försäkringstekniska beräkningar, samt tolka, värdera och presentera erhållna resultat
+prerequisites:
+  text: 120 hp inklusive kursen Markovprocesser. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Markovprocesser
+          code: 1MS012
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive kursen Markovprocesser. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - kunna redogöra för viktiga frågeställningar av matematisk, statistisk och ekonomisk natur inom livförsäkringsrörelse;
+
+    - kunna redogöra för grundläggande metoder inom livförsäkringsmatematiken;
+
+    - kunna utföra försäkringstekniska beräkningar, samt tolka, värdera och presentera erhållna resultat.
+  content: Den sannolikhetsteoretiska grunden för livförsäkring. Statistisk analys av livslängd och dödlighet.
+    Beräkning av premier och premiereserv. Grunder och belastningar. Ändring och återbäring.
+  instruction: Föreläsningar och räkneövningar. I räkneövningarna ingår simulering av praktikfall på dator
+    varvid aktiv medverkan av deltagarna förutsätts. Kursen är identisk med kursen Livförsäkringsmatematik
+    1 vid Stockholms universitet och all undervisning äger rum i Stockholm.
+  assessment: |-
+    Skriftligt och eventuellt muntligt prov vid kursens slut. Dessutom krävs godkända laborationer och inlämningsuppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen ges inom aktuarieprogrammet vid Stockholms universitet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38315
+  sha256: 4e368fc37da68648d2a193531e9abf309d7a6102cf7ec8140059631a615f430e
+  id: '38315'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

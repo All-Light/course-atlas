@@ -1,0 +1,160 @@
+course: 3DR405
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Nuclide Diagnostics and Therapy
+credits: 12.0
+level:
+  cycle: second
+  main_fields:
+  - field: Medical Nuclide Techniques
+    progression: A1F
+grading: U-G
+decision:
+  'on': '2007-08-22'
+prerequisites:
+  text: |-
+    The courses Radiation Protection and Medical Effects, 4 credit points/6 credits (6 ECTS credits), Nuclide Production and Radiochemistry, 6 credit points/9 credits (9 ECTS credits) and Detection Techniques and Dosimetry, 8 credit points/12 credits (12 ECTS credits) or corresponding and:
+
+    1) Accepted participant in the Master programme in Medical Nuclide Techniques
+
+    --or--
+
+    2) University degree (BSc or MSc) after at least three years of study (minimum 120 credit points/180 credits or 180 ECTS credits) in life sciences (e.g. physics, radiophysics, chemistry or biology), medicine, pharmacy, nursing, or other relevant University education.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Radiation Protection and Medical Effects
+          code: 3DR401
+        - kind: credits
+          min: 6.0
+          field: credits
+      - any_of:
+        - kind: course
+          title: Nuclide Production and Radiochemistry
+          code: 3DR402
+        - kind: credits
+          min: 9.0
+          field: credits
+      - any_of:
+        - kind: course
+          title: Detection Techniques and Dosimetry
+          code: 3DR403
+        - kind: credits
+          min: 12.0
+          field: credits
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: or 180 ECTS credits
+sections:
+  entry_requirements: |-
+    The courses Radiation Protection and Medical Effects, 4 credit points/6 credits (6 ECTS credits), Nuclide Production and Radiochemistry, 6 credit points/9 credits (9 ECTS credits) and Detection Techniques and Dosimetry, 8 credit points/12 credits (12 ECTS credits) or corresponding and:
+
+    1) Accepted participant in the Master programme in Medical Nuclide Techniques
+
+    --or--
+
+    2) University degree (BSc or MSc) after at least three years of study (minimum 120 credit points/180 credits or 180 ECTS credits) in life sciences (e.g. physics, radiophysics, chemistry or biology), medicine, pharmacy, nursing, or other relevant University education.
+  learning_outcomes: |-
+    The course applies knowledge from the courses Radiation Protection and Medical Effects, 4 p (6 ECTS credits), Nuclide Production and Radiochemistry, 6 p (9 ECTS credits) and Detection Techniques and Dosimetry, 8 p (12 ECTS credits) and prepares for further studies within the program. The goal is to give knowledge on the use of radiolabelled tracers for medical diagnostics, imaging, pharmacology and as support for surgery, immuno- and gene therapy. The course describes the routine and experimental applications with a focus on gamma cameras and PET-techniques. The goal is also to give knowledge on radionuclide-based therapy of tumours. After passed course it is expected that the student can:
+
+    -describe and explain the principles of radionuclide-based pharmacokinetics, diagnostics and imaging for analysis of experimental research and for clinical analysis of disease
+
+    -understand and be able to explain the knowledge that is gained with radionuclide-based pharmacokinetics, diagnostics and imaging
+
+    -plan, and together with the experimentalist or the clinical physician, carry out radionuclide based pharmacokinetics, diagnostics and imaging
+
+    -analyse and interpret results from radionuclide based investigations, in collaboration with the experimentalist or the clinical physician
+
+    -give advices how to design radionuclide-based pharmacokinetics, diagnostics and imaging as support for surgery, immuno- and gene therapy
+
+    -describe and explain the principles of radionuclide-based therapy of tumours
+
+    -understand how radiation doses are calculated in radionuclide-based therapy of tumours
+  content: |-
+    -Analysis of pharmacokinetics and compound biodistribution
+
+    -Molecular imaging in physiology, pharmacology and oncology
+
+    -Cardiology (perfusion, viability, function)
+
+    -Studies of lung (function, inflammation, tumour)
+
+    -Neurology and radiolabelled tracers for neuropharmacology
+
+    -Gastroenterology (function, inflammation and bleeding)
+
+    -General aspects on Endocrinology, Nephrology and Oncology
+
+    -Radionuclide based diagnostics and imaging as support for surgery, immuno- and gene therapy
+
+    -Radiolabelled tracers and development of new drugs
+
+    -Developmental trends in diagnostics and imaging
+
+    -Radioactive nuclides for diagnostics and therapy
+
+    -Tumours suitable for treatment with nuclides
+
+    -Biological, physical and chemical effects and radiation sensitivity
+
+    -Targeting principles: tumour targets and targeting agents
+
+    -Pharmacokinetics and cellular processing of targeting agents
+
+    -Radionuclide therapy in clinics: well-tried methods and new ideas
+  instruction: 2-4 hours lectures per day. Course-specific web site information and education material.
+    Study visits and seminars. Student seminars on selected literature.
+  assessment: Presence during at least 80% when invited lectures are given, written examination at the
+    end of the course and presentation of selected literature. The presence at invited lectures, the course
+    examination and the selected seminar must all be passed. The grades "Pass" or "Fail" are given.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=10720
+  sha256: 32e275505e7cc09f0400b609d0fc5ee4ce9c4ec3724204af54648b73732c01bc
+  id: '10720'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.273
+      decision: review
+      reasons:
+      - score 0.273 < 0.85 (residual_ratio 0.451)

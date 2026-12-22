@@ -1,0 +1,95 @@
+course: 1BG218
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Yrkespraktik i biologi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: ge exempel på hur arbete med biologisk anknytning organiseras och bedrivs
+- id: LO2
+  text: redovisa en fördjupad förståelse av tidigare genomgången utbildning inom biologi
+- id: LO3
+  text: redogöra för olika perspektiv på biologirelaterat arbete
+prerequisites:
+  text: För tillträde till kursen krävs basblocket i biologi 80 hp, inom Naturvetarprogrammet, eller motsvarande.
+    För antagning krävs av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: För tillträde till kursen krävs basblocket i biologi
+          unresolved: true
+          credits: 80.0
+    equivalent_ok: true
+sections:
+  entry_requirements: För tillträde till kursen krävs basblocket i biologi 80 hp, inom Naturvetarprogrammet,
+    eller motsvarande. För antagning krävs av institutionen godkänd projektplan.
+  learning_outcomes: |-
+    Efter kursen ska studenten ha erfarenhet av för utbildningen relevant yrkesverksamhet. Efter godkänd kurs ska studenten kunna:
+
+    - ge exempel på hur arbete med biologisk anknytning organiseras och bedrivs
+    - redovisa en fördjupad förståelse av tidigare genomgången utbildning inom biologi
+    - redogöra för olika perspektiv på biologirelaterat arbete
+  content: . Studenten deltar i den ordinarie verksamheten inom företag, på myndighet eller organisation.
+    Under handledning ska studenten under överinseende eller självständigt delta i arbete som är relevant
+    för den aktuella utbildningen. Innan arbetet påbörjas ska praktikplatsen, handledaren på praktikplatsen
+    och praktikplanen godkännas. Studenten är själv ansvarig för att anskaffa lämplig praktikplats.
+  instruction: . Undervisning ges genom en introduktion följt av individuell handledning på arbetsplatsen.
+  assessment: |-
+    Kontinuerlig skriftlig redovisning av arbetet samt skriftlig och muntlig rapport vid kursens slut.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39551
+  sha256: fd9f5b9769516627fc8fd5f337dc80935f3243b3a413dc06caa382aad1af7e1f
+  id: '39551'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

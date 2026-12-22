@@ -1,0 +1,94 @@
+course: 5LN321
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Lingvistik I
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Lingvistik
+    progression: G1N
+grading: U-G
+decision:
+  by: Programkommittén för logopedprogrammet
+  'on': '2007-05-21'
+prerequisites:
+  text: Inom programmet gäller generella regler fastställda av medicinska fakultetens grundutbildningskommitté
+    (se utbildningsplanen).
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Inom programmet gäller generella regler fastställda av medicinska fakultetens grundutbildningskommitté
+    (se utbildningsplanen).
+  learning_outcomes: |-
+    Kursen syftar till att ge:
+
+    ? en introduktion till ämnet lingvistik och en översikt över dess delområden
+
+    ? en introduktion till teorier om språkets sociala och psykologiska funktioner
+
+    ? en introduktion till grammatisk begreppsapparat och grammatisk analys med utgångspunkt i svenskans grammatik
+
+    ? förmåga att använda dator för att analysera texter (korpusar) grammatiskt
+  content: |-
+    Språkets funktion socialt och psykologiskt. Teorier och analysmodeller för språklig kommunikation i tal och skrift. Språklig interaktion. Icke-verbal kommunikation. Språklig variation. Språkpolitik. Produktion, perception och tillägnande av språk. Flerspråkighet.
+
+    En introduktion till grammatisk begreppsapparat och grammatisk analys som grund för beskrivning av svenska och andra språk. Morfologi: ordböjning och ordbildning. Syntax.
+
+    Datorstödda interaktiva övningar att grammatiskt analysera texter i en textkorpus.
+  instruction: |-
+    Undervisningen sker i form av föreläsningar, seminarier/gruppövningar, laborationer, litteraturuppgifter med redovisningar. Webbaserat stödsystem för underviningen i grammatik.
+
+    Obligatoriska moment:
+
+    Gruppövningar, laborationer och redovisningar av litteraturuppgifter.
+  assessment: |-
+    Individuell, skriftlig examination sker som avslutning på kursen. För godkänd kurs krävs, förutom godkänt prov, godkänt resultat på obligatoriska moment.
+
+    Efter överenskommelse med studierektor eller betygsbestämmande lärare anordnas omtentamen. Komplettering av obligatoriska moment sker efter överenskommelse med kursansvarig lärare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11056
+  sha256: 78d37148b6873aaf202a17cf5481e5f77d11230bcd98bf344e86a335d9b0bdac
+  id: '11056'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.667)

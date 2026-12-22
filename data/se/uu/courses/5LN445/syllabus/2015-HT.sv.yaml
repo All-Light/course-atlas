@@ -1,0 +1,97 @@
+course: 5LN445
+institution: uu
+lang: sv
+valid_from: 2015-HT
+title: Matematik för språkteknologer
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Språkteknologi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2015-09-18'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och tillämpa grundläggande mängdteoretiska begrepp såsom delmängd, snitt, union,
+    relation och funktion
+- id: LO2
+  text: redogöra för och tillämpa grundläggande grafteoretiska begrepp såsom riktade och oriktade grafer
+    och träd
+- id: LO3
+  text: redogöra för och tillämpa grundläggande begrepp i sannolikhetsteori såsom enkel och betingad sannolikhet,
+    Bayes lag och lagen om total sannolikhet
+- id: LO4
+  text: redogöra för och tillämpa grundläggande statistiska begrepp såsom stickprov, skattning och hypotestestning
+prerequisites:
+  text: Introduktion till datateknik för språkvetare, 7,5 hp, eller vad som krävs för antagning till Masterprogram
+    i språkteknologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till datateknik för språkvetare
+          unresolved: true
+          credits: 7.5
+        - kind: course
+          title: språkteknologi
+          code: 5LN710
+sections:
+  entry_requirements: Introduktion till datateknik för språkvetare, 7,5 hp, eller vad som krävs för antagning
+    till Masterprogram i språkteknologi.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    - redogöra för och tillämpa grundläggande mängdteoretiska begrepp såsom delmängd, snitt, union, relation och funktion;
+    - redogöra för och tillämpa grundläggande grafteoretiska begrepp såsom riktade och oriktade grafer och träd;
+    - redogöra för och tillämpa grundläggande begrepp i sannolikhetsteori såsom enkel och betingad sannolikhet, Bayes lag och lagen om total sannolikhet;
+    - redogöra för och tillämpa grundläggande statistiska begrepp såsom stickprov, skattning och hypotestestning.
+  content: Se målen.
+  instruction: Lektioner och övningar.
+  assessment: Kursen examineras med hjälp av ett antal skriftliga prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31862
+  sha256: bec77c1ba048edfeb6619621734573bcfddd697ebc24aa9f260299370b13f086
+  id: '31862'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.337
+      decision: review
+      reasons:
+      - score 0.337 < 0.85 (residual_ratio 0.375)

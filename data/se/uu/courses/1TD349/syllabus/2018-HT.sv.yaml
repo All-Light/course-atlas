@@ -1,0 +1,134 @@
+course: 1TD349
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Introduktion till programmering, beräkningsvetenskap och statistik
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-03-06'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och utföra uppgifter som kräver kännedom om nyckelbegrepp inom beräkningsvetenskap
+    och statistik
+- id: LO2
+  text: beskriva och använda de algoritmer och metoder som ingår i kursen
+- id: LO3
+  text: undersöka egenskaper hos beräkningsalgoritmer, matematiska och statistiska modeller med hjälp
+    av de analysförfaranden som ingår i kursen
+- id: LO4
+  text: tillämpa grundläggande försöksplaneringsteknik
+- id: LO5
+  text: lösa mindre beräkningsproblem på ett strukturerart sätt (lösa problemet stegvis genom att dela
+    upp i delproblem) och implementera i Matlab
+- id: LO6
+  text: skriva program i C för att lösa vetenskapliga problem inom biologi och beräkningsområdena
+modules:
+- name: Del 1
+  credits: 3.0
+- name: Del 2
+  credits: 4.0
+- name: Del 3
+  credits: 3.0
+prerequisites:
+  text: Kandidatexamen inklusive 15 hp matematik och statistik samt 45 hp biologi varav 30 hp i molekylärbiologi,
+    cellbiologi, evolution och/eller genetik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: molekylärbiologi
+      - any_of:
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: genetik
+          code: 1BG604
+sections:
+  entry_requirements: Kandidatexamen inklusive 15 hp matematik och statistik samt 45 hp biologi varav
+    30 hp i molekylärbiologi, cellbiologi, evolution och/eller genetik.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för och utföra uppgifter som kräver kännedom om nyckelbegrepp inom beräkningsvetenskap och statistik;
+    - beskriva och använda de algoritmer och metoder som ingår i kursen;
+    - undersöka egenskaper hos beräkningsalgoritmer, matematiska och statistiska modeller med hjälp av de analysförfaranden som ingår i kursen;
+    - tillämpa grundläggande försöksplaneringsteknik;
+    - lösa mindre beräkningsproblem på ett strukturerart sätt (lösa problemet stegvis genom att dela upp i delproblem) och implementera i Matlab;
+    - skriva program i C för att lösa vetenskapliga problem inom biologi och beräkningsområdena;
+  content: |-
+    Kursen består av tre delar: beräkningsvetenskap och grundläggande programmering, statistik och multivariat analys, programmering i C.
+
+    Del 1 (3 hp): Matriser, vektorer och lösning av linjära ekvationsstem med LU-faktorisering, numerisk lösning av integraler, Introduktion till Monte Carlometoder. Användning av Matlab och grunderna i programmering, t ex programmeringsstrukturer (if, for, while) och funktioner.
+
+    Del 2 (4 hp): Statistik och multivarat analys: Grunderna i statistik (fördelningar, väntevärde, varians, standardavvikelse etc.). Principalkomponentanalys. Prediktiv multivariat analys.
+
+    Del 3 (3 hp): Programmering: Programmering, testning och debugging i C. Datatyper, reguljära uttryck, funktioner och moduler. Innehållet och upplägget är i hög grad tillämpningsdrivet där problem inom biologi används i uppgifter och inlämninsuppgifter.
+  instruction: Föreläsningar och lektioner, laborationer, inlämningsuppgifter.
+  assessment: Skriftliga prov (del 1 och del 2). Inlämningsuppgifter (del 1, del 2 och del 3).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35909
+  sha256: a17be103f5b1a0e5a7f1720b1d1e42c76f357bb2b9fca919e8b2351263affc4a
+  id: '35909'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.733
+      decision: provisional
+      reasons:
+      - score 0.733 < 0.85 (residual_ratio 0.111)

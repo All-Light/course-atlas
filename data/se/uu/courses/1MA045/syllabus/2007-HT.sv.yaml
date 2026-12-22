@@ -1,0 +1,95 @@
+course: 1MA045
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Fördjupningskurs i matematik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade kunskaper inom ett avgränsat område av matematik eller något matematiskt tillämpningsområde
+- id: LO2
+  text: ha fått en introduktion till ett aktuellt forskningsområde i matematik
+- id: LO3
+  text: självständigt kunna orientera sig avseende litteratur och problemställningar inom området
+- id: LO4
+  text: kunna förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde
+    av matematik
+prerequisites:
+  text: Kandidatexamen samt 30 högskolepoäng matematik på avancerad nivå
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik på avancerad nivå
+sections:
+  entry_requirements: Kandidatexamen samt 30 högskolepoäng matematik på avancerad nivå
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten
+
+    - ha fördjupade kunskaper inom ett avgränsat område av matematik eller något matematiskt tillämpningsområde;
+
+    - ha fått en introduktion till ett aktuellt forskningsområde i matematik;
+
+    - självständigt kunna orientera sig avseende litteratur och problemställningar inom området;
+
+    - kunna förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde av matematik.
+  content: Kursens innehåll varierar från ett tillfälle till ett annat.
+  instruction: Föreläsningar och seminarier.
+  assessment: Inlämningsuppgifter, muntlig presentation i seminarieform.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10233
+  sha256: c34489dcf82f2d474cd3bef2a67948e00fc3d6055a280afa317f93dd459c71e8
+  id: '10233'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

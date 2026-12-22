@@ -1,0 +1,133 @@
+course: 1KB265
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Avancerad materialsyntes
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2022-10-05'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika syntesprincipers möjligheter och begränsningar
+- id: LO2
+  text: argumentera för valet av lösning till ett visst syntesproblem med hänsyn till randvillkor
+- id: LO3
+  text: redogöra för olika ugnskonstruktioner inkl. temperaturmätningsprinciper
+- id: LO4
+  text: kritiskt läsa och analysera vetenskapliga artiklar inom materialkemiområdet
+- id: LO5
+  text: planera för praktiskt utförande av anvisat syntesprojekt och utföra det under begränsad handledning
+- id: LO6
+  text: i tal och skrift redovisa det egna syntesarbetet inklusive karakteriseringsaspekter och riskanalys
+- id: LO7
+  text: kritiskt bedöma och diskutera andras förslag och arbeten vid seminarier och redovisningar
+modules:
+- name: 'Obligatoria: Seminarier'
+  credits: 2.0
+- name: Utförande av och muntlig och skriftlig redogörelse för projekten med intern opposition
+  credits: 3.0
+prerequisites:
+  text: Fasta tillståndets kemi, Materialkemi 10 hp, Materialtillverkning II, Ytavbildning, samt genomgången
+    kurs i Yt- och materialanalys. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets kemi
+          code: 1KB211
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+          - 1KB254
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Ytavbildning
+          code: 1TM144
+      - any_of:
+        - kind: course
+          title: Yt- och materialanalys
+          code: 1TM146
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Fasta tillståndets kemi, Materialkemi 10 hp, Materialtillverkning II, Ytavbildning,
+    samt genomgången kurs i Yt- och materialanalys. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - redogöra för olika syntesprincipers möjligheter och begränsningar
+    - argumentera för valet av lösning till ett visst syntesproblem med hänsyn till randvillkor
+    - redogöra för olika ugnskonstruktioner inkl. temperaturmätningsprinciper
+    - kritiskt läsa och analysera vetenskapliga artiklar inom materialkemiområdet
+    - planera för praktiskt utförande av anvisat syntesprojekt och utföra det under begränsad handledning
+    - i tal och skrift redovisa det egna syntesarbetet inklusive karakteriseringsaspekter och riskanalys
+    - kritiskt bedöma och diskutera andras förslag och arbeten vid seminarier och redovisningar
+  content: Planering och genomförande av syntesuppdrag att redovisas i projektform. Ugnsteknik och temperaturmätning.
+    Rietveldanalys av pulverdiffraktogram.
+  instruction: Föreläsningar, seminarier, självplanerade laborationer (projekt).
+  assessment: |-
+    Obligatoria: Seminarier (2 hp); Utförande av och muntlig och skriftlig redogörelse för projekten med intern opposition (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=47874
+  sha256: 82e7d447cef5e1f9658adc6875fe81539f8683b5b5d279af561ba59dd7a312d1
+  id: '47874'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.525
+      decision: review
+      reasons:
+      - score 0.525 < 0.85 (residual_ratio 0.25)

@@ -1,0 +1,118 @@
+course: 1MS011
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Fördjupningskurs i matematisk statistik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade kunskaper inom ett avgränsat område av sannolikhetsteori, statistik eller något
+    tillämpningsområde av matematisk statistik
+- id: LO2
+  text: ha fått en introduktion till ett aktuellt forskningsområde i matematisk statistik
+- id: LO3
+  text: självständigt kunna orientera sig avseende litteratur och problemställningar inom området
+- id: LO4
+  text: kunna förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde
+    av den matematiska statistiken
+prerequisites:
+  text: 120 hp samt Matematisk statistik eller motsvarande. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Matematisk statistik
+          code: 1MS013
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp samt Matematisk statistik eller motsvarande. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - ha fördjupade kunskaper inom ett avgränsat område av sannolikhetsteori, statistik eller något tillämpningsområde av matematisk statistik;
+
+    - ha fått en introduktion till ett aktuellt forskningsområde i matematisk statistik;
+
+    - självständigt kunna orientera sig avseende litteratur och problemställningar inom området;
+
+    - kunna förbereda och genomföra en muntlig presentation i seminareformat över ett modernt delområde av den matematiska statistiken.
+  content: |-
+    Kursens innehåll varierar från ett tillfälle till ett annat. Exempel på kurstema:
+
+    - Nätverks- och köteori
+
+    - Asymptotisk statistik
+
+    - Riskanalys
+
+    - Överlevnadsanalys med medicinska tillämpningar
+
+    - Brownsk rörelse
+  instruction: Föreläsningar och seminarier.
+  assessment: |-
+    Inlämningsuppgifter, muntlig presentation i seminarieform.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38302
+  sha256: 24647880d55282677d91b4dc81287d7c3f332434a0d856e57b20e13b6131120f
+  id: '38302'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

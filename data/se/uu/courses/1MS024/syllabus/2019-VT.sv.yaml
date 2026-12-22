@@ -1,0 +1,111 @@
+course: 1MS024
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Stokastiska processer med tillämpningar
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för teorin för stokastiska processer, baserat på sannolikhetsteori och matematisk analys
+- id: LO2
+  text: redogöra för stokastiska processer i egenskap av slumpmässiga funktioner och därtill relaterade
+    fördelningsegenskaper
+- id: LO3
+  text: använda teorin inom olika tillämpningsområden
+- id: LO4
+  text: formulera centrala satser om stokastiska processer samt beskriva deras bevis
+- id: LO5
+  text: redogöra för olika stokastiska processer med diskret eller kontinuerlig parameter
+prerequisites:
+  text: 120 hp och kursen Matematisk statistik, 15 hp. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Matematisk statistik
+          code: 1MS013
+          credits: 15.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp och kursen Matematisk statistik, 15 hp. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för teorin för stokastiska processer, baserat på sannolikhetsteori och matematisk analys;
+    - redogöra för stokastiska processer i egenskap av slumpmässiga funktioner och därtill relaterade fördelningsegenskaper;
+    - använda teorin inom olika tillämpningsområden;
+    - formulera centrala satser om stokastiska processer samt beskriva deras bevis;
+    - redogöra för olika stokastiska processer med diskret eller kontinuerlig parameter.
+  content: 'Sannolikhetsteori: oberoende och koppling, betingning och gränsvärdessatser. Översikt av begrepp
+    från matematisk analys. Stokastiska processer i allmänhet. Stokastisk rekursion och Markovkedjor i
+    diskret och kontinuerlig tid. Poissonsprocesser. Martingaler. Förnyelseteori och slumpvandringar.
+    Reversibla kedjor, grafer och kretsar. Exempel från fysik, biologi, finansiell teori och ingenjörsvetenskap.
+    Inledning till Brownsk rörelse. Särskilda klasser av stokastiska processer'
+  instruction: Föreläsningar och räkneövningar. Inlämningsuppgifter.
+  assessment: |-
+    Skriftlig sluttentamen.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38361
+  sha256: ee745d002abcf1e661a28e7b2b9a65b40db82719a79ea28247ffa24b2879bd97
+  id: '38361'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

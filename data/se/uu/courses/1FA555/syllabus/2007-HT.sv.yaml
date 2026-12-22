@@ -1,0 +1,87 @@
+course: 1FA555
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Synkrotronstrålning
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+prerequisites:
+  text: Kandidat i fysik. Kurs i elektromagnetisk fältteori rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: elektromagnetisk fältteori
+          code: 1FA252
+sections:
+  entry_requirements: Kandidat i fysik. Kurs i elektromagnetisk fältteori rekommenderas.
+  learning_outcomes: |-
+    Kursen skall förbereda för praktiskt användande av, samt ge teoretiska baskunskaper om, moderna synkrotronljuskällor och frielektronlasrar som utsänder elektromagnetisk strålning från elektroner med en hastighet nära ljusets. Strålningens egenskaper såsom vinkelfördelning, energifördelning, briljans, polarisation, tidsstruktur och koherens från så kallade insättningselement i lagringsringar; undulatorer och wigglare och dess grundläggande egenskaper gås igenom. Optiska konstanter i absorption, reflektion och transmission uppskattas och beräknas i samband med röntgenoptiska komponenter (gitter och speglar) i monokromatorer och strålrör. Den grundläggande fysiken i nästa generations frielektronlasrar behandlas i samband med olika tillämpningar av femto-sekund korta röntgenpulser. Experimentella metoder för att detektera fotoner och elektroner som respons på röntgenbestrålningen diskuteras inom olika verksamhetsfält.
+
+    Efter fullgjord kurs skall studenten kunna göra uppskattningar och enklare beräkningar av röntgenstrålningens egenskaper från insättningselement för synkrotronljusexperiment. Studenten skall dessutom kunna redogöra för olika experimentella tekniker och mätmetoder för elektronstruktur och kristallografi. För att visa att han/hon förstått ges ett antal inlämningsuppgifter vid lektionstillfällena samt en laborativ del vid MAX-laboratoriet i Lund.
+  content: |-
+    - Strålning från accelererade elektroner vid relativistiska energier: energispektrum, effektfördelning, vinkelberoende.
+    - Synkrotronens uppbyggnad.
+    - Strålningens egenskaper: emittans och briljans, strålningseffekt, tidsstruktur, polarisation. Undulatorer och wigglare. Optik för VUV- och röntgenstrålning. Monokromatorer.
+    - Frielektronlasrars funktion och betydelse.
+    - Synkrotronstrålningstillämpningar inom fysik, kemi, biologi och material- och nanovetenskap.
+  instruction: |-
+    Lektioner, laborationer och handledning till datorbaserade beräkningsuppgifter.
+
+    Laborationer: Undulatorspektrum och synkrotronljusets polarisationsegenskaper. Projektarbete eller essä. Laboration och studiebesök görs vid synkrotronstrålningslaboratoriet MAX-lab i Lund. Deltagande i studiebesök, laborationer och med dessa integrerad undervisning är obligatoriskt.
+  assessment: Inlämningsuppgifter under kursens gång med problem och räkneuppgifter. För godkännande fordras
+    även godkänt laborationsmoment.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10177
+  sha256: 0bd5d8da2c6e8eb859317c19ad13449baa7c5c88e1799bd0c3d7f91fc8e77e01
+  id: '10177'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

@@ -1,0 +1,116 @@
+course: 1MA217
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Dynamical Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-02'
+learning_outcomes:
+- id: LO1
+  text: calculate invariant manifolds and investigate their stability
+- id: LO2
+  text: calculate bifurcation diagrams for families of dynamical systems
+- id: LO3
+  text: account for hyperbolicity, invariant manifolds, homo- and heteroclinic phenomena and structural
+    stability
+- id: LO4
+  text: analyse dynamical systems via symbolic dynamics
+- id: LO5
+  text: describe the structure of some common strange attractors
+modules:
+- name: Written assignments
+  credits: 6.0
+- name: Combined with an oral presentation
+  credits: 4.0
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Participation in Real Analysis. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Real Analysis
+          candidates:
+          - 1MA088
+          - 1MA362
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. Participation in Real Analysis.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - calculate invariant manifolds and investigate their stability,
+    - calculate bifurcation diagrams for families of dynamical systems,
+    - account for hyperbolicity, invariant manifolds, homo- and heteroclinic phenomena and structural stability,
+    - analyse dynamical systems via symbolic dynamics,
+    - describe the structure of some common strange attractors.
+  content: Flows and maps, invariant manifolds, linearisation, stability, phase portraits, Poincaré maps,
+    structural stability, symbolic dynamics, horseshoes and invariant hyperbolic sets, Sharkovsky's theorem,
+    conjugation, bifurcation theory, stable and unstable manifolds, homo- and heteroclinic phenomena,
+    hyperbolicity, chaos and sensitive dependence on initial values, strange attractors.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written assignments (6 credits) combined with an oral presentation (4 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46830
+  sha256: 795bc929f9cd5b64433beb2ff0c9ed03631bc18fd4a41fc4f4062430854b3f6b
+  id: '46830'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.375
+      decision: review
+      reasons:
+      - score 0.375 < 0.85 (residual_ratio 0.35)

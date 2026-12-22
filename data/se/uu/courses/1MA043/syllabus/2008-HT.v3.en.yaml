@@ -1,0 +1,102 @@
+course: 1MA043
+institution: uu
+lang: en
+valid_from: 2008-HT
+variant: 3
+title: Functional Analysis I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2008-11-03'
+learning_outcomes:
+- id: LO1
+  text: use basic functional analytic formalism in normed spaces
+- id: LO2
+  text: use ON-systems and orthogonal projections in Hilbert spaces
+- id: LO3
+  text: solve simple problems about the weak topology
+- id: LO4
+  text: solve simple Hilbert space spectral theory problems
+prerequisites:
+  text: 120 credit points including at least 60 credit points Mathematics and Linear Algebra II and Transform
+    Methods
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Transform Methods
+          code: 1MA034
+sections:
+  entry_requirements: 120 credit points including at least 60 credit points Mathematics and Linear Algebra
+    II and Transform Methods
+  learning_outcomes: |-
+    In order to pass the course (grade 3) the student should be able to
+
+    - use basic functional analytic formalism in normed spaces;
+
+    - use ON-systems and orthogonal projections in Hilbert spaces;
+
+    - solve simple problems about the weak topology;
+
+    - solve simple Hilbert space spectral theory problems.
+  content: 'Topology in metric spaces. Normed spaces. Banach spaces, inner product spaces, Hilbert spaces.
+    Linear maps. Basic functional analytic theorems: Hahn–Banach''s theorem, Banach–Steinhaus'' theorem,
+    the open map and the closed graph theorems. Weak convergence. Operators on Hilbert spaces. Geometry
+    in Hilbert spaces. The spectral theory for compact symmetric operators.'
+  instruction: Lectures and problem solving sessions.
+  assessment: Written and, possibly, oral examination at the end of the course. Moreover, compulsory assignments
+    may be given during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=18014
+  sha256: 4e09b44a48968fff8c5c3df8f2b56f0b5e595deec0bbe8b72b00cb1c852626d5
+  id: '18014'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

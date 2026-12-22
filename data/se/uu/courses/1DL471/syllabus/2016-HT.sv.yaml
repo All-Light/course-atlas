@@ -1,0 +1,123 @@
+course: 1DL471
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Informationshanteringssystem
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-08'
+learning_outcomes:
+- id: LO1
+  text: utvärdera och jämföra olika biotekniska applikationer samt, utifrån tekniska krav, bedöma deras
+    lämplighet i en given kontext
+- id: LO2
+  text: konstruera och implementera en webbaserad bioteknisk applikation inklusive databashanteringssystem,
+    webbserver och gränssnitt
+- id: LO3
+  text: hantera tekniska och domänspecifika aspekter i utvecklingen av applikationen. Väga krav och behov
+    vid applikationsdesign för att kunna välja lämplig teknisk lösning inom givna tekniska begränsningar
+- id: LO4
+  text: använda relevanta verktyg såsom databashanteringssystem, webbserver, klient- och serverbaserade
+    skriptspråk och utvecklingsverktyg för webbapplikationer
+- id: LO5
+  text: planera och genomföra ett strukturerat projektarbete tillsammans med andra studenter så att det
+    kan genomföras inom givna ramar, bidra konstruktivt till arbetet, samt reflektera över och utveckla
+    gruppens samarbete under processen
+- id: LO6
+  text: presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig
+    färdighet
+prerequisites:
+  text: 120 hp inkl. Databasteknik I, 10 hp i programmering, Genomik - experimentella metoder samt en
+    av kurserna Diskret beräkningsbiologi och Algoritmer och datastrukturer I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Databasteknik I
+          candidates:
+          - 1DL300
+          - 1DL301
+        - kind: course
+          title: programmering
+          code: 1DL042
+        - kind: course
+          title: Algoritmer och datastrukturer I
+          code: 1DL210
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: inkl
+sections:
+  entry_requirements: 120 hp inkl. Databasteknik I, 10 hp i programmering, Genomik - experimentella metoder
+    samt en av kurserna Diskret beräkningsbiologi och Algoritmer och datastrukturer I.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - utvärdera och jämföra olika biotekniska applikationer samt, utifrån tekniska krav, bedöma deras lämplighet i en given kontext.
+    - konstruera och implementera en webbaserad bioteknisk applikation inklusive databashanteringssystem, webbserver och gränssnitt.
+    - hantera tekniska och domänspecifika aspekter i utvecklingen av applikationen. Väga krav och behov vid applikationsdesign för att kunna välja lämplig teknisk lösning inom givna tekniska begränsningar.
+    - använda relevanta verktyg såsom databashanteringssystem, webbserver, klient- och serverbaserade skriptspråk och utvecklingsverktyg för webbapplikationer.
+    - planera och genomföra ett strukturerat projektarbete tillsammans med andra studenter så att det kan genomföras inom givna ramar, bidra konstruktivt till arbetet, samt reflektera över och utveckla gruppens samarbete under processen.
+    - presentera och diskutera kursens innehåll muntligt och skriftligt med för utbildningsnivån lämplig färdighet.
+  content: Praktiskt projektarbete vid skapandet av en bioteknisk applikation. Teori och terminologi för
+    biotekniska och webbaserade system. Auditering, arkivering och krav på säkerhet och kvalitetssäkring.
+    Tekniska egenskaper hos biotekniska applikationer. Praktisk användning av databassystem, webservrar
+    och interaktiva webbgränssnitt.
+  instruction: Projektarbete kompletterat med föreläsningar och lektioner samt några gästföreläsningar
+    från industrin.
+  assessment: Muntlig och skriftlig redovisning av uppgifter och projektarbete.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=30691
+  sha256: adbb5afea3ab1859b9b384030c333d864433dee69c1a1d650cc87517e693db54
+  id: '30691'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.543
+      decision: review
+      reasons:
+      - score 0.543 < 0.85 (residual_ratio 0.238)

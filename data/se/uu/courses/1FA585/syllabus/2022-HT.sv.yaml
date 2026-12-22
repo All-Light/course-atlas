@@ -1,0 +1,106 @@
+course: 1FA585
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Täthetsfunktionalteori (DFT) II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för ett typiskt täthetsfunktionalteoriprogram är uppbyggt
+- id: LO2
+  text: redogöra för olika metoder/basset används för att lösa Kohn-Shams ekvationer i olika typer av
+    material/system
+- id: LO3
+  text: avgöra konvergensegenskaperna hos olika typer av basset
+- id: LO4
+  text: tillämpa numerisk kvadratur för att kunna beräkna matriselementen till utbytes-korrelationspotentialen
+- id: LO5
+  text: programmera ett eget DFT program (t.ex. i MATLAB) för självkonsistent beräkning av laddningsdensiteten
+    och totalenergin för några enklare system med passande basset
+prerequisites:
+  text: 120 hp med Täthetsfunktionalteori (DFT) I. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Täthetsfunktionalteori (DFT) I
+          code: 1FA584
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med Täthetsfunktionalteori (DFT) I. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för ett typiskt täthetsfunktionalteoriprogram är uppbyggt.
+    - redogöra för olika metoder/basset används för att lösa Kohn-Shams ekvationer i olika typer av material/system.
+    - avgöra konvergensegenskaperna hos olika typer av basset.
+    - tillämpa numerisk kvadratur för att kunna beräkna matriselementen till utbytes-korrelationspotentialen.
+    - programmera ett eget DFT program (t.ex. i MATLAB) för självkonsistent beräkning av laddningsdensiteten och totalenergin för några enklare system med passande basset.
+  content: Funktionaler, numerisk kvadratur, basset-superpositions-fel, självkonsistens, Hartree-Fock-metoden,
+    the Perdew-Burke-Ernzerhof functional (PBE), local density approximation (LDA), Fockian, täthetsmatris,
+    utbytes-korrelationsenergi/funktional/matris.
+  instruction: Föreläsningar och datorlaborationer.
+  assessment: |-
+    Inlämningsuppgift i form av ett datorprogram.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44992
+  sha256: 303b7a0d88ed7443b899fb50abeefc7d5cc7579d21b0d0a4000b3425ed5aaec0
+  id: '44992'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

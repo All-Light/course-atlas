@@ -1,0 +1,117 @@
+course: 3ME071
+institution: uu
+lang: sv
+valid_from: 2015-VT
+title: Personcentrerad vård vid insulinpumpbehandling och kontinuerlig blodsockermätning
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Medicinsk vetenskap
+    progression: A1F
+  - field: Vårdvetenskap
+    progression: A1F
+grading: U-G
+decision:
+  by: Kommittén för utbildning på grundnivå och avancerad nivå vid medicinska fakulteten
+  'on': '2014-11-03'
+learning_outcomes:
+- id: LO1
+  text: förklara tekniskt och fysiologiskt hur en insulinpump och kontinuerlig blodsockermätning fungerar
+- id: LO2
+  text: hantera tekniken och avancerade funktioner avseende insulinpump och kontinuerlig blodsockermätning
+- id: LO3
+  text: förklara och hantera kolhydratsräkning
+- id: LO4
+  text: identifiera personer med diabetes som är i behov av insulinpump och visa förståelse för deras
+    livsvillkor
+- id: LO5
+  text: motivera, stödja och undervisa personer med diabetes samt närstående för att de ska kunna fatta
+    egna beslut angående sin vård och behandling gällande insulinpump med och utan kontinuerlig blodsockermätning
+- id: LO6
+  text: ställa samman, värdera och tillämpa ny kunskap och forskningsresultat inom diabetesområdet relevant
+    för insulinpump och kontinuerlig blodsockermätning
+prerequisites:
+  text: Sjuksköterskeexamen, läkarexamen, psykologexamen, dietistexamen, socionomexamen med minst 15 hp
+    diabetes eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: diabetes
+    equivalent_ok: true
+sections:
+  entry_requirements: Sjuksköterskeexamen, läkarexamen, psykologexamen, dietistexamen, socionomexamen
+    med minst 15 hp diabetes eller motsvarande
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten visa färdighet och förmåga att
+
+    - förklara tekniskt och fysiologiskt hur en insulinpump och kontinuerlig blodsockermätning fungerar
+    - hantera tekniken och avancerade funktioner avseende insulinpump och kontinuerlig blodsockermätning
+    - förklara och hantera kolhydratsräkning
+    - identifiera personer med diabetes som är i behov av insulinpump och visa förståelse för deras livsvillkor
+    - motivera, stödja och undervisa personer med diabetes samt närstående för att de ska kunna fatta egna beslut angående sin vård och behandling gällande insulinpump med och utan kontinuerlig blodsockermätning
+    - ställa samman, värdera och tillämpa ny kunskap och forskningsresultat inom diabetesområdet relevant för insulinpump och kontinuerlig blodsockermätning
+  content: |-
+    Genomgång av insulinpumpar och kontinuerlig blodsockermätning
+
+    Personcentrerad egenvårdsutbildning
+
+    Personcentrerad tolkning av nedladdad information från insulinpump och kontinuerlig blodsockermätning
+
+    Personcentrerad undervisning vid start av inulinpump
+
+    Att bära insulinpump
+
+    Insulinpumpbehandling och kontinuerlig blodsockermätning i olika åldrar
+
+    Kolhydratsräkning, typer av bolusdoser samt missade doser
+  instruction: Föreläsningar, grupparbeten, praktiska övningar, seminarier och litteraturstudie.
+  assessment: För godkänd kurs krävs deltagande vid alla undervisningstillfällena, aktivt deltagande i
+    seminarier. Studenterna kommer att skriftligt redovisa patientfall där insulinpump eller kontinuerlig
+    blodsockermätare använts och motivera aktuell förhållningssätt med aktuell evidens.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28783
+  sha256: c6bdb02370e9d42ce2fd6fd95b12a8b7334bbc873afb4be3c36fa5261202f2ab
+  id: '28783'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.268
+      decision: review
+      reasons:
+      - score 0.268 < 0.85 (residual_ratio 0.455)

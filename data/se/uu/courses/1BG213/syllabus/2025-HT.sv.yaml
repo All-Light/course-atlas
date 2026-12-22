@@ -1,0 +1,126 @@
+course: 1BG213
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Biodiversitet och ekologi i Yunnan
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-03-25'
+learning_outcomes:
+- id: LO1
+  text: förklara processer som påverkar biologisk mångfald i tropiska miljöer
+- id: LO2
+  text: tillämpa ekologisk teori i tropiska miljöer
+- id: LO3
+  text: planera, genomföra och redovisa mindre fältstudier i tropiska miljöer
+- id: LO4
+  text: beskriva artrikedom, historia och kulturell mångfald i tropiska miljöer
+- id: LO5
+  text: redovisa hur biologisk mångfald i tropiska miljöer används i ekoturism och relatera till ett hållbart
+    perspektiv och socioekonomiska faktorer
+prerequisites:
+  text: 75 hp biologi inklusive 7,5 hp i floristik och faunistik, samt genomgången fördjupningskurs Ekologi
+    15 hp eller Limnologi 15 hp vara minst 5 hp avklarade.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: biologi
+      - any_of:
+        - kind: course
+          title: floristik och faunistik
+          candidates:
+          - 1BG106
+          - 1BG607
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates:
+          - 1BG200
+          - 1BG606
+          credits: 15.0
+        - kind: course
+          title: Limnologi
+          code: 1BG227
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: vara minst 5 hp avklarade
+sections:
+  entry_requirements: 75 hp biologi inklusive 7,5 hp i floristik och faunistik, samt genomgången fördjupningskurs
+    Ekologi 15 hp eller Limnologi 15 hp vara minst 5 hp avklarade.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - förklara processer som påverkar biologisk mångfald i tropiska miljöer
+    - tillämpa ekologisk teori i tropiska miljöer
+    - planera, genomföra och redovisa mindre fältstudier i tropiska miljöer
+    - beskriva artrikedom, historia och kulturell mångfald i tropiska miljöer
+    - redovisa hur biologisk mångfald i tropiska miljöer används i ekoturism och relatera till ett hållbart perspektiv och socioekonomiska faktorer.
+  content: Biodiversitet, ekologi i tropiska miljöer med fokus på djur och växter, historia och kultur,
+    natur- och samhällsvetenskapliga forskningsmetoder, tropiskt fältarbete och ekoturism
+  instruction: Den teoretiska delen består av föreläsningar, demonstrationer, projekt och diskussionsseminarier.
+    Fältkursen innehåller demonstrationer, studiebesök, föreläsningar och projektarbeten.
+  assessment: |-
+    Kursen består av tre delkurser: Teori och seminarier 7,5 hp, fältkurs 5 hp och projekt 2,5 hp.
+
+    Teorikursen examineras skriftligt och muntligt. För att kursen skall bedömas med betyget godkänd fordras dessutom ett aktivt deltagande i seminarier och fältkurs, samt att fältarbets-, projekt- och seminarieredovisningar bedömts godkända.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: I kursen ingår en utlandsexkursion. Ett villkor för att delta i exkursionen är att
+    studenten betalar en avgift som utgör del av kostnaden. För den student som ej önskar delta i exkursionen
+    arrangeras alternativ undervisning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51839
+  sha256: 33d18c827c53df834d5c15c4a3bcc9e7dcfea78b3f0c85df849889e2e40eb7f5
+  id: '51839'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 7.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.775
+      decision: provisional
+      reasons:
+      - score 0.775 < 0.85 (residual_ratio 0.05)

@@ -1,0 +1,102 @@
+course: 1GV146
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Projektarbete i vindkraftsprojektering
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Vindkraftsprojektering
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2016-03-10'
+learning_outcomes:
+- id: LO1
+  text: självständigt identifiera, formulera och lösa problem på ett vetenskapligt sätt samt att genomföra
+    uppgifter inom givna tidsramar
+- id: LO2
+  text: söka och tillgodogöra sig kunskaper som behövs för att genomföra projekt
+- id: LO3
+  text: visa fördjupad kunskap inom projektets ämnesområde
+- id: LO4
+  text: tillämpa sina kunskaper för att nå ett uppsatt mål
+- id: LO5
+  text: sammanställa och rapportera resultatet av sitt arbete skriftligt och muntligt
+prerequisites:
+  text: Kandidatexamen 180 hp inom teknik, natur- eller samhällsvetenskapligt ämnesområde.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: teknik
+sections:
+  entry_requirements: Kandidatexamen 180 hp inom teknik, natur- eller samhällsvetenskapligt ämnesområde.
+  learning_outcomes: |-
+    Projektarbetet tränar studenten i att självständigt, eller tillsammans med en eller flera andra studenter, planera, genomföra och redovisa ett forsknings- eller utvecklingsarbete. Syftet är också att studenten ska använda, fördjupa och bredda sina kunskaper från tidigare kurser inom vindenergi.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - självständigt identifiera, formulera och lösa problem på ett vetenskapligt sätt samt att genomföra uppgifter inom givna tidsramar.
+    - söka och tillgodogöra sig kunskaper som behövs för att genomföra projekt.
+    - visa fördjupad kunskap inom projektets ämnesområde.
+    - tillämpa sina kunskaper för att nå ett uppsatt mål.
+    - sammanställa och rapportera resultatet av sitt arbete skriftligt och muntligt.
+  content: Genomförande av ett självständigt arbete. Arbetsuppgift väljs i samråd med handledare, ämnesgranskare
+    och examinator. Arbetet utförs under ledning av handledare i nära anslutning till pågående forsknings-
+    eller utvecklingsprojekt vid universitetsinstitution, företag, myndighet, förening eller organisation.
+  instruction: Individuell handledning.
+  assessment: Muntlig och skriftlig redovisning av projektarbete.
+  other_directives: Ansökan till kursen ska lämnas till examinator på särskild blankett. Innan start av
+    kurs ska förslag på arbetsplats, handledare och ämnesgranskare godkännas av examinator. Kursen får
+    genomföras under valfri tidsperiod under året.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32094
+  sha256: 2c4f9be7f32c6caf385d82ede2ce9b7d393ab53799ab51b9e72a62c7dbc97e38
+  id: '32094'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.387
+      decision: review
+      reasons:
+      - score 0.387 < 0.85 (residual_ratio 0.375)

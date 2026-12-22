@@ -1,0 +1,140 @@
+course: 1DL490
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Nätverksvetenskap
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-06'
+learning_outcomes:
+- id: LO1
+  text: mäta och analysera nätverkssystem (t.ex. sociala nätverk) med hjälp av moderna och lämpliga matematiska
+    modeller och metoder
+- id: LO2
+  text: kombinera nätverksanalysmetoder till en analys-pipeline
+- id: LO3
+  text: använda dessa metoder med lämplig programvara
+- id: LO4
+  text: utvärdera och jämföra alternativa metoder för att analysera nätverk
+- id: LO5
+  text: använda nätverk för att studera fysikaliska, biologiska eller sociala system i projekt
+- id: LO6
+  text: diskutera etiska aspekter av nätverksvetenskap och dess tillämpningar
+- id: LO7
+  text: tillgodogöra sig den senaste vetenskapliga litteraturen om nätverksvetenskap
+modules:
+- name: Laboratoriearbete
+  credits: 5.0
+- name: Skriftlig tentamen kombinerad med muntlig och skriftlig presentation av projekt
+  credits: 5.0
+prerequisites:
+  text: 120 hp inklusive Linjär algebra I, Envariabelanalys, Sannolikhet och statistik och en fortsättningskurs
+    i programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Linjär algebra I
+          code: 1MA350
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Sannolikhet och statistik
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive Linjär algebra I, Envariabelanalys, Sannolikhet och statistik och
+    en fortsättningskurs i programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på
+    engelska.)
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - mäta och analysera nätverkssystem (t.ex. sociala nätverk) med hjälp av moderna och lämpliga matematiska modeller och metoder;
+    - kombinera nätverksanalysmetoder till en analys-pipeline;
+    - använda dessa metoder med lämplig programvara;
+    - utvärdera och jämföra alternativa metoder för att analysera nätverk;
+    - använda nätverk för att studera fysikaliska, biologiska eller sociala system i projekt;
+    - diskutera etiska aspekter av nätverksvetenskap och dess tillämpningar;
+    - tillgodogöra sig den senaste vetenskapliga litteraturen om nätverksvetenskap.
+  content: Terminologi, tillämpningar och grundläggande begrepp inom nätverksvetenskap. Roller och positioner,
+    centralitetsmått, grafinbäddningar, visualisering, statistiska nätverksmodeller (t.ex. Erdős–Rényi,
+    stokastiska blockmodeller), grupper av noder (t.ex. grafklustringsalgoritmer, nätverksmotiv), nätverksorganisering
+    (statistik för lokala egenskaper, beskrivningar av storskalig nätverksstruktur). Processer på grafer
+    (t.ex. perkolering, smittspridning, åsiktsspridning). Modeller av nätverksförändring. Vidare teori
+    (utöver enkla, viktade och riktade grafer), t.ex. flerskiktade, temporala, spatiala nätverk samt nätverk
+    av högre ordning och med polära länkar. Etiska aspekter av nätverksvetenskap och dess tillämpningar.
+  instruction: Föreläsningar, laborationer (både med och utan dator).
+  assessment: |-
+    Laboratoriearbete (5 hp). Skriftlig tentamen kombinerad med muntlig och skriftlig presentation av projekt (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=0ff2ba3f-18a2-11f1-84d1-4c27b6f345b5
+  sha256: fd33235588e5e65fa5de4e2ffd6c519cd827bc80bf8a147d82ad324528fd65a8
+  id: 0ff2ba3f-18a2-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.624
+      decision: provisional
+      reasons:
+      - score 0.624 < 0.85 (residual_ratio 0.217)

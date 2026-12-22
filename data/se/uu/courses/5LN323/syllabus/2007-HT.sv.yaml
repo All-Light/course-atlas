@@ -1,0 +1,87 @@
+course: 5LN323
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Fonetik I
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Lingvistik
+    progression: G1F
+grading: U-G
+decision:
+  by: Programkommittén för logopedprogrammet
+  'on': '2007-05-21'
+prerequisites:
+  text: Inom programmet gäller generella regler fastställda av medicinska fakultetens grundutbildningskommitté
+    (se utbildningsplanen)
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Inom programmet gäller generella regler fastställda av medicinska fakultetens grundutbildningskommitté
+    (se utbildningsplanen)
+  learning_outcomes: |-
+    Kursen syftar till att ge:
+
+    ? grundläggande kunskaper i ämnet fonetik och en introduktion till
+
+    fonologi
+  content: Kursen syftar till att ge grundläggande färdigheter i såväl instrumentell som auditiv talanalys,
+    samt därtill nödvändiga kunskaper om anatomi, akustik, fonologi och fonetisk typologi. Den instrumentella
+    analysen, där undervisningen sker i form av laborationer i datorsal, innefattar i första hand spektralanalys
+    och intonationsanalys och avser både segmentella och prosodiska aspekter av tal, främst inom svenska.
+    Den auditiva analysen syftar till att ge grundläggande färdigheter i fonetisk transkription samt en
+    ökad auditiv diskrimineringsförmåga. En översikt ges av areell typologi i syfte att belysa det vanliga
+    och det ovanliga i språkens ljudstruktur. Språknormer och dialekter diskuteras.
+  instruction: Undervisningen sker i form av föreläsningar, laborationer, seminarier/gruppövningar, litteraturuppgifter
+    med redovisningar.
+  assessment: |-
+    Individuell, skriftlig examination sker som avslutning på kursen. För godkänd kurs krävs, förutom godkänt prov, godkänt resultat på obligatoriska moment.
+
+    Efter överenskommelse med studierektor eller betygsbestämmande lärare anordnas omtentamen. Komplettering av obligatoriska moment sker efter överenskommelse med kursansvarig lärare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=11058
+  sha256: e8dea401a33ebd94dc199ae00d76d10a02406a0db8e6fd13e06cab865de9174c
+  id: '11058'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.667)

@@ -1,0 +1,98 @@
+course: 5LN708
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Maskininlärning inom språkteknologi
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Språkteknologi
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2011-11-25'
+learning_outcomes:
+- id: LO1
+  text: tillämpa grundläggande maskininlärningsprinciper på språkliga data
+- id: LO2
+  text: använda standardmjukvaror för maskininlärning
+- id: LO3
+  text: implementera linjära modeller för enkel och strukturerad klassifikation
+- id: LO4
+  text: tillämpa klustringstekniker på språkliga data med en viss grad av självständighet och med uppvisad
+    förmåga att klart formulera och kritiskt diskutera metodologiska antaganden, att tillämpa de bästa
+    tillgängliga metoderna för utvärdering, och att presentera resultaten på ett professionellt adekvat
+    sätt
+prerequisites:
+  text: Statistiska metoder inom språkteknologi, 7,5 hp
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: språkteknologi
+          code: 5LN710
+          credits: 7.5
+sections:
+  entry_requirements: Statistiska metoder inom språkteknologi, 7,5 hp
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna
+
+    (1) tillämpa grundläggande maskininlärningsprinciper på språkliga data
+
+    (2) använda standardmjukvaror för maskininlärning
+
+    (3) implementera linjära modeller för enkel och strukturerad klassifikation
+
+    (4) tillämpa klustringstekniker på språkliga data
+
+    med en viss grad av självständighet och med uppvisad förmåga att klart formulera och kritiskt diskutera metodologiska antaganden, att tillämpa de bästa tillgängliga metoderna för utvärdering, och att presentera resultaten på ett professionellt adekvat sätt.
+  content: Se målen.
+  instruction: Undervisningen sker i form av lektioner och laborationer under handledning.
+  assessment: Kunskapskontroll sker genom tre laborationer, som redovisas i form av skriftliga rapporter,
+    eventuellt kompletterade med muntliga redogörelser.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21375
+  sha256: 7635f1af06b15de8a1755a78c7571f3b6138e8bb99b164a3ed99c2efb19dfaf1
+  id: '21375'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

@@ -1,0 +1,72 @@
+course: 1BG107
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Bioscience
+credits: 30.0
+level:
+  cycle: first
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: General entry requirements and Mathematics 3b/3c, Science Studies 2 or Mathematics C, Science
+    Studies B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 3b/3c, Science Studies 2 or Mathematics
+    C, Science Studies B
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39501
+  sha256: f25db695a05a7016aa4e7235eefd965366834b0b2f6ce4fcf0fd86c4e7558d6d
+  id: '39501'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

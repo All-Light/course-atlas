@@ -1,0 +1,83 @@
+course: 1MA039
+institution: uu
+lang: en
+valid_from: 2013-HT
+variant: 2
+title: Analytic Functions
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2013-04-23'
+prerequisites:
+  text: 120 credit points Mathematics including Complex Analysis and Real Analysis.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Complex Analysis
+          candidates:
+          - 1MA021
+          - 1MA022
+      - any_of:
+        - kind: course
+          title: Real Analysis
+          candidates:
+          - 1MA088
+          - 1MA362
+sections:
+  entry_requirements: 120 credit points Mathematics including Complex Analysis and Real Analysis.
+  instruction: Lectures and problem solving sessions.
+  assessment: Written assignments given during the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=28563
+  sha256: 34bd86ce7f32f28cd514c87d9c03aba73f45163367fd6d7a9110de6af5319e19
+  id: '28563'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.333)

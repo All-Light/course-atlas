@@ -1,0 +1,111 @@
+course: 5LN708
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Machine Learning in Natural Language Processing
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Language Technology
+    progression: A1F
+grading: U-G-VG
+decision:
+  by: The Department Board
+  'on': '2020-04-17'
+prerequisites:
+  text: A Bachelor's degree and (1) 60 credits in language technology/computational linguistics, or (2)
+    60 credits in computer science, or (3) 60 credits in a language subject, 7.5 credits in computer programming
+    and 7.5 credits in logic/discrete mathematics. Knowledge of English equivalent to what is required
+    for entry to Swedish first-cycle courses and study programmes.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: language technology/computational linguistics
+        - kind: credits
+          min: 60.0
+          field: computer science
+        - kind: credits
+          min: 60.0
+          field: a language subject
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logic/discrete mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree and (1) 60 credits in language technology/computational linguistics,
+    or (2) 60 credits in computer science, or (3) 60 credits in a language subject, 7.5 credits in computer
+    programming and 7.5 credits in logic/discrete mathematics. Knowledge of English equivalent to what
+    is required for entry to Swedish first-cycle courses and study programmes.
+  learning_outcomes: |-
+    In order to pass the course, a student must be able to
+
+    - apply basic principles of machine learning to natural language data;
+    - apply probability theory and statistic inference on linguistic data;
+    - use standard software packages for machine learning;
+    - implement linear models for classification;
+    - design simple neural nets using some standard library.
+
+    in all cases, with a certain degree of independent creativity, clearly stating and critically discussing methodological assumptions, applying state-of-the-art methods for evaluation, and presenting the result in a professionally adequate manner.
+  instruction: The teaching is given as lectures and laboratory sessions under supervision.
+  assessment: |-
+    The course is examined by means of shorter lab assignments whose solutions are demonstrated by the students and four larger assignments.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the University's disability coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=43495
+  sha256: d455352938b7f5cc1e31b65a10550a8ff929b363e5d22cab9f0e3a57c38ff488
+  id: '43495'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''design simple neural nets using some standard library in
+        all cases, with a certa'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.68
+      decision: provisional
+      reasons:
+      - score 0.68 < 0.85 (residual_ratio 0.18)

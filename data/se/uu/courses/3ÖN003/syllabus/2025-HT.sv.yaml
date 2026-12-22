@@ -1,0 +1,108 @@
+course: 3ÖN003
+institution: uu
+lang: sv
+valid_from: 2025-HT
+title: Öron-, näsa- och halssjukdomar
+credits: 5.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Programkommittén för logopedprogrammet
+  'on': '2025-03-24'
+prerequisites:
+  text: För tillträde till högre termin får studenten ha högst 15 hp i rest från föregående terminer inom
+    logopedprogrammet. Programmets uppläggning bygger på klar progression varför den studerande skall
+    följa kurserna i tur och ordning.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: rest från föregående terminer inom logopedprogrammet
+sections:
+  entry_requirements: För tillträde till högre termin får studenten ha högst 15 hp i rest från föregående
+    terminer inom logopedprogrammet. Programmets uppläggning bygger på klar progression varför den studerande
+    skall följa kurserna i tur och ordning.
+  learning_outcomes: |-
+    Kunna beskriva och redogöra för relevant anatomi, fysiologi, neurologi gällande öra och hörsel, näsa, munhåla, svalg, esofagus och sväljning, larynx och röstproduktion, luftvägar och andning.
+
+    Känna till undersökningstekniker av näsa, svalg, larynx, luftvägar, och öra vilket innefattar hörselundersökning i olika åldrar och basal tolkning av audiogram.
+
+    Kunna beskriva och redogöra för sjukdomar i örat med påverkan på hörsel, till exempel sekretorisk mediaotit hos barn.
+
+    Kunna beskriva och redogöra för sjukdomar och tillstånd i munhåla och svalg, vilka påverkar röst, tal och andning, till exempel kort tungband, adenoid- och tonsillhypertrofi och sömnapné.
+
+    Kunna beskriva och redogöra för vanliga svalginfektioner, slemhinneförändringar och spottkörtlarnas sjukdomar.
+
+    Kunna beskriva och redogöra för sjukdomar i hypofarynx och esofagus, som orsaker till sväljningssvårigheter.
+
+    Kunna beskriva och redogöra för sjukdomar i larynx och trakea med påverkan på röst eller andning till exempel godartade förändringar i larynx eller trakea, larynx-cancer samt tillstånd med trakeostomi.
+
+    Kunna beskriva och redogöra för sjukdomar i näsa och bihålor, som påverkar lukt och andning, till exempel kronisk inflammation och anatomiska avvikelser.
+
+    Ha genomgått egen obligatorisk stämbandsundersökning.
+  content: |-
+    Kursen ger teoretiska kunskaper om normal öron-näsa-hals anatomi och fysiologi.
+
+    Kursen ger teoretiska kunskaper om vanliga undersökningsmetoder för öron-näsa-hals området.
+
+    Kursen ger teoretiska kunskaper om vanliga samt för det logopediska yrkesområdet relevanta öron-, näs- och halssjukdomar.
+
+    Undersökning av studenternas egna stämband.
+  instruction: Undervisningen sker i form av föreläsningar, fallseminarier och demonstrationer samt undersökning
+    av studenternas egna stämband.
+  assessment: |-
+    För godkänd kurs krävs godkänt resultat på samtliga obligatoriska moment samt godkänt tentamensprov. Skriftlig tentamen på teoretiska moment. Omtentamen kan vara skriftlig eller muntlig.
+
+    Examinationen är målrelaterad och studenten förväntas kunna redovisa sina kunskaper på samtliga kursmål. Innehållet i undervisningstillfällena kan utgöra grund för examination även i de fall undervisningstillfällena inte kräver obligatorisk närvaro. All obligatorisk litteratur kan examineras.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50604
+  sha256: 518e6c92269d5fe3dc3c82079181c2f1c33867eb8fc64392032204af8aa121e4
+  id: '50604'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.132
+      decision: review
+      reasons:
+      - score 0.132 < 0.85 (residual_ratio 0.545)

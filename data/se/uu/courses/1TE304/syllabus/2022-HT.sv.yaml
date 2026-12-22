@@ -1,0 +1,123 @@
+course: 1TE304
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Introduktion till mekanik - bryggningskurs
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-10-06'
+learning_outcomes:
+- id: LO1
+  text: lösa analytiska problem inom enklare mekanik, hållfasthetslära och fluidmekanik
+- id: LO2
+  text: tillämpa fundamentala storheter i klassisk mekanik samt använda relationer mellan dessa storheter
+    för att lösa enklare problem
+- id: LO3
+  text: tillämpa Newtons lagar
+- id: LO4
+  text: redogöra för fundamentala begrepp och storheter i hållfasthetslära samt tillämpa dessa på enklare
+    dimensioneringsproblem
+- id: LO5
+  text: tillämpa Bernoullis ekvation, hydrostatiskt tryck samt kontinuitetsekvationen
+- id: LO6
+  text: tillämpa matematiska verktyg som används i fluidmekanik och klassisk mekanik
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: 60 hp inom teknik/naturvetenskap, inklusive Linjär algebra och Flervariabelanalys.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Flervariabelanalys
+          code: 1MA016
+sections:
+  entry_requirements: 60 hp inom teknik/naturvetenskap, inklusive Linjär algebra och Flervariabelanalys.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - lösa analytiska problem inom enklare mekanik, hållfasthetslära och fluidmekanik,
+    - tillämpa fundamentala storheter i klassisk mekanik samt använda relationer mellan dessa storheter för att lösa enklare problem,
+    - tillämpa Newtons lagar,
+    - redogöra för fundamentala begrepp och storheter i hållfasthetslära samt tillämpa dessa på enklare dimensioneringsproblem,
+    - tillämpa Bernoullis ekvation, hydrostatiskt tryck samt kontinuitetsekvationen,
+    - tillämpa matematiska verktyg som används i fluidmekanik och klassisk mekanik.
+  content: |-
+    *Matematik*
+
+    Vektorer, skalärprodukt, kryssprodukt, gradient, divergens, rotation.
+
+    *Hållfasthetslära*
+
+    Spänning, töjning, elasticitetsmodul, Hooks lag, säkerhetsfaktor, spänning-töjningsdiagram.
+
+    *Mekanik*
+
+    Newtons lagar, impuls, rörelsemängd, rörelsemängdsmoment, tröghetstensor, moment, effekt, energi.
+
+    *Fluidmekanik*
+
+    Bernoullis ekvation, hydrostatiskt tryck, isolinjer, kontinuitetsekvationen.
+  instruction: Föreläsningar, lektioner och inlämningsuppgifter.
+  assessment: |-
+    Skriftlig tentamen (4 hp) samt inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=45806
+  sha256: 2c3de7e1bc02a02d25b72edeaae6bc497a62eda22d706366d2e94b550ab52bbd
+  id: '45806'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

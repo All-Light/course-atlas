@@ -1,0 +1,126 @@
+course: 1FA421
+institution: uu
+lang: sv
+valid_from: 2027-HT
+title: Reaktorfysik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-10-08'
+modules:
+- name: Inlämningsuppgifter
+  credits: 1.0
+- name: Laborationsrapport
+  credits: 2.0
+- name: Tentamen
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom naturvetenskap/teknik inklusive 5 hp fysik och 20 hp matematik (innehållande algebra
+    och analys). Introduktion till kärnkraftteknik ska vara genomgången eller kan läsas parallellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: naturvetenskap/teknik
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: fysik
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Introduktion till kärnkraftteknik
+          code: 1FA014
+          concurrent_ok: true
+sections:
+  entry_requirements: 60 hp inom naturvetenskap/teknik inklusive 5 hp fysik och 20 hp matematik (innehållande
+    algebra och analys). Introduktion till kärnkraftteknik ska vara genomgången eller kan läsas parallellt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    -
+
+    regogöra för och utföra beräkningar med fysikaliska storheter som är relevanta för reaktorfysik.
+
+    -
+
+    använda reaktorfysikaliska begrepp för att beskriva dynamiken i en lättvattenreaktor.
+
+    -
+
+    använda reaktorfysikaliska begrepp för att beskriva neutronflödets energi- och rumsfördelning i en lättvattenreaktor.
+
+    -
+
+    jämföra och värdera hur olika parametrar påverkar reaktordesignen utifrån neutronekonomi och säkerhet.
+
+    -
+
+    genomföra reaktorsimuleringar samt skriftligt och muntligt redovisa resultaten.
+  content: Kursen ger en översikt över de kärnfysikaliska principerna för lättvattenreaktorer och behandlar
+    begrepp så som fission, tvärsnitt, neutronflöde och radioaktivitet. Vidare behandlas tekniska termer
+    så som kriticitet, reaktivitet och femfaktorformeln och hur dessa påverkar dynamiska skeenden i en
+    lättvattenreaktor. Kursen behandlar hur olika material i reaktorns delar används för att styra neutronflödets
+    energi- och rumsfördelning samt hur detta påverkar den termiska effekten. Slutligen ges en överblick
+    över andra reaktortyper och hur dessa skiljer sig från en lättvattenreaktor.
+  instruction: Föreläsningar, lektioner och obligatoriska datorsimuleringar.
+  assessment: |-
+    Inlämningsuppgifter (1 hp), laborationsrapport (2 hp) och tentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=c425531a-ed90-11f1-94a5-db63ce094afe
+  sha256: 672061fb98c62888c93249bfc8ef90b4f13bc9a3152b26fbe5ce91813424e650
+  id: c425531a-ed90-11f1-94a5-db63ce094afe
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

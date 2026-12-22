@@ -1,0 +1,128 @@
+course: 5LN715
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Avancerad programmering för språkteknologer
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Språkteknologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2014-04-22'
+learning_outcomes:
+- id: LO1
+  text: paket och synlighet
+- id: LO2
+  text: 'objektorientering: klasser, arv, polymorfism, abstrakta klasser, gränssnitt'
+- id: LO3
+  text: undantag
+- id: LO4
+  text: reguljära uttryck
+- id: LO5
+  text: hashtabeller och mappningar
+- id: LO6
+  text: stackar, köer och listor
+- id: LO7
+  text: sökning
+- id: LO8
+  text: sortering
+prerequisites:
+  text: Kandidatexamen samt minst 60 hp i språkteknologi/datorlingvistik; eller minst 60 hp i datavetenskap;
+    eller minst 60 hp i något språkvetenskapligt ämne jämte 15 hp i programmering och 7,5 hp logik/diskret
+    matematik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: course
+          title: språkteknologi
+          code: 5LN710
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logik/diskret matematik
+sections:
+  entry_requirements: Kandidatexamen samt minst 60 hp i språkteknologi/datorlingvistik; eller minst 60
+    hp i datavetenskap; eller minst 60 hp i något språkvetenskapligt ämne jämte 15 hp i programmering
+    och 7,5 hp logik/diskret matematik.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    självständigt utforma Javaprogram och därvid i synnerhet kunna använda och motivera användningen av följande konstruktioner:
+
+    - paket och synlighet,
+    - objektorientering: klasser, arv, polymorfism, abstrakta klasser, gränssnitt,
+    - undantag,
+    - reguljära uttryck;
+
+    i Java implementera algoritmer för följande typer av uppgifter, och analysera deras tidskomplexitet:
+
+    - hashtabeller och mappningar,
+    - stackar, köer och listor,
+    - sökning,
+    - sortering.
+  content: Se målen.
+  instruction: Undervisningen sker i form av lektioner och laborationer under handledning.
+  assessment: Kunskapskontroll sker genom skriftligt redovisade uppgifter och en tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29437
+  sha256: 182390a1ca1f1941ccdeb4b6a36492a33d30c51fae48a49443ca87fe2890af1f
+  id: '29437'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.795
+      decision: provisional
+      reasons:
+      - 'unparsed line: i Java implementera algoritmer för följande typer av uppgifter, och analysera
+        de'
+      - score 0.795 < 0.85 (unexplained_ratio 0.194)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.682
+      decision: provisional
+      reasons:
+      - score 0.682 < 0.85 (residual_ratio 0.179)

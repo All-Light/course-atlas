@@ -1,0 +1,95 @@
+course: 1GV048
+institution: uu
+lang: sv
+valid_from: 2012-VT
+title: Projektarbete i geovetenskap
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2012-03-08'
+learning_outcomes:
+- id: LO1
+  text: formulera och lösa geovetenskapliga problem
+- id: LO2
+  text: söka relevant information och redogöra för resultat
+- id: LO3
+  text: organisera och genomföra ett projektarbete
+modules:
+- name: Skriftlig rapport enligt anvisningar av kursansvarig lärare
+  credits: 4.0
+- name: Muntlig presentation av rapporten
+  credits: 1.0
+prerequisites:
+  text: Minst 30 hp godkända kurser i geovetenskap på avancerad nivå och av institutionen godkänd projektplan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: godkända kurser i geovetenskap på avancerad nivå
+sections:
+  entry_requirements: Minst 30 hp godkända kurser i geovetenskap på avancerad nivå och av institutionen
+    godkänd projektplan.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - formulera och lösa geovetenskapliga problem,
+    - söka relevant information och redogöra för resultat,
+    - organisera och genomföra ett projektarbete.
+  content: Projektorganiserad, problemorienterad kurs inom geovetenskap. Kursinnehållet kan fokuseras
+    mot ett specifikt problem inom ämnesområdet eller avse en bredare problemställning inom detta. Studenten
+    ska i samarbete med handledare definiera problemställningen, inhämta nödvändig information, behandla
+    informationen och presentera resultatet skriftligt och muntligt.
+  instruction: Självständigt arbete med handledning.
+  assessment: Skriftlig rapport enligt anvisningar av kursansvarig lärare (4 hp). Muntlig presentation
+    av rapporten (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=24915
+  sha256: 112538f1e6ed498c0c96cad10ae03df43ac39991de4956cf14f6d63b9223399b
+  id: '24915'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

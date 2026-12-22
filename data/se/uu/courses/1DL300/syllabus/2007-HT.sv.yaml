@@ -1,0 +1,118 @@
+course: 1DL300
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Databasteknik I
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: System i teknik och samhälle
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: designa och använda relationsdatabaser i både teori och praktisk tillämpning
+- id: LO2
+  text: förklara grundläggande skillnader mellan databasdesign och konventionell programmering
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Uppgifter
+  credits: 2.0
+prerequisites:
+  text: |-
+    Matematik 15 hp och datavetenskap 22,5 hp
+
+    inkl. grundläggande programmering, datastrukturer och grundläggande logik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Matematik 15
+      - any_of:
+        - kind: credits
+          min: 22.5
+          field: inkl
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+sections:
+  entry_requirements: |-
+    Matematik 15 hp och datavetenskap 22,5 hp
+
+    inkl. grundläggande programmering, datastrukturer och grundläggande logik.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - designa och använda relationsdatabaser i både teori och praktisk tillämpning, och
+    - förklara grundläggande skillnader mellan databasdesign och konventionell programmering.
+  content: Kursen innehåller en introduktion till databasområdet och databasterminologi, entitets-relations
+    (ER) modellering och utvidgad entitets-relations (EER) modellering, genomgång av relationsdatamodellen
+    och relationsalgebra samt transformering av datarepresentationen från ER datamodellen till relationsdatamodellen,
+    introduktion till fysisk databasdesign med funktionella beroenden och normalisering, introduktion
+    till frågor, uppdateringar och data definition med hjälp av frågespråket SQL, introduktion till transaktioner,
+    grundläggande tekniker för transaktionshantering och samtidighetskontroll (eng. concurrency control)
+    och återhämtning (eng. recovery), introduktion till fysisk databasdesign med filorganisation, en-nivå
+    index och träd-index (eng. single-level index and tree index), introduktion till procedurell SQL och
+    applikationsgränsnitt, samt orientering om avancerade databas-applikationer och -tekniker.
+  instruction: Föreläsningar, lektioner, laborationer och inlämningsuppgifter. Även seminarier och gästföreläsningar
+    kan förekomma.
+  assessment: |-
+    Skriftlig tentamen (3 hp) och uppgifter (2 hp).
+
+    När kursen ges i kurspaket med Databasteknik II examineras båda kurser tillsammans.
+  other_directives: Kurstillfällen kan förekomma där Databasteknik I och Databasteknik II ges integrerat
+    i ett kurspaket.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12140
+  sha256: 59d98cc2d03d653438b488895bcbd0b7ea179632b3a0eba8209a1ad3d35258cf
+  id: '12140'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.325
+      decision: review
+      reasons:
+      - score 0.325 < 0.85 (residual_ratio 0.417)

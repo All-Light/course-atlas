@@ -1,0 +1,95 @@
+course: 1MA052
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Ordinary Differential Equations II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits including Ordinary Differential Equations I, Complex Analysis, general course, or
+    corresponding courses. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Ordinary Differential Equations I
+          code: 1MA032
+      - any_of:
+        - kind: course
+          title: Complex Analysis
+          candidates:
+          - 1MA021
+          - 1MA022
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Ordinary Differential Equations I, Complex Analysis, general
+    course, or corresponding courses. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  content: Existence and uniqueness proofs for solutions of ordinary differential equations, first order
+    differential equations, systems of differential equations, non-linear system, dependence on parameters
+    and initial data, numerical solution methods, power series solutions, differential inequalities, boundary
+    value problems, Sturm-Liouville theory, non-linear system, stability, phase portrait.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course combined with assignments given during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38335
+  sha256: a58dfd6e41b0567ee7e0393fe1955c08c1d7396c103e644911c687d25c1d9b6e
+  id: '38335'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.462
+      decision: review
+      reasons:
+      - score 0.462 < 0.85 (residual_ratio 0.292)

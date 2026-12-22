@@ -1,0 +1,119 @@
+course: 1MP017
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Malmprospektering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Geovetenskap
+    progression: A1N
+  - field: Hållbar utveckling
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-12'
+learning_outcomes:
+- id: LO1
+  text: beskriva malmfyndigheter och dess fördelning i jordskorpan
+- id: LO2
+  text: förklara hur olika malmområden bildas
+- id: LO3
+  text: beskriva geologiska och geokemiska prospekteringsmetoder
+- id: LO4
+  text: diskutera malmresurser utifrån ekonomiska och samhälleliga perspektiv
+modules:
+- name: Muntlig presentation
+  credits: 2.0
+- name: En skriftlig tentamen
+  credits: 3.0
+prerequisites:
+  text: 90 hp inom teknik/naturvetenskap (fysik, kemi, biologi, matematik, geovetenskap, datavetenskap,
+    materialvetenskap) inklusive 15 hp matematik eller fysik samt 10 hp kemi. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: kemi
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 90 hp inom teknik/naturvetenskap (fysik, kemi, biologi, matematik, geovetenskap,
+    datavetenskap, materialvetenskap) inklusive 15 hp matematik eller fysik samt 10 hp kemi. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva malmfyndigheter och dess fördelning i jordskorpan
+    - förklara hur olika malmområden bildas
+    - beskriva geologiska och geokemiska prospekteringsmetoder
+    - diskutera malmresurser utifrån ekonomiska och samhälleliga perspektiv
+  content: Kursen behandlar egenskaper och bildning av malm. Geologiska och geokemiska prospekteringsmetoder
+    redovisas. Geologisk prospektering fokuserar på värdbergarter, omvandlingsmineral och geologiska strukturer
+    i malmfyndigheter. Geokemisk prospektering behandlar mark- och vattengeokemi, samt omvandlingsvektorer.
+    Under hela kursen belyses frågor kring ekonomi och hållbarhet. Lika villkor avseende samtliga diskrimineringsgrunder.
+  instruction: Föreläsningar, seminarier, case-baserat lärande och praktiska övningar.
+  assessment: |-
+    Muntlig presentation (2 hp) och en skriftlig tentamen (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39267
+  sha256: 18deeb81018fe16420997d366d8717d3cff4f1aef02ac1b6800b728b2ecdba4b
+  id: '39267'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

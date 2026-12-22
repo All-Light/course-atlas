@@ -1,0 +1,125 @@
+course: 1DT086
+institution: uu
+lang: sv
+valid_from: 2018-VT
+title: Introduktion till studier i inbyggda system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-03-06'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för begreppet inbyggda system, de huvudsakliga aspekterna på specifikation, konstruktion
+    och analys av inbyggda system, samt de huvudsakliga områdena i ämnet
+- id: LO2
+  text: Förklara grundbegrepp inom datorarkitektur och operativsystem
+- id: LO3
+  text: Arbeta effektivt i grupp
+- id: LO4
+  text: Skriva välstrukturerade rapporter
+- id: LO5
+  text: Skriva enkla datornära C-program
+- id: LO6
+  text: Redogöra för etiska grunder för ingenjörsarbete och forskning
+- id: LO7
+  text: Göra välfungerande muntliga presentationer
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp med teknik, matematik, datavetenskap eller motsvarande som
+    huvudområde , inklusive 30 hp matematik och 30 hp datavetenskap, inklusive programmering, datorarkitektur
+    och operativsystem.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med teknik
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp med teknik, matematik, datavetenskap eller motsvarande
+    som huvudområde , inklusive 30 hp matematik och 30 hp datavetenskap, inklusive programmering, datorarkitektur
+    och operativsystem.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Redogöra för begreppet inbyggda system, de huvudsakliga aspekterna på specifikation, konstruktion och analys av inbyggda system, samt de huvudsakliga områdena i ämnet.
+    - Förklara grundbegrepp inom datorarkitektur och operativsystem.
+    - Arbeta effektivt i grupp.
+    - Skriva välstrukturerade rapporter.
+    - Skriva enkla datornära C-program.
+    - Redogöra för etiska grunder för ingenjörsarbete och forskning.
+    - Göra välfungerande muntliga presentationer.
+  content: |-
+    Olika typer av inbyggda system, dess egenskaper och koppling till programmets olika kurser diskuteras.
+
+    Etik, fusk, självständigt arbete, projektarbete, rapportskrivning (inklusive att skriva korrekta referenser), samarbete och lärande av varandra i det svenska utbildningssystemet täcks in. .
+
+    Färdigheter i programmering, speciellt i C, datorarkitektur och operativsystem som är relevanta för senare kurser i programmet.
+  instruction: Föreläsningar, seminarier, rapporter, laborationer och projektarbete.
+  assessment: Skriftlig och muntlig redovisning av projekt; diskussioner; skriftliga uppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35746
+  sha256: c544b56c868f1080a9d710aadeb0f213b2f932049c2cf372e17c489b4236abdf
+  id: '35746'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.53
+      decision: review
+      reasons:
+      - score 0.53 < 0.85 (residual_ratio 0.28)

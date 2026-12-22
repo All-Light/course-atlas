@@ -1,0 +1,131 @@
+course: 3DR041
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Examensarbete i radiografi
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Radiografi
+    progression: G2E
+grading: U-G
+decision:
+  by: Programkommittén för sjuksköterskeprogrammen
+  'on': '2024-12-12'
+modules:
+- name: För godkänt examensarbete krävs av examinator godkänd projektplan
+  credits: 3.0
+- name: Godkänd vetenskaplig rapport och genomförande av arbetet, samt godkänt respondentskap och opponentskap
+  credits: 12.0
+prerequisites:
+  text: Godkända kurser till och med termin 4 samt 15hp från termin 5.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: från termin 5
+sections:
+  entry_requirements: Godkända kurser till och med termin 4 samt 15hp från termin 5.
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten kunna:
+
+    1.Tillämpa forskningsprocessen
+
+    2.Identifiera samt kunna använda vetenskapliga artiklar som kunskapskällor
+
+    3.Använda datainsamlingsmetoder inom kvantitativ och kvalitativ forskning
+
+    4.Beskriva forskningsetiska problemställningar
+
+    5.Utarbeta en projektplan som beskriver bakgrund, relevanta centrala begrepp, syfte, metodik, etiska aspekter och en tidsplan för genomförande av en vetenskaplig rapport på grundnivå
+
+    6.Genomföra en undersökning i enlighet med en godkänd projektplan och författa en vetenskaplig rapport med utgångspunkt från denna
+
+    7.Värdera vetenskapliga publikationer med relevans för radiografi
+
+    8.Försvara en vetenskaplig rapports metod och genomförande samt kritiskt granska och värdera andra studenters rapporter
+
+    9.Analysera och värdera den vetenskapliga rapportens innehåll och relevans med hänsyn till samhälleliga och etiska aspekter
+  content: |-
+    - Forskningsprocessen
+
+    - Kritisk granskning av vetenskapliga publikationer
+
+    - Kvantitativa och kvalitativa forskningsdesigner
+
+    - Forskningsetiska problemställningar
+
+    - Struktur och disposition av vetenskapliga projektplaner och rapporter
+
+    - IPL 3
+  instruction: |-
+    ARBETSFORMER
+
+    Föreläsningar, litteraturstudier, arbete i basgrupper, seminarier
+
+    Examensarbetet är ett självständigt arbete och genomförs i grupp om två med handledningsstöd.
+
+    OBLIGATORISKA MOMENT
+
+    Introduktion till kurs, seminarier och examination.
+
+    Undervisning över nätet kan förekomma som förutsätter tillgång till dator med webbkamera med internetuppkoppling med god prestanda.
+  assessment: |-
+    För godkänt examensarbete krävs av examinator godkänd projektplan (3.0 hp), godkänd vetenskaplig rapport och genomförande av arbetet, samt godkänt respondentskap och opponentskap (12.0 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+
+    I enlighet med 6 kap. 21-22§§ högskoleförordningen (1993:100) har studenten rätt att på begäran byta examinator efter två underkända tentamina.
+  other_directives: Studenten ska registrera den vetenskapliga rapporten i det Digitala Vetenskapliga
+    Arkivet (DiVA), antingen abstract/sammanfattning eller hela rapporten. Detta måste göras för att registrering
+    av avslutad kurs kan ske.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51514
+  sha256: 81e37c08e6f41fe4ca80963bc9a7da764c314dd8ed2fb2a5cdb1c735fef46881
+  id: '51514'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.77
+      decision: provisional
+      reasons:
+      - score 0.77 < 0.85
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

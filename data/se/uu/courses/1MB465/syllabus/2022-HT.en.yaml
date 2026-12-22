@@ -1,0 +1,191 @@
+course: 1MB465
+institution: uu
+lang: en
+valid_from: 2022-HT
+title: Introduction to Statistics for Life Sciences
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-03-03'
+learning_outcomes:
+- id: LO1
+  text: give an account of and carry out assignments that require knowledge of key concepts in statistics
+- id: LO2
+  text: describe, use and interpret the basic statistical methods and analyses that are included in the
+    course
+- id: LO3
+  text: apply basic experimental design technology
+- id: LO4
+  text: use the script language R for basic data management and statistical analysis
+- id: LO5
+  text: apply statistical methods to specific issues in the life sciences
+modules:
+- name: Written presentations of computer exercises
+  credits: 2.0
+- name: Written examination
+  credits: 3.0
+prerequisites:
+  text: 'Bachelor''s degree of at least 180 credits including: Alt. 1) 15 credits mathematics or statistics
+    and 45 credits biology of which 30 credits in molecular biology, cell biology, evolution or genetics;
+    Alt. 2) 30 credits mathematics and 30 credits computer science of which at least 5 credits database
+    design; Alt. 3) 90 credits biology and/or chemistry (of which 10 credits biochemistry and 10 credits
+    molecular biology) and 15 credits mathematics and/or statistics. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: molecular biology
+      - any_of:
+        - kind: course
+          title: cell biology
+          candidates:
+          - 1BG120
+          - 1MB102
+        - kind: course
+          title: genetics
+          code: 1BG604
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: database design
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 180.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: molecular biology
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: mathematics
+    equivalent_ok: true
+sections:
+  entry_requirements: 'Bachelor''s degree of at least 180 credits including: Alt. 1) 15 credits mathematics
+    or statistics and 45 credits biology of which 30 credits in molecular biology, cell biology, evolution
+    or genetics; Alt. 2) 30 credits mathematics and 30 credits computer science of which at least 5 credits
+    database design; Alt. 3) 90 credits biology and/or chemistry (of which 10 credits biochemistry and
+    10 credits molecular biology) and 15 credits mathematics and/or statistics. Proficiency in English
+    equivalent to the Swedish upper secondary course English 6.'
+  learning_outcomes: |-
+    After completing the course, students should be able to:
+
+    - give an account of and carry out assignments that require knowledge of key concepts in statistics
+    - describe, use and interpret the basic statistical methods and analyses that are included in the course
+    - apply basic experimental design technology
+    - use the script language R for basic data management and statistical analysis
+    - apply statistical methods to specific issues in the life sciences.
+  content: |-
+    Introduction to R use for data processing and statistical analysis.
+
+    The basics of statistics (data distribution, expected value, variance, standard deviation, standard error, hypothesis testing, type I and type II errors).
+
+    Univariate analyses (t-test, ANOVA, correlation and regression).
+
+    Basic experimental design.
+
+    Introduction to ordination (principal component analysis) and classification.
+
+    Introduction to multivariate hypothesis testing (canonical correlation and MANOVA).
+
+    Introduction to resampling and Bayesian statistics.
+
+    Specific applications: GWAS, analysis of gene expression, correction for multiple tests.
+  instruction: Lectures and computer exercises.
+  assessment: |-
+    Written presentations of computer exercises (2 credits), written examination (3 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding targeted pedagogical support from the University's disability coordinator.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=45399
+  sha256: 2eac990cde612f33438055e78072310121d7fc81d799f7a181617a4d040d7e41
+  id: '45399'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.629
+      decision: provisional
+      reasons:
+      - score 0.629 < 0.85 (residual_ratio 0.181)

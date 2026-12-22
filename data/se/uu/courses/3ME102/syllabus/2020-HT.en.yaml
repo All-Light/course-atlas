@@ -1,0 +1,73 @@
+course: 3ME102
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Degree Project with Focus on Cardiac Care
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Caring Sciences
+    progression: A1E
+grading: U-G
+decision:
+  by: The Board of the Nursing Programmes
+  'on': '2020-02-12'
+prerequisites:
+  text: Approved courses comprising 15 credits in the chosen field of study
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: the chosen field of study
+sections:
+  entry_requirements: Approved courses comprising 15 credits in the chosen field of study
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42878
+  sha256: d33d7156276f33c21d3db301950ac3a60a124430e70e649c0fcc5088e4a48999
+  id: '42878'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

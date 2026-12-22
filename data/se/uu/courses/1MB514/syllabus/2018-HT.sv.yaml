@@ -1,0 +1,116 @@
+course: 1MB514
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Populationsgenetisk analys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1F
+  - field: Biologi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-12-06'
+learning_outcomes:
+- id: LO1
+  text: lösa biologiska problem med hjälp av populationsgenetik och kvantitativ genetik
+- id: LO2
+  text: förklara principerna för populationsgenetiken och den kvantitativa genetiken
+- id: LO3
+  text: identifiera relevanta populationsgenetiska problemställningar och formulera strategier för att
+    lösa problemen
+- id: LO4
+  text: utnyttja tidigare kvantitativa kunskaper (matematik, statistik, programmering) för att lösa genetiska
+    problem
+modules:
+- name: Teori
+  credits: 2.0
+- name: Seminarier och övningar
+  credits: 3.0
+prerequisites:
+  text: 120 hp samt Molekylär evolution eller Evolutionära processer eller Genetisk och molekylär växtbiologi
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Molekylär evolution
+          code: 1MB461
+        - kind: course
+          title: Evolutionära processer
+          code: 1BG373
+sections:
+  entry_requirements: 120 hp samt Molekylär evolution eller Evolutionära processer eller Genetisk och
+    molekylär växtbiologi
+  learning_outcomes: |-
+    Kursen syftar till att ge kunskap om teori och analysmetoder inom populationsgenetik och kvantitativ genetik.
+
+    Efter godkänd kurs skall studenten kunna:
+
+    - lösa biologiska problem med hjälp av populationsgenetik och kvantitativ genetik.
+    - förklara principerna för populationsgenetiken och den kvantitativa genetiken.
+    - identifiera relevanta populationsgenetiska problemställningar och formulera strategier för att lösa problemen.
+    - utnyttja tidigare kvantitativa kunskaper (matematik, statistik, programmering) för att lösa genetiska problem.
+  content: |-
+    Kursen börjar med en introduktion där baskunskaper repeteras (nedärvning och mendelsk genetik), därefter följer kursens tre huvudblock:
+
+    - Populationsgenetikens principer: allelfrekvenser, allelefrekvensspektrum, kopplingsojämvikt, genetisk diversitet och mått på diversitet, Wright-Fisher-modellen, koalescensteori, inavel, populationsstruktur och selektion.
+    - Populationsgenetisk analys: koalescensteori och simuleringar, skattning av parametrar (mutationstakt, rekombinationstakt) och neutralitetstest. Exempel på komplexa modeller.
+    - Kvantitativ genetik: basala modellen för kvantitativ genetik, analys av kvantitativa egenskaper, QTL och associationskartering, heritabilitet.
+  instruction: Undervisningen ges i form av föreläsningar, seminarier och övningar (räkneövningar, analysuppgifter
+    och datorövningar).
+  assessment: Teori 2 hp; seminarier och övningar 3 hp. För godkänd kurs krävs deltagande i minst 80%
+    av seminarierna och att samtliga analysuppgifter har redovisats skriftligen och är godkända. Teoridelen
+    examineras genom ett skriftligt prov.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35346
+  sha256: a09467cd0f74973fc34df8f4110043e6de2eb2e7e5b4e19f0d2f419b4320cb4e
+  id: '35346'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

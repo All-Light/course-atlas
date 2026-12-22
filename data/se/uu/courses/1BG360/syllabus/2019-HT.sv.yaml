@@ -1,0 +1,89 @@
+course: 1BG360
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Öppen fördjupningskurs i biologi
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: ha kunskaper inom något specialområde av biologin där kurs saknas i det ordinarie kursutbudet
+- id: LO2
+  text: kunna redovisa kunskaper motsvarande kursens huvudsakliga innehåll
+prerequisites:
+  text: För tillträde till kursen krävs basblocket i biologi 80 hp, inom Kandidatprogrammet i biologi/molekylärbiologi
+    eller motsvarande kunskaper.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: För tillträde till kursen krävs basblocket i biologi
+          unresolved: true
+          credits: 80.0
+    equivalent_ok: true
+sections:
+  entry_requirements: För tillträde till kursen krävs basblocket i biologi 80 hp, inom Kandidatprogrammet
+    i biologi/molekylärbiologi eller motsvarande kunskaper.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten:
+
+    - ha kunskaper inom något specialområde av biologin där kurs saknas i det ordinarie kursutbudet.
+    - kunna redovisa kunskaper motsvarande kursens huvudsakliga innehåll.
+  content: Fastställs av programrådet för varje enskilt kurstillfälle.
+  instruction: Fastställs av programrådet för varje enskilt kurstillfälle.
+  assessment: |-
+    Fastställs av programrådet för varje enskilt kurstillfälle.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39539
+  sha256: ed2e473966cd6dd9cb919367c1ba7e8eda3eff3d8c6d0ac947349c62cbf72e7a
+  id: '39539'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.635
+      decision: provisional
+      reasons:
+      - score 0.635 < 0.85 (residual_ratio 0.176)

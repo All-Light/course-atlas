@@ -1,0 +1,111 @@
+course: 1DL480
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Avancerad algoritmik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-09-02'
+learning_outcomes:
+- id: LO1
+  text: använda sig av avancerade standardmetoder inom algoritmteori, såsom perfect hashing och heltalsprogrammering
+- id: LO2
+  text: analysera NP-fullständighet
+- id: LO3
+  text: använda sig av analysmetoder inom områden som amorterad analys, randomiserade algoritmer
+- id: LO4
+  text: angripa svåra algoritmiska problem från en pragmatisk utgångspunkt
+modules:
+- name: Skriftlig och/eller muntligt prov
+  credits: 7.0
+- name: Ett projekt
+  credits: 3.0
+prerequisites:
+  text: 120 hp varav 30 hp i matematik och 45 hp i datavetenskap, inkl. Algoritmer och datastrukturer
+    II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer II
+          candidates:
+          - 1DL230
+          - 1DL231
+sections:
+  entry_requirements: 120 hp varav 30 hp i matematik och 45 hp i datavetenskap, inkl. Algoritmer och datastrukturer
+    II.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - använda sig av avancerade standardmetoder inom algoritmteori, såsom perfect hashing och heltalsprogrammering;
+    - analysera NP-fullständighet;
+    - använda sig av analysmetoder inom områden som amorterad analys, randomiserade algoritmer;
+    - angripa svåra algoritmiska problem från en pragmatisk utgångspunkt.
+  content: Avancerade och moderna algoritmiska tekniker och analysmetoder. Heuristiska tekniker. Anknytning
+    till modern forskning inom området.
+  instruction: Föreläsningar, laborationer, lektioner, uppgifter, projekt.
+  assessment: Skriftlig och/eller muntligt prov (7 hp) och ett projekt (3 hp).
+  transitional: Kursen får inte räknas in i examen med Algoritmer och datastrukturer III (1DL104, 1DL113,
+    1DL030).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21802
+  sha256: c9fa00856062d2c76a7e5a752f7c72c1d8f80ee9783d069bf3ead1c8d724e9ff
+  id: '21802'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.793
+      decision: provisional
+      reasons:
+      - score 0.793 < 0.85 (residual_ratio 0.071)

@@ -1,0 +1,62 @@
+course: 3ME027
+institution: uu
+lang: en
+valid_from: 2007-HT
+title: Internal Medicine
+credits: 3.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  'on': '2007-04-04'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=14529
+  sha256: 90d9d6ce1776a9bebf024762c7786d683897ac284469fad84b41c9da047e03b6
+  id: '14529'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version

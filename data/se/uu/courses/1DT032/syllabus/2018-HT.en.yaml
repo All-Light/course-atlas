@@ -1,0 +1,82 @@
+course: 1DT032
+institution: uu
+lang: en
+valid_from: 2018-HT
+title: Advanced Computer Science Studies in Sweden
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-02-13'
+prerequisites:
+  text: A Bachelor's degree including 60 credits in computer science.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: computer science
+sections:
+  entry_requirements: A Bachelor's degree including 60 credits in computer science.
+  learning_outcomes: 'After completing the course, the course participants must be able to handle their
+    education situation at the master''s program in computer science in Uppsala. This is done in terms
+    of the following concrete objectives: Students should be able to account for the planning of their
+    studies, explain the education system, be able to work in a group regarding computer science content,
+    be able to write technical reports and give presentations.'
+  content: Ethics, independent work, report writing (including writing correct references), intercultural
+    communication and collaboration, and collaborative learning, as well as academic honesty. Study orientation,
+    study techniques in computer science and the education system in Sweden.
+  instruction: Lectures, seminars, reports, labs, and project work.
+  assessment: The course is examined with project, discussions, presentations and assignments.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35927
+  sha256: cccb7f92c3ee64d259a832410d1eb006db122780766b2a9bfe35d3708ccfe01e
+  id: '35927'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

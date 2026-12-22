@@ -1,0 +1,140 @@
+course: 2AD332
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Data mining och data warehousing
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Data- och systemvetenskap
+    progression: G2F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2016-10-25'
+learning_outcomes:
+- id: LO1
+  text: förklara väsentliga begrepp inom områdena datalagring (Data Warehousing), Big Data Analytics och
+    datautvinning (Data Mining)
+- id: LO2
+  text: förklara hur olika databassystem, med betoning på datalager och NoSQL-teknologier, kan förbättra
+    beslutsprocesser i organisationer
+- id: LO3
+  text: beskriva olika datautvinningsmetoder samt skillnaderna mellan dessa
+- id: LO4
+  text: förklara i vilka situationer en viss datautvinningsmetod kan användas för att besvara en given
+    fråga
+- id: LO5
+  text: planera en forskningsfrågebaserad datautvinningsprocess, inklusive val av data, förbehandlingsmetod(er),
+    datautvinningsmetod(er) samt metod för evaluering av resultaten
+- id: LO6
+  text: använda elementära datautvinningsmetoder för att genomföra analyser
+- id: LO7
+  text: tolka och analysera resultaten av en datautvinningsprocess, samt värdera effekterna av val som
+    har gjorts under processen
+- id: LO8
+  text: analysera och värdera de sociala följderna av datautvinning och Big Data i samhället med hänsyn
+    till etiska aspekter
+prerequisites:
+  text: Data- och systemvetenskap 52,5 hp eller motsvarande, varav minst 7,5 hp databaser
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+        - kind: credits
+          min: 7.5
+          field: databaser
+    equivalent_ok: true
+sections:
+  entry_requirements: Data- och systemvetenskap 52,5 hp eller motsvarande, varav minst 7,5 hp databaser
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna
+
+    - förklara väsentliga begrepp inom områdena datalagring (Data Warehousing), Big Data Analytics och datautvinning (Data Mining)
+
+    - förklara hur olika databassystem, med betoning på datalager och NoSQL-teknologier, kan förbättra beslutsprocesser i organisationer
+
+    - beskriva olika datautvinningsmetoder samt skillnaderna mellan dessa
+
+    - förklara i vilka situationer en viss datautvinningsmetod kan användas för att besvara en given fråga
+
+    Vad gäller färdigheter och förmåga förväntas studenten efter genomgången kurs kunna
+
+    - planera en forskningsfrågebaserad datautvinningsprocess, inklusive val av data, förbehandlingsmetod(er), datautvinningsmetod(er) samt metod för evaluering av resultaten
+
+    - använda elementära datautvinningsmetoder för att genomföra analyser
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna
+
+    - tolka och analysera resultaten av en datautvinningsprocess, samt värdera effekterna av val som har gjorts under processen
+
+    - analysera och värdera de sociala följderna av datautvinning och Big Data i samhället med hänsyn till etiska aspekter
+  content: |-
+    Datatyper och dataegenskaper, datatransformation
+
+    Dataanalys och datalagring
+
+    Datalagringssystem och komponenter
+
+    Teknologier för behandling av Big Data samt tillämpningar
+
+    Datautvinningsprocessen
+
+    Datautvinningsmetoder: klassificering, klustring, associationsanalys, avvikelseanalys samt textutvinning
+
+    Datautvinningstillämpningar
+
+    Samhälleliga och etiska följder av datautvinning och Big Data Analytics
+  instruction: Föreläsningar, laborationer, seminarier
+  assessment: Tentamen, inlämningsuppgifter, laborationer, seminarium
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33816
+  sha256: 77e80df6562a73383579a9bb7533cae329bedf1234501c8af9f5464f84ee6f5b
+  id: '33816'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.826
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdigheter och förmåga förväntas studenten efter genomgången kurs
+        ku'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.826 < 0.85 (unexplained_ratio 0.154)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.65
+      decision: provisional
+      reasons:
+      - score 0.65 < 0.85 (residual_ratio 0.2)

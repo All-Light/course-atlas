@@ -1,0 +1,111 @@
+course: 1DL480
+institution: uu
+lang: en
+valid_from: 2011-VT
+title: Advanced Algorithmics
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-09-02'
+learning_outcomes:
+- id: LO1
+  text: use advanced standard methods in algorithm theory, such as perfect hashing and integer programming
+- id: LO2
+  text: analyse NP-completeness
+- id: LO3
+  text: use analysis methods in the areas of amortised analysis and randomized algorithms
+- id: LO4
+  text: approach hard algorithmic problems in a pragmatic way
+modules:
+- name: Written and/or oral test
+  credits: 7.0
+- name: A project
+  credits: 3.0
+prerequisites:
+  text: 120 credits, of which at least 30 credits in Mathematics and at least 45 credits in Computer Science,
+    including Algorithms and Data Structures II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: Mathematics
+      - any_of:
+        - kind: credits
+          min: 45.0
+          field: Computer Science
+      - any_of:
+        - kind: course
+          title: Algorithms and Data Structures II
+          candidates:
+          - 1DL230
+          - 1DL231
+sections:
+  entry_requirements: 120 credits, of which at least 30 credits in Mathematics and at least 45 credits
+    in Computer Science, including Algorithms and Data Structures II.
+  learning_outcomes: |-
+    In order to pass, the student must be able to
+
+    - use advanced standard methods in algorithm theory, such as perfect hashing and integer programming;
+    - analyse NP-completeness;
+    - use analysis methods in the areas of amortised analysis and randomized algorithms;
+    - approach hard algorithmic problems in a pragmatic way.
+  content: Advanced and modern techniques in algorithmics and analysis methods. Heuristic techniques.
+    Connections to modern research in the area.
+  instruction: Lectures, labs, lessons, assignments, project.
+  assessment: Written and/or oral test (7 credits) and a project (3 credits).
+  transitional: The course cannot be counted in a degree together with Algorithms and data structures
+    III (1DL104, 1DL113, 1DL030).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=21802
+  sha256: 8fd7c32c12ae34d51fa789aa7d7f194f8c2ff20e8d60205a5b4ebb2a02a6b047
+  id: '21802'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.829
+      decision: provisional
+      reasons:
+      - score 0.829 < 0.85 (residual_ratio 0.048)

@@ -1,0 +1,82 @@
+course: 5AR810
+institution: uu
+lang: sv
+valid_from: 2013-HT
+title: Examensarbete på avancerad nivå i global miljöhistoria (masterexamen)
+credits: 45.0
+level:
+  cycle: second
+  main_fields:
+  - field: Global miljöhistoria
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2012-10-15'
+learning_outcomes:
+- id: LO1
+  text: ha fördjupade insikter inom global miljöhistoria samt erfarenhet av en egen forskningsinsats som
+    självständigt behandlar ett miljöhistoriskt ämne
+prerequisites:
+  text: Behöriga att antas till kursen är de som antagits till masterprogrammet i global miljöhistoria.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: global miljöhistoria
+          code: 1MV052
+sections:
+  entry_requirements: Behöriga att antas till kursen är de som antagits till masterprogrammet i global
+    miljöhistoria.
+  learning_outcomes: |-
+    Efter genomförd kurs skall studenterna ha uppnått följande mål:
+
+    - ha fördjupade insikter inom global miljöhistoria samt erfarenhet av en egen forskningsinsats som självständigt behandlar ett miljöhistoriskt ämne.
+  instruction: Undervisning ges i form av föreläsningar, seminarier eller individuell handledning. De
+    studerande äger inte rätt till handledning efter kursperioden. Arbetet redovisas i form av en vetenskaplig
+    uppsats. Handledning på engelska kan förekomma.
+  assessment: Examensarbetet betygsätts med något av betygen Underkänd, Godkänd eller Väl Godkänd.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29302
+  sha256: 28a26e055b4c90012debd6aff504bef1aecadfe173cdcfcd7f571cf09f51bcbc
+  id: '29302'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.093
+      decision: review
+      reasons:
+      - score 0.093 < 0.85 (residual_ratio 0.571)

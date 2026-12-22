@@ -1,0 +1,152 @@
+course: 3ME053
+institution: uu
+lang: en
+valid_from: 2010-VT
+title: Clinical Physiology
+credits: 7.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Board of the Biomedical Laboratory Science Programme
+  'on': '2011-05-09'
+learning_outcomes:
+- id: LO1
+  text: independently be able to carry out a diagnostic ECG and a simple spirometry
+  category: skills
+- id: LO2
+  text: show active participation in work tests
+  category: skills
+- id: LO3
+  text: with reasonable safety interpret the most common ECG and spirometry findings
+  category: skills
+- id: LO4
+  text: be able to apply safety and hygiene procedures at clinical physiological and nuclear medical work
+  category: skills
+- id: LO5
+  text: be able to orally and in writing present compiled results of completed studies
+  category: skills
+- id: LO6
+  text: be able to present in writing clinical physiological and nuclear medical examination methods
+  category: skills
+- id: LO7
+  text: be able to account for the normal function and the pathophysiology behind common occurring diseases
+    and the theoretical background to the studies that are carried out for diagnosis of these diseases
+    concerning the heart and peripheral circulation, the respiratory organs, the kidney and the digestion
+    device
+  category: knowledge
+- id: LO8
+  text: be able to account for training effects on different bodies
+  category: knowledge
+- id: LO9
+  text: be able to account for bases in radio physics, radiobiology, radiopharmacy and radiation protection
+    and have knowledge about hard - and software for registration and evaluation of studies
+  category: knowledge
+- id: LO10
+  text: be able to account for clinical applications of radionuclide therapies within oncology and endocrinology
+  category: knowledge
+- id: LO11
+  text: show ability to in a professional way carry out, interpret and present the results of clinical
+    studies on fellow students
+  category: knowledge
+prerequisites:
+  text: At least 40 passed credits in subjects equivalent to school year 1 in the programme. At admission
+    to a single subject course, older biomedical science education or equivalent skills are required.
+  requirements:
+    alternatives: []
+    equivalent_ok: true
+sections:
+  entry_requirements: At least 40 passed credits in subjects equivalent to school year 1 in the programme.
+    At admission to a single subject course, older biomedical science education or equivalent skills are
+    required.
+  learning_outcomes: |-
+    Skills and abilities
+
+    The student is expected on completion of the course
+
+    - independently be able to carry out a diagnostic ECG and a simple spirometry.
+
+    - show active participation in work tests
+
+    - with reasonable safety interpret the most common ECG and spirometry findings.
+
+    - be able to apply safety and hygiene procedures at clinical physiological and nuclear medical work.
+
+    - be able to orally and in writing present compiled results of completed studies.
+
+    - be able to present in writing clinical physiological and nuclear medical examination methods.
+
+    Knowledge and understanding
+
+    The student is expected on completion of the course to
+
+    - be able to account for the normal function and the pathophysiology behind common occurring diseases and the theoretical background to the studies that are carried out for diagnosis of these diseases concerning the heart and peripheral circulation, the respiratory organs, the kidney and the digestion device.
+
+    - be able to account for training effects on different bodies
+
+    - be able to account for bases in radio physics, radiobiology, radiopharmacy and radiation protection and have knowledge about hard - and software for registration and evaluation of studies.
+
+    - be able to account for clinical applications of radionuclide therapies within oncology and endocrinology.
+
+    Evaluation ability and attitudes
+
+    - show ability to in a professional way carry out, interpret and present the results of clinical studies on fellow students.
+  content: |-
+    The physiology and pathophysiology and the methodology of the circulatory system, the respiratory system, the urinary tract system and the digestive system
+
+    Exercise physiology and nuclear medicine and the methodology. Case studies.
+  instruction: The teaching is given in the form of lectures, laboratory sessions, seminars, demonstrations
+    and study visits.
+  assessment: |-
+    Examination is arranged as individual examination. An examination of practical skills is also included. Passed laboratory sessions and other compulsory parts are furthermore required for the grade passed and participation at seminars, demonstrations and study visits.
+
+    Students who have received failed on examination has the right to go through the test a further 4 times (= total 5 examinations). Every time the student participates in an examination counts. Submission of so called blank examination is counted as examination.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23083
+  sha256: dc61f61b219887ebaa2565b459764cae04728ac64ab0ed5703ebbd2476cbb5c6
+  id: '23083'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.703
+      decision: provisional
+      reasons:
+      - 'unparsed line: The student is expected on completion of the course to'
+      - 'unparsed line: Evaluation ability and attitudes'
+      - score 0.703 < 0.85 (unexplained_ratio 0.059)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85 (residual_ratio 0.414)

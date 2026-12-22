@@ -1,0 +1,112 @@
+course: 1MB459
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Statistisk slutledning för bioinformatik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-02-07'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och tillämpa klassisk statistisk slutledning baserat på Bayesianska och frekventistiska
+    metoder, traditionella datorbaserade metoder samt datorintensiva metoder vid analys av en och flera
+    variabler samtidigt
+- id: LO2
+  text: välja och tillämpa lämpliga ovan nämnda metoder och tekniker för statistisk slutledning på givna
+    frågeställningar för biologiska och biomedicinska molekylära data
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Datorlaborationer
+  credits: 2.0
+prerequisites:
+  text: Alt. 1) 120 hp inom civilingenjörsprogrammet i molekylär bioteknik inklusive Multivariat dataanalys
+    och försöksplanering. Alt. 2) 120 hp. Bioinformatik – startkurs (kan läsas parallellt).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Bioinformatik
+          code: 3MR103
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: civilingenjörsprogrammet i molekylär bioteknik
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Bioinformatik
+          code: 3MR103
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: Alt. 1) 120 hp inom civilingenjörsprogrammet i molekylär bioteknik inklusive Multivariat
+    dataanalys och försöksplanering. Alt. 2) 120 hp. Bioinformatik – startkurs (kan läsas parallellt).
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för och tillämpa klassisk statistisk slutledning baserat på Bayesianska och frekventistiska metoder, traditionella datorbaserade metoder samt datorintensiva metoder vid analys av en och flera variabler samtidigt
+    - välja och tillämpa lämpliga ovan nämnda metoder och tekniker för statistisk slutledning på givna frågeställningar för biologiska och biomedicinska molekylära data.
+  content: 'Klassisk slutledning: Frekventistisk och Bayesiansk slutledning, maximum likelihood estimering.
+    Traditionella datorbaserade metoder: Empirisk Bayes, ridge regression, generaliserade linjära modeller,
+    regressionsträd, överlevnadsanalys och EM-algoritmen. Datorintensiva metoder som återsampling, återsamplingsbaserade
+    konfidensintervall, korsvalidering, storskalig hypotestestning, glesa regressionsmodeller, random
+    forests och boosting. Bioinformatiska tillämpningsexempel.'
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: Skriftligt prov (3 hp), datorlaborationer (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35970
+  sha256: 8fc88daa2efa4c07983e626c511244663806fd8f13a3ed4d3522e3527c69a00c
+  id: '35970'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

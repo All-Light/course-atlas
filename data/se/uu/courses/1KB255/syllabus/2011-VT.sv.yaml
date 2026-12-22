@@ -1,0 +1,131 @@
+course: 1KB255
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Energirelaterade material
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-10-25'
+learning_outcomes:
+- id: LO1
+  text: Beskriva material och deras egenskaper (experimentella och teoretiska) som funktion av atomära
+    och molekylära strukturer (inkluderande interkaleringsföreningar, polymerer, övergångsmetallkomplex,
+    samt övriga relevanta material för solceller, batterier, bränsleceller och katalys)
+- id: LO2
+  text: Förklara skillnaden i egenskaper för nanostrukturerade material i jämförelse med bulkt material,
+    samt dess betydelse för kemiskt förnyelsebara energisystem
+- id: LO3
+  text: Beskriva och förklara vissa viktiga kemiska materialsyntesmetoder, samt karakteriseringsmetoder
+    (inkluderande mikroskopi, röntgendiffraktion och XPS)
+- id: LO4
+  text: Förklara ytstruktur och reaktivitet, samt dess påverkan på egenskaperna hos förnyelsebara energisystem
+- id: LO5
+  text: Beskriva globala och lokala energisystem, miljöaspekter för material användbara för kemiskt förnyelsebara
+    energisystem, och förklara hur miljöpåverkan kan kvantifieras med livscykelanalys
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: För godkänt krävs även godkänd laborationskurs
+  credits: 1.0
+prerequisites:
+  text: 120 hp med 90 hp kemi. Materialkemi, 5 hp och oorganisk kemi, 5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp kemi
+      - any_of:
+        - kind: course
+          title: Materialkemi
+          candidates:
+          - 1KB210
+          - 1KB230
+          - 1KB254
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+sections:
+  entry_requirements: 120 hp med 90 hp kemi. Materialkemi, 5 hp och oorganisk kemi, 5 hp.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna
+
+    - Beskriva material och deras egenskaper (experimentella och teoretiska) som funktion av atomära och molekylära strukturer (inkluderande interkaleringsföreningar, polymerer, övergångsmetallkomplex, samt övriga relevanta material för solceller, batterier, bränsleceller och katalys).
+    - Förklara skillnaden i egenskaper för nanostrukturerade material i jämförelse med bulkt material, samt dess betydelse för kemiskt förnyelsebara energisystem.
+    - Beskriva och förklara vissa viktiga kemiska materialsyntesmetoder, samt karakteriseringsmetoder (inkluderande mikroskopi, röntgendiffraktion och XPS).
+    - Förklara ytstruktur och reaktivitet, samt dess påverkan på egenskaperna hos förnyelsebara energisystem.
+    - Beskriva globala och lokala energisystem, miljöaspekter för material användbara för kemiskt förnyelsebara energisystem, och förklara hur miljöpåverkan kan kvantifieras med livscykelanalys.
+  content: |-
+    Material, med dess specifika kännetecken, för olika energirelevanta system. Bulkmaterial kontra nanostrukturerade material och tunnfilmssystem kommer att diskuteras i förekommande fall;
+
+    a) Elektrodmaterial
+
+    Elektronisk ledningsförmåga, jonledningsförmåga, interkalationsföreningar. Ytornas betydelse för god funktion. Korrosion. Experimentella karaktäriseringstekniker som XPS, TEM och SEM.
+
+    b) Elektrolytmaterial
+
+    Polymerelektrolyter. Vätskeelektrolyter, jonvätskor etc.
+
+    c ) Halvledarmaterial och bandteori.
+
+    d) Uppbyggnaden av energisystem.
+
+    e) Materials miljöpåverkan och livscykelanalys.
+  instruction: Föreläsningar, lektioner, och laborationer
+  assessment: Skriftlig tentamen vid kursens slut (4 hp). För godkänt krävs även godkänd laborationskurs
+    (1 hp). Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga provet och det obligatoriska
+    momentet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22143
+  sha256: f1f6cf3a7c8f93582cc3016fc5be0c24729dce2b38f2c3834642655edeb6e383
+  id: '22143'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.6
+      decision: provisional
+      reasons:
+      - score 0.6 < 0.85 (residual_ratio 0.2)

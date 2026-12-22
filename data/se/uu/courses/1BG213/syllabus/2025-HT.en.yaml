@@ -1,0 +1,131 @@
+course: 1BG213
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: Biodiversity and Ecology in Yunnan
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-03-25'
+learning_outcomes:
+- id: LO1
+  text: explain processes that influence biological diversity in tropical environments
+- id: LO2
+  text: apply ecological theory in tropical environments
+- id: LO3
+  text: plan, carry out and present small field studies in tropical environments
+- id: LO4
+  text: describe species richness, history and cultural diversity in tropical environments
+- id: LO5
+  text: present how biological diversity in tropical environments is used in eco-tourism and relate to
+    a sustainable perspective and socio-economic factors
+prerequisites:
+  text: 75 credits in biology including 7.5 credits in floristics and faunistics. In addition, students
+    must have taken the third-year Bachelor's course Ecology (15 credits) or Limnology (15 credits), with
+    at least 5 credits completed.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 75.0
+          field: biology
+      - any_of:
+        - kind: course
+          title: floristics and faunistics
+          code: 1BG106
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+      - any_of:
+        - kind: credits
+          min: 15.0
+        - kind: course
+          title: Limnology
+          code: 1BG227
+      - any_of:
+        - kind: credits
+          min: 15.0
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: completed
+sections:
+  entry_requirements: 75 credits in biology including 7.5 credits in floristics and faunistics. In addition,
+    students must have taken the third-year Bachelor's course Ecology (15 credits) or Limnology (15 credits),
+    with at least 5 credits completed.
+  learning_outcomes: |-
+    On completion of the course, students should be able to:
+
+    - explain processes that influence biological diversity in tropical environments
+    - apply ecological theory in tropical environments
+    - plan, carry out and present small field studies in tropical environments
+    - describe species richness, history and cultural diversity in tropical environments
+    - present how biological diversity in tropical environments is used in eco-tourism and relate to a sustainable perspective and socio-economic factors.
+  content: Biodiversity, ecology in tropical environments with a focus on animals and plants, history
+    and culture, natural and social sciences research methods, tropical fieldwork and eco-tourism
+  instruction: The theoretical part consists of lectures, demonstrations, projects and seminars. The field
+    course contains demonstrations, study visits, lectures and project work.
+  assessment: |-
+    The course consists of three modules: Theory and seminars 7.5 credits, field course 5 credits and project 2.5 credits.
+
+    The theory is examined orally and in writing. Furthermore, to pass the course, active participation in the seminars and field course is required, and a pass grade on presentations from the fieldwork, project and seminars.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the university's disability coordinator.
+  other_directives: The course includes a field trip abroad. To participate in the field trip, students
+    must pay a fee that covers part of the cost. Alternative instruction is arranged for students who
+    do not wish to participate in the field trip.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51839
+  sha256: 8b9f5d035b0eabe8d2347803cc556be0086272321c35fb43c97fe8f0d17a73c8
+  id: '51839'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 7.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.61
+      decision: provisional
+      reasons:
+      - score 0.61 < 0.85 (residual_ratio 0.194)

@@ -1,0 +1,129 @@
+course: 1TD047
+institution: uu
+lang: sv
+valid_from: 2023-HT
+title: Beräkningsvetenskap för naturvetenskapliga tillämpningar
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Tillämpad beräkningsvetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2023-02-09'
+learning_outcomes:
+- id: LO1
+  text: redogöra för nyckelbegrepp som ingår i kursen och utföra uppgifter som kräver kännedom om dessa
+    nyckelbegrepp
+- id: LO2
+  text: beskriva och använda algoritmer för minsta kvadratproblem, ordinära differentialekvationer samt
+    för Monte Carlo simuleringar
+- id: LO3
+  text: utföra enklare analys av beräkningsalgoritmer för att undersöka deras egenskaper, t ex noggrannhet
+- id: LO4
+  text: argumentera för olika metoders och algoritmers lämplighet givet olika tillämpningsproblem och
+    metodernas egenskaper
+- id: LO5
+  text: lösa tekniska och naturvetenskapliga problem givet en matematisk modell, genom att strukturera
+    problemet, välja lämplig numerisk metod, samt generera en lösning med hjälp av programvara och egen
+    kod
+- id: LO6
+  text: förklara och resonera kring lösningsmetoder och resultat samt argumentera för slutsatser
+modules:
+- name: Inlämningsuppgifter
+  credits: 2.0
+- name: Skriftlig tentamen
+  credits: 3.0
+prerequisites:
+  text: Kandidatexamen inklusive 15 hp matematik och/eller statistik samt genomgången 5 hp programmering
+    (Python rekommenderas). Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen inklusive 15 hp matematik och/eller statistik samt genomgången 5
+    hp programmering (Python rekommenderas). Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för nyckelbegrepp som ingår i kursen och utföra uppgifter som kräver kännedom om dessa nyckelbegrepp;
+    - beskriva och använda algoritmer för minsta kvadratproblem, ordinära differentialekvationer samt för Monte Carlo simuleringar;
+    - utföra enklare analys av beräkningsalgoritmer för att undersöka deras egenskaper, t ex noggrannhet;
+    - argumentera för olika metoders och algoritmers lämplighet givet olika tillämpningsproblem och metodernas egenskaper;
+    - lösa tekniska och naturvetenskapliga problem givet en matematisk modell, genom att strukturera problemet, välja lämplig numerisk metod, samt generera en lösning med hjälp av programvara och egen kod;
+    - förklara och resonera kring lösningsmetoder och resultat samt argumentera för slutsatser.
+  content: |-
+    Grunderna för datorberäkningar: Flyttalsrepresentation, IEEE-standard för flyttalsrepresentation, overflow/underflow, maskinepsilon och avrundningsfel och dess effekter för datorberäkningar. Datorberäkningar i Python (NumPy). Ordo-notation.
+
+    Metoder för dataanalys: Regressionsanalys, minsta kvadratapproximation och lösning av överbestämda ekvationssystem. Ordinära differentialekvationer och numerisk lösning av begynnelsevärdesproblem med vanligt förekommande numeriska metoder.
+
+    Monte Carlo-metoder och metoder baserade på stokastisk simulering: Stokastiska i jämförelse med deterministiska metoder. Brownsk rörelse, Markovprocesser. Gillespies algoritm.
+
+    Viktiga nyckelbegrepp som ingår i kursen är bl.a. avrundningsfel, maskinepsilon, overflow och underflow, kancellation, flyttal, noggrannhet och noggrannhetsordning, diskretisering och diskretiseringsfel, stabilitet och instabilitet, adaptivitet, stokastisk/deterministisk modell och metod.
+  instruction: Laborationer, föreläsningar, problemlösning.
+  assessment: Inlämningsuppgifter (2 hp) och skriftlig tentamen (3 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=48451
+  sha256: 3041337d8bbb61cfd0a648d020754918168d7f26c770595ced80fda0a7f9c73a
+  id: '48451'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.473
+      decision: review
+      reasons:
+      - score 0.473 < 0.85 (residual_ratio 0.318)

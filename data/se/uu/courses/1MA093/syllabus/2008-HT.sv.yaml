@@ -1,0 +1,91 @@
+course: 1MA093
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Riemanngeometri
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-13'
+learning_outcomes:
+- id: LO1
+  text: kunna definiera de olika geometriska begrepp som införs i kursen och kunna tillämpa och tolka
+    dem i konkreta exempel
+- id: LO2
+  text: känna till och kunna tillämpa centrala satser inom Riemanngeometri samt kunna redogöra för deras
+    bevis
+- id: LO3
+  text: kunna kursens teori, metoder och tekniker vid problemlösning
+prerequisites:
+  text: Analys på mångfalder, Ordinära differentialekvationer I
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Ordinära differentialekvationer I
+          code: 1MA032
+sections:
+  entry_requirements: Analys på mångfalder, Ordinära differentialekvationer I
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - kunna definiera de olika geometriska begrepp som införs i kursen och kunna tillämpa och tolka dem i konkreta exempel;
+    - känna till och kunna tillämpa centrala satser inom Riemanngeometri samt kunna redogöra för deras bevis;
+    - kunna kursens teori, metoder och tekniker vid problemlösning.
+  content: |-
+    Parallelltransport: konnektioner, covariant derivata, krökning, Yang–Millfunktionalen, Levi–Cevitakonnektioner. Geodeter: Första och andra variationen av båglängd, Jacobifält, konjugerade punkter, jämförelsesatser.
+
+    Morseteori och slutna geodeter: kritiska punkter och mångfaldstopologi, rum av kurvor på Riemannmångfalder. Lyusternik–Fets sats.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Muntligt och eventuellt skriftligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter
+    under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15316
+  sha256: 867a36943a856bdac9065b2749a504a9c182686cf229d4d5d338a7cea321018a
+  id: '15316'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

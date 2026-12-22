@@ -1,0 +1,132 @@
+course: 3SG069
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Neurologi
+credits: 3.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Programkommittén för sjukgymnastprogrammet
+  'on': '2008-03-13'
+learning_outcomes:
+- id: LO1
+  text: neurologisk symtomlära
+  category: knowledge
+- id: LO2
+  text: neurologiska undersökningsmetoder
+  category: knowledge
+- id: LO3
+  text: de vanligaste neurologiska sjukdomarna
+  category: knowledge
+- id: LO4
+  text: orsaker till huvudvärk och yrsel
+  category: knowledge
+- id: LO5
+  text: neurologiska aspekter på demens, alkohol och smärta
+  category: knowledge
+prerequisites:
+  text: |-
+    Godkänt resultat på Fysiologi, 9 hp (6 p) samt Grundläggande anatomin på nervsystemet.
+
+     35 godkända poäng (52,5 hp)
+
+     Samtliga muntliga, skriftliga och praktiska tentamina i sjukgymnastik från tidigare terminer måste vara godkända
+
+     Om examinationen består av en rapport ska denna vara inlämnad före terminsstart i den termin kursen ingår och måste vara godkänd senast efterföljande termin
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Fysiologi
+          candidates:
+          - 1BG103
+          - 3MC163
+          - 3MC313
+          - 3MC555
+      - any_of:
+        - kind: credits
+          min: 52.5
+sections:
+  entry_requirements: |-
+    * Godkänt resultat på Fysiologi, 9 hp (6 p) samt Grundläggande anatomin på nervsystemet.
+
+    * 35 godkända poäng (52,5 hp)
+
+    * Samtliga muntliga, skriftliga och praktiska tentamina i sjukgymnastik från tidigare terminer måste vara godkända
+
+    * Om examinationen består av en rapport ska denna vara inlämnad före terminsstart i den termin kursen ingår och måste vara godkänd senast efterföljande termin
+  learning_outcomes: |-
+    Kursen ska ge grundläggande kunskaper om neurologisk symtomlära, neurologiska sjukdomar och skador hos vuxna samt grundläggande medicinsk behandling av dessa tillstånd.
+
+    KUNSKAP OCH FÖRSTÅELSE
+
+    Efter genomgången kurs ska den studerande kunna redogöra för:
+
+    * neurologisk symtomlära
+
+    * neurologiska undersökningsmetoder
+
+    * de vanligaste neurologiska sjukdomarna
+
+    * orsaker till huvudvärk och yrsel
+
+    * neurologiska aspekter på demens, alkohol och smärta
+  content: |-
+    Neurologisk symtomlära med utgångspunkt från funktionell neuroanatomi.
+
+    Översikt om laborativa undersökningar inom neurologin.
+
+    De viktigaste neurologiska sjukdomarnas (ALS, ryggmärg, MS, Polyneuropati, perifera pareser, muskelsjukdomar, Parkinsons sjukdom och andra motorikstörningar) förekomst, orsaker, neuroanatomiska bakgrund och behandling av dessa sjukdomar. Huvudvärk, yrsel, epelepsi, tumörer, infektioner, demens, alkohol, neurologiska synpunkter på smärta, vård/bemötande av patienter.
+  instruction: Undervisningen ges i form av föreläsningar.
+  assessment: |-
+    Godkänd skriftlig tentamen.
+
+    Studerande som underkänts på tentamensprov har rätt att genomgå tentamensprov ytterligare 4 gånger (=totalt 5 tentamensprov). Om synnerliga skäl finns kan programkommittén medge ytterligare tentamenstillfälle. Som tentamenstillfälle räknas de gånger studenten deltagit i tentamen. Inlämning av s.k. blank skrivning räknas som ett tentamenstillfälle.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=16809
+  sha256: 33d4a859093eb4952d3b46a8f7b5a33ec5b648b43a763d10f5cc7596f193829a
+  id: '16809'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.5)

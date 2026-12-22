@@ -1,0 +1,107 @@
+course: 3MK007
+institution: uu
+lang: sv
+valid_from: 2011-VT
+variant: 2
+title: Masterprojekt i infektionsbiologi
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Infektionsbiologi
+    progression: A2E
+  - field: Medicinsk vetenskap
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Programkommittén för masterprogrammen vid medicinska fakulteten/ordförandebeslut
+  'on': '2010-06-11'
+prerequisites:
+  text: Ett års studier vid masterprogrammet i infektionsbiologi eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: infektionsbiologi
+          code: 3FM017
+    equivalent_ok: true
+sections:
+  entry_requirements: Ett års studier vid masterprogrammet i infektionsbiologi eller motsvarande.
+  learning_outcomes: |-
+    Den studerande skall efter avslutad kurs kunna
+
+    - Söka, kritiskt granska och sammanfatta relevant vetenskaplig litteratur
+
+    - Medverka i planering av en vetenskaplig undersökning innefattande avgränsning av ett vetenskapligt problem och
+
+    identifikation av relevanta metoder för att analysera detta
+
+    - Praktiskt genomföra, analysera, tolka och dokumentera resultat av en vetenskaplig undersökning
+
+    - På ett förståeligt sätt muntligt och skriftligt redovisa och diskutera en vetenskaplig undersökning
+  content: |-
+    Kursen utgörs av ett självständigt fördjupningsarbete och genomförs enskilt med handledningsstöd. I arbetet ska teoretiska och metodologiska kunskaper från genomgångna kurser inom masterprogrammet i infektionsbiologi tillämpas,
+
+    breddas och fördjupas utifrån ett vetenskapligt perspektiv. Arbetet innebär litteratursökning, projektplanering, praktiskt utförande av projektet och kritiska analyser av egna resultat och relevant vetenskaplig litteratur, samt muntlig och skriftlig redovisning. Studenter som utför forskningsarbete vid institution/motsvarande förväntas delta i institutionens/forskningsgruppens reguljära seminarieverksamhet.
+
+    I arbetet ingår:
+
+    - Skriftlig presentation av projektplan inklusive tidplan
+
+    - Praktiskt genomförande av utarbetad projektplan
+
+    - Skriftlig sammanställning av uppnådda resultat
+
+    - Muntligt föredragande, inkluderande försvar och diskussion, av arbetet
+
+    - Kritisk analys av annan students skriftliga och muntliga presentation av examensarbete vid seminarium
+  assessment: Projektarbetet skall redovisas i skriftlig form enligt särskilda instruktioner samt muntligt
+    vid seminarium. För godkänd kurs krävs dessutom godkänd projektplan, opposition på annan students
+    skriftliga och muntliga projektredovisning samt närvaro vid övriga kurskamraters projektseminarier.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21645
+  sha256: 87d3d06f13630aed5c3336f5d24caaf83fed51a67eec9eae8ac95986153b8ee0
+  id: '21645'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''Medverka i planering av en vetenskaplig undersökning innefattande
+        avgränsning av'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

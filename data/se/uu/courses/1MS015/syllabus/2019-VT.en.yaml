@@ -1,0 +1,98 @@
+course: 1MS015
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Life Insurance Mathematics
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: give an account of issues of mathematical, statistical and economic nature that are important
+    for the life insurance business
+- id: LO2
+  text: give an account of basic methods in the area of life insurance mathematics
+- id: LO3
+  text: carry out insurance calculations and interpret, asses and present results obtained
+prerequisites:
+  text: 120 credits including Markov Processes. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Markov Processes
+          code: 1MS012
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including Markov Processes. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of issues of mathematical, statistical and economic nature that are important for the life insurance business;
+
+    - give an account of basic methods in the area of life insurance mathematics;
+
+    - carry out insurance calculations and interpret, asses and present results obtained.
+  content: The probabilistic foundations for life insurance. Statistical analysis of life length and mortality.
+    Calculation of premium and premium reserve. Other topics in basic life insurance.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: |-
+    Written and, possibly, oral examination at the end of the course. Compulsory assignments and laboratory work during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38315
+  sha256: 98c4cbdedf15f19315e9a3631c5b681eafa88856842e7a8a8d1d132f28a7e71b
+  id: '38315'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

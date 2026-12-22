@@ -1,0 +1,126 @@
+course: 1BG213
+institution: uu
+lang: sv
+valid_from: 2016-HT
+title: Biodiversitet och ekologi i Yunnan
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biologi
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2015-10-23'
+learning_outcomes:
+- id: LO1
+  text: förklara processer som påverkar biologisk mångfald
+- id: LO2
+  text: tillämpa ekologisk teori i tropiska miljöer med särskilt fokus på Yunnan
+- id: LO3
+  text: planera, genomföra och redovisa mindre fältstudier i tropiska miljöer
+- id: LO4
+  text: beskriva historia och kulturell mångfald i södra Kina (främst Yunnan)
+- id: LO5
+  text: redovisa hur biologisk och kulturell mångfald i Yunnan används i ekoturism och relatera till ett
+    hållbart perspektiv
+prerequisites:
+  text: 95 hp biologi inklusive 15 hp på fördjupningsnivå i någon av kurserna Ekologi, Limnologi, Evolutionär
+    genetik, Djurens struktur och funktion, Växternas evolution och mångfald, Växternas struktur och funktion.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Ekologi
+          candidates:
+          - 1BG200
+          - 1BG606
+        - kind: course
+          title: Limnologi
+          code: 1BG227
+        - kind: course
+          title: Evolutionär genetik
+          code: 1BG205
+        - kind: course
+          title: Djurens struktur och funktion
+          code: 1BG203
+        - kind: course
+          title: Växternas evolution och mångfald
+          unresolved: true
+        - kind: course
+          title: Växternas struktur och funktion
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 95.0
+          field: biologi
+sections:
+  entry_requirements: 95 hp biologi inklusive 15 hp på fördjupningsnivå i någon av kurserna Ekologi, Limnologi,
+    Evolutionär genetik, Djurens struktur och funktion, Växternas evolution och mångfald, Växternas struktur
+    och funktion.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - förklara processer som påverkar biologisk mångfald
+    - tillämpa ekologisk teori i tropiska miljöer med särskilt fokus på Yunnan
+    - planera, genomföra och redovisa mindre fältstudier i tropiska miljöer
+    - beskriva historia och kulturell mångfald i södra Kina (främst Yunnan)
+    - redovisa hur biologisk och kulturell mångfald i Yunnan används i ekoturism och relatera till ett hållbart perspektiv
+  content: Biodiversitet, ekologi i tropiska miljöer med fokus på Yunnan, djur och växter i Yunnan, sydkinesisk
+    historia och kultur, tropiskt fältarbete och ekoturism
+  instruction: Den teoretiska delen består av föreläsningar, demonstrationer, projekt och diskussionsseminarier.
+    Fältkursen innehåller demonstrationer, studiebesök, föreläsningar och projektarbeten.
+  assessment: |-
+    Kursen består av tre delkurser: Teori och seminarier 7,5 hp, fältkurs 5 hp och projekt 2,5 hp.
+
+    Teorikursen examineras skriftligt och muntligt. För att kursen skall bedömas med betyget godkänd fordras dessutom ett aktivt deltagande i seminarier och fältkurs, samt att fältarbets-, projekt- och seminarieredovisningar bedömts godkända.
+  other_directives: I kursen ingår en utlandsexkursion. Ett villkor för att delta i exkursionen är att
+    studenten betalar 12 000 kr som utgör del av kostnaden. För den student som ej önskar delta i exkursionen
+    arrangeras alternativ undervisning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=31796
+  sha256: 78b4f4cdc7213f5d96930d8fd2678235fffb7d025f0cdfb800c958b1b17ac662
+  id: '31796'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 7.5 vs 15.0'
+    prerequisites:
+      method: rule
+      score: 0.742
+      decision: provisional
+      reasons:
+      - score 0.742 < 0.85 (residual_ratio 0.038)

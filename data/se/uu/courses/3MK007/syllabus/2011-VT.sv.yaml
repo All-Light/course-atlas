@@ -1,0 +1,131 @@
+course: 3MK007
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Masterprojekt i infektionsbiologi
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Infektionsbiologi
+    progression: A2E
+  - field: Medicinsk vetenskap
+    progression: A2E
+grading: U-G-VG
+decision:
+  by: Programkommittén för masterprogrammen vid medicinska fakulteten
+  'on': '2009-12-02'
+learning_outcomes:
+- id: LO1
+  text: medverka i planering av en vetenskaplig undersökning
+- id: LO2
+  text: praktiskt genomföra en vetenskaplig undersökning
+- id: LO3
+  text: muntligt redovisa en vetenskaplig undersökning
+- id: LO4
+  text: skriftligt redovisa en vetenskaplig undersökning
+prerequisites:
+  text: |-
+    180 hp inom biologi, (bio-)medicin, bioteknologi, farmaci, farmaceutisk biovetenskap, (farmaceutisk)kemi, medicinsk vetenskap, agronomi, husdjursvetenskap, veterinärmedicin eller liknande som ger relevant kunskap inom cellbiologi, genetik, biokemi och molekylär mikrobiologi och immunologi.
+
+    Goda kunskaper i engelska språket.
+
+    Genomgått tidigare kurser på termin 1-3 inom Masterprogrammet i infektionsbiologi (eller motsvarande) och dessa skall vid kursstart vara godkända.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: biologi
+      - any_of:
+        - kind: course
+          title: biovetenskap
+          code: 1BG107
+        - kind: course
+          title: cellbiologi
+          candidates:
+          - 1BG120
+          - 1MB102
+      - any_of:
+        - kind: course
+          title: genetik
+          code: 1BG604
+      - any_of:
+        - kind: course
+          title: biokemi
+          code: 1KB409
+      - any_of:
+        - kind: course
+          title: mikrobiologi och immunologi
+          code: 3MK000
+      - any_of:
+        - kind: course
+          title: infektionsbiologi
+          code: 3FM017
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    180 hp inom biologi, (bio-)medicin, bioteknologi, farmaci, farmaceutisk biovetenskap, (farmaceutisk)kemi, medicinsk vetenskap, agronomi, husdjursvetenskap, veterinärmedicin eller liknande som ger relevant kunskap inom cellbiologi, genetik, biokemi och molekylär mikrobiologi och immunologi.
+
+    Goda kunskaper i engelska språket.
+
+    Genomgått tidigare kurser på termin 1-3 inom Masterprogrammet i infektionsbiologi (eller motsvarande) och dessa skall vid kursstart vara godkända.
+  learning_outcomes: |-
+    Den studerande skall efter avslutad kurs kunna
+
+    - medverka i planering av en vetenskaplig undersökning
+
+    - praktiskt genomföra en vetenskaplig undersökning
+
+    - muntligt redovisa en vetenskaplig undersökning
+
+    - skriftligt redovisa en vetenskaplig undersökning
+  content: Kursen utgörs av ett självständigt fördjupningsarbete och genomförs enskilt med handledningsstöd.
+    I arbetet ska teoretiska och metodologiska kunskaper från genomgångna kurser i masterprogrammet i
+    infektionsbiologi tillämpas, breddas och fördjupas utifrån ett vetenskapligt perspektiv. Arbetet innebär
+    litteratursökning, projektplanering och kritiska analyser av vetenskaplig litteratur och egna resultat,
+    samt muntlig och skriftlig redovisning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20249
+  sha256: bceba3e2427214f37ce86d99735feb5637cd354e735a8f39671fbc76a8fc83b0
+  id: '20249'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.5)

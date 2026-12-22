@@ -1,0 +1,118 @@
+course: 2PS114
+institution: uu
+lang: en
+valid_from: 2025-HT
+title: 'Programming in R for Psychological Research: An Introduction'
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Psychology
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2025-02-28'
+learning_outcomes:
+- id: LO1
+  text: Demonstrate an understanding of the principles of computer programming and the core elements that
+    apply to different programming languages
+- id: LO2
+  text: Be able to develop, implement, and test code for data analysis, with a focus on the use of R programming
+    language for psychological research
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised
+    university. Also required is 90 credits in psychology with at least 7.5 credits in methods and statistics.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: psychology with at least 7
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: methods
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally
+    recognised university. Also required is 90 credits in psychology with at least 7.5 credits in methods
+    and statistics. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    - Demonstrate an understanding of the principles of computer programming and the core elements that apply to different programming languages.
+    - Be able to develop, implement, and test code for data analysis, with a focus on the use of R programming language for psychological research.
+  content: |-
+    This is an introductory programming course aimed at students without or with limited prior knowledge of programming. The course teaches general principles of programming which apply to different programming languages and may be flexibly adapted to more specific use in scientific analysis. Students will gain specific programming skills through the use of the R language in the applied context of psychological research.
+
+    The main topics for this course include:
+
+    - Program design: abstraction, sequencing, and algorithms.
+    - IDEs and coding environments: Rstudio.
+    - Variables, matrices, and operators.
+    - Data types and structures.
+    - Basic syntax, objects, and formulas.
+    - Flow control: conditional statements and loops.
+    - Loading and saving data.
+    - Functional programming: functions, arguments, and parameters.
+    - Data visualization.
+    - Good practices and efficient coding.
+    - Debugging.
+  instruction: Teaching for this course will integrate lectures with interactive workshops for the implementation
+    of coding assignments.
+  assessment: The student's knowledge is assessed through active participation during workshops, oral
+    presentations and homework assignments (writing and coding). The final examination will be in the
+    form of a homework assignment that consists in creating and optimizing a code for data analysis based
+    on an example project selected by the student, as well as an oral examination of this homework assignment.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=51810
+  sha256: a582477b3e2667eb8bff6cca71ee6f0c0477733b7027d2f19d977a4d5ac156ee
+  id: '51810'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.527
+      decision: review
+      reasons:
+      - score 0.527 < 0.85 (residual_ratio 0.282)

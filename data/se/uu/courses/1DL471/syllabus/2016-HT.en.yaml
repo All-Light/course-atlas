@@ -1,0 +1,90 @@
+course: 1DL471
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Information Management Systems
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+  - field: Computer Science
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2016-03-08'
+prerequisites:
+  text: '120 credits including Database Design I, 10 credits in programming, Genomics: Experimental Methods
+    and one of the courses Discrete Computational Biology and Algorithms and Data Structures I.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Database Design I
+          candidates:
+          - 1DL300
+          - 1DL301
+        - kind: course
+          title: programming
+          code: 1DL042
+        - kind: course
+          title: Algorithms and Data Structures I
+          code: 1DL210
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: '120 credits including Database Design I, 10 credits in programming, Genomics: Experimental
+    Methods and one of the courses Discrete Computational Biology and Algorithms and Data Structures I.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=30691
+  sha256: 33b572688b747b9ee662c540d9a867b30365c7feebbb88af310e7dd7e4d09759
+  id: '30691'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.54
+      decision: review
+      reasons:
+      - score 0.54 < 0.85 (residual_ratio 0.24)

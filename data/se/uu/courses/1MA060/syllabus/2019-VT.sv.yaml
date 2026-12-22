@@ -1,0 +1,109 @@
+course: 1MA060
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Tillämpad matematik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: översiktligt beskriva ett antal viktiga sådana metoder och tekniker och också kunna ange några
+    huvudtyper av tillämpade problem där metoderna kan användas
+- id: LO2
+  text: formulera tillämpade problem där dessa metoder är tillämpbara på en för metoderna lämplig matematisk
+    form
+- id: LO3
+  text: lösa typproblem inom kursens områden
+prerequisites:
+  text: 120 hp varav minst 60 hp i matematik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp varav minst 60 hp i matematik. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Syftet med kursen är att ge en introduktion till det spännande gränslandet mellan matematik och räknetunga tillämpningsområden och att presentera ett antal viktiga metoder och tekniker inom tillämpad matematik.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - översiktligt beskriva ett antal viktiga sådana metoder och tekniker och också kunna ange några huvudtyper av tillämpade problem där metoderna kan användas;
+    - formulera tillämpade problem där dessa metoder är tillämpbara på en för metoderna lämplig matematisk form;
+    - lösa typproblem inom kursens områden.
+  content: 'Kursen ger en introduktion till ett antal moderna metoder och tekniker i tillämpad matematik
+    via exempel hämtade från tillämpade ämnesområden. Den består av följande tämligen fristående moment:
+    dimensionsanalys och skalning, störningsmetoder, variationskalkyl, elementära partiella differentialekvationer,
+    Sturm-Liouville teori och tillhörande teori för generaliserade Fourierserier och Fouriers metod, transformteori,
+    Hamiltonsk teori och isoperimetriska problem, integralekvationer, dynamiska system (bl.a. kaos, stabilitet
+    och bifurkationer), diskret matematik samt kort information om några andra användbara tekniker inom
+    tillämpad matematik (distributionsteori, similaritetsmetoder, homogenisering, etc.).'
+  instruction: Föreläsningar och räkneövningar
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38365
+  sha256: 98501420952191a1804cff278b086c4b1227593efe52f78feaa633001b3fa93a
+  id: '38365'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

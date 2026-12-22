@@ -1,0 +1,80 @@
+course: 1KB018
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Basic Chemistry
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-05-14'
+prerequisites:
+  text: General entry requirements and Physics level 2, Chemistry level 1, Mathematics Further level 2,
+    or Physics 2, Chemistry 1, Mathematics 4/Mathematics E
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Physics level 2, Chemistry level 1, Mathematics Further
+    level 2, or Physics 2, Chemistry 1, Mathematics 4/Mathematics E
+  learning_outcomes: 'On completion of the course, the student should be able to:'
+  instruction: Lectures, lessons, laboratory work, and seminars.
+  assessment: If there are special reasons for doing so, an examiner may make an exception from the method
+    of assessment indicated and allow a student to be assessed by another method. An example of special
+    reasons might be a certificate regarding special pedagogical support from the disability coordinator
+    of the university.
+  other_directives: This course cannot be included in a degree together with the course 1KB000 (Chemical
+    principles I), 1KB007 (Basic Chemistry), 1KB016 (General Chemistry) or 1KB013 (The basic principles
+    of chemistry).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=f594beb3-a509-11f0-a55c-2965f29b40d5
+  sha256: b50d8bcab0f3a996d418f7a8e667bcb0d6f3aedd967fc408ec0346cc28193c39
+  id: f594beb3-a509-11f0-a55c-2965f29b40d5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.647)

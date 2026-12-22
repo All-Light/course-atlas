@@ -1,0 +1,78 @@
+course: 3DR315
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Radiography III
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Radiography
+    progression: G1F
+grading: U-G
+decision:
+  by: The Board of the Nursing Programmes
+  'on': '2018-06-05'
+prerequisites:
+  text: Passed courses from semester 1 as well as 15 credits from semester 2 including placement.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: semester 2
+sections:
+  entry_requirements: Passed courses from semester 1 as well as 15 credits from semester 2 including placement.
+  assessment: |-
+    Examination takes place continuously during the course in form of written and oral presentations both individually and in groups. The examination includes also assessment of active participation and approved achievements at the clinical practice. The course is completed with an exam in examination methodology.
+
+    Student who has failed the exam has the right to take the re-exam 4 times (= 5 exams in total).
+
+    Student who does not pass in clinical practice has the right for one re-exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=34879
+  sha256: fb7f48b2bc70a6d152d5614b9aaf963a226fb59e2e90b0121c18b04d85b0d2dd
+  id: '34879'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

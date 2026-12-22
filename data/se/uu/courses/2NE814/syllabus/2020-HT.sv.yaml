@@ -1,0 +1,91 @@
+course: 2NE814
+institution: uu
+lang: sv
+valid_from: 2020-HT
+title: Makroekonomisk teori
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Nationalekonomi
+    progression: A1N
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-05-14'
+prerequisites:
+  text: Kandidatexamen om 180 hp med minst 60 hp I nationalekonomi. Därutöver krävs 15 hp i statistik
+    (eller närliggande ämne).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 60 hp I nationalekonomi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistik
+sections:
+  entry_requirements: Kandidatexamen om 180 hp med minst 60 hp I nationalekonomi. Därutöver krävs 15 hp
+    i statistik (eller närliggande ämne).
+  learning_outcomes: Efter avslutad kurs förväntas studenten på ett självständigt sätt utföra avancerade
+    analyser av viktiga verkliga makroekonomiska frågor.
+  content: 'Kursen täcker fyra huvudområden: (i) ekonomisk tillväxt, (ii) finanspolitik, (iii) penningpolitik,
+    (iv) den öppna ekonomin. Frågorna som behandlas inkluderar: Varför är vissa länder rikare än andra?
+    Vilken roll har finans- och penningpolitiken och hur kan politik påverka de ekonomiska svängningarna?
+    Hur påverkar handeln och de internationella finansmarknaderna makroekonomin och vilken roll har politik
+    och valutakurser i den öppna ekonomin?'
+  instruction: Kursen består av en serie föreläsningar.
+  assessment: Kursen avslutas med en skriftlig tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=42881
+  sha256: 0c9027999b2ce3caf8751607acc861fb210303d3524e9f70f61414a71e2e76fe
+  id: '42881'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.762
+      decision: provisional
+      reasons:
+      - score 0.762 < 0.85 (residual_ratio 0.125)

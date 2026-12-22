@@ -1,0 +1,104 @@
+course: 2PP408
+institution: uu
+lang: sv
+valid_from: 2025-VT
+title: Professionsförberedande kurs II
+credits: 3.0
+level:
+  cycle: first
+  main_fields:
+  - field: Psykologi
+    progression: G2F
+grading: U-G
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-12-06'
+prerequisites:
+  text: Studenten skall vara antagen till Psykologprogrammet. För tillträde till kursen skall minst 52,5
+    högskolepoäng vara fullgjorda inom Psykologprogrammets kurser 1-6. Eventuellt resterande poäng skall
+    härröra från termin 2.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 52.5
+          field: vara fullgjorda inom Psykologprogrammets kurser 1-6
+sections:
+  entry_requirements: Studenten skall vara antagen till Psykologprogrammet. För tillträde till kursen
+    skall minst 52,5 högskolepoäng vara fullgjorda inom Psykologprogrammets kurser 1-6. Eventuellt resterande
+    poäng skall härröra från termin 2.
+  learning_outcomes: |-
+    Efter genomgången kurs skall studenten kunna:
+
+    - beskriva begrepp såsom kön, könsidentitet, genus och etnicitet samt ge exempel på deras betydelse inom psykologiämnet och för psykologisk yrkesverksamhet;
+    - beskriva former och konsekvenser av mäns våld mot kvinnor och våld i nära relationer;
+    - beskriva hedersrelaterat våld och barnet som våldsoffer;
+    - analysera normativa ordningar utifrån begrepp såsom kön, genus, etnicitet, makt och intersektionalitet;
+    - visa förmåga att reflektera över sig själv, sitt sätt att tänka, vad man känner och hur man fungerar vid möten;
+    - visa empatisk förmåga i rollen som psykolog,
+    -
+
+    visa förmåga till lagarbete och samverkan med andra yrkesgrupper.
+  content: Kursen presenterar kritiska perspektiv på social organisering där kön, genus, etnicitet, och
+    intersektionalitet utgör centrala delar. Undervisningen problematiserar hur relationer skapas och
+    upprätthålls i förhållande till dessa kategorier. Våld i nära relationer inklusive mäns våld mot kvinnor
+    är andra centrala delar av kursinnehållet. Kursens olika delar sätts i relation till aktuella frågeställningar
+    inom psykologyrket. Kursen omfattar också praktisk övning i interprofessionellt samarbete med studenter
+    från fysioterapeutprogrammet.
+  instruction: Undervisning ges i form av föreläsningar, gruppövningar och seminarium.
+  assessment: Bedömning av studentens kunskaper och färdigheter sker vid muntliga och skriftliga prov.
+    Vid examinationen används betygsgraderna godkänd och underkänd. Innehållet i undervisningstillfällena
+    kan utgöra grund för examination även i de fall undervisningstillfällena inte kräver obligatorisk
+    närvaro.
+  other_directives: Övriga krav, förutsättningar och villkor för deltagande i och fullgörandet av kursen,
+    t.ex. obligatorisk närvaro, utformning av egna arbeten m.m. framgår av information vid kursstarten.
+    Student som ej uppfyller föreskrivna krav för betyget godkänd ges vanligen tillfälle att ta igen resterande
+    moment nästkommande termin och/eller förelägger kursledaren ersättningsuppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51548
+  sha256: 02763dce5ea672dd82f3758347aca048406c5fa115e8913dd9296d5a3e7132f8
+  id: '51548'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.949
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''visa empatisk förmåga i rollen som psykolog visa förmåga
+        till lagarbete och samv'''
+      - 'unparsed line: -'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.23
+      decision: review
+      reasons:
+      - score 0.23 < 0.85 (residual_ratio 0.48)

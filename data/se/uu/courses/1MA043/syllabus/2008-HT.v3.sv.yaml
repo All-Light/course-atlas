@@ -1,0 +1,116 @@
+course: 1MA043
+institution: uu
+lang: sv
+valid_from: 2008-HT
+variant: 3
+title: Funktionalanalys I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-11-03'
+learning_outcomes:
+- id: LO1
+  text: använda grundläggande formalism av funktionalanalys i normerade rum
+- id: LO2
+  text: använda ON-system och ortogonala projektioner i Hilbertrum
+- id: LO3
+  text: lösa enkla problem om den svaga topologin
+- id: LO4
+  text: lösa enkla problem i spektralteori i Hilbertrum
+prerequisites:
+  text: 120 högskolepoäng varav minst 60 högskolepoäng i matematik och med kurserna Linjär algebra II
+    och Transformmetoder eller motsvarande. Kunskaper i topologi och integrationsteori underlättar förståelsen
+    men är inte nödvändiga.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: course
+          title: integrationsteori
+          code: 1MA215
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 högskolepoäng varav minst 60 högskolepoäng i matematik och med kurserna Linjär
+    algebra II och Transformmetoder eller motsvarande. Kunskaper i topologi och integrationsteori underlättar
+    förståelsen men är inte nödvändiga.
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten kunna
+
+    - använda grundläggande formalism av funktionalanalys i normerade rum;
+
+    - använda ON-system och ortogonala projektioner i Hilbertrum;
+
+    - lösa enkla problem om den svaga topologin;
+
+    - lösa enkla problem i spektralteori i Hilbertrum.
+  content: 'Topologi i metriska rum. Normerade rum, Banachrum, inre produktrum, Hilbertrum. Linjära avbildningar.
+    Grundläggande satser i funktionalanalys: Hahn–Banachs sats, Banach–Steinhaus sats, satsen om den öppna
+    avbildningen, satsen om den slutna grafen. Svag konvergens. Operatorer på Hilbertrum. Geometri i Hilbertrum.
+    Spektralsatsen för kompakta symmetriska operatorer.'
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt och eventuellt muntligt prov vid kursens slut eventuellt kombinerat med inlämningsuppgifter
+    under kursen enligt anvisningar som lämnas vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=18014
+  sha256: 9ad88c7e497ce76b78198cfeb91cdbff881809d35432b88646c4fc69b816977a
+  id: '18014'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

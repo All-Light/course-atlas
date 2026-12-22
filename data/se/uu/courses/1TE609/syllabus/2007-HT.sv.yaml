@@ -1,0 +1,95 @@
+course: 1TE609
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Introduktion till teknisk fysik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-19'
+learning_outcomes:
+- id: LO1
+  text: visa förmåga att konstruera, bygga och testa ett enkelt tekniskt system baserat på mekanik och
+    elektromagnetism
+- id: LO2
+  text: kunna ge exempel på hur tekniska fysikers kompetens ligger till grund för verksamheten hos några
+    företag verksamma i Sverige
+- id: LO3
+  text: visa förmåga att skriva en enkel teknisk rapport
+- id: LO4
+  text: visa förmåga att planera och genomföra en muntlig redovisning
+- id: LO5
+  text: kunna använda de datorsystem som krävs på de inledande kurserna inom programmet samt kunna tillämpa
+    de regler som gäller för att använda universitetets IT-system
+prerequisites:
+  text: Ma D, Fy B, Ke A
+  requirements:
+    alternatives: []
+sections:
+  entry_requirements: Ma D, Fy B, Ke A
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten
+
+    - visa förmåga att konstruera, bygga och testa ett enkelt tekniskt system baserat på mekanik och elektromagnetism
+    - kunna ge exempel på hur tekniska fysikers kompetens ligger till grund för verksamheten hos några företag verksamma i Sverige
+    - visa förmåga att skriva en enkel teknisk rapport
+    - visa förmåga att planera och genomföra en muntlig redovisning
+    - kunna använda de datorsystem som krävs på de inledande kurserna inom programmet samt kunna tillämpa de regler som gäller för att använda universitetets IT-system
+  content: Översikt över programmets mål och innehåll. Exempel från tekniska fysikers arbetsmarknad. Introduktion
+    till produktutveckling och prototypframtagning med tillämpning i form av konstruktionsuppgift. Grunder
+    i teknisk rapportskrivning. Introduktion till konsten att att förbereda och genomföra ett kortare
+    föredrag. Universitetets datorsystem och nätverk samt etiska regler för användning av dessa.
+  instruction: Föreläsningar, datorövningar, seminarier och studiebesök.
+  assessment: Inlämningsuppgifter samt skriftlig och muntlig redovisning av konstruktionsuppgift. Delkursen
+    datoranvändning ger 1 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=13999
+  sha256: e9d594ac429c8ab888bdb9c916d692c868e7fb4f36a11ebea23372c3890e6428
+  id: '13999'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 1.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - score 0.1 < 0.85

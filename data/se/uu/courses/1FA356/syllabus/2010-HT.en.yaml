@@ -1,0 +1,101 @@
+course: 1FA356
+institution: uu
+lang: en
+valid_from: 2010-HT
+title: Relativistic Quantum Mechanics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2010-03-18'
+prerequisites:
+  text: 120 credits including Quantum Mechanics (1FA352) or similar. Knowledge in special relativity and
+    electromagnetic field theory.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+      - any_of:
+        - kind: course
+          code: 1FA352
+        - kind: course
+          title: special relativity
+          code: 1FA156
+      - any_of:
+        - kind: course
+          title: electromagnetic field theory
+          code: 1FA252
+sections:
+  entry_requirements: 120 credits including Quantum Mechanics (1FA352) or similar. Knowledge in special
+    relativity and electromagnetic field theory.
+  learning_outcomes: The course prepares for future work in, or in association to, those areas of quantum
+    physics where an understanding of, and ability to deal with, relativistic effects are necessary or
+    desirable.
+  content: The Klein-Gordon and Dirac equations for free particles, and for particles in interaction with
+    electromagnetic fields. Plane waves. Antiparticles. Non-relativistic reduction. The Feynman propagator.
+    The Dirac equation for a particle in external fields. The hydrogen atom. Lorentz covariance for the
+    Dirac equation. Symmetries. Scattering and decay, with applications in atomic, nuclear and particle
+    physics.
+  instruction: Lectures, in association with problem solving sessions.
+  assessment: Written examination at the end of the course. Compulsory hand-in problems. The grade depends
+    on the extent to which the goals of the course have been fulfiled. The grade 3 requires an ability
+    to represent the main aspects of the theory, and to solve/treat standard problems within the scope
+    of the course. The grade 4 requires a higher degree of understanding of the theory, and an ability
+    to solve/treat problems of a more diverse character. The grade 5 requires a good understanding of
+    the theory, and the ability to solve/deal with problems from most areas of the course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=20033
+  sha256: 15ab68b39a657578c9c61c897b1bb6464f5ba75a900f63e0ce3078e78cefef2a
+  id: '20033'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.133)

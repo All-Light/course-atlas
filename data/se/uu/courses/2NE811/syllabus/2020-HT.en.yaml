@@ -1,0 +1,102 @@
+course: 2NE811
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Microeconomic Theory
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Economics
+    progression: A1N
+decision:
+  by: The Department Board
+  'on': '2019-05-14'
+prerequisites:
+  text: |-
+    A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised university.
+
+    Also required is 60 credits in economics and 15 credits in statistics (or closely related subject).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: economics
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: statistics
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    A Bachelor's degree, equivalent to a Swedish Kandidatexamen, from an internationally recognised university.
+
+    Also required is 60 credits in economics and 15 credits in statistics (or closely related subject).
+  learning_outcomes: Upon completion of the course, the student is expected to have a sound understanding
+    of the formal core theories of microeconomics.
+  content: This course provides deeper insights into the core elements of microeconomic theory such as
+    consumer demand, producer supply and general equilibrium analysis. It emphasises mathematical analysis
+    in developing the theory, but also explores its relationship with graphical analysis and formal economic
+    reasoning. The course begins with the mathematics of optimisation, the models of consumer and firm
+    behaviour, and moves on to market coordination of individual decisions. The model is closed with the
+    theory of general competitive equilibrium. While the course focuses on the theoretical framework of
+    microeconomic analysis, there will also be some applications presented to illustrate the use of these
+    analytical tools.
+  instruction: The course consists of a series of lectures and problem solving sessions.
+  assessment: The course will be concluded by a written exam.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42831
+  sha256: e2472cc7f7e15aef6db5f3b1e179ffa59fc3617a1c0ba4d1389e635acb4a22a9
+  id: '42831'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.1
+      decision: review
+      reasons:
+      - 'grading_known: failed'
+      - no known scale
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

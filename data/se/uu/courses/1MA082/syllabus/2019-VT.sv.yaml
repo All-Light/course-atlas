@@ -1,0 +1,124 @@
+course: 1MA082
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Wavelettransformer
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: använda den diskreta Fouriertransformen
+- id: LO2
+  text: beskriva sambandet mellan den diskreta Fouriertransformen och den kontinuerliga
+- id: LO3
+  text: använda den snabba Fouriertransformen för att beräkna Fouriertransformer
+- id: LO4
+  text: konstruera olika waveletbaser och använda dem för att analysera funktioner
+- id: LO5
+  text: beskriva egenskaperna hos några olika waveletbaser
+- id: LO6
+  text: beskriva multiresolutionsanalys
+- id: LO7
+  text: beskriva beräkningsmässiga aspekter hos Fourier- och wavelettransformer
+- id: LO8
+  text: känna till något om tillämpningar
+prerequisites:
+  text: 120 hp samt Matematik 60 hp med kurser motsvarande grundkurserna Komplex analys, allmän kurs och
+    Transformmetoder. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: school_course
+          name: Matematik 60
+      - any_of:
+        - kind: course
+          title: Komplex analys, allmän kurs
+          code: 1MA021
+      - any_of:
+        - kind: course
+          title: Transformmetoder
+          code: 1MA034
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp samt Matematik 60 hp med kurser motsvarande grundkurserna Komplex analys,
+    allmän kurs och Transformmetoder. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda den diskreta Fouriertransformen;
+    - beskriva sambandet mellan den diskreta Fouriertransformen och den kontinuerliga;
+    - använda den snabba Fouriertransformen för att beräkna Fouriertransformer;
+    - konstruera olika waveletbaser och använda dem för att analysera funktioner;
+    - beskriva egenskaperna hos några olika waveletbaser;
+    - beskriva multiresolutionsanalys;
+    - beskriva beräkningsmässiga aspekter hos Fourier- och wavelettransformer;
+    - känna till något om tillämpningar.
+  content: Den diskreta Fouriertransformen. Den snabba Fouriertransformen. Waveletbaser för diskret och
+    kontinuerlig variabel. Haarbasen. Differentierbara waveletbaser. Kompakta waveletbaser. Multiresolutionsanalys.
+    Något om tillämpningar.
+  instruction: Föreläsningar och laborationer.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38376
+  sha256: b8a5bf2d89324a015ba5ef480974aa751af97b64fa478555eedbcc9b558bd4e5
+  id: '38376'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.624
+      decision: provisional
+      reasons:
+      - score 0.624 < 0.85 (residual_ratio 0.217)

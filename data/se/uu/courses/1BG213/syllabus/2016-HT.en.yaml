@@ -1,0 +1,98 @@
+course: 1BG213
+institution: uu
+lang: en
+valid_from: 2016-HT
+title: Biodiversity and Ecology in Yunnan
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-10-23'
+prerequisites:
+  text: '95 credits in biology including 15 credits from at least one of the following intermediate courses:
+    Ecology, Limnology, Evolutionary Genetics, Animal Structure and Function, The Evolution and Diversity
+    of Plants, Plant Structure and Function.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+        - kind: course
+          title: Limnology
+          code: 1BG227
+        - kind: course
+          title: Evolutionary Genetics
+          code: 1BG205
+        - kind: course
+          title: Animal Structure and Function
+          code: 1BG203
+        - kind: course
+          title: The Evolution and Diversity of Plants
+          unresolved: true
+        - kind: course
+          title: Plant Structure and Function
+          unresolved: true
+      - any_of:
+        - kind: credits
+          min: 95.0
+          field: biology
+sections:
+  entry_requirements: '95 credits in biology including 15 credits from at least one of the following intermediate
+    courses: Ecology, Limnology, Evolutionary Genetics, Animal Structure and Function, The Evolution and
+    Diversity of Plants, Plant Structure and Function.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31796
+  sha256: 9e1e54b57775a8199ff29605edff9d11f37376f4d3a8a24ddcc2578620607c70
+  id: '31796'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.753
+      decision: provisional
+      reasons:
+      - score 0.753 < 0.85 (residual_ratio 0.031)

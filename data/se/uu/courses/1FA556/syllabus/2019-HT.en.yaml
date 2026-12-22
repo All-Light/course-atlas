@@ -1,0 +1,82 @@
+course: 1FA556
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Solid State Theory
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits with Quantum Mechanics and Solid State Physics.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mechanics
+          code: 1FA104
+sections:
+  entry_requirements: 120 credits with Quantum Mechanics and Solid State Physics.
+  learning_outcomes: On completion of the course, the student should know and be able to use different
+    theoretical models for electron structures, lattice vibrations and transport in solid materials and
+    be able to evaluate the validity of the models, their applicabilities and limitations.
+  content: Space group symmetry. Fermi surfaces. Electrons and phonons in crystals. Metal theory. Beyond
+    the one-electron model. Harmonic and anharmonic effects in crystals. Electric and thermal transport
+    in solid materials.
+  instruction: Lectures and lesson exercises.
+  assessment: |-
+    In connection with the course, assignments with problems and computational problems are given. The course is completed with an oral examination which together with the assignments determines the grading.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39786
+  sha256: 0431181bb82ba3aef0c75fac0e65e076fc1ede0be90c428d92be9ed51a855ec6
+  id: '39786'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.2
+      decision: review
+      reasons:
+      - score 0.2 < 0.85 (residual_ratio 0.5)

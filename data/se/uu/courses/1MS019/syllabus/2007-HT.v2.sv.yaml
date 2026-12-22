@@ -1,0 +1,113 @@
+course: 1MS019
+institution: uu
+lang: sv
+valid_from: 2007-HT
+variant: 2
+title: Generaliserade linjära modeller
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: ha god överblick över linjära statistiska modeller och deras generaliseringar
+- id: LO2
+  text: ha kunskaper om teoribildningen för generaliserade linjära modeller
+- id: LO3
+  text: kunna använda modeller med olika länkfunktioner och länkfördelningar såsom modeller för diskreta
+    data
+- id: LO4
+  text: kunna utföra binär logistisk regression och analys av korstabeller
+- id: LO5
+  text: ha kunskaper om log-linjära modeller
+- id: LO6
+  text: ha kännedom om quasi-likelihoodmetoder
+- id: LO7
+  text: självständigt kunna analysera konkreta datamaterial med generaliserade linjära modeller
+- id: LO8
+  text: ha erfarenhet av praktiska exempel från olika tillämpningsområden, med tonvikt på medicinska tillämpningar
+prerequisites:
+  text: Kandidatexamen samt Regressions- och variansanalys eller motsvarande
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen samt Regressions- och variansanalys eller motsvarande
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - ha god överblick över linjära statistiska modeller och deras generaliseringar;
+
+    - ha kunskaper om teoribildningen för generaliserade linjära modeller;
+
+    - kunna använda modeller med olika länkfunktioner och länkfördelningar såsom modeller för diskreta data;
+
+    - kunna utföra binär logistisk regression och analys av korstabeller;
+
+    - ha kunskaper om log-linjära modeller;
+
+    - ha kännedom om quasi-likelihoodmetoder;
+
+    - självständigt kunna analysera konkreta datamaterial med generaliserade linjära modeller;
+
+    - ha erfarenhet av praktiska exempel från olika tillämpningsområden, med tonvikt på medicinska tillämpningar.
+  content: Linjära statistiska modeller, generaliserade linjära modeller. Likelihood-baserad inferens.
+    Modeller för diskreta data. Logistisk regression. Korstabeller. Estimation och modellanpassning. Residualanalys.
+    Överspridning. Quasi-likelihood.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: Skriftligt prov vid kursens slut och obligatoriska inlämningsuppgifter och datorlaborationer
+    under kursens gång enligt anvisningar som lämnas vid kursstarten.
+  other_directives: Kursen ingår i det med Stockholms universitet gemensamma Biostatistikprogrammet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14388
+  sha256: 43991485fae5494b32e1c2b643620b3399c61cce515f8819b17407f12f74189a
+  id: '14388'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

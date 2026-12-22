@@ -1,0 +1,141 @@
+course: 1TD328
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Skriptprogrammering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-02-08'
+learning_outcomes:
+- id: LO1
+  text: använda skriptspråk för att lösa vetenskapliga problem inom t ex bioinformatik eller inom ingenjörstillämpningar
+- id: LO2
+  text: använda befintliga moduler och skriva program med flera samverkande komponenter
+- id: LO3
+  text: använda en integrerad utvecklingsmiljö
+- id: LO4
+  text: skriva shellskript och kombinera shellskript med Python
+prerequisites:
+  text: |-
+    Alt 1. 120 hp. Programmeringsteknik II
+
+    Alt 2. 120 hp. Introduktion till bioinformatik (kan läsas parallellt). Introduktion till programmering, beräkningsvetenskap och statistik (kan läsas parallellt)
+
+    Alt 3. 120 hp. Introduktion till bioinformatik (kan läsas parallellt). 30 hp matematik tillsammans med 30 hp datavetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Introduktion till bioinformatik
+          code: 1MB438
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Introduktion till programmering, beräkningsvetenskap och statistik
+          code: 1TD349
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Introduktion till bioinformatik
+          code: 1MB438
+          concurrent_ok: true
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: matematik tillsammans med 30 hp datavetenskap
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: |-
+    Alt 1. 120 hp. Programmeringsteknik II
+
+    Alt 2. 120 hp. Introduktion till bioinformatik (kan läsas parallellt). Introduktion till programmering, beräkningsvetenskap och statistik (kan läsas parallellt)
+
+    Alt 3. 120 hp. Introduktion till bioinformatik (kan läsas parallellt). 30 hp matematik tillsammans med 30 hp datavetenskap. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda skriptspråk för att lösa vetenskapliga problem inom t ex bioinformatik eller inom ingenjörstillämpningar;
+    - använda befintliga moduler och skriva program med flera samverkande komponenter;
+    - använda en integrerad utvecklingsmiljö;
+    - skriva shellskript och kombinera shellskript med Python.
+  content: |-
+    Kursen är avsedd för studenter på avancerad nivå som behöver använda programmering i ett skriptspråk för att lösa ingenjörsproblem framför allt kopplade till bioinformatik och hantering av data. Kursen är i hög grad tillämpningsdriven, det är hantverket vid användning av skriptspråk tillsammans med användning av shellskript som står i fokus.
+
+    Datatyper, reguljära uttryck, funktioner och moduler i Python. Skriva kod för plottning av data (matplotlib) och för hantering av numeriska data (numpy), samt för analys av genetiska data. Användning av en integrerad utvecklingsmiljö (IDE) och testning, felsökning och dokumentation. . Användning av Linux via bash (t ex pipelines och kommandon som grep, awk etc). Shellskript.
+  instruction: Laborationer. Små programmeringsuppgifter och återkopplingspass kopplade till dessa.
+  assessment: |-
+    Inlämningsuppgifter och projektuppgift med muntlig redovisning.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen samläses med delar av 1TD046 Programmering, bryggningskurs 10hp, och kan inte
+    räknas i examen tillsammans med denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39032
+  sha256: d52dc2341370c3e3b48db3fcbe8876662972cf8dd5cf63110294921ac0ed2683
+  id: '39032'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.711
+      decision: provisional
+      reasons:
+      - score 0.711 < 0.85 (residual_ratio 0.159)

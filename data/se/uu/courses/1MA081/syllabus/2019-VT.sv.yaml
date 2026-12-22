@@ -1,0 +1,108 @@
+course: 1MA081
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Examensarbete D i matematik
+credits: 15.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver
+    djupa matematiska eller statistiska kunskaper och att studenten tar del av vetenskaplig originallitteratur
+    eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur
+- id: LO2
+  text: att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig
+    som populärvetenskaplig form
+prerequisites:
+  text: Kandidatexamen samt därutöver kurser i matematik om minst 15 hp på avancerad nivå. För antagning
+    krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen samt därutöver kurser i matematik om minst 15 hp på avancerad nivå.
+    För antagning krävs av institutionen godkänd projektplan. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - att planera, genomföra och redovisa ett självständigt arbete, som för sitt genomförande kräver djupa matematiska eller statistiska kunskaper och att studenten tar del av vetenskaplig originallitteratur eller i förekommande fall, då arbetet utförs utanför universitetet, av relevant facklitteratur;
+    - att redovisa sina resultat på ett korrekt och bra språk för olika målgrupper i såväl vetenskaplig som populärvetenskaplig form.
+  content: |-
+    Det självständiga arbetet kan beroende på studentens inriktning och intresse vara av olika karaktär. Det kan exempelvis bestå i
+
+    - att studenten bidrar till forskningen i matematik med originalresultat;
+    - att studenten studerar en annan forskares originalpapper och kompletterar detta med detaljerade bevis och exempel;
+
+    - att studenten genomför en matematisk analys och behandling av problem från något tvärvetenskapligt område;
+    - att studenten genomför en utredning av en problemställning som är hämtad från näringsliv eller offentlig förvaltning och där matematiska och statistiska metoder spelar en betydelsefull roll.
+  instruction: Examensarbetet genomförs under ledning av en handledare, som lämnar närmare anvisningar.
+  assessment: |-
+    För godkänt betyg fordras en godkänd muntlig och skriftlig presentation vid ett seminarium av examensarbetet. Den skriftliga presentationen skall bestå av en vetenskaplig rapport, en populärvetenskaplig sammanfattning och en sammanfattning på engelska.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38293
+  sha256: f9126e4d06b30b14ff1d0dc19dec9796fc5eb99b6fc7b295255e477fa5e8b3c9
+  id: '38293'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.468
+      decision: review
+      reasons:
+      - score 0.468 < 0.85 (residual_ratio 0.321)

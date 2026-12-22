@@ -1,0 +1,87 @@
+course: 1TG286
+institution: uu
+lang: en
+valid_from: 2023-HT
+title: Statistical Quality Control
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Industrial Engineering and Management
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2023-02-07'
+prerequisites:
+  text: Participation in courses of 15 credits in industrial engineering and management. Participation
+    in Quality Management 10 credits.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: industrial engineering
+      - any_of:
+        - kind: course
+          title: management
+          code: 2FE030
+      - any_of:
+        - kind: course
+          title: Quality Management
+          candidates:
+          - 1TG243
+          - 1TG285
+          - 1TS336
+          credits: 10.0
+sections:
+  entry_requirements: Participation in courses of 15 credits in industrial engineering and management.
+    Participation in Quality Management 10 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=48600
+  sha256: da43c046aad044a44b1e9b79d67f9e8dd2ab0b4015df393fe2368ab5e5e56410
+  id: '48600'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.133)

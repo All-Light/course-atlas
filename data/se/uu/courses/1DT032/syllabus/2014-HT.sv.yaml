@@ -1,0 +1,84 @@
+course: 1DT032
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Avancerade datavetenskapsstudier i Sverige
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-04-22'
+prerequisites:
+  text: Kandidatexamen med minst 40 p i datavetenskap
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen med minst 40 p i datavetenskap
+  learning_outcomes: 'Kursdeltagarna ska efter avslutad kurs kunna hantera sin utbildningssituation på
+    masterprogrammet i datavetenskap i Uppsala. Detta genomförs i termer av följande konkreta mål: Studenterna
+    ska kunna redogöra för planering av sina studier, redogöra för utbildningssystemet, kunna arbeta i
+    grupp, kunna skriva rapporter och göra presentationer.'
+  content: |-
+    Kursen tar upp:
+
+    Etik, självständigt arbete, rapportskrivning (inklusive att skriva korrekta referenser), samarbete och kollaborativt lärande, samt fusk.
+
+    Studieorientering, studieteknik i datavetenskap och utbildningssystemet i Sverige.
+
+    Praktiska frågor om studier i Uppsala, användning av datorsystem, samt svensk kultur och samhällsliv med tonvikt på praktiska frågor t.ex. sjukvård.
+  instruction: Föreläsningar, seminarier, rapporter, laborationer och projektarbete. Vissa gästföreläsningar.
+  assessment: Kursen examineras med projekt, diskussioner, presentationer och uppgifter.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=29076
+  sha256: 1da3db545314e2ab0fa05f56aaead106a130992fb39feaab7e0fb108112067c9
+  id: '29076'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

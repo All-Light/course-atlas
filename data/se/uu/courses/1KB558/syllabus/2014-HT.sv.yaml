@@ -1,0 +1,123 @@
+course: 1KB558
+institution: uu
+lang: sv
+valid_from: 2014-HT
+title: Molekylär kemisk fysik
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2014-03-13'
+learning_outcomes:
+- id: LO1
+  text: använda kvantmekanisk formalism, med grundläggande modeller och approximationer, för att lösa
+    frågeställningar med relevans inom kemisk fysik
+- id: LO2
+  text: förklara och diskutera vanliga modeller för molekylär kollisions- och reaktionsdynamik samt mikroskopisk
+    kinetik, i gasfas och lösning, och lösa teoretiska och numeriska problem med hjälp av relevanta teorier
+- id: LO3
+  text: använda statistisk termodynamik för att förklara aktiverat komplexteori
+- id: LO4
+  text: redogöra för olika experimentella metoder och deras begränsningar för studiet av snabba processer
+    samt lösa relevanta problem utifrån experimentella data
+- id: LO5
+  text: förklara och diskutera modeller för elektron- och protonöverföringsreaktioner, vibrationsenergiöverföring
+    och relaxation
+modules:
+- name: Skriftlig och muntlig examination
+  credits: 9.0
+- name: Laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp med 90 hp kemi och fysik. Grundläggande kurser i kvantmekanik och statistisk termodynamik
+    samt Kemisk bindning med beräkningskemi, 10 hp, eller motsvarande.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 90 hp kemi
+      - any_of:
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: course
+          title: statistisk termodynamik
+          code: 1KB354
+      - any_of:
+        - kind: course
+          title: Kemisk bindning med beräkningskemi
+          code: 1KB550
+          credits: 10.0
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp med 90 hp kemi och fysik. Grundläggande kurser i kvantmekanik och statistisk
+    termodynamik samt Kemisk bindning med beräkningskemi, 10 hp, eller motsvarande.
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - använda kvantmekanisk formalism, med grundläggande modeller och approximationer, för att lösa frågeställningar med relevans inom kemisk fysik
+    - förklara och diskutera vanliga modeller för molekylär kollisions- och reaktionsdynamik samt mikroskopisk kinetik, i gasfas och lösning, och lösa teoretiska och numeriska problem med hjälp av relevanta teorier
+    - använda statistisk termodynamik för att förklara aktiverat komplexteori
+    - redogöra för olika experimentella metoder och deras begränsningar för studiet av snabba processer samt lösa relevanta problem utifrån experimentella data
+    - förklara och diskutera modeller för elektron- och protonöverföringsreaktioner, vibrationsenergiöverföring och relaxation
+  content: Kvantmekanisk formalism. Dirac-notation. Störningsteori. Spridningsteori, tunneleffekten och
+    kemiska reaktioner. Molekylvibrationer och den harmoniska oscillatorn. Born-Oppenheimer approximationen
+    och potentialytor. Tidsberoende Schrödinger ekvationen och kvantdynamik. Vågpaket. Fermis gyllene
+    regel, övergångssannolikheter och fotoinducerade reaktioner. Kopplade potentialytor och Landau-Zener
+    metoden. Reaktionsdynamik i gasfas och i lösning. Ultrasnabba processer. Elektron- och protonöverföring.
+    Omfördelning och relaxation av vibrationsenergi.
+  instruction: Föreläsningar, seminarier och laborationer.
+  assessment: Skriftlig och muntlig examination, 9 hp. Laborationer 1 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=28712
+  sha256: 316b08c3e066f6227c31a3d077e3681a86e5a296d4ce0bb2b49533ff7b186d56
+  id: '28712'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.807
+      decision: provisional
+      reasons:
+      - score 0.807 < 0.85 (residual_ratio 0.095)

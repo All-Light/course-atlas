@@ -1,0 +1,83 @@
+course: 1BG213
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Biodiversity and Ecology in Yunnan
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2019-12-17'
+prerequisites:
+  text: 95 credits in biology including 15 credits in an intermediate course in ecology or limnology.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 95.0
+          field: biology
+      - any_of:
+        - kind: course
+          title: ecology
+          candidates:
+          - 1BG200
+          - 1BG606
+        - kind: course
+          title: limnology
+          code: 1BG227
+sections:
+  entry_requirements: 95 credits in biology including 15 credits in an intermediate course in ecology
+    or limnology.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42487
+  sha256: 7d69f968d27b26d76b1fe8368873f1708d429fbe791b12c59096f94249d487ed
+  id: '42487'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.785
+      decision: provisional
+      reasons:
+      - score 0.785 < 0.85 (residual_ratio 0.077)

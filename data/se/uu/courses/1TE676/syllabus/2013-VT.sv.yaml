@@ -1,0 +1,108 @@
+course: 1TE676
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Kontinuummekanik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-01-21'
+learning_outcomes:
+- id: LO1
+  text: tillämpa tensorformalism
+- id: LO2
+  text: behandla allmänna spännings- och deformationstillstånd i kontinuerliga material
+- id: LO3
+  text: formulera och lösa specifika tekniska problem för förskjutning, töjning och spänning
+- id: LO4
+  text: utföra experiment med spännings- och deformationstillstånd
+modules:
+- name: Skriftlig tentamen vid kursens slut
+  credits: 4.0
+- name: Godkända laborationer
+  credits: 1.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive Mekanik II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Mekanik II
+          code: 1FA102
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive Mekanik II.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - tillämpa tensorformalism,
+    - behandla allmänna spännings- och deformationstillstånd i kontinuerliga material,
+    - formulera och lösa specifika tekniska problem för förskjutning, töjning och spänning,
+    - utföra experiment med spännings- och deformationstillstånd.
+  content: |-
+    Kartesiska tensorer. Det linjärt elastiska randvärdesproblemet. Randvillkor. Naviers ekvationer. Plana vågor.
+
+    Allmänna konserveringslagar för massa, rörelsemängd och rörelsemängdsmoment.
+
+    *Deformationstillståndet i kontinuerligt medium:* Eulerbeskrivning och Lagrangebeskrivning, förskjutningsvektor, töjningstensor, huvudtöjningar, kompatibilitetsekvationer. *
+
+    Spänningstillståndet i kontinuerligt medium:* spänningsvektor, spänningstensor, huvudspänningar, rörelseekvationer, momentjämvikt.
+
+    *Konstitutiva ekvationer:* isotropt och anisotropt linjärt elastiskt material.
+
+    *Newtonska vätskor:* kompressibla och inkompressibla vätskor, Navier-Stokes ekvationer.
+  instruction: Föreläsningar, gästföreläsningar, lektioner och laborationer.
+  assessment: Skriftlig tentamen vid kursens slut (4 hp) samt godkända laborationer (1 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27071
+  sha256: 071f8cdb573a6c8228f588d55d2525f4433404a1d571916dc174b8c662fde074
+  id: '27071'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

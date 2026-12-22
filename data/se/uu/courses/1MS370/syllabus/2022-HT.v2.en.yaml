@@ -1,0 +1,115 @@
+course: 1MS370
+institution: uu
+lang: en
+valid_from: 2022-HT
+variant: 2
+title: Analysis of Categorical Data
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2022-02-16'
+learning_outcomes:
+- id: LO1
+  text: give an account of the sampling strategies for categorical data
+- id: LO2
+  text: analyse a two-way contingency table
+- id: LO3
+  text: carry out exact inference for a three-way contingency table
+- id: LO4
+  text: build and apply logit and loglinear models
+- id: LO5
+  text: use R for analysing real data sets
+- id: LO6
+  text: be able to interpret the results in practical examples
+modules:
+- name: Written examination at the end of the course
+  credits: 4.0
+- name: Written and oral presentation of a project
+  credits: 1.0
+prerequisites:
+  text: 120 credits including 90 credits in mathematics. Regression Analysis participation. Proficiency
+    in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: Regression Analysis
+          code: 1MS555
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including 90 credits in mathematics. *Regression Analysis* participation.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account of the sampling strategies for categorical data,
+    - analyse a two-way contingency table,
+    - carry out exact inference for a three-way contingency table,
+    - build and apply logit and loglinear models,
+    - use R for analysing real data sets,
+    - be able to interpret the results in practical examples.
+  content: Poisson sampling. Binomial sampling. Inference for odds ratio. Chi-squared tests. Fisher's
+    exact test. Partial tables. Cochran-Mantel-Haenszel methods. Exact tests. Models for binary data.
+    Loglinear models for contingency tables. R commands.
+  instruction: Lectures and computer sessions.
+  assessment: |-
+    Written examination at the end of the course (4 credits). Written and oral presentation of a project (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=46831
+  sha256: e5d94f48f45a7aa49f5a21ec9ca6673c79e8cc36dc22869141b4274156ecc6d6
+  id: '46831'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.397
+      decision: review
+      reasons:
+      - score 0.397 < 0.85 (residual_ratio 0.368)

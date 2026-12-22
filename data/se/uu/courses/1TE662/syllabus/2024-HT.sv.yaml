@@ -1,0 +1,112 @@
+course: 1TE662
+institution: uu
+lang: sv
+valid_from: 2024-HT
+title: Examensarbete i maskinteknik
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2E
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2024-02-29'
+learning_outcomes:
+- id: LO1
+  text: självständigt identifiera och formulera tekniska problemställningar inom programmets verksamhetsområde
+- id: LO2
+  text: med ett vetenskapligt och ingenjörsmässigt förhållningssätt självständigt genomföra en uppgift
+    inom givna tidsramar
+- id: LO3
+  text: söka, använda, värdera och kritiskt tolka relevant teknisk och vetenskaplig litteratur
+- id: LO4
+  text: 'kritiskt diskutera problemställningar, avgränsningar, analys och resultat utifrån följande perspektiv:
+    ekonomiska, etiska, miljömässiga samhälleliga, sociala och vetenskapliga'
+- id: LO5
+  text: redogöra och argumentera för sina resultat på ett klart och korrekt språk, både muntligt och skriftligt
+    och för olika målgrupper
+- id: LO6
+  text: muntligt och skriftligt ge återkoppling på andras arbeten
+prerequisites:
+  text: 130 hp godkända kurser inom högskoleingenjörsprogrammet i maskinteknik. Genomgången kurs Utredningmetodik
+    för ingenjörer, varav 1 hp ska vara avklarad.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 130.0
+          field: godkända kurser inom högskoleingenjörsprogrammet i maskinteknik
+      - any_of:
+        - kind: credits
+          min: 1.0
+          field: ska vara avklarad
+sections:
+  entry_requirements: 130 hp godkända kurser inom högskoleingenjörsprogrammet i maskinteknik. Genomgången
+    kurs Utredningmetodik för ingenjörer, varav 1 hp ska vara avklarad.
+  learning_outcomes: |-
+    Syftet med examensarbetet är att förbereda studenten för att kunna arbeta som ingenjör med ett vetenskapligt och ingenjörsmässigt förhållningssätt.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - självständigt identifiera och formulera tekniska problemställningar inom programmets verksamhetsområde
+    - med ett vetenskapligt och ingenjörsmässigt förhållningssätt självständigt genomföra en uppgift inom givna tidsramar
+    - söka, använda, värdera och kritiskt tolka relevant teknisk och vetenskaplig litteratur
+    - kritiskt diskutera problemställningar, avgränsningar, analys och resultat utifrån följande perspektiv: ekonomiska, etiska, miljömässiga samhälleliga, sociala och vetenskapliga
+    - redogöra och argumentera för sina resultat på ett klart och korrekt språk, både muntligt och skriftligt och för olika målgrupper
+    - muntligt och skriftligt ge återkoppling på andras arbeten.
+  content: |-
+    I examensarbetet ska studenten tillämpa kunskaper som har förvärvats under studietiden genom att självständigt behandla och redovisa en uppgift inom planerad tid. Uppgiften ska vara relevant för det högskoleingenjörsprogram som studenten ska examineras från och vara så vald så att kunskaper från tidigare kurser inom programmet kan tillämpas, men också breddas och fördjupas genom att studenten får söka och tillgodogöra sig ny kunskap nödvändig för att utföra arbetet. Omfångsmässigt ska uppgiften vara anpassad för att kunna lösas och redovisas inom given tidsram.
+
+    Examensarbetet ska medföra kontakter inom näringsliv, organisation eller myndighet.
+  instruction: Handledning och seminarier.
+  assessment: |-
+    Aktivt deltagande i seminarier. Muntlig och skriftlig redovisning av examensarbetet (se Övriga föreskrifter). Muntlig och skriftlig opposition på ett annat examensarbete (normalt inom samma program).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Riktlinjer och anvisningar för examensarbeten finns tillgängliga på www.uu.se/teknatstudent.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=50511
+  sha256: 6feaf6db76c4802514ca8445f4fe862777168c05a6c0d4e07050daa2dcd97758
+  id: '50511'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

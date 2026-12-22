@@ -1,0 +1,98 @@
+course: 1MS017
+institution: uu
+lang: sv
+valid_from: 2008-HT
+title: Bayesianska metoder
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-11-06'
+learning_outcomes:
+- id: LO1
+  text: kunna definiera Bayes formel och härleda a posteriori-fördelningar
+- id: LO2
+  text: ha förmåga att välja lämpliga informativa och icke-informativa a priori-fördelningar
+- id: LO3
+  text: kunna använda stokastisk simulering för att uppskatta a posteriori-fördelningar
+- id: LO4
+  text: kunna dra korrekta slutsatser från teoretiska och uppskattade a posteriori-fördelningar
+- id: LO5
+  text: ha förmåga att avgöra vilken modell som är mest lämplig för analys av ett praktiskt problem
+prerequisites:
+  text: 120 högskolepoäng samt Regressions- och variansanalys
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+sections:
+  entry_requirements: 120 högskolepoäng samt Regressions- och variansanalys
+  learning_outcomes: |-
+    För godkänt betyg på kursen skall studenten
+
+    - kunna definiera Bayes formel och härleda a posteriori-fördelningar;
+
+    - ha förmåga att välja lämpliga informativa och icke-informativa a priori-fördelningar;
+
+    - kunna använda stokastisk simulering för att uppskatta a posteriori-fördelningar;
+
+    - kunna dra korrekta slutsatser från teoretiska och uppskattade a posteriori-fördelningar;
+
+    - ha förmåga att avgöra vilken modell som är mest lämplig för analys av ett praktiskt problem.
+  content: Bayes formel. Informativa och icke-informativa à priorifördelningar. À posteriorifördelningar.
+    Hierarkiska modeller. Linjära modeller. Bayesiansk inferens. Modellanpassningsmått. Markov Chain Monte
+    Carlo-metoder.
+  instruction: Föreläsningar, räkneövningar och datorlaborationer.
+  assessment: Skriftligt prov vid kursens slut och obligatoriska inlämningsuppgifter och datorlaborationer
+    under kursens gång enligt anvisningar som lämnas vid kursstarten.
+  other_directives: Kursen ingår i det med Stockholms universitet gemensamma biostatistikprogrammet
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=15923
+  sha256: 8fb4099a1fee027fcef616a149a7a7c5d1bf4cdc219c830e82e53aea71efa200
+  id: '15923'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.35
+      decision: review
+      reasons:
+      - score 0.35 < 0.85 (residual_ratio 0.4)

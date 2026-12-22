@@ -1,0 +1,93 @@
+course: 1GV084
+institution: uu
+lang: en
+valid_from: 2014-VT
+title: Geological Practice
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Earth Science
+    progression: G1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2014-03-13'
+prerequisites:
+  text: Knowledge and skills corresponding to 30 credits in earth science
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: earth science
+sections:
+  entry_requirements: Knowledge and skills corresponding to 30 credits in earth science
+  learning_outcomes: |-
+    After completion of the course the student should be able to
+
+    - apply in depth understanding in practical work in Earth Sciences
+    - demonstrate strengthened basis for professional work in either geology, palaeobiology, hydrology/hydrogeology or
+
+    physical geography.
+  content: Geological work at e.g. the SGU (Swedish Geological Survey) or an equivalent employer. The
+    content of the work will be determined on the basis of the specialisation of the the previous studies.
+    The course can be designed to include e.g. field work and sampling as a basis for a future undergraduate
+    thesis.
+  instruction: The teaching will be on an individual basis with a mentor. In general the supervision is
+    carried out by an external employer. If the the work is planned to prepare for an undergraduate thesis,
+    there will be an additional supervisor from the department of Earth Sciences.
+  assessment: Written presentation at the end of the course.
+  other_directives: It is primarily the student's responsibility to identify a suitable place for an internship,
+    although the examiner can assist in the process if necessary. Before the start of the internship,
+    the place for the internship, the supervisor at the workplace, and the work plan must be approved
+    by the examiner. At the end of the internship, the supervisor must submit a certificate about the
+    student's participation. A total of 15 credits Geological practice may be used in a degree in earth
+    science.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=28634
+  sha256: d562b6baaa4c6208098ad14b9c4d8b599f88f6d8e990d783764eaae350847d9a
+  id: '28634'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''demonstrate strengthened basis for professional work in either
+        geology, palaeobi'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.783
+      decision: provisional
+      reasons:
+      - score 0.783 < 0.85 (residual_ratio 0.111)

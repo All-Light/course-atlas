@@ -1,0 +1,105 @@
+course: 1BG370
+institution: uu
+lang: en
+valid_from: 2011-HT
+variant: 2
+title: Literature Project in Biology
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biology
+    progression: A1N
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-09-06'
+learning_outcomes:
+- id: LO1
+  text: search, evaluate and compile relevant scientific literature within a chosen research field
+- id: LO2
+  text: with correct language present the scientific compilation in writing
+prerequisites:
+  text: 120 credits including alt 1) 60 credits biology and 30 credits chemistry or 30 credits earth sciences.
+    alt 2) 90 credits biology. For admission, a project plan approved by the department is required
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biology
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+        - kind: credits
+          min: 30.0
+          field: earth sciences
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biology
+sections:
+  entry_requirements: 120 credits including alt 1) 60 credits biology and 30 credits chemistry or 30 credits
+    earth sciences. alt 2) 90 credits biology. For admission, a project plan approved by the department
+    is required
+  learning_outcomes: |-
+    After completing the course, the student should be able to
+
+    - search, evaluate and compile relevant scientific literature within a chosen research field.
+    - with correct language present the scientific compilation in writing.
+  content: An independent overview and compilation of scientific literature within a chosen research field
+    through literature search in databases and libraries.
+  instruction: The course is given in the form of individual supervision.
+  assessment: Written presentation of the literature project.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23761
+  sha256: 4f96292b5741b640a4beea49319a4b13b77254c27b16e6880dccc1567898ed44
+  id: '23761'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.662
+      decision: provisional
+      reasons:
+      - score 0.662 < 0.85 (residual_ratio 0.192)

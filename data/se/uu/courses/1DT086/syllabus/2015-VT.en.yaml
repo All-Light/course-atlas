@@ -1,0 +1,139 @@
+course: 1DT086
+institution: uu
+lang: en
+valid_from: 2015-VT
+title: Introduction to Studies in Embedded Systems
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2015-04-27'
+learning_outcomes:
+- id: LO1
+  text: manage their studies in Embedded systems in Uppsala
+- id: LO2
+  text: explain the meaning of the term embedded system, and relate this to the courses included in the
+    programme
+- id: LO3
+  text: together with a course adviser plan their studies in Uppsala
+- id: LO4
+  text: explain the basics of how the education system works in Sweden
+- id: LO5
+  text: work effectively in a group
+- id: LO6
+  text: write well structured reports
+- id: LO7
+  text: write basic low-level software programs in C
+- id: LO8
+  text: explain what is meant by plagiarism
+- id: LO9
+  text: make verbal presentations
+prerequisites:
+  text: A Bachelor's degree of at least three full time years duration comprising the equivalent of 180
+    credits with technology, mathematics, computer science or equivalent as the main field of study, including
+    30 credits in mathematics and 30 credits in computer science including courses in programming, computer
+    architecture and operating systems.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: with technology
+        - kind: credits
+          min: 30.0
+          field: mathematics
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: computer science
+      - any_of:
+        - kind: course
+          title: programming
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: computer architecture
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree of at least three full time years duration comprising the equivalent
+    of 180 credits with technology, mathematics, computer science or equivalent as the main field of study,
+    including 30 credits in mathematics and 30 credits in computer science including courses in programming,
+    computer architecture and operating systems.
+  learning_outcomes: |-
+    After passing the course students will be able to:
+
+    - manage their studies in Embedded systems in Uppsala
+    - explain the meaning of the term embedded system, and relate this to the courses included in the programme.
+    - together with a course adviser plan their studies in Uppsala
+    - explain the basics of how the education system works in Sweden.
+    - work effectively in a group
+    - write well structured reports
+    - write basic low-level software programs in C
+    - explain what is meant by plagiarism
+    - make verbal presentations
+  content: |-
+    The course includes discussions of different types of embedded system, their properties and relationship to the courses included in the programme.
+
+    In addition the course discusses ethics, independent work and project work in Swedish education, report writing skills (including how to reference source material correctly), collaboration, and collaborative learning, cheating, study methods, and study advising.
+
+    Skills relevant for later courses in the programme, in particular programming in C, are refreshed.
+
+    The course also provides an orientation to studies in Uppsala and learning management systems in use at the University, as well as providing a cultural and practical orientation to life in Sweden and the Swedish health care system.
+  instruction: Lectures, seminars, reports, laboratory exercises and project work. Some guest lectures
+    will be included.
+  assessment: The assessment includes projects, discussions, presentations and assignments/reports.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=31086
+  sha256: 75274ef5cc990dc702101c36fb7e343146d2502561318246592fdd03426c66e1
+  id: '31086'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.512
+      decision: review
+      reasons:
+      - score 0.512 < 0.85 (residual_ratio 0.292)

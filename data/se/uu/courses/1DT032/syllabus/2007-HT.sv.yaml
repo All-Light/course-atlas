@@ -1,0 +1,87 @@
+course: 1DT032
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Avancerade datavetenskapsstudier i Sverige
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+prerequisites:
+  text: Kandidatexamen med minst 40 p i datavetenskap
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+sections:
+  entry_requirements: Kandidatexamen med minst 40 p i datavetenskap
+  learning_outcomes: 'Kursdeltagarna ska efter avslutad kurs kunna hantera sin utbildningssituation på
+    masterprogrammet i datavetenskap i Uppsala. Detta genomförs i termer av följande konrketa mål: Studenterna
+    ska kunna redogöra för planering av sina studier, redogöra för utbildningssystemet, kunna arbeta i
+    grupp, kunna skriva rapporter och göra presentationer.'
+  content: |-
+    Kursen tar upp:
+
+    Etik, självständigt arbete, rapportskrivning (inklusive att skriva korrekta referenser), samarbete och kollaborativt lärande, samt fusk.
+
+    Studieorientering, studieteknik i datavetenskap och utbildningssystemet i Sverige.
+
+    Praktiska frågor om studier i Uppsala, användning av datorsystem, samt svensk kultur och samhällsliv med tonvikt på praktiska frågor t.ex. sjukvård.
+  instruction: Föreläsningar, seminarier, rapporter, laborationer och projektarbete. Vissa gästföreläsningar.
+  assessment: Kursen examineras med projekt, diskussioner, presentationer och uppgifter.
+  other_directives: Kursen vänder sig till internationella studenter som läser masterprogrammet i datavetenskap.
+    Den kan inte tillgodoräknas i en examen för studenter som har en svensk kandidatexamen med datavetenskap
+    som huvudområde.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=12994
+  sha256: 3d89084d5e8f936dc84f95fc8f2f9e98109b03ea37c750d483a9c232a881416d
+  id: '12994'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

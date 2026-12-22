@@ -1,0 +1,135 @@
+course: 1KB431
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Beräkningskemi för biologiska makromolekyler
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2019-03-07'
+learning_outcomes:
+- id: LO1
+  text: beskriva de nyckelprinciper som ligger till grund för de vanligaste aktuella teknikerna för simulering
+    av makromolekyler
+- id: LO2
+  text: utföra simuleringar av makromolekyler, såsom klassisk molekyldynamik och Monte Carlo-simuleringar,
+    samt analysera resultatet för att beskriva biomolekylär funktion
+- id: LO3
+  text: tillämpa förbättrade samplingsmetoder
+- id: LO4
+  text: tillämpa multi scale-modeller för att beskriva biokemisk reaktivitet i enzymer
+- id: LO5
+  text: kritiskt värdera och välja lämpligt beräkningsverktyg för att undersöka en given biokemisk frågeställning
+modules:
+- name: Skriftlig tentamen
+  credits: 5.0
+- name: Övningar och seminarier
+  credits: 5.0
+prerequisites:
+  text: 120 hp inklusive 60 hp kemi varav antingen (1) Biokemi, 10 hp, och Biofysikalisk kemi, 10 hp,
+    eller (2) Biokemi, 5 hp, och Kemisk bindning med beräkningskemi, 10 hp. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: kemi
+      - any_of:
+        - kind: course
+          title: Biokemi
+          code: 1KB409
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Biofysikalisk kemi
+          code: 1KB468
+          credits: 10.0
+        - kind: course
+          title: Biokemi
+          code: 1KB409
+          credits: 5.0
+      - any_of:
+        - kind: course
+          title: Kemisk bindning med beräkningskemi
+          code: 1KB550
+          credits: 10.0
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 60 hp kemi varav antingen (1) Biokemi, 10 hp, och Biofysikalisk
+    kemi, 10 hp, eller (2) Biokemi, 5 hp, och Kemisk bindning med beräkningskemi, 10 hp. Engelska 6. (Med
+    en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva de nyckelprinciper som ligger till grund för de vanligaste aktuella teknikerna för simulering av makromolekyler
+    - utföra simuleringar av makromolekyler, såsom klassisk molekyldynamik och Monte Carlo-simuleringar, samt analysera resultatet för att beskriva biomolekylär funktion
+    - tillämpa förbättrade samplingsmetoder
+    - tillämpa multi scale-modeller för att beskriva biokemisk reaktivitet i enzymer
+    - kritiskt värdera och välja lämpligt beräkningsverktyg för att undersöka en given biokemisk frågeställning.
+  content: Beräkningsmetoder för att studera biomolekylära system. Grundläggande kvantkemi, statistisk
+    termodynamik, molekyldynamik och Monte Carlo-simuleringar för makromolekylära system, avancerade samplingsmetoder.
+    Statistisk analys, beräkningsenzymologi, beräkningsläkemedelsdesign.
+  instruction: Föreläsningar, seminarier samt dataövningar.
+  assessment: |-
+    Skriftlig tentamen (5 hp), övningar och seminarier (5 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=37863
+  sha256: 1156029ab21eb514ed21e434f080fdffac4efb2760b3818dd234b3bfdad9e235
+  id: '37863'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

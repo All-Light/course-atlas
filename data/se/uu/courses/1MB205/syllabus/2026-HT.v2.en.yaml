@@ -1,0 +1,160 @@
+course: 1MB205
+institution: uu
+lang: en
+valid_from: 2026-HT
+variant: 2
+title: Project in Laboratory Synthetic Biology I
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Biology
+    progression: G1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-06-25'
+modules:
+- name: Planning and preparation
+  credits: 5.0
+- name: Experimental work
+  credits: 10.0
+prerequisites:
+  text: |-
+    Alternative 1: 40 credits in the Engineering programme in molecular biotechnology.
+
+    Alternative 2: 30 credits biology including Molecular biology and genetics 10 credits together with Microbiology with infection biology 5 credits or Life and Interactions of Microorganisms 5 credits, and 30 credits chemistry.
+
+    Alternative 3: 35 credits chemistry including 5 credits biochemistry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 40.0
+          field: the Engineering programme in molecular biotechnology
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: biology
+      - any_of:
+        - kind: course
+          title: Molecular biology and genetics
+          code: 1BG113
+      - any_of:
+        - kind: course
+          title: Microbiology
+          candidates:
+          - 1BG307
+          - 1BG413
+          - 1MB311
+      - any_of:
+        - kind: course
+          title: infection biology
+          code: 3FM017
+        - kind: course
+          title: Life and Interactions of Microorganisms
+          code: 1BG114
+          credits: 5.0
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: chemistry
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 35.0
+          field: chemistry
+      - any_of:
+        - kind: course
+          title: biochemistry
+          code: 1KB409
+sections:
+  entry_requirements: |-
+    Alternative 1: 40 credits in the Engineering programme in molecular biotechnology.
+
+    Alternative 2: 30 credits biology including Molecular biology and genetics 10 credits together with Microbiology with infection biology 5 credits or Life and Interactions of Microorganisms 5 credits, and 30 credits chemistry.
+
+    Alternative 3: 35 credits chemistry including 5 credits biochemistry.
+  learning_outcomes: |-
+    After passing the course the student should be able to
+
+    -
+
+    contribute to planning a laboratory project in synthetic biology and apply basic subject knowledge in biology, chemistry, and biotechnology and/or bioinformatics to synthetic biology
+
+    -
+
+    search for, compile and present basic information and knowledge required for the implementation of the project
+
+    -
+
+    participate in the risk assessment of the subproject, including ethical considerations
+
+    -
+
+    carry out a laboratory project in synthetic biology and apply a scientific approach to plan, implement, interpret, and present the project's activities
+
+    -
+
+    individually document and report the results of the experimental work conducted within the subproject.
+  content: Choice and planning of a project in synthetic biology. Literature studies of relevant current
+    scientific and technical literature in subject. Design of a technically and temporally feasible project
+    plan. Planning and implementation of lecture around a project relevant subject. Molecular biological
+    work (e.g. PCR, purifying of DNA/RNA and mutagenesis), including cloning with so called Bio-bricks.
+    Expression, biochemical purification and categorisation of biomolecules. Phenotype categorisation
+    of genetically modified organisms. Biosafety and bioethics.
+  instruction: Teaching is given in the form of laboratory sessions, seminars/workshops and supervision.
+    Participation in seminars/workshops as well as in experimental work is compulsory.
+  assessment: |-
+    Planning and preparation 5 credits; Experimental work 10 credits.
+
+    Module Planning and preparation requires active participation. Module Experimental work requires implemented and documented experimental work performed according to course's instructions.
+  other_directives: |-
+    No more than two of the courses Project in Laboratory Synthetic Biology I, Project in Laboratory Synthetic Biology II and Synthetic Biology can be included in the same degree.
+
+    Course 1MB205 is offered subject to resources and provided that the student body is sufficiently large.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=cdbe6cc4-7a05-11f1-8d8c-b1756c464ebf
+  sha256: ffdf99333bf91f22671203440581123242f572418e26dd806413152fefe2c9cf
+  id: cdbe6cc4-7a05-11f1-8d8c-b1756c464ebf
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.863
+      decision: accept

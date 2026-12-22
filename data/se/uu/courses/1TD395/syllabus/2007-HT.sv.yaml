@@ -1,0 +1,113 @@
+course: 1TD395
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Beräkningsvetenskap II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-03-15'
+learning_outcomes:
+- id: LO1
+  text: redogöra för de grundläggande begreppen diskretisering, noggrannhet och noggrannhetsordning, effektivitet,
+    stabilitet, diskretiseringsfel (trunkeringsfel), ansats, adaptivitet
+- id: LO2
+  text: översiktligt kunna förklara idén bakom de algoritmer som behandlas i kursen
+- id: LO3
+  text: redogöra för den principiella skillnaden mellan stokastiska och deterministiska algoritmer
+- id: LO4
+  text: analysera några enkla metoders noggrannhetsordning och stabilitetsegenskaper och förstå hur en
+    sådan analys principiellt går till
+- id: LO5
+  text: värdera olika metoders egenskaper med avseende på noggrannhet, stabilitetsegenskaper och effektivitet
+- id: LO6
+  text: utgående från en sådan värdering av metoders egenskaper, argumentera för metoders lämplighet givet
+    olika tillämpningsproblem
+- id: LO7
+  text: lösa teknisk-naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet,
+    välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod
+- id: LO8
+  text: presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre
+    rapport
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Inlämningsuppgifter/miniprojekt
+  credits: 2.0
+prerequisites:
+  text: Beräkningsvetenskap I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Beräkningsvetenskap I
+          unresolved: true
+sections:
+  entry_requirements: Beräkningsvetenskap I.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - redogöra för de grundläggande begreppen diskretisering, noggrannhet och noggrannhetsordning, effektivitet, stabilitet, diskretiseringsfel (trunkeringsfel), ansats, adaptivitet;
+    - översiktligt kunna förklara idén bakom de algoritmer som behandlas i kursen;
+    - redogöra för den principiella skillnaden mellan stokastiska och deterministiska algoritmer;
+    - analysera några enkla metoders noggrannhetsordning och stabilitetsegenskaper och förstå hur en sådan analys principiellt går till;
+    - värdera olika metoders egenskaper med avseende på noggrannhet, stabilitetsegenskaper och effektivitet;
+    - utgående från en sådan värdering av metoders egenskaper, argumentera för metoders lämplighet givet olika tillämpningsproblem;
+    - lösa teknisk-naturvetenskapliga problem givet matematisk modell, genom att strukturera problemet, välja lämplig numerisk metod, samt generera lösning med hjälp av programvara och egen kod;
+    - presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre rapport .
+  content: |-
+    Fortsatt programmering i MATLAB, med inriktning mot visualisering. Fortsatt problemlösningsmetodik. Dataanalys: minstakvadratproblem med lösning baserad på normalekvationerna och QR-uppdelning. Interpolation, med tonvikt på styckvis interpolation (inklusive kubiska spines).
+
+    Lösning av ordinära differentialekvationer (begynnelsevärdesproblem). Adaptivitet. Stabilitet. Explicita och implicita metoder och i samband med detta lösning av icke-linjära ekvationssystem. Monte Carlo-metoder och metoder baserade på slumptal.
+  instruction: Föreläsningar, lektioner/workouts, laborationer, obligatoriska inlämningsuppgifter/miniprojekt.
+  assessment: Skriftligt prov (3 hp) samt inlämningsuppgifter/miniprojekt (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=10381
+  sha256: eed38f32dd6b9955918ccd801d4a4a17bc5fc926fee77c8f9ecfd789e2f5d418
+  id: '10381'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

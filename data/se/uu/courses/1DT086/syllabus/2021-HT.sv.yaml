@@ -1,0 +1,123 @@
+course: 1DT086
+institution: uu
+lang: sv
+valid_from: 2021-HT
+title: Introduktion till studier i inbyggda system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-02-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för begreppet inbyggda system, de huvudsakliga aspekterna på specifikation, konstruktion
+    och analys av inbyggda system, samt de huvudsakliga områdena i ämnet
+- id: LO2
+  text: arbeta effektivt i grupp
+- id: LO3
+  text: skriva välstrukturerade rapporter
+- id: LO4
+  text: skriva enkla datornära C-program
+- id: LO5
+  text: redogöra för etiska grunder för ingenjörsarbete och forskning
+- id: LO6
+  text: göra välfungerande muntliga presentationer
+prerequisites:
+  text: Examen på grundnivå om minst 180 hp med teknik, matematik, datavetenskap eller motsvarande som
+    huvudområde , inklusive 30 hp matematik och 30 hp datavetenskap, inklusive programmering, datorarkitektur
+    och operativsystem.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med teknik
+        - kind: credits
+          min: 30.0
+          field: matematik
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: course
+          title: datorarkitektur
+          code: 1DT093
+    equivalent_ok: true
+sections:
+  entry_requirements: Examen på grundnivå om minst 180 hp med teknik, matematik, datavetenskap eller motsvarande
+    som huvudområde , inklusive 30 hp matematik och 30 hp datavetenskap, inklusive programmering, datorarkitektur
+    och operativsystem.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för begreppet inbyggda system, de huvudsakliga aspekterna på specifikation, konstruktion och analys av inbyggda system, samt de huvudsakliga områdena i ämnet.
+    - arbeta effektivt i grupp.
+    - skriva välstrukturerade rapporter.
+    - skriva enkla datornära C-program.
+    - redogöra för etiska grunder för ingenjörsarbete och forskning.
+    - göra välfungerande muntliga presentationer.
+  content: |-
+    Olika typer av inbyggda system, dess egenskaper och koppling till programmets olika kurser diskuteras.
+
+    Etik, fusk, självständigt arbete, projektarbete, rapportskrivning (inklusive att skriva korrekta referenser), samarbete och lärande av varandra i det svenska utbildningssystemet täcks in. Färdigheter i programmering, speciellt i C, som är relevanta för senare kurser i programmet. Lika villkor avseende samtliga diskrimineringsgrunder.
+  instruction: Föreläsningar, seminarier, rapporter, laborationer och projektarbete.
+  assessment: |-
+    Skriftlig och muntlig redovisning av projekt; diskussioner; skriftliga uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44315
+  sha256: 8e2d9d25bd4c59710471c1a40c4a7d2c687aab9909260b5ce1d70285501bee22
+  id: '44315'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.53
+      decision: review
+      reasons:
+      - score 0.53 < 0.85 (residual_ratio 0.28)

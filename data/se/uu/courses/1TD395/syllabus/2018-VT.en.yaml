@@ -1,0 +1,107 @@
+course: 1TD395
+institution: uu
+lang: en
+valid_from: 2018-VT
+title: Scientific Computing II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G1F
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-02-27'
+learning_outcomes:
+- id: LO1
+  text: describe and perform tasks in connection to the key concepts covered in the course
+- id: LO2
+  text: explain the idea behind and apply the algorithms covered in the course
+- id: LO3
+  text: explore properties for numerical methods and mathematical models by using the analysis methods
+    covered in the course
+- id: LO4
+  text: evaluate the properties in algorithms and mathematical models and, based on the evaluation discuss
+    the suitability of these methods given an application problem
+- id: LO5
+  text: solve problems in science and engineering by breaking the problem into sub-problems, use software
+    efficiently and write code using a good programming standard
+- id: LO6
+  text: present, explain, summarise, evaluate and discuss solution methods and results in a report
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Written report on mini project
+  credits: 2.0
+prerequisites:
+  text: Scientific Computing I. Mathematical Statistics is recommended.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Mathematical Statistics
+          code: 1MS013
+sections:
+  entry_requirements: Scientific Computing I. Mathematical Statistics is recommended.
+  learning_outcomes: |-
+    To pass, the student should be able to
+
+    - describe and perform tasks in connection to the key concepts covered in the course;
+    - explain the idea behind and apply the algorithms covered in the course;
+    - explore properties for numerical methods and mathematical models by using the analysis methods covered in the course;
+    - evaluate the properties in algorithms and mathematical models and, based on the evaluation discuss the suitability of these methods given an application problem;
+    - solve problems in science and engineering by breaking the problem into sub-problems, use software efficiently and write code using a good programming standard;
+    - present, explain, summarise, evaluate and discuss solution methods and results in a report.
+  content: |-
+    Programming in MATLAB and methodology for problem solving. Solution to ordinary differential equations (initial-value problem). Adaptivity. Stability. Explicit and implicit methods. Order of a method, order of accuracy. Monte Carlo methods and methods based on random number, stochastic models, stochastic simulation, stochastoc ordinary differential equations, inverse transform sampling.
+
+    Key concepts covered in the course: discretisation and discretisation error (truncation error), accuracy and order of accuracy, local and global error, efficiency, stability and instabilty, adaptivity, stiff and non-stiff ordinary differential equations, deterministic/stochastic models and methods.
+  instruction: Lectures, problem classes, laboratory work, mini projects.
+  assessment: Written examination (3 credits) and written report on mini project (2 credits).
+source:
+  url: https://www.uu.se/en/study/syllabus?query=35878
+  sha256: f1c82d07a992aae470e67cc95cdc07f6dff0d745aebc7e1cf0e5f44e40db88f4
+  id: '35878'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

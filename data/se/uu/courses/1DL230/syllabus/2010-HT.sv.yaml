@@ -1,0 +1,103 @@
+course: 1DL230
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Algoritmer och datastrukturer II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-04-23'
+learning_outcomes:
+- id: LO1
+  text: använda notationen för asymptotisk tillväxt av funktioner för att beskriva komplexitet av beräkningsproblem
+- id: LO2
+  text: härleda ekvationer för en algoritms komplexitet och lösa dessa
+- id: LO3
+  text: använda vanliga algoritmiska tekniker som dynamisk programmering, "giriga" algoritmer, etc
+- id: LO4
+  text: lösa enkla problem genom grafalgoritmer, strängmatchning, beräkningsgeometri och flödesnätverk
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: Matematik 15 hp och datavetenskap 30 hp inklusive Algoritmer och datastrukturer I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: school_course
+          name: Matematik 15
+      - any_of:
+        - kind: credits
+          min: 30.0
+      - any_of:
+        - kind: course
+          title: Algoritmer och datastrukturer I
+          code: 1DL210
+sections:
+  entry_requirements: Matematik 15 hp och datavetenskap 30 hp inklusive Algoritmer och datastrukturer
+    I.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - använda notationen för asymptotisk tillväxt av funktioner för att beskriva komplexitet av beräkningsproblem.
+    - härleda ekvationer för en algoritms komplexitet och lösa dessa.
+    - använda vanliga algoritmiska tekniker som dynamisk programmering, "giriga" algoritmer, etc.
+    - lösa enkla problem genom grafalgoritmer, strängmatchning, beräkningsgeometri och flödesnätverk.
+  content: Funktioners tillväxt, komplexitet av rekursiva algoritmer. Datastrukturer för disjunkta mängder.
+    Dynamisk programmering, "giriga" algoritmer, grafalgoritmer, t.ex. kortaste vägen och minimalt uppspännande
+    träd. Maximalt-flödesproblem i flödesnätverk. Tillämpningar, t.ex. strängmatchning, beräkningsgeometri,
+    och datakomprimering.
+  instruction: Föreläsningar, lektioner och övningar.
+  assessment: Skriftligt prov (3 hp) samt inlämningsuppgifter (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=21132
+  sha256: a2728eb520faaf01caadf27f42749fcdf552e7e03664f74480b79291033c63bb
+  id: '21132'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

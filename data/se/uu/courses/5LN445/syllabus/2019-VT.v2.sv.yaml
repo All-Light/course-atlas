@@ -1,0 +1,119 @@
+course: 5LN445
+institution: uu
+lang: sv
+valid_from: 2019-VT
+variant: 2
+title: Matematik för språkteknologer
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Språkteknologi
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2019-05-13'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och tillämpa grundläggande mängdteoretiska begrepp såsom delmängd, snitt, union,
+    relation och funktion
+- id: LO2
+  text: redogöra för och tillämpa grundläggande begrepp relaterade till vektorrum
+- id: LO3
+  text: redogöra för och tillämpa grundläggande begrepp i sannolikhetsteori såsom enkel och betingad sannolikhet,
+    Bayes lag och lagen om total sannolikhet
+- id: LO4
+  text: redogöra för och tillämpa grundläggande statistiska begrepp såsom distribution, stickprov, skattning
+    och hypotestestning
+prerequisites:
+  text: Kandidatexamen samt (1) 60 hp språkteknologi/datorlingvistik, eller (2) 60 hp datavetenskap, eller
+    (3) 60 hp i något språkvetenskapligt ämne, 7,5 hp programmering och 7,5 hp logik/diskret matematik.
+    Kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: course
+          title: språkteknologi
+          code: 5LN710
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+        - kind: credits
+          min: 60.0
+          field: något språkvetenskapligt ämne
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logik/diskret matematik
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen samt (1) 60 hp språkteknologi/datorlingvistik, eller (2) 60 hp datavetenskap,
+    eller (3) 60 hp i något språkvetenskapligt ämne, 7,5 hp programmering och 7,5 hp logik/diskret matematik.
+    Kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    - redogöra för och tillämpa grundläggande mängdteoretiska begrepp såsom delmängd, snitt, union, relation och funktion;
+    - redogöra för och tillämpa grundläggande begrepp relaterade till vektorrum;
+    - redogöra för och tillämpa grundläggande begrepp i sannolikhetsteori såsom enkel och betingad sannolikhet, Bayes lag och lagen om total sannolikhet;
+    - redogöra för och tillämpa grundläggande statistiska begrepp såsom distribution, stickprov, skattning och hypotestestning.
+  content: Se målen.
+  instruction: Lektioner och övningar.
+  assessment: |-
+    Kursen examineras med hjälp av ett antal skriftliga prov.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=40766
+  sha256: 713d1d36900998050506909f670b2e4361f9920f3bc84cdfb1cb63778333deed
+  id: '40766'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.607
+      decision: provisional
+      reasons:
+      - score 0.607 < 0.85 (residual_ratio 0.229)

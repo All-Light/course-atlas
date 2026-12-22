@@ -1,0 +1,111 @@
+course: 1MS009
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Computer-Intensive Statistics and Data Mining
+credits: 10.0
+level:
+  cycle: second
+  main_fields:
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: give an account for the theoretical foundation of Markov Chain Monte Carlo-methods and to use
+    such techniques to solve given statistical problems
+- id: LO2
+  text: give an account for the principles behind random number generators
+- id: LO3
+  text: use simulation methods such as Bootstrap and SIMEX
+- id: LO4
+  text: use EM methods
+- id: LO5
+  text: use non-parametric statistical models
+- id: LO6
+  text: use statistical software, preferably R
+modules:
+- name: Written examination
+  credits: 8.0
+- name: Points) at the end of the course as well as assignments
+  credits: 2.0
+prerequisites:
+  text: 120 credits with Analysis of Regression or equivalent. Proficiency in English equivalent to the
+    Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: with Analysis of Regression
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits with Analysis of Regression or equivalent. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - give an account for the theoretical foundation of Markov Chain Monte Carlo-methods and to use such techniques to solve given statistical problems;
+    - give an account for the principles behind random number generators;
+    - use simulation methods such as Bootstrap and SIMEX;
+    - use EM methods;
+    - use non-parametric statistical models;
+    - use statistical software, preferably R.
+  content: The purpose of the course is to give the student a good overview about statistical techniques
+    that have been developed during the last years due to increasing computer capacity. Resampling techniques,
+    Jack-knife, bootstrap. . EM algorithms. SIMEX methodology. Markov Chain Monte Carlo (MCMC) methods.
+    Random number generators. Smoothing techniques. Kernel estimators, nearest neighbour estimators, orthogonal
+    and local polynomial estimators, wavelet estimators. Splines. Choice of bandwidth and other smoothing
+    parameters. Applications. Use of statistical software.
+  instruction: Lectures, problem solving sessions and computer-assisted laboratory work.
+  assessment: |-
+    Written examination (8 credit points) at the end of the course as well as assignments (2 credit points) in accordance with instructions at course start.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38288
+  sha256: 40d0fda3851a020e09c3b0f1087c12a2e5bada928f820bd32c5a0f8c2256ed7b
+  id: '38288'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

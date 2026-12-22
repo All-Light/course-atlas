@@ -1,0 +1,109 @@
+course: 5LN713
+institution: uu
+lang: sv
+valid_from: 2012-HT
+title: Syntaktisk parsning (avancerad nivå)
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Språkteknologi
+    progression: A1N
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2012-05-11'
+prerequisites:
+  text: Kandidatexamen samt minst 60 hp i språkteknologi/datorlingvistik; eller minst 60 hp i datavetenskap;
+    eller minst 60 hp i något språkvetenskapligt ämne jämte 15 hp i programmering och 7,5 hp logik/diskret
+    matematik. Kunskaper i engelska motsvarande vad som krävs för grundläggande behörighet till utbildning
+    på grundnivå.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: course
+          title: språkteknologi
+          code: 5LN710
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 7.5
+          field: logik/diskret matematik
+      - any_of:
+        - kind: basic_eligibility
+    equivalent_ok: true
+sections:
+  entry_requirements: Kandidatexamen samt minst 60 hp i språkteknologi/datorlingvistik; eller minst 60
+    hp i datavetenskap; eller minst 60 hp i något språkvetenskapligt ämne jämte 15 hp i programmering
+    och 7,5 hp logik/diskret matematik. Kunskaper i engelska motsvarande vad som krävs för grundläggande
+    behörighet till utbildning på grundnivå.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten för att förtjäna betyget Godkänd minst kunna:
+
+    1. förklara de standardmässiga modeller och algoritmer som används i konstituent- och dependensparsning;
+    2. implementera och utvärdera någon av dessa metoder;
+    3. referera, analysera och kritiskt granska vetenskapliga publikationer inom området syntaktisk parsning,
+
+    med en viss grad av självständighet och med uppvisad förmåga att klart formulera och kritiskt diskutera metodologiska antaganden och att presentera resultaten på ett professionellt adekvat sätt.
+  content: Se målen.
+  instruction: Undervisningen sker i form av lektioner och laborationer under handledning.
+  assessment: Kunskapskontroll sker genom muntligt och/eller skriftligt redovisade laborativa uppgifter
+    och/eller skriftliga prov. Läraren kan som del av examinationen kräva obligatorisk närvaro och aktivt
+    deltagande vid undervisningsmoment. Kurskraven meddelas skriftligen av kursansvarig vid kursens start.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=25845
+  sha256: b36c9485ae2df2138b7bd653c8ef924e509d3b8823c7af063fae8838d11eaaf6
+  id: '25845'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''referera, analysera och kritiskt granska vetenskapliga publikationer
+        inom område'''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

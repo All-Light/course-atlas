@@ -1,0 +1,75 @@
+course: 1DT078
+institution: uu
+lang: en
+valid_from: 2020-HT
+title: Project in Computer Science
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Computer Science
+    progression: G2F
+  - field: Technology
+    progression: G2F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2020-02-04'
+prerequisites:
+  text: 60 credits where at least 45 credits are in computer science. Approved project plan.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: where at least 45 credits are in computer science
+sections:
+  entry_requirements: 60 credits where at least 45 credits are in computer science. Approved project plan.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=42343
+  sha256: 0f24d47895b2c88fdc9314bbf0c0c53c4d3e6b873f5d7c6ff8077ad6998ee3cb
+  id: '42343'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

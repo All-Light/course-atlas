@@ -1,0 +1,98 @@
+course: 1KB553
+institution: uu
+lang: en
+valid_from: 2011-VT
+title: Quantum Dynamics
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Chemistry
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2011-04-26'
+learning_outcomes:
+- id: LO1
+  text: analyse wave packet dynamics by means of correlation functions
+- id: LO2
+  text: use numerical and analytical methods to solve the time-dependent Schrödinger equation for model
+    systems of relevance within chemistry and physics
+- id: LO3
+  text: account for the Fermi Golden Rule
+modules:
+- name: Laboratory sessions
+  credits: 2.0
+- name: Written assignments
+  credits: 3.0
+prerequisites:
+  text: 120 credits including basic course in quantum mechanics or equivalent
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: mechanics
+          code: 1FA104
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits including basic course in quantum mechanics or equivalent
+  learning_outcomes: |-
+    On completion of the course, the student should be able to
+
+    - analyse wave packet dynamics by means of correlation functions
+    - use numerical and analytical methods to solve the time-dependent Schrödinger equation for model systems of relevance within chemistry and physics
+    - account for the Fermi Golden Rule.
+  content: Time-dependent Schrödinger equation. Wave packets. Correlation functions. Phase spaces and
+    the Wigner-transformationen. Potential surfaces. Diabatic and adiabatic representation. Time-dependent
+    perturbation theory. Fermi Golden Rule. Magnus the approximation. Photo dissociation and pump-probe
+    spectroscopy. Numerical solution to the Schrödinger equation.
+  instruction: Lectures, problem solving sessions and laboratory work.
+  assessment: Laboratory sessions, 2 credits and written assignments, 3 credits.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=23176
+  sha256: e40968377ee6016049c070a4b7ea223236c62ae05eb026cbe55bb4afc3b2306f
+  id: '23176'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.617
+      decision: provisional
+      reasons:
+      - score 0.617 < 0.85 (residual_ratio 0.222)

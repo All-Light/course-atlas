@@ -1,0 +1,102 @@
+course: 1TD328
+institution: uu
+lang: sv
+valid_from: 2017-VT
+title: Skriptprogrammering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: beskriva vad ett skriptspråk är lämpat för, dess fördelar och begränsningar
+- id: LO2
+  text: använda skriptspråk för att lösa vetenskapliga problem inom t ex bioinformatik eller inom ingenjörstillämpningar
+- id: LO3
+  text: kombinera skriptspråket Python med andra programvarukomponenter
+- id: LO4
+  text: skriva shellskript och kombinera shellskripts med Python
+prerequisites:
+  text: 120 hp. Programmeringsteknik II eller Bioinformatik - startkurs (den senare kan läsas parallellt)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik II
+          code: 1TD722
+          concurrent_ok: true
+        - kind: course
+          title: Bioinformatik
+          code: 3MR103
+          concurrent_ok: true
+sections:
+  entry_requirements: 120 hp. Programmeringsteknik II eller Bioinformatik - startkurs (den senare kan
+    läsas parallellt)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - beskriva vad ett skriptspråk är lämpat för, dess fördelar och begränsningar;
+    - använda skriptspråk för att lösa vetenskapliga problem inom t ex bioinformatik eller inom ingenjörstillämpningar;
+    - kombinera skriptspråket Python med andra programvarukomponenter;
+    - skriva shellskript och kombinera shellskripts med Python.
+  content: |-
+    Kursen är avsedd för studenter på avancerad nivå som behöver använda programmering i ett skriptspråk för att lösa ingenjörsproblem framför allt kopplade till bioinformatik och hantering av data. Kursen är i hög grad tillämpningsdriven, det är hantverket vid användning av skriptspråk tillsammans med användning av shellskript som står i fokus.
+
+    Programmering, avlusning och exekvering i Python. Datatyper, reguljära uttryck, funktioner och moduler i Python. Introduktion till Linux och att skriva och använda shellskript tillsammans med Python. Python som ett "klister" mellan olika programvarukomponenter (som t ex olika programmeringsspråk).
+  instruction: Laborationer. Små programmeringsuppgifter och återkopplingspass kopplade till dessa. Gästföreläsning.
+  assessment: Inlämningsuppgifter med muntlig redovisning.
+  other_directives: Kursen samläses med delar av 1TD046 Programmering, bryggningskurs 10hp, och kan inte
+    räknas i examen tillsammans med denna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=33748
+  sha256: aab83b85505abc8e02fc854d46dbc703b7fc1056f13f9b368ea4b785d229abb3
+  id: '33748'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

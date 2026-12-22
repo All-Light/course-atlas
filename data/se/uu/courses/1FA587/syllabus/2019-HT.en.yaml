@@ -1,0 +1,98 @@
+course: 1FA587
+institution: uu
+lang: en
+valid_from: 2019-HT
+title: Physics Nobel Prizes
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: 120 credits in physics, mathematics or chemistry.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: physics
+sections:
+  entry_requirements: 120 credits in physics, mathematics or chemistry.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - provide an overview of various subdisciplines of physics, as represented by the research achievements of different Nobel prize laureates,
+    - demonstrate a deeper knowledge and understanding in one such subdiscipline,
+    - relate some Nobel prize topics to each other, based on the own achieved knowledge and the information obtained from the presentations of the fellow students and teachers,
+    - explain some aspects of the respective historical, social and economical background of the Nobel laureates and their scientific achievements,
+    - assess critically the ethical dimension of the driving forces for scientific success,
+    - plan, carry out and discuss the necessary preparations for a seminar presentation,
+    - present a scientific topic in oral and written form on adveanced level,
+    - discuss the seminar topics in individual and group meetings
+    - discuss some aspects of the respective historical, social and
+
+    economical background of the Nobel laureates, their scientific achievements
+
+    and possible applications thereof.
+  content: |-
+    Besides their introductory purpose the first meetings cover ethical considerations in the context of scientific success, contrasting the best researchers (Nobel prize laureates) with the worst (cheating, plagiarism). Afterwards the participants are supposed to choose one
+
+    topic from a list of physics Nobel prizes. After a phase of individual preparations, which include literature search and meetings with the respective supervising teacher, the chosen topics are presented and discussed in seminar meetings.
+  instruction: Introductory sessions, individual meetings with respective supervising teacher of chosen
+    topic, seminars with oral presentations and detailed discussions.
+  assessment: |-
+    Oral and written presentation of the chosen topic. Written summary of all presentations. To pass the course requires also active participation in the introductory and seminar sessions and individual discussions with the respective supervising teacher of the chosen topic.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39668
+  sha256: 44a12def75a10f820fa9336fc235043184b6f146d5369649e20e27029700caf9
+  id: '39668'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: review
+      reasons:
+      - 'outcomes_grounded: not in source: ''discuss some aspects of the respective historical, social
+        economical background '''
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

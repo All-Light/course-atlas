@@ -1,0 +1,101 @@
+course: 1TD328
+institution: uu
+lang: en
+valid_from: 2017-VT
+title: Script Programming
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2017-03-07'
+learning_outcomes:
+- id: LO1
+  text: describe the strengths, weaknesses, and applicabilty of scripting languages
+- id: LO2
+  text: use scripting languages to solve scientific problems i.e. in bioinformatics or engineering
+- id: LO3
+  text: glue the scripting language Python together with other software components
+- id: LO4
+  text: write shell scripts and combine shell scripts with Python
+prerequisites:
+  text: 120 credits. Computer Programming II or Bioinformatics - Starting Course (the latter can be taken
+    at the same time).
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: Computer Programming II
+          code: 1TD722
+        - kind: course
+          title: Bioinformatics
+          code: 3MR103
+sections:
+  entry_requirements: 120 credits. Computer Programming II or Bioinformatics - Starting Course (the latter
+    can be taken at the same time).
+  learning_outcomes: |-
+    After the course, the student should be able to
+
+    - describe the strengths, weaknesses, and applicabilty of scripting languages;
+    - use scripting languages to solve scientific problems i.e. in bioinformatics or engineering;
+    - glue the scripting language Python together with other software components;
+    - write shell scripts and combine shell scripts with Python
+  content: |-
+    The course is intended for students at the masters level interested in using scripting programming language for solving engineering problems, mainly related to bioinformatics and data handling. The course is to a large extent application driven, and the emphasis is on using a scripting language or shell scripts in combination with the scripting language.
+
+    Programming, debugging and execution in Python. Data types, regular expressions, functions and modules in Python. Introduction to Linux and shell scripting in combination with Python. Python as a glue between software components.
+  instruction: Computer labs. Programming assignments and feedback sessions linked to these assignments.
+    Guest lecture.
+  assessment: Assignments and oral presentations.
+  other_directives: The course cannot be included in the same degree as 1TD046 Programming, bridging course.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=33748
+  sha256: 3893d6467c058d53c5a6bb49c96727efb7a3e0eb6d4253757bbfc5d0e78dc934
+  id: '33748'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.509
+      decision: review
+      reasons:
+      - score 0.509 < 0.85 (residual_ratio 0.294)

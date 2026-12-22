@@ -1,0 +1,81 @@
+course: 1MA010
+institution: uu
+lang: en
+valid_from: 2019-VT
+title: Basic Course in Mathematics
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Mathematics
+    progression: G1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2018-08-30'
+prerequisites:
+  text: General entry requirements and Mathematics 4 or Mathematics D
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements and Mathematics 4 or Mathematics D
+  learning_outcomes: 'On completion of the course, the student should be able to:'
+  content: |-
+    The mathematical language, symbols from logic and set theory. Arithmetic for rational and real numbers, inequalities, absolute value. Permutations and combinations. Sum notation. Induction. Polynomials: factorisation and division, completing squares, simple algebraic equations. The binomial theorem. Complex numbers: real and imaginary part, polar form, the complex plane, second degree equations and binomial equations. The function concept.
+
+    Elementary functions: the exponential function, logarithms (in different bases), logarithmic rules, and trigonometric functions. Trigonometric formulas. Simple exponential, logarithmic and trigonometric equations.
+
+    Coordinate systems in the plane. The distance formula. Equations for the line and the circle. Equations for the ellipse, hyperbola and parabola in standard form.
+  instruction: Lectures and problem solving sessions.
+  assessment: |-
+    Written examination at the end of the course and assignments during the course.
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=38502
+  sha256: 77fda933d6bb6b05730aa98b936512d5aa4908117622782dd92101cfb8dd3b16
+  id: '38502'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

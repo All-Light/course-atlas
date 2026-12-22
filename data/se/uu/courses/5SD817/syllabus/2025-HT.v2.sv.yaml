@@ -1,0 +1,136 @@
+course: 5SD817
+institution: uu
+lang: sv
+valid_from: 2025-HT
+variant: 2
+title: 2D spelprogrammering med C++
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+  - field: Speldesign
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2024-09-18'
+learning_outcomes:
+- id: LO1
+  text: beskriva byggprocessen och den fysiska strukturen av C++-projekt
+- id: LO2
+  text: beskriva några av de vanliga komponenterna och delsystemen i ett spel, såsom hantering av inmatning,
+    grafiska användargränssnitt, texturer, ljud, dynamiska enheter och kollisionsdetektering
+- id: LO3
+  text: redogöra för livscykelhanteringen av resurser i spel, inklusive när resurser bör laddas, hur data
+    bör allokeras och hur deras referenser bör hanteras genom spelets gång
+- id: LO4
+  text: analysera och dekonstruera befintliga designer för att skapa genomförbara implementeringsstrategier
+- id: LO5
+  text: utföra en iterativ process för spelutveckling
+- id: LO6
+  text: implementera ett spel som integrerar några vanliga delsystem, såsom; inmatning, grafiska gränssnitt,
+    resurshantering, entiteter, och kollisionsdetektering
+- id: LO7
+  text: använda felsökningsverktyg för att spåra exekvering och inspektera värden för att resonera kring
+    koden
+- id: LO8
+  text: reflektera kring arkitektoniska val som gjorts under utvecklingen av ett spelprojekt
+modules:
+- name: '**Modul 1: **Introduktion till spelarkitektur'
+  credits: 3.0
+- name: '**Modul 2: **Iterativ spelutveckling'
+  credits: 4.5
+prerequisites:
+  text: Modul 1, 3.5 hp från kursen Introduktion till C++ för spelutvecklare, 7.5 hp.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till C++ för spelutvecklare
+          code: 5SD816
+          credits: 7.5
+sections:
+  entry_requirements: Modul 1, 3.5 hp från kursen Introduktion till C++ för spelutvecklare, 7.5 hp.
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse förväntas studenten efter genomgången kurs kunna:
+
+    - beskriva byggprocessen och den fysiska strukturen av C++-projekt
+    - beskriva några av de vanliga komponenterna och delsystemen i ett spel, såsom hantering av inmatning, grafiska användargränssnitt, texturer, ljud, dynamiska enheter och kollisionsdetektering
+    - redogöra för livscykelhanteringen av resurser i spel, inklusive när resurser bör laddas, hur data bör allokeras och hur deras referenser bör hanteras genom spelets gång.
+
+    Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunna:
+
+    - analysera och dekonstruera befintliga designer för att skapa genomförbara implementeringsstrategier
+    - utföra en iterativ process för spelutveckling,
+    - implementera ett spel som integrerar några vanliga delsystem, såsom; inmatning, grafiska gränssnitt, resurshantering, entiteter, och kollisionsdetektering
+    - använda felsökningsverktyg för att spåra exekvering och inspektera värden för att resonera kring koden.
+
+    Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter genomgången kurs kunna:
+
+    - reflektera kring arkitektoniska val som gjorts under utvecklingen av ett spelprojekt.
+  content: Kursen täcker grunderna i att skapa datorspel i 2D, såsom spelloopen, spelkontroll, laddning
+    och hantering av resurser, hantering av entiteter och spelstatus, ljud och kollisionsdetektering i
+    tvådimensionella spel. Under kursens gång kommer studenterna att utveckla spel i C++ med olika spelmekaniker
+    samt praktisera flera felsökningstekniker som är vanliga inom spelutveckling.
+  instruction: Föreläsningar, workshops och laborativt arbete.
+  assessment: |-
+    Examinationen består av skriftliga inlämningsuppgifter, muntliga redovisningar och quiz.
+
+    Kursen är indelad i 2 betygssatta moduler:
+
+    **Modul 1: **Introduktion till spelarkitektur, 3.0 hp
+
+    **Modul 2: **Iterativ spelutveckling, 4.5 hp
+
+    *Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.*
+  other_directives: Kursen överlappar 5SD813, Programmering med C/C++ 3 - datorspel i 2D, 5 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=51135
+  sha256: 8c9603a29626f433492f27e9e8b719c19770839c6bca68230b213f034eb18bd2
+  id: '51135'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.828
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga förväntas studenten efter genomgången kurs kunn'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt förväntas studenten efter geno'
+      - score 0.828 < 0.85 (unexplained_ratio 0.152)
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.8
+      decision: provisional
+      reasons:
+      - score 0.8 < 0.85 (residual_ratio 0.1)

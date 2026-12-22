@@ -1,0 +1,84 @@
+course: 1MD705
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Open Course on Topics in Data Science
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Data Science
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-02-06'
+prerequisites:
+  text: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, and in addition at least 30 credits
+    of Data Science courses at second-cycle level. A project plan approved by the department is necessary.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: of Data Science courses at second-cycle level
+    equivalent_ok: true
+sections:
+  entry_requirements: A Bachelor's degree, equivalent to a Swedish Kandidatexamen, and in addition at
+    least 30 credits of Data Science courses at second-cycle level. A project plan approved by the department
+    is necessary. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=653aa0ae-18a4-11f1-84d1-4c27b6f345b5
+  sha256: b7b36901c05fa1951d5048fdfda3a57b160652d02f9e1eec8bb12291f20be32c
+  id: 653aa0ae-18a4-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.497
+      decision: review
+      reasons:
+      - score 0.497 < 0.85 (residual_ratio 0.302)

@@ -1,0 +1,124 @@
+course: 1KB359
+institution: uu
+lang: sv
+valid_from: 2019-VT
+title: Molekylär modellering och simulering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: värdera och analysera användbarhet och begränsningar i både modeller och simuleringsmetoder
+- id: LO2
+  text: beskriva olika beräkningsmetoder som används för att beräkna fri energi och kemisk potential och
+    bedöma vilken metod som bör användas för olika typer av frågeställningar
+- id: LO3
+  text: analysera kemiskt relevanta frågeställningar med avseende på användningen av olika simuleringsverktyg
+    såsom periodiska randvillkor, parallellberäkningar, klusterförflyttningar och slumptalsgenerering
+- id: LO4
+  text: tillämpa olika simuleringsmetoder för att modellera dynamik och struktur hos molekyler, vätskor
+    och fasta material samt presentera resultatet i en rapport som motsvarar kursens nivå
+- id: LO5
+  text: söka, sammanställa och presentera information som utgår från en frågeställning relaterad till
+    kursinnehållet
+modules:
+- name: Inlämningsuppgifter samt skriftligt och/eller muntligt prov vid kursens slut
+  credits: 3.0
+- name: Laborationer och projekt
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 60 hp kemi eller fysik. Kemisk bindning med beräkningskemi, 10 hp rekommenderas. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp kemi
+        - kind: course
+          title: Kemisk bindning med beräkningskemi
+          code: 1KB550
+      - any_of:
+        - kind: credits
+          min: 10.0
+          field: rekommenderas
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 60 hp kemi eller fysik. Kemisk bindning med beräkningskemi, 10 hp rekommenderas.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs skall studenten kunna:
+
+    - värdera och analysera användbarhet och begränsningar i både modeller och simuleringsmetoder
+    - beskriva olika beräkningsmetoder som används för att beräkna fri energi och kemisk potential och bedöma vilken metod som bör användas för olika typer av frågeställningar
+    - analysera kemiskt relevanta frågeställningar med avseende på användningen av olika simuleringsverktyg såsom periodiska randvillkor, parallellberäkningar, klusterförflyttningar och slumptalsgenerering
+    - tillämpa olika simuleringsmetoder för att modellera dynamik och struktur hos molekyler, vätskor och fasta material samt presentera resultatet i en rapport som motsvarar kursens nivå
+    - söka, sammanställa och presentera information som utgår från en frågeställning relaterad till kursinnehållet
+  content: Molekyldynamik, Monte Carlosimuleringar. Brownsk dynamik. Lagrange- och Hamiltonfunktionen.
+    Utökade Lagrangemetoder. Simulering i olika ensembler. Kraftfält för molekyler, vätskor och fasta
+    material. Flerkropps- och polarisationsmodeller. Tillståndssummor och fri energi. Fasjämvikt och fasövergångar.
+    Simulering i bulk, av ytor, polymerer och kolloider.
+  instruction: Föreläsningar, seminarier, projekt och laborationer
+  assessment: |-
+    Inlämningsuppgifter samt skriftligt och/eller muntligt prov vid kursens slut 3 hp. Laborationer och projekt 2 hp. Slutbetyget motsvarar en sammanvägning av resultatet av den teoretiska delen och laborationerna.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med kursen 1KB353.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38250
+  sha256: 23782f8bb51cce14a56959af17d056e945e50fe602a41720e06913a1407df875
+  id: '38250'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.593
+      decision: review
+      reasons:
+      - score 0.593 < 0.85 (residual_ratio 0.238)

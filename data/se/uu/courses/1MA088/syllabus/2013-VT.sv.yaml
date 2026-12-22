@@ -1,0 +1,109 @@
+course: 1MA088
+institution: uu
+lang: sv
+valid_from: 2013-VT
+title: Reell analys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2013-05-31'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika konsekvenser av medelvärdessatsen
+- id: LO2
+  text: konvergensbegreppet för numeriska följder och serier och för funktionsföljder och funktionsserier,
+    och då speciellt kunna skilja på begreppen punktvis och likformig konvergens
+- id: LO3
+  text: redogöra för begreppet ekvikontinuitet
+- id: LO4
+  text: redogöra för kontraktionsprincipen och några av dess konsekvenser inom flervariabelanalysen
+- id: LO5
+  text: formulera centrala satser inom kursens område samt beskriva huvuddragen i deras bevis
+- id: LO6
+  text: använda kursens teori, metoder och tekniker för att lösa matematiska problem
+prerequisites:
+  text: 120 högskolepoäng varav 60 högskolepoäng matematik. Kursen Grundläggande topologi rekommenderas
+    men är ej nödvändig.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Grundläggande topologi
+          code: 1MA358
+sections:
+  entry_requirements: 120 högskolepoäng varav 60 högskolepoäng matematik. Kursen Grundläggande topologi
+    rekommenderas men är ej nödvändig.
+  learning_outcomes: |-
+    Syftet med kursen är att befästa och generalisera resultat som studenten redan stiftat bekantskap med i tidigare analyskurser.
+
+    Efter godkänd kurs ska studenten kunna
+
+    - redogöra för olika konsekvenser av medelvärdessatsen;
+    - konvergensbegreppet för numeriska följder och serier och för funktionsföljder och funktionsserier, och då speciellt kunna skilja på begreppen punktvis och likformig konvergens;
+    - redogöra för begreppet ekvikontinuitet;
+    - redogöra för kontraktionsprincipen och några av dess konsekvenser inom flervariabelanalysen;
+    - formulera centrala satser inom kursens område samt beskriva huvuddragen i deras bevis;
+    - använda kursens teori, metoder och tekniker för att lösa matematiska problem.
+  content: |-
+    Dedekinds snitt och reella tal. Numeriska följder och serier: hopningspunkter, övre och under limes, Cauchyföljder, omordning. Kontinuitet: diskontinuiteter, monotona funktioner. Derivering av envariabelfunktioner: medelvärdessatsen, kontinuitetsegenskaper hos derivator, l'Hospitals regel och Taylorserier. Funktionsföljder och funktionsserier: likformig konvergens, ekvikontinuerliga funktionsfamiljer, Arzelà-Ascolis sats, Stone-Weierstrass sats.
+
+    Funktioner av flera variabler: kontraktionsprincipen, inversa och implicita funktionssatserna, rangsatsen.
+  instruction: Föreläsningar och räkneövningar.
+  assessment: Skriftligt prov vid kursens slut.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=27525
+  sha256: 1efa6fe2596ac083b538690db03f4ab18dbf65820c257a31c10a59c533addb3f
+  id: '27525'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.575
+      decision: review
+      reasons:
+      - score 0.575 < 0.85 (residual_ratio 0.25)

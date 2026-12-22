@@ -1,0 +1,110 @@
+course: 1TD395
+institution: uu
+lang: sv
+valid_from: 2018-VT
+title: Beräkningsvetenskap II
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-02-27'
+learning_outcomes:
+- id: LO1
+  text: redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen
+- id: LO2
+  text: beskriva och använda de algoritmer som ingår i kursen
+- id: LO3
+  text: undersöka egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden
+    som ingår i kursen
+- id: LO4
+  text: värdera egenskaper hos beräkningsalgoritmer och matematiska modeller samt utgående från sådan
+    värdering argumentera för metoders lämplighet givet olika tillämpningsproblem
+- id: LO5
+  text: lösa problem inom naturvetenskap och teknik genom att strukturera problemet i delproblem och använda
+    programvara, inklusive egen kod, på ett effektivt och generellt sätt
+- id: LO6
+  text: presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre
+    rapport
+modules:
+- name: Skriftligt prov
+  credits: 3.0
+- name: Skriftlig rapport på miniprojekt
+  credits: 2.0
+prerequisites:
+  text: Beräkningsvetenskap I. Grundkurs i matematisk statistik rekommenderas.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: matematisk statistik
+          code: 1MS013
+sections:
+  entry_requirements: Beräkningsvetenskap I. Grundkurs i matematisk statistik rekommenderas.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för och utföra uppgifter som kräver kännedom om de nyckelbegrepp som ingår i kursen;
+    - beskriva och använda de algoritmer som ingår i kursen;
+    - undersöka egenskaper hos beräkningsalgoritmer och matematiska modeller med hjälp av de analysförfaranden som ingår i kursen;
+    - värdera egenskaper hos beräkningsalgoritmer och matematiska modeller samt utgående från sådan värdering argumentera för metoders lämplighet givet olika tillämpningsproblem;
+    - lösa problem inom naturvetenskap och teknik genom att strukturera problemet i delproblem och använda programvara, inklusive egen kod, på ett effektivt och generellt sätt;
+    - presentera, förklara, sammanfatta, värdera och diskutera lösningsmetoder och resultat i en mindre rapport.
+  content: |-
+    Programmering i MATLAB och problemlösningsmetodik.
+
+    Lösning av ordinära differentialekvationer (begynnelsevärdesproblem). Adaptivitet. Stabilitet. Explicita och implicita metoder. Olika metoders noggrannhet och noggrannhetsordning. Monte Carlo-metoder och metoder baserade på slumptal, stokastiska modeller, stokastisk simulering, stokastiska differentialekvationer, inverse transform sampling.
+
+    I kursen ingår följande nyckelbegrepp: diskretisering och diskretiseringsfel (trunkeringsfel), noggrannhet och noggrannhetsordning, lokalt och globalt fel, effektivitet, stabilitet och instabilitet, adaptivitet, styv respektive icke-styv ordinär differentialekvation, deterministisk respektive stokastisk modell och metod.
+  instruction: Föreläsningar, lektioner/workouts, laborationer, obligatoriska inlämningsuppgifter/miniprojekt.
+  assessment: Skriftligt prov (3 hp) samt skriftlig rapport på miniprojekt (2 hp).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=35878
+  sha256: df32c6165d643108fee3f46eaa048a293ea4ff53f108d14f4ecd32100d6d1028
+  id: '35878'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.307
+      decision: review
+      reasons:
+      - score 0.307 < 0.85 (residual_ratio 0.429)

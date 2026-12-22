@@ -1,0 +1,125 @@
+course: 1KB353
+institution: uu
+lang: sv
+valid_from: 2011-HT
+title: Teoretisk kemi II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Kemi
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2008-03-13'
+learning_outcomes:
+- id: LO1
+  text: Beskriva hur olika molekyler, vätskor och fasta material kan modelleras och vidare hur dessa modeller
+    kan lösas med hjälp av olika sorters simuleringar
+- id: LO2
+  text: Tillämpa simuleringar på viktiga system i bulk och vid ytor rörande både små molekyler och makromolekyler.
+    Ha kännedom om begränsningar i både modellerna och simuleringsmetoderna
+- id: LO3
+  text: Härleda rörelseekvationerna från grundläggande fysikaliska principer
+- id: LO4
+  text: Visa en grundläggande förståelse för kvantmekaniska/klassiska hybrid metoder
+- id: LO5
+  text: Redogöra för fri energi begreppet och hur man binder samman mikroskopiska egenskaper som parpotentialer
+    med makroskopiska storheter, dvs. redogöra för hur tillståndssummor och fri energi hör ihop. Kunna
+    förklara jämvikt och fasövergångar i termer av fri energi och sammanhörande storheter som kemisk potential
+    och entropi
+- id: LO6
+  text: Känna till och kunna beskriva olika beräkningsmetoder som används för att bestämma den fria energin.
+    Kunna göra en analys om när man bör använda vilken metod. Häri bör man också kunna redogöra för olika
+    ensembler. Redogöra för hur man kan använda sig av dessa metoder för att simulera fasjämvikter och
+    fasövergångar
+- id: LO7
+  text: Ha insikt om moderna simuleringsverktyg såsom parallellberäkningar, klusterförflyttningar, slumptalsgenerering,
+    visualisering och databehandling
+modules:
+- name: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+  credits: 3.0
+- name: Laborationer och projekt/inlämningsuppgifter motsvarar
+  credits: 2.0
+prerequisites:
+  text: 120 hp med 60 hp kemi eller fysik. Kemisk bindning med beräkningskemi, 10 hp eller motsv.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp kemi
+        - kind: course
+          title: Kemisk bindning med beräkningskemi
+          code: 1KB550
+          credits: 10.0
+sections:
+  entry_requirements: 120 hp med 60 hp kemi eller fysik. Kemisk bindning med beräkningskemi, 10 hp eller
+    motsv.
+  learning_outcomes: |-
+    Efter fullgjord kurs skall studenten kunna
+
+    - Beskriva hur olika molekyler, vätskor och fasta material kan modelleras och vidare hur dessa modeller kan lösas med hjälp av olika sorters simuleringar.
+    - Tillämpa simuleringar på viktiga system i bulk och vid ytor rörande både små molekyler och makromolekyler. Ha kännedom om begränsningar i både modellerna och simuleringsmetoderna.
+    - Härleda rörelseekvationerna från grundläggande fysikaliska principer.
+    - Visa en grundläggande förståelse för kvantmekaniska/klassiska hybrid metoder.
+    - Redogöra för fri energi begreppet och hur man binder samman mikroskopiska egenskaper som parpotentialer med makroskopiska storheter, dvs. redogöra för hur tillståndssummor och fri energi hör ihop. Kunna förklara jämvikt och fasövergångar i termer av fri energi och sammanhörande storheter som kemisk potential och entropi.
+    - Känna till och kunna beskriva olika beräkningsmetoder som används för att bestämma den fria energin. Kunna göra en analys om när man bör använda vilken metod. Häri bör man också kunna redogöra för olika ensembler. Redogöra för hur man kan använda sig av dessa metoder för att simulera fasjämvikter och fasövergångar.
+    - Ha insikt om moderna simuleringsverktyg såsom parallellberäkningar, klusterförflyttningar, slumptalsgenerering, visualisering och databehandling.
+  content: Molekyldynamik, Monte Carlo, Brownsk dynamik. Lagrangian, Hamiltonian. Extended Lagrangian
+    metoder. Simulering i olika ensembler. Force fields för molekyler, vätskor och fasta material. Flerkropps
+    och polarisationsmodeller. Beräkning av hastighetskonstanter. Hybridmetoder, Tillståndssummor och
+    fri energi. Fri energi beräkningar med bl.a. extended ensemble. Fasjämvikt och fasövergångar. Simuleringar
+    i bulk, vid ytor, av polymerer, kolloider och andra makromolekyler.
+  instruction: Föreläsningar, lektioner och laborationer.
+  assessment: Skriftliga prov anordnas vid slutet av kursen och/eller under kursens gång och motsvarar
+    3 hp. Laborationer och projekt/inlämningsuppgifter motsvarar 2 hp. För godkänt betyg krävs att alla
+    delmoment bedömts godkända. Slutbetyget motsvarar en sammanvägning av resultatet av det skriftliga
+    provet och laborationerna.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=22163
+  sha256: a5457191ba1f7d84f18a5d39a271ebefd0b0c667cb85dc50e48c7133b0ee9857
+  id: '22163'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.719
+      decision: provisional
+      reasons:
+      - score 0.719 < 0.85 (residual_ratio 0.154)

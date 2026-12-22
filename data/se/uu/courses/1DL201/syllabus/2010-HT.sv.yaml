@@ -1,0 +1,136 @@
+course: 1DL201
+institution: uu
+lang: sv
+valid_from: 2010-HT
+title: Programkonstruktion och datastrukturer
+credits: 20.0
+level:
+  cycle: first
+  main_fields:
+  - field: Datavetenskap
+    progression: G1F
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-03-18'
+learning_outcomes:
+- id: LO1
+  text: analysera enklare problem och designa lösningar med hjälp av algoritmer och programmering
+- id: LO2
+  text: beskriva algoritmbegreppet och konstruera algoritmer med sekvensering, alternativ och upprepning
+    (iteration/rekursion)
+- id: LO3
+  text: redogöra för grundläggande syntax och semantik för ett funktionellt programspråk, t.ex. Standard
+    ML
+- id: LO4
+  text: koda och dokumentera program för enklare problem
+- id: LO5
+  text: utforma specifikationer för önskat beteende hos ett program med hjälp av för- och eftervillkor
+- id: LO6
+  text: motivera att körningen av ett program (en algoritm) med upprepning faktiskt avslutas
+- id: LO7
+  text: välja och konstruera lämpliga datastrukturer för en algoritm
+- id: LO8
+  text: analysera körtiden för enklare algoritmer/program i relation till indatats storlek, i bästa, sämsta
+    och genomsnittliga fall
+- id: LO9
+  text: utvärdera algoritmer med avseende på komplexitet, välja lämplig algoritm bland olika alternativ
+- id: LO10
+  text: genomföra kodgranskning, testning och felsökning av enklare program
+- id: LO11
+  text: använda grundläggande programspråksbegrepp som uttryck, värde, typ, funktion, bindning, rekursion,
+    pekare, sidoeffekt, variabel, tilldelning m.fl
+modules:
+- name: Skriftlig tentamen
+  credits: 10.0
+- name: Muntligt och/eller skriftlig redovisning av uppgifter
+  credits: 10.0
+prerequisites:
+  text: Introduktion till Informationsteknologi, Baskurs i matematik.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Introduktion till Informationsteknologi
+          code: 1DT051
+      - any_of:
+        - kind: course
+          title: Baskurs i matematik
+          code: 1MA010
+sections:
+  entry_requirements: Introduktion till Informationsteknologi, Baskurs i matematik.
+  learning_outcomes: |-
+    För godkänt betyg ska studenten kunna
+
+    - analysera enklare problem och designa lösningar med hjälp av algoritmer och programmering;
+    - beskriva algoritmbegreppet och konstruera algoritmer med sekvensering, alternativ och upprepning (iteration/rekursion);
+    - redogöra för grundläggande syntax och semantik för ett funktionellt programspråk, t.ex. Standard ML;
+    - koda och dokumentera program för enklare problem;
+    - utforma specifikationer för önskat beteende hos ett program med hjälp av för- och eftervillkor;
+    - motivera att körningen av ett program (en algoritm) med upprepning faktiskt avslutas;
+    - välja och konstruera lämpliga datastrukturer för en algoritm;
+    - analysera körtiden för enklare algoritmer/program i relation till indatats storlek, i bästa, sämsta och genomsnittliga fall;
+    - utvärdera algoritmer med avseende på komplexitet, välja lämplig algoritm bland olika alternativ;
+    - genomföra kodgranskning, testning och felsökning av enklare program;
+    - använda grundläggande programspråksbegrepp som uttryck, värde, typ, funktion, bindning, rekursion, pekare, sidoeffekt, variabel, tilldelning m.fl.
+  content: |-
+    - Introduktion till programmering: syftet med programmering, programmeringsprocessens faser, programmering satt i sitt sammanhang genom exempel på tillämpningar, kort historik över programmering, datorsystemet ur programmerarens synvinkel, programmeringsmiljöer.
+    - Algoritmer: vad en algoritm är, programmet som realisering av en algoritm, skillnaden i preciseringsgrad mellan datorprogram och vardagslivets algoritmer.
+    - Algoritmer för sökning (binära sökträd, balanserade sökträd, hashtabeller) och sortering. Enkla grafalgoritmer.
+    - Matematiska grunder för algoritmanalys: asymptotisk notation, summationer, rekursionsformler.
+    - Datastrukturer: enkla datatyper, poster, fält, listor, träd, stackar, köer, träd, prioritetsköer, "heaps".
+    - Dataabstraktion.
+    - Grundläggande funktionell programmering i Standard ML eller annat funktionellt språk: funktionsanrop, värden och typer, funktionsabstraktion, definitionsabstraktion.
+    - Grundläggande programstrukturer: sekvensering, alternativ, upprepning.
+    - Sidoeffekter: tilldelning, grundläggande in/utmatning.
+    - Grundläggande programmeringsteknik: systematisk arbetsgång för kravspecifikation, problemanalys, programdesign, kodning, kodgranskning, testning, felsökning samt dokumentation.
+  instruction: Föreläsningar, lektioner, laborationer och inlämningsuppgifter.
+  assessment: Kursen examineras med skriftlig tentamen (10 hp) samt muntligt och/eller skriftlig redovisning
+    av uppgifter (10 hp).
+  other_directives: Kursen kan inte räknas in i examen med kursen Programkonstruktion (1IT020, 1DL200),
+    Programkonstruktion I (1IT021), Programkonstruktion II (1IT022), Programmeringsmetodik DV1 (2AD524),
+    Algoritmer och datastrukturer I (1DL210) eller Datastrukturer MN1 (1DL009, 1TD191, 1MB026).
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20972
+  sha256: e15f0d1aa5dda59d26d4931744cf6a361024b4f43dd9a0fd406d71423e3f5c5f
+  id: '20972'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: accepted
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

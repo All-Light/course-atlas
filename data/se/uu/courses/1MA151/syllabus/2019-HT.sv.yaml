@@ -1,0 +1,106 @@
+course: 1MA151
+institution: uu
+lang: sv
+valid_from: 2019-HT
+title: Tillämpade dynamiska system
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2018-08-30'
+learning_outcomes:
+- id: LO1
+  text: formulera viktigare modeller som behandlas i kursen
+- id: LO2
+  text: använda grundläggande metoder inom matematisk analys av system av icke-linjära ordinära differentialekvationer
+    och partiella differentialekvationer
+- id: LO3
+  text: dra slutsatser om begränsningar och generaliseringar från en modell
+- id: LO4
+  text: använda datorprogram för att undersöka modeller numeriskt
+- id: LO5
+  text: lösa standardproblem inom områden som behandlas under kursen
+prerequisites:
+  text: Ordinära differentialekvationer I eller motsvarande, Beräkningsvetenskap I.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Ordinära differentialekvationer I
+          code: 1MA032
+    equivalent_ok: true
+sections:
+  entry_requirements: Ordinära differentialekvationer I eller motsvarande, Beräkningsvetenskap I.
+  learning_outcomes: |-
+    Kursens syfte är att ge insikter om och exempel på hur dynamiska systemmodeller (dvs. differential- och differensekvationer) kan användas för att bättre förstå vissa fenomen inom biologi, fysik, biokemi, ekonomi och sociologi. Fokus ligger på modellformulering, på analys av modeller med utgångspunkt från numeriska lösningar och på att dra slutsatser baserade på utfallen.
+
+    Efter godkänd kurs ska studenten kunna:
+
+    - formulera viktigare modeller som behandlas i kursen;
+    - använda grundläggande metoder inom matematisk analys av system av icke-linjära ordinära differentialekvationer och partiella differentialekvationer;
+    - dra slutsatser om begränsningar och generaliseringar från en modell;
+    - använda datorprogram för att undersöka modeller numeriskt;
+    - lösa standardproblem inom områden som behandlas under kursen.
+  content: |-
+    En inledande genomgång av den teoretiska bakgrunden till differential- och differensekvationer följs av en serie fallstudier. I varje fall ligger tonvikten både på hur man bygger modeller av olika tillämpningar, matematisk analys av dessa och hur numeriska lösningar ökar förståelsen av modellerna.
+
+    Minst tre av följande fallstudier väljs. Studier och lösningar av dessa tre fall involverar en kombination av matematisk analys och numerisk lösning med hjälp av MATLAB.
+
+    - *Molekyl och cellbiologi*. Icke-dimensionalisering; Michaelis-Mentens kinetik; matchade asymptotiska expansioner; modeller av neurala signaler; oscillationer i biokemiska system (Britton 6.1-6.4; Strogatz 8.3).
+    - *Kopplade oscillatorer*. Flöden på cirkeln; drivna och kopplade pendlar; globala bifurkationer; blinkningar hos bananflugan; Kuramotos modell (Strogatz 4.5-4.6 och 8.4-8.7).
+    - *Biologisk rörelse*. Introduktion till partiella differentialekvationer; diffusionsekvationer; Fishers ekvation; travelling wave solutions; reaktions/diffusionsekvationer (Britton 5.1-5.5).
+    - *Kaos*. Populationsdynamik och endimensionella avbildningar; cobweb-diagram; periodiska fönster; Liapunov-exponenter; renormalisering (Strogatz 10.1-10.7).
+  instruction: Föreläsningar, räkneövningar och datalaborationer.
+  assessment: |-
+    Skriftligt prov kombinerat med inlämningsuppgifter under kursens gång.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=39282
+  sha256: f670ed759ed9240498243940f6f435c00b60275e39922c4ecdd98354c4f3b74c
+  id: '39282'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

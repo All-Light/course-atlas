@@ -1,0 +1,78 @@
+course: 3PT013
+institution: uu
+lang: en
+valid_from: 2020-VT
+title: 'Physiotherapy I: Health, Behaviour and Research Methodology I'
+credits: 12.0
+level:
+  cycle: first
+  main_fields:
+  - field: Physiotherapy
+    progression: G1N
+grading: U-G
+decision:
+  by: The Board of the Physiotherapy Programme
+  'on': '2019-03-14'
+prerequisites:
+  text: Admitted to the Physiotherapy programme.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Admitted to the Physiotherapy programme
+          unresolved: true
+sections:
+  entry_requirements: Admitted to the Physiotherapy programme.
+  instruction: |-
+    The course is given in the form of lectures, practical exercises, seminars, field studies and group assignments.
+
+    The contents of lectures can constitute basis for examination also in those cases in which attendance is not compulsory.
+  assessment: |-
+    Passing the course requires: Passed written reports (examine aim 1, 2, 4, 6, 8) Passed written examinations (examine aim 3, 5) Active participation in seminars (examine aim 1, 2, 4, 5, 7)
+
+    Students who have failed the examination have the right to undergo renewed examination further 4 times (=totalt 5 the examination occasions). However, only one re-examination occasion is organised each semester. If special circumstances apply, the programme committee can admit additional examination. Each time the student participates in an examination is counted as one examination attempt. Submission of a so-called blank exam is counted as an examination attempt. The student has right to request a change of examiner after two failed examinations
+source:
+  url: https://www.uu.se/en/study/syllabus?query=39367
+  sha256: effd4ea9bc15a2619b0c64946f89131279c53fffc7eb1974426b19a8144e525b
+  id: '39367'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+      - no outcomes section
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.9
+      decision: accept

@@ -1,0 +1,119 @@
+course: 3PS055
+institution: uu
+lang: sv
+valid_from: 2016-VT
+title: Vårdvetenskaplig teori och metod
+credits: 7.5
+level:
+  cycle: second
+  main_fields:
+  - field: Vårdvetenskap
+    progression: A1N
+grading: U-G
+decision:
+  by: Programkommittén för sjuksköterskeprogrammen
+  'on': '2016-04-06'
+prerequisites:
+  text: För tillträde till specialistsjuksköterskeprogrammet krävs av Socialstyrelsen utfärdad legitimation
+    som sjuksköterska samt kandidatexamen omfattande 180 högskolepoäng med minst 90 högskolepoäng inom
+    huvudområdet vårdvetenskap, vårdvetenskap med inriktning mot omvårdnad, omvårdnadsvetenskap, omvårdnad
+    eller motsvarande utländsk examen. Dessutom krävs yrkesverksamhet som sjuksköterska motsvarande minst
+    12 månaders heltidstjänstgöring. Inriktningen Ambulanssjukvård kräver dessutom minst B-körkort.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med minst 90 högskolepoäng inom huvudområdet vårdvetenskap
+    equivalent_ok: true
+sections:
+  entry_requirements: För tillträde till specialistsjuksköterskeprogrammet krävs av Socialstyrelsen utfärdad
+    legitimation som sjuksköterska samt kandidatexamen omfattande 180 högskolepoäng med minst 90 högskolepoäng
+    inom huvudområdet vårdvetenskap, vårdvetenskap med inriktning mot omvårdnad, omvårdnadsvetenskap,
+    omvårdnad eller motsvarande utländsk examen. Dessutom krävs yrkesverksamhet som sjuksköterska motsvarande
+    minst 12 månaders heltidstjänstgöring. Inriktningen Ambulanssjukvård kräver dessutom minst B-körkort.
+  learning_outcomes: |-
+    Efter avslutad kurs skall studenten kunna:
+
+    redogöra för kvantitativ respektive kvalitativ forskningsmetodik
+
+    värdera och argumentera för val av design och metod
+
+    kritiskt värdera vetenskapliga undersökningar
+
+    analysera, värdera och applicera vårdvetenskapliga teorier, modeller och begrepp på vetenskapliga frågeställningar i kliniska situationer
+
+    analysera, värdera och diskutera vårdvetenskapliga frågeställningar med hänsyn till relevanta samhälleliga och vårdetiska aspekter
+
+    integrera kunskap samt analysera, bedöma och hantera komplexa frågeställningar utifrån begränsad information
+
+    reflektera över forskningsetiska ställningstaganden
+
+    identifiera och värdera sitt behov av ytterligare kunskap inom området
+  content: |-
+    Vårdvetenskapliga teorier, modeller och begrepp
+
+    Forskningsprocessen
+
+    Forskningsetik
+
+    Forskningsmetodik
+  instruction: Undervisningen omfattar basgruppsarbete, individuella litteraturstudier, seminarier samt
+    webbaserade föreläsningar.
+  assessment: Examination sker vid flera tillfällen under kursen och utgörs av individuella inlämningsuppgifter,
+    seminariedeltagande och skriftliga individuella tentamen.
+  other_directives: |-
+    Student som underkänts på tentamen har rätt att genomgå förnyad tentamen ytterligare 4 gånger (=totalt 5 tentamensprov). Efter 5 underkända tentamina kan den studerande förlora sin plats i utbildningen. Om synnerliga skäl finns kan programkommitten medge ytterligare tentamenstillfälle.
+
+    Som tentamenstillfälle räknas de gånger studenten deltagit i tentamen. Inlämning av s.k. blank skrivning räknas som tentamenstillfälle.
+
+    Enligt medicinska fakultetens beslut (Dnr 3579/98, 3651/981) ska studenten lämna in en skriftlig ansökan till kursledare/studierektor om att få delta i tentamen vid det fjärde försöket. Kursledare/studierektor ska därefter tillsammans med studenten analysera situationen och vid behov erbjuda stödinsatser i syfte att optimera studentens förberedelser inför tentamen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=32675
+  sha256: 35c0942b2fc38ce05454466a6cd53c8887dffabfdefc71d67d5d53bda5065b63
+  id: '32675'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.137
+      decision: review
+      reasons:
+      - score 0.137 < 0.85 (residual_ratio 0.542)

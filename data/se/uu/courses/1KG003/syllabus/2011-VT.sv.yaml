@@ -1,0 +1,113 @@
+course: 1KG003
+institution: uu
+lang: sv
+valid_from: 2011-VT
+title: Istid-nutid-istid
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Geovetenskap
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2010-09-02'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för Nordens klimat- och vegetationsutveckling under sen Kvartär tid
+- id: LO2
+  text: Beskriva processer som styr en istidscykel
+- id: LO3
+  text: Redogöra för olika perioder av vegetationsförändring under speciellt de senaste 10 000 åren (Holocena
+    perioden), vad som utmärker denna utveckling och hur detta återspeglas i faunan och floran
+- id: LO4
+  text: Redogöra för antropogen påverkan under den Holocena perioden och interaktionen mellan miljö och
+    människa
+- id: LO5
+  text: Identifiera naturmiljöer som återspeglar denna utveckling och hur dagens miljö är ett resultat
+    av naturliga och antropogena processer under den Holocena utvecklingen
+modules:
+- name: Examinationen är uppdelad på tentamen
+  credits: 7.0
+- name: Valt projektområde
+  credits: 3.0
+prerequisites:
+  text: 30 hp geovetenskap alternativt 60 hp biologi eller arkeologi eller kulturgeografi eller geografi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: geovetenskap alternativt 60 hp biologi
+sections:
+  entry_requirements: 30 hp geovetenskap alternativt 60 hp biologi eller arkeologi eller kulturgeografi
+    eller geografi.
+  learning_outcomes: |-
+    Efter godkänd kurs skall den studerande kunna
+
+    - Redogöra för Nordens klimat- och vegetationsutveckling under sen Kvartär tid,
+    - Beskriva processer som styr en istidscykel,
+    - Redogöra för olika perioder av vegetationsförändring under speciellt de senaste 10 000 åren (Holocena perioden), vad som utmärker denna utveckling och hur detta återspeglas i faunan och floran,
+    - Redogöra för antropogen påverkan under den Holocena perioden och interaktionen mellan miljö och människa,
+    - Identifiera naturmiljöer som återspeglar denna utveckling och hur dagens miljö är ett resultat av naturliga och antropogena processer under den Holocena utvecklingen.
+  content: Den senkvartära klimat- och miljöutvecklingen, speciellt under de senaste 10 000 åren (Holocena
+    perioden) från den senaste inlandsisens avsmältning (Weichsel) och utveckling fram till nutid. Även
+    de mer utpräglade geologiska processer som sker i och med övergången från en istid via en mellanistid
+    till en ny istid och i det perspektivet förloppen i tidigare istidscykler. Ett utpräglat utvecklingsperspektiv
+    i landskapet, baserat på klimatet, vegetationens och faunans förändring, men likaledes viktigt är
+    människans växande roll och inverkan i sammanhanget fram till idag och i framtiden. En viktig är att
+    studera idag existerande miljöer som är en återspegling av tidigare stadier under 10 000 år av utveckling
+    och utnyttja dessa till en ökad förståelse av förändringsprocessen. Det ingår även att förstå interaktionen
+    mellan människa och natur under denna utveckling och hur detta återspeglas och påverkar den miljö
+    vi lever i idag.
+  instruction: Föreläsningar, fältkurser, övningar och laborationer. Deltagande i fältkurser, övningar
+    och laborationer är obligatoriskt.
+  assessment: |-
+    Kursen examineras genom tentamen på kurslitteraturen, som anordnas under kursens gång eller vid slutet av kursen samt skriftlig och muntlig redovisning av valt projektområde. För godkänt på kursen fordras att både tentamina och projektarbetet redovisats och godkänts.
+
+    Examinationen är uppdelad på tentamen 7 hp och valt projektområde 3 hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=20977
+  sha256: 8bd5c1c46b35f951bc337f0f278029c7804a1e5b1d6352e6adc06853722a132c
+  id: '20977'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.541
+      decision: review
+      reasons:
+      - score 0.541 < 0.85 (residual_ratio 0.273)

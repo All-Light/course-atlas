@@ -1,0 +1,107 @@
+course: 1BG368
+institution: uu
+lang: sv
+valid_from: 2007-HT
+title: Projektarbete i biologi
+credits: 30.0
+level:
+  cycle: second
+  main_fields:
+  - field: Biologi
+    progression: A1N
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2007-05-10'
+prerequisites:
+  text: Kandidatexamen, inklusive alt. 1) 60 hp biologi samt 30 hp kemi eller 30 hp geovetenskap. alt.
+    2) 90 hp biologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: biologi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: kemi
+        - kind: credits
+          min: 30.0
+          field: geovetenskap
+    - all_of:
+      - any_of:
+        - kind: degree
+          name: Kandidatexamen
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: biologi
+sections:
+  entry_requirements: Kandidatexamen, inklusive alt. 1) 60 hp biologi samt 30 hp kemi eller 30 hp geovetenskap.
+    alt. 2) 90 hp biologi.
+  learning_outcomes: Efter kursen ska studenten ha erfarenhet och grundläggande kunskap om planering,
+    genomförande och presentation av arbete i projektform.
+  content: |-
+    Ett självständigt utrednings-, forsknings- eller utvecklingsarbete genomföres under ledning av handledare inom industri, på myndighet eller akademisk institution.
+
+    För att uppnå målen skall studenten under handledning
+
+    - i omfattning och tid avgränsa och planera för undersökning av en problemställning.
+
+    - söka, värdera och sammanställa information relevant för den aktuella problemställningen.
+
+    - genomföra urval av lämpliga metoder
+
+    - undersöka, tolka och värdera resultaten från undersökningen
+
+    - med korrekt språk presentera resultaten skriftligt och eventuellt muntligt i för projektet relevant form.
+  instruction: Undervisning ges i form av individuell handledning.
+  assessment: För godkänt betyg fordras en godkänd skriftlig och eventuell muntlig presentation av projektarbetet.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14490
+  sha256: 4befbfbf5f3a9a3001c6a211919166d91633310e23bc63d966a847051dc453df
+  id: '14490'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

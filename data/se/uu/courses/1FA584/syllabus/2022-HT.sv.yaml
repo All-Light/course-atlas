@@ -1,0 +1,121 @@
+course: 1FA584
+institution: uu
+lang: sv
+valid_from: 2022-HT
+title: Täthetsfunktionalteori (DFT) I
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2021-03-26'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den grundläggande bakgrunden till täthetsfunktionalteori (DFT)
+- id: LO2
+  text: förklara hur elektronkorrelationen definieras och approximeras inom DFT och jämföra med andra
+    elektronkorrelerade metoder
+- id: LO3
+  text: förklara Hohenberg-Kohns teorem och dess innebörd
+- id: LO4
+  text: redogöra för Kohn-Shams ekvationer och tidiga täthetsfunktionaler så som Slaters x-alfa och den
+    lokala täthetsapproximationen (LDA)
+- id: LO5
+  text: illustrera skillnaden mellan mer moderna täthetsfunktionaler, så som PBE och B3LYP, och tidigare
+    täthetsfunktionaler, så som LDA-funktionalen
+- id: LO6
+  text: peka ut några områden inom beräkningsfysiken där DFT generellt fungerar och några områden där
+    den inte klarar av att förutsäga egenskaper hos bulkmaterial eller molekyler
+- id: LO7
+  text: avgöra, utifrån en fysikalisk frågeställning, om ett materials egenskaper går att studera med
+    hjälp av DFT eller annan elektronkorrelerad metod, och om så är fallet, avgöra viken metod/funktional
+    som bör användas
+prerequisites:
+  text: 120 hp med kvantfysik/kvantmekanik. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: kvantfysik
+          code: 1FA521
+        - kind: course
+          title: kvantmekanik
+          code: 1FA352
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med kvantfysik/kvantmekanik. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för den grundläggande bakgrunden till täthetsfunktionalteori (DFT).
+    - förklara hur elektronkorrelationen definieras och approximeras inom DFT och jämföra med andra elektronkorrelerade metoder
+    - förklara Hohenberg-Kohns teorem och dess innebörd.
+    - redogöra för Kohn-Shams ekvationer och tidiga täthetsfunktionaler så som Slaters x-alfa och den lokala täthetsapproximationen (LDA).
+    - illustrera skillnaden mellan mer moderna täthetsfunktionaler, så som PBE och B3LYP, och tidigare täthetsfunktionaler, så som LDA-funktionalen.
+    - peka ut några områden inom beräkningsfysiken där DFT generellt fungerar och några områden där den inte klarar av att förutsäga egenskaper hos bulkmaterial eller molekyler.
+    - avgöra, utifrån en fysikalisk frågeställning, om ett materials egenskaper går att studera med hjälp av DFT eller annan elektronkorrelerad metod, och om så är fallet, avgöra viken metod/funktional som bör användas.
+  content: Elektronkorrelation, Perdew-Burke-Ernzerhof-funktionalen (PBE), Lokala täthetsapproximationen
+    (LDA), hybridfunktionaler (t.ex. B3LYP), Kohn-Shams ekvationer, Hohenberg-Kohns teorem, "adiabatic
+    connection", "exchange correlation hole", utbytesväxelverkan , självväxelverkan, funktionalderivata,
+    Janaks teorem, "transition state theory" , "finite temperature (Mermin) functionals", N-representabilitet
+    och V-representabilitet.
+  instruction: Föreläsningar
+  assessment: |-
+    Projekt med muntlig och skriftlig redovisning.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=44991
+  sha256: 7135722e980b94c97538f8ecad207ed98a6cf46e3920c628015b0da96db03178
+  id: '44991'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.488
+      decision: review
+      reasons:
+      - score 0.488 < 0.85 (residual_ratio 0.308)

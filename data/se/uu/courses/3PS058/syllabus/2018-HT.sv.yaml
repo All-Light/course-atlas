@@ -1,0 +1,113 @@
+course: 3PS058
+institution: uu
+lang: sv
+valid_from: 2018-HT
+title: Psykiatri och psykiska symptom
+credits: 3.0
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: Programkommittén för fysioterapeutprogrammet
+  'on': '2018-01-25'
+prerequisites:
+  text: |-
+    Att samtliga obligatoriska moment/tentamina/examinationer från termin 1,2,3 är godkända.
+
+    Att samtliga moment förutom ett obligatoriskt moment/tentamen/examination från termin 4.
+
+    Godkänd VFU från termin 4.
+
+    Minst 115.5 högskolepoäng
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 115.5
+sections:
+  entry_requirements: |-
+    Att samtliga obligatoriska moment/tentamina/examinationer från termin 1,2,3 är godkända.
+
+    Att samtliga moment förutom ett obligatoriskt moment/tentamen/examination från termin 4.
+
+    Godkänd VFU från termin 4.
+
+    Minst 115.5 högskolepoäng
+  learning_outcomes: |-
+    Kursen ska ge grundläggande kunskaper i ämnet psykiatri som grund för senare verksamhet som fysioterapeut.
+
+    Den studerande skall efter genomgången kurs
+
+    Ha övergripande kunskap och förståelse för:
+
+    -Förekomst och klassifikation av psykiatriska syndrom
+
+    -Metoder för bedömning och behandling av psykiska störningar
+
+    -Samspelet mellan fysisk och psykisk ohälsa
+
+    Ha färdighet och förmåga att:
+
+    -Identifiera ätstörning, missbruks- och beroendeproblematik
+
+    -Igenkänna förstämningssyndrom, ångestsyndrom samt psykossjukdom
+
+    Värderingsförmåga och förhållningssätt:
+
+    -Ha beredskap att möta individer med psykisk ohälsa och suicidalt beteende.
+  content: Introduktion till psykiatri; Klassifikation och översikt av psykiatriska syndrom; Förstämningssyndrom;
+    Ångestsyndrom; Psykossjukdom; Personlighetsstörningar; Missbruk och beroende; Ätstörningar; Barn-
+    och ungdomspsykiatri; Psykosomatik och långvarig smärta; Funktionella tillstånd
+  instruction: Föreläsningar, webbföreläsningar och seminarier
+  assessment: |-
+    Individuell webbaserad tentamen med muntlig uppföljning i grupp i anslutning till examinationstillfället. Studerande som underkänts på tentamensprov har rätt att genomgå tentamensprov ytterligare 4 gånger (= totalt 5 tentamensprov) Om synnerliga skäl finns kan programkommittén medge ytterligare tentamenstillfälle. Som tentamenstillfälle räknas de gånger studenten deltagit i tentamen. Inlämning av s.k. blank skrivning räknas som ett tentamenstillfälle. Den studerande har rätt att på begäran byta examinator efter två underkända tentamina.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=36364
+  sha256: 8da88c2f68939a373e53161d38d16ac274974fb4ae39286ae8550f376adb00d4
+  id: '36364'
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.0
+      decision: review
+      reasons:
+      - score 0 < 0.85 (residual_ratio 0.667)
