@@ -1,0 +1,130 @@
+course: 1KB010
+institution: uu
+lang: en
+valid_from: 2027-HT
+title: Degree Project C in Chemistry
+credits: 15.0
+level:
+  cycle: first
+  main_fields:
+  - field: Chemistry
+    progression: G2E
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-10-15'
+prerequisites:
+  text: '120 credits from completed courses of which 60 credits in chemistry, including at least 50 credits
+    at G1F-level, and an additional in-depth study through participation in 15 credits in chemistry at
+    G2F level from the following programme courses: Analytical Chemistry II 15 credits, Biochemistry II
+    15 credits, Organic Chemistry II 15 credits, Material Chemistry I 10 credits, Materials Chemistry
+    II 5 credits, Theoretical Chemistry 10 credits, Chemical Physics 10 credits or Colloid and Interface
+    Chemistry 10 credits. Admission requires a project plan accepted by the department.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: completed courses
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: chemistry
+      - any_of:
+        - kind: credits
+          min: 50.0
+          field: at G1F-level
+      - any_of:
+        - kind: course
+          title: Analytical Chemistry II
+          code: 1KB101
+      - any_of:
+        - kind: course
+          title: Biochemistry II
+          code: 1KB421
+          credits: 15.0
+      - any_of:
+        - kind: course
+          title: Organic Chemistry II
+          code: 1KB420
+          credits: 15.0
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Materials Chemistry
+          candidates:
+          - 1KB210
+          - 1KB230
+      - any_of:
+        - kind: credits
+          min: 5.0
+      - any_of:
+        - kind: course
+          title: Theoretical Chemistry
+          code: 1KB559
+          credits: 10.0
+      - any_of:
+        - kind: course
+          title: Chemical Physics
+          code: 1KB700
+        - kind: course
+          title: Colloid and Interface Chemistry
+          code: 1KB303
+          credits: 10.0
+sections:
+  entry_requirements: '120 credits from completed courses of which 60 credits in chemistry, including
+    at least 50 credits at G1F-level, and an additional in-depth study through participation in 15 credits
+    in chemistry at G2F level from the following programme courses: Analytical Chemistry II 15 credits,
+    Biochemistry II 15 credits, Organic Chemistry II 15 credits, Material Chemistry I 10 credits, Materials
+    Chemistry II 5 credits, Theoretical Chemistry 10 credits, Chemical Physics 10 credits or Colloid and
+    Interface Chemistry 10 credits. Admission requires a project plan accepted by the department.'
+source:
+  url: https://www.uu.se/en/study/syllabus?query=2c4f768f-d770-11f1-bd22-219426514e23
+  sha256: 59292f6436efe69456992cbd1c4c9e27912ca6df500dee5407527eae40d25d29
+  id: 2c4f768f-d770-11f1-bd22-219426514e23
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.592
+      decision: review
+      reasons:
+      - score 0.592 < 0.85 (residual_ratio 0.205)

@@ -1,0 +1,113 @@
+course: 1MA349
+institution: uu
+lang: sv
+valid_from: 2027-HT
+title: Grundläggande ringteori
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-09-30'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande begrepp och definitioner inom teorin för ringar
+- id: LO2
+  text: exemplifiera och tolka begrepp från ringteori i konkreta situationer
+- id: LO3
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO4
+  text: beskriva huvuddragen i viktigare satsers bevis
+- id: LO5
+  text: använda kursens teori, metoder och tekniker för att lösa enklare problem kopplade till ringteori,
+    inom till exempel talteori
+- id: LO6
+  text: presentera matematiska resonemang för andra
+modules:
+- name: Skriftligt
+  credits: 4.0
+- name: Muntligt prov
+  credits: 1.0
+prerequisites:
+  text: Grundläggande algebra eller Linjär algebra för fysik. Linjär algebra II genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Grundläggande algebra
+          code: 1MA348
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+sections:
+  entry_requirements: Grundläggande algebra eller Linjär algebra för fysik. Linjär algebra II genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande begrepp och definitioner inom teorin för ringar;
+    - exemplifiera och tolka begrepp från ringteori i konkreta situationer;
+    - formulera viktigare resultat och satser inom kursens område;
+    - beskriva huvuddragen i viktigare satsers bevis;
+    - använda kursens teori, metoder och tekniker för att lösa enklare problem kopplade till ringteori, inom till exempel talteori;
+    - presentera matematiska resonemang för andra.
+  content: 'Begreppet ring och grundläggande egenskaper för ringar. Viktiga exempel på ringar såsom heltalen;
+    rationella, reella och komplexa tal; Gaussiska heltal och heltal modulo n. Standardkonstruktioner
+    av ringar som polynomringar och potensserier. Exempel på icke-kommutativa ringar. Olika typer av element:
+    inverterbara element, irreducibla element och primelement. Olika typer av ringar och hur de förhåller
+    sig till varandra: kroppar, integritetsområden, faktoriella ringar, huvudidealringar, Euklidiska ringar.
+    Unik faktorisering för huvudidealringar. Delringar, ideal, kvotringar. Homomorfi och isomorfi. Noethers
+    första isomorfisats. Kinesiska restsatsen som ringisomorfi. Eulers fi-funktion och Eulers sats.'
+  instruction: Föreläsningar, lektioner och räkneövningar.
+  assessment: |-
+    Skriftligt (4 hp) och muntligt prov (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kan ej ingå i examen tillsammans med Algebra II.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=dfb3d514-d205-11f1-b8a0-3fcceea04673
+  sha256: 1321c26ac2a682d3b92f9d294ab7a95a0377c6e21f0a55efe2d91a491bc5a7a6
+  id: dfb3d514-d205-11f1-b8a0-3fcceea04673
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.405
+      decision: review
+      reasons:
+      - score 0.405 < 0.85 (residual_ratio 0.364)

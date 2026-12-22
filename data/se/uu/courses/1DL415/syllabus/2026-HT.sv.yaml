@@ -1,0 +1,111 @@
+course: 1DL415
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Visuell kommunikation av data
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Dataanalys
+    progression: A1N
+  - field: Datavetenskap
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-06'
+learning_outcomes:
+- id: LO1
+  text: identifiera vilka typer av visualiseringar som är mest lämpliga för olika datatyper och målgrupper
+- id: LO2
+  text: skapa effektiva datavisualiseringar med hjälp av lämpliga datorprogram
+- id: LO3
+  text: analysera, bedöma och kritisera datavisualiseringar samt ge konstruktiv feedback
+- id: LO4
+  text: använda visuella analysverktyg för att utforska datamängder
+- id: LO5
+  text: kommunicera vetenskapliga resultat genom en koncis, visualiseringsdriven berättelse
+prerequisites:
+  text: 120 hp inklusive en fortsättningskurs i programmering. Engelska 6. (Med en svensk kandidatexamen
+    uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: course
+          title: programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive en fortsättningskurs i programmering. Engelska 6. (Med en svensk
+    kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - identifiera vilka typer av visualiseringar som är mest lämpliga för olika datatyper och målgrupper,
+    - skapa effektiva datavisualiseringar med hjälp av lämpliga datorprogram,
+    - analysera, bedöma och kritisera datavisualiseringar samt ge konstruktiv feedback,
+    - använda visuella analysverktyg för att utforska datamängder,
+    - kommunicera vetenskapliga resultat genom en koncis, visualiseringsdriven berättelse.
+  content: Terminologi, tillämpningar och grundläggande begrepp inom informationsvisualisering. Perceptions-
+    och designteori (t.ex. färguppfattning, visuella dimensioner och djupseende). Storytelling, kontext
+    och publikanpassning i förklarande visualiseringar. Programvara och arbetsflöden för produktion av
+    datavisualiseringar. Etisk, inkluderande och tillgänglig visualisering (t.ex. kommunikation av osäkerheter,
+    bias och färgblindsäkra designval). Grundläggande begrepp inom visuell analys.
+  instruction: Föreläsningar, laborationer (både med och utan dator) och seminarier. Projektarbete i grupp.
+  assessment: |-
+    Aktivt deltagande i seminarier och laboratoriearbete. Muntlig och skriftlig presentation av projekt.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=14dae957-18a4-11f1-84d1-4c27b6f345b5
+  sha256: decefbd2e6cdab3e0bcd9a87df1f1b281c6bf087f39c323b1b2c70d0b3f4c8c3
+  id: 14dae957-18a4-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

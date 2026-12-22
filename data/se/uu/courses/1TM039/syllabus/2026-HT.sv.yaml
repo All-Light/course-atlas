@@ -1,0 +1,106 @@
+course: 1TM039
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Projektkurs i medicinsk teknik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-03-05'
+learning_outcomes:
+- id: LO1
+  text: redovisa fördjupad kunskap om en medicinteknisk produkt
+- id: LO2
+  text: planera och genomföra ett projekt i grupp
+- id: LO3
+  text: söka, sovra och kritisk granska teknisk information
+- id: LO4
+  text: skriva en teknisk rapport
+- id: LO5
+  text: tillämpa grunderna i en teknisk rapport med avseende på struktur och referenshantering
+- id: LO6
+  text: planera och genomföra en muntlig redovisning
+modules:
+- name: Aktivt deltagande på gästföreläsningar och seminarium med kamratåterkoppling
+  credits: 1.0
+- name: Muntliga och skriftliga redovisningar av projektarbeten
+  credits: 4.0
+prerequisites:
+  text: Genomgångna kurser Introduktion till medicinsk teknik och Anatomi och fysiologi.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: fysiologi
+          candidates:
+          - 1BG103
+          - 3MC313
+sections:
+  entry_requirements: Genomgångna kurser Introduktion till medicinsk teknik och Anatomi och fysiologi.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redovisa fördjupad kunskap om en medicinteknisk produkt,
+    - planera och genomföra ett projekt i grupp,
+    - söka, sovra och kritisk granska teknisk information,
+    - skriva en teknisk rapport,
+    - tillämpa grunderna i en teknisk rapport med avseende på struktur och referenshantering,
+    - planera och genomföra en muntlig redovisning.
+  content: Projekten är relaterade till området medicinsk teknik och visar på områdets bredd och framtida
+    utveckling. Informationssökning, rapportskrivning, muntlig presentation. Struktur och referenshantering
+    i en teknisk rapport. Verktyg för ordbehandling och för att skapa tabeller och figurer.
+  instruction: Projektarbete, föreläsningar och seminarier.
+  assessment: |-
+    Aktivt deltagande på gästföreläsningar och seminarium med kamratåterkoppling (1 hp), muntliga och skriftliga redovisningar av projektarbeten (4 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=d7f10680-189f-11f1-84d1-4c27b6f345b5
+  sha256: fd8d201d2ff5115675ac2da38f10066e2dfc9776245e4b530b05c75a85759eba
+  id: d7f10680-189f-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.5)

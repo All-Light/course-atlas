@@ -1,0 +1,154 @@
+course: 1FA020
+institution: uu
+lang: en
+valid_from: 2027-VT
+title: Quantum Machine Learning
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Physics
+    progression: A1N
+  - field: Quantum Technology
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-05-12'
+learning_outcomes:
+- id: LO1
+  text: Explain the fundamental principles of Quantum Machine Learning (QML), including parameterized
+    quantum circuits, hybrid quantum–classical optimization loops, and how these relate to classical machine
+    learning methods such as deep neural networks
+- id: LO2
+  text: Encode and transform physical, engineering, and real-world data into QML models, and evaluate
+    models in terms of expressivity, trainability, and potential biases
+- id: LO3
+  text: Use Python-based tools for quantum computing, such as Qiskit and PennyLane, and combine them with
+    classical machine learning libraries such as PyTorch or Keras to create practical workflows
+- id: LO4
+  text: Apply QML models to real-world problems by designing and executing workflows on simulators and
+    cloud-based quantum processing units (QPUs), while analyzing resource requirements and robustness
+- id: LO5
+  text: Carry out a small-scale QML project, including problem formulation, model design, implementation,
+    evaluation, and presentation, while exploring current research and emerging directions in QML
+prerequisites:
+  text: |-
+    120 credits in science/engineering. In addition, one of the following alternatives:
+
+    1) Quantum Physics or Quantum Physics F.
+
+    Programming Technology I or Introduction to Computational Science.
+
+    Linear Algebra II.
+
+    2) Introduction to Quantum Computers and Quantum Programming.
+
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Quantum Physics
+          code: 1FA521
+        - kind: course
+          title: Quantum Physics F
+          code: 1FA535
+        - kind: course
+          title: Programming
+          code: 1DL042
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+        - kind: course
+          title: Introduction to Quantum Computers and Quantum Programming
+          code: 1FA023
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    120 credits in science/engineering. In addition, one of the following alternatives:
+
+    1) Quantum Physics or Quantum Physics F.
+
+    Programming Technology I or Introduction to Computational Science.
+
+    Linear Algebra II.
+
+    2) Introduction to Quantum Computers and Quantum Programming.
+
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    Upon successful completion of the course, the student will be able to:
+
+    - Explain the fundamental principles of Quantum Machine Learning (QML), including parameterized quantum circuits, hybrid quantum–classical optimization loops, and how these relate to classical machine learning methods such as deep neural networks.
+    - Encode and transform physical, engineering, and real-world data into QML models, and evaluate models in terms of expressivity, trainability, and potential biases.
+    - Use Python-based tools for quantum computing, such as Qiskit and PennyLane, and combine them with classical machine learning libraries such as PyTorch or Keras to create practical workflows.
+    - Apply QML models to real-world problems by designing and executing workflows on simulators and cloud-based quantum processing units (QPUs), while analyzing resource requirements and robustness.
+    - Carry out a small-scale QML project, including problem formulation, model design, implementation, evaluation, and presentation, while exploring current research and emerging directions in QML.
+  content: |-
+    - Fundamental principles of quantum computing: circuit-based quantum computing and key quantum algorithms.
+    - Quantum programming interfaces: practical experience with PennyLane and Qiskit on simulators and real quantum processing units (QPUs).
+    - Classical, quantum, and hybrid machine learning models: overview of key concepts and workflows.
+    - Variational quantum circuits: methods for data encoding, parameterization, and training strategies.
+    - Quantum Approximate Optimization Algorithm (QAOA).
+    - Variational Quantum Eigensolver (VQE).
+    - Quantum neural networks (QNNs): architecture, training, and applications.
+    - Quantum annealing and Ising-model-based optimization.
+    - Quantum ensemble learning and clustering methods.
+    - Quantum kernel methods: advanced techniques for classification and regression.
+    - Applications in physics and engineering.
+  instruction: Lectures, workshops, laboratory sessions, and project supervision.
+  assessment: |-
+    Written assignments. Written exam. Written project report.
+
+    If special circumstances exist, the examiner may make exceptions to the specified assessment method and allow an individual student to be examined in an alternative way. Special circumstances may include, for example, a decision regarding targeted pedagogical support from the university’s coordinator for students with disabilities.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=7d567525-6590-11f1-a7a1-694995ee4bc9
+  sha256: e362b85c0d73546ec4472f24027eba63bfc1781422dea34ef03c17f30617e014
+  id: 7d567525-6590-11f1-a7a1-694995ee4bc9
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.559
+      decision: review
+      reasons:
+      - score 0.559 < 0.85 (residual_ratio 0.261)

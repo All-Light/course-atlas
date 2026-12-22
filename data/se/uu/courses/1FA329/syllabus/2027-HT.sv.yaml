@@ -1,0 +1,133 @@
+course: 1FA329
+institution: uu
+lang: sv
+valid_from: 2027-HT
+title: Kretskortkonstruktion med ECAD-verktyg
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-10-16'
+learning_outcomes:
+- id: LO1
+  text: konstruera en elektronisk enhet anpassad för hög dataöverföringshastighet samt trådlös kommunikation
+- id: LO2
+  text: göra schemaritning, simulering och layout av olika elektronikkonstruktioner i ett avancerat ECAD-system
+- id: LO3
+  text: redogöra för signalreflektioner och överhöringar i linjedragningarna mellan komponenterna på ett
+    kretskort
+- id: LO4
+  text: bedöma inverkan av elektriska och mekaniska begränsningar hos olika passiva och aktiva kretsar
+    som används inom dagens elektronikindustri
+- id: LO5
+  text: göra ett motiverat val av en lämplig teknologi för en elektronikkonstruktion
+prerequisites:
+  text: '120 hp inom teknik/naturvetenskap. Elektronik I eller Elektroteknikens grunder I: Komponenter
+    och kretsar. Elektromagnetism I eller Elektroteknikens grunder III: Fältteori. Tillämpad analog elektronik
+    eller Analog elektronik ska vara genomgången. Dessutom krävs kunskaper i engelska motsvarande Engelska
+    nivå 2/Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Elektronik I
+          code: 1TE624
+      - any_of:
+        - kind: course
+          title: Elektromagnetism I
+          code: 1FA514
+        - kind: course
+          title: 'Elektroteknikens grunder III: Fältteori'
+          code: 1TE669
+      - any_of:
+        - kind: course
+          title: Tillämpad analog elektronik
+          code: 1TM012
+        - kind: course
+          title: Analog elektronik
+          code: 1TE770
+      - any_of:
+        - kind: school_course
+          name: Engelska nivå 2
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: '120 hp inom teknik/naturvetenskap. Elektronik I eller Elektroteknikens grunder
+    I: Komponenter och kretsar. Elektromagnetism I eller Elektroteknikens grunder III: Fältteori. Tillämpad
+    analog elektronik eller Analog elektronik ska vara genomgången. Dessutom krävs kunskaper i engelska
+    motsvarande Engelska nivå 2/Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - konstruera en elektronisk enhet anpassad för hög dataöverföringshastighet samt trådlös kommunikation.
+    - göra schemaritning, simulering och layout av olika elektronikkonstruktioner i ett avancerat ECAD-system
+    - redogöra för signalreflektioner och överhöringar i linjedragningarna mellan komponenterna på ett kretskort.
+    - bedöma inverkan av elektriska och mekaniska begränsningar hos olika passiva och aktiva kretsar som används inom dagens elektronikindustri
+    - göra ett motiverat val av en lämplig teknologi för en elektronikkonstruktion
+  content: 'Transmissionsledningsteori. Olika typer av planara ledningar som Stripline och Microstripline.
+    Impedans och S-matriserna. EMC-teori: Störningar och överhöringar. Komponentplacerings -och linjedragnings
+    strategi samt termineringsmetoder för enkla och differentiella vågledningar. Schemainmätning, layout
+    och simulering av olika ECAD-system. Praktiska övningar i lödning och avlödning av moderna elektroniska
+    komponenter.'
+  instruction: Föreläsningar, beräkningsuppgifter, laborationer, projekt och datorövningar.
+  assessment: |-
+    Inlämningsuppgifter. Laborationer med skriftlig rapport. Projekt med ett inbyggtsystem-kretskort för Internet of Things (IoT) med schema, layout och redogörelse av EMC-aspekter dokumenterat i en skriftlig rapport.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=02da2564-d20b-11f1-b8a0-3fcceea04673
+  sha256: 722ca84203b914efd0dc887a82819e065e5cee91a27b7a268b9888f554abc85d
+  id: 02da2564-d20b-11f1-b8a0-3fcceea04673
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.657
+      decision: provisional
+      reasons:
+      - score 0.657 < 0.85 (residual_ratio 0.196)

@@ -1,0 +1,108 @@
+course: 1MA020
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Kombinatorik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-11-02'
+learning_outcomes:
+- id: LO1
+  text: redogöra för grundläggande kombinatoriska begrepp och principer
+- id: LO2
+  text: använda sig av dessa för att lösa kombinatoriska problem
+- id: LO3
+  text: formulera viktigare resultat och satser inom kursens område
+- id: LO4
+  text: beskriva huvuddragen i viktigare satsers bevis
+- id: LO5
+  text: presentera matematiska resonemang för andra
+prerequisites:
+  text: 5 hp matematik. Envariabelanalys eller Envariabelanalys M genomgången. Linjär algebra I eller
+    Algebra och geometri genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: Linjär algebra I
+          code: 1MA350
+sections:
+  entry_requirements: 5 hp matematik. Envariabelanalys eller Envariabelanalys M genomgången. Linjär algebra
+    I eller Algebra och geometri genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för grundläggande kombinatoriska begrepp och principer;
+    - använda sig av dessa för att lösa kombinatoriska problem;
+    - formulera viktigare resultat och satser inom kursens område;
+    - beskriva huvuddragen i viktigare satsers bevis;
+    - presentera matematiska resonemang för andra.
+  content: Grundläggande principer för enumeration. Permutationer. Kombinationer. Lådprincipen. Inklusion-exklusion.
+    Rekursion. Genererande funktioner. Användning av kombinatorik för att lösa enkla problem i sannolikhetsteori.
+  instruction: Föreläsningar och räkneövningar. Problemlösning med Python.
+  assessment: |-
+    Skriftligt prov vid kursens slut kombinerat med inlämningsuppgifter under kursen enligt anvisningar som lämnas vid kursens start.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=38110bac-b824-11f0-9f99-58c54f714151
+  sha256: e756a32a365b06dde53c913fcae4af1a06d909081ea9445458f49744581648d6
+  id: 38110bac-b824-11f0-9f99-58c54f714151
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85 (residual_ratio 0.133)

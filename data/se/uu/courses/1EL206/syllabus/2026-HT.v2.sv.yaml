@@ -1,0 +1,118 @@
+course: 1EL206
+institution: uu
+lang: sv
+valid_from: 2026-HT
+variant: 2
+title: Infrastruktur för eldrift
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Elektroteknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-17'
+learning_outcomes:
+- id: LO1
+  text: redogöra för olika laddningsmöjligheter, dynamiska och statiska, för olika elektriska fordon
+- id: LO2
+  text: kritiskt diskutera och jämföra olika laddningsalternativ med avseende på teknik, ekonomi, etik
+    och miljö, samt kritiskt analysera behov för utbyggnad av infrastruktur
+- id: LO3
+  text: redogöra för elnätets uppbyggnad och påverkan av storskalig elektrifiering av fordonsindustrin
+    utifrån exempelvis laddningskapacitet
+- id: LO4
+  text: kritiskt diskutera möjligheter med laddning av elektriska fordon i nano- och microgrids
+- id: LO5
+  text: bedöma och analysera komponenter och kommunikationsprotokoll som behövs vid olika laddningsalternativ
+modules:
+- name: Skriftlig tentamen
+  credits: 2.0
+- name: Inlämningsuppgifter och aktivt deltagande i seminarier
+  credits: 3.0
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap. Introduktion till elektromobilitet eller genomgången Batterier
+    och lagring. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+        - kind: course
+          title: Batterier och lagring
+          code: 1KB274
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap. Introduktion till elektromobilitet eller genomgången
+    Batterier och lagring. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - redogöra för olika laddningsmöjligheter, dynamiska och statiska, för olika elektriska fordon,
+    - kritiskt diskutera och jämföra olika laddningsalternativ med avseende på teknik, ekonomi, etik och miljö, samt kritiskt analysera behov för utbyggnad av infrastruktur,
+    - redogöra för elnätets uppbyggnad och påverkan av storskalig elektrifiering av fordonsindustrin utifrån exempelvis laddningskapacitet,
+    - kritiskt diskutera möjligheter med laddning av elektriska fordon i nano- och microgrids,
+    - bedöma och analysera komponenter och kommunikationsprotokoll som behövs vid olika laddningsalternativ.
+  content: Hur elfordon kan laddas från olika nivåer av elnätet och vilken infrastruktur som kan behövas
+    i samhället för detta. Statisk och dynamisk laddning, laddning av olika fordonstyper, utmaningar med
+    storskalig elektrifiering av fordonsflottan, olika typer av laddare, laddningssekvenser, kommunikation
+    vid laddning, SOC (state of charge) för batterier, verkningsgrad, effekt och energi, elkvalité, elnätsstabilitet,
+    elnätsbegränsningar, olika etiska och miljömässiga aspekter kring laddning. Nano- och microgrids för
+    laddning av elektriska fordon. Möjligheter och utmaningar med smart laddning och dubbelriktad laddning.
+  instruction: Föreläsningar, seminarier.
+  assessment: |-
+    Skriftlig tentamen (2 hp), inlämningsuppgifter och aktivt deltagande i seminarier (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=915b1fd5-16f6-11f1-9ed1-51bcbc0e4a82
+  sha256: d2ebc042c7cdcb2367b7a3453da854ff672ae82bd391de57ef2498064a5a21d5
+  id: 915b1fd5-16f6-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

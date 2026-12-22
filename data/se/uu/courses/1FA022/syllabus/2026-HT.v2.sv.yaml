@@ -1,0 +1,126 @@
+course: 1FA022
+institution: uu
+lang: sv
+valid_from: 2026-HT
+variant: 2
+title: Reaktorfysik med nukleär termohydraulik
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Fysik
+    progression: G2F
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-10'
+learning_outcomes:
+- id: LO1
+  text: använda reaktorfysikaliska begrepp för att beskriva dynamiken i en lättvattenreaktor (LWR)
+- id: LO2
+  text: använda reaktorfysikaliska begrepp för att beskriva neutronflödets energi- och rumsfördelning
+    i en lättvattenreaktor
+- id: LO3
+  text: beskriva termiska och termodynamiska processer i ett kärnkraftverk, speciellt de i lättvattenreaktorer
+- id: LO4
+  text: lösa problem om värmetransport i olika LWR-system och förklara de termiska begränsningarna för
+    kärnkraftverkssystem under normal drift
+- id: LO5
+  text: genomföra och redovisa datorlaborationer i reaktorfysik och termohydraulik
+modules:
+- name: Inlämningsuppgifter
+  credits: 2.0
+- name: Deltagande i och redovisning av datorlaborationer
+  credits: 1.0
+- name: Skriftligtentamen
+  credits: 2.0
+prerequisites:
+  text: 60 hp inom fysik/teknik. Funktionslära för ingenjörer/Envariabelanalys/Analys II för ingenjörer.
+    Introduktion till kärnkraftteknik ska vara genomgången eller kan läsas parallellt.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: fysik/teknik
+        - kind: course
+          title: Envariabelanalys
+          code: 1MA013
+          concurrent_ok: true
+        - kind: course
+          title: Analys II för ingenjörer
+          code: 1MA354
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: Introduktion till kärnkraftteknik
+          code: 1FA014
+          concurrent_ok: true
+sections:
+  entry_requirements: 60 hp inom fysik/teknik. Funktionslära för ingenjörer/Envariabelanalys/Analys II
+    för ingenjörer. Introduktion till kärnkraftteknik ska vara genomgången eller kan läsas parallellt.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - använda reaktorfysikaliska begrepp för att beskriva dynamiken i en lättvattenreaktor (LWR).
+    - använda reaktorfysikaliska begrepp för att beskriva neutronflödets energi- och rumsfördelning i en lättvattenreaktor.
+    - beskriva termiska och termodynamiska processer i ett kärnkraftverk, speciellt de i lättvattenreaktorer.
+    - lösa problem om värmetransport i olika LWR-system och förklara de termiska begränsningarna för kärnkraftverkssystem under normal drift.
+    - genomföra och redovisa datorlaborationer i reaktorfysik och termohydraulik.
+  content: Kursen ger en översikt över de kärnfysikaliska principerna för lättvattenreaktorer och behandlar
+    begrepp så som fission, tvärsnitt, neutronflöde och radioaktivitet. Vidare behandlas tekniska termer
+    så som kriticitet, reaktivitet och femfaktorformeln och hur dessa påverkar dynamiska skeenden i en
+    lättvattenreaktor. För termohydrauliken ingår värmebalanser för lättvattenreaktorer, ånghalt och void,
+    voidkorrelationer, liksom värmeöverföring i reaktorkomponenter, kritiskt värmeflöde, kokning, dryout
+    och departure from nucleate boiling
+  instruction: Föreläsningar, räkneövningar, datorlaborationer och studiebesök.
+  assessment: |-
+    Inlämningsuppgifter (2 hp). Deltagande i och redovisning av datorlaborationer (1 hp). Skriftligtentamen (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=a11a37c4-1723-11f1-9ed1-51bcbc0e4a82
+  sha256: d7407c7d1a899735cedbabacfd10d48a853fac64b44cf924f8f75bdf4386c66b
+  id: a11a37c4-1723-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.677
+      decision: provisional
+      reasons:
+      - score 0.677 < 0.85 (residual_ratio 0.182)

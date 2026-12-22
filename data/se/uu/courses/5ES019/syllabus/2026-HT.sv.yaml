@@ -1,0 +1,112 @@
+course: 5ES019
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Estetik C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Estetik
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2026-03-02'
+learning_outcomes:
+- id: LO1
+  text: ytterligare erfarenhet av att bedriva egen forskning, redovisad i form av en självständigt författad
+    uppsats
+- id: LO2
+  text: fördjupad kännedom om två olika områden inom filosofisk estetik
+prerequisites:
+  text: 52,5 hp från Estetik A eller Praktisk filosofi A eller Teoretisk filosofi A, och Estetik B, inklusive
+    delkursen B-uppsats i estetik
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Estetik A
+          code: 5ES065
+        - kind: course
+          title: Praktisk filosofi A
+          code: 5FP006
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+      - any_of:
+        - kind: course
+          title: Estetik B
+          code: 5ES011
+sections:
+  entry_requirements: 52,5 hp från Estetik A eller Praktisk filosofi A eller Teoretisk filosofi A, och
+    Estetik B, inklusive delkursen B-uppsats i estetik
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha fått:
+
+    - ytterligare erfarenhet av att bedriva egen forskning, redovisad i form av en självständigt författad uppsats
+    - fördjupad kännedom om två olika områden inom filosofisk estetik.
+  content: |-
+    Kursen består av tre delar:
+
+    - Delkurs 1 (7,5 hp)
+    - Delkurs 2 (7,5 hp)
+    - Delkurs 3: C-uppsats (15 hp) (ett examensarbete för kandidatexamen)
+
+    Delkurserna 1 och 2 kan variera från termin till termin.
+  instruction: För undervisning på delkurserna, se under Övriga föreskrifter.
+  assessment: |-
+    För examination på delkurserna, se under Övriga föreskrifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan. t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Delkurserna 1 och 2 finns som separata kurser med egna kursplaner. Se dessa kursplaner
+    för föreskrifter gällande delkurserna 1 och 2. Uppsatsdelkursen finns också som en separat kurs, 5ES064
+    C-uppsats i estetik, 15 hp, med en egen kursplan. Se denna kursplan för föreskrifter gällande uppsatsdelkursen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=6ed680ba-1706-11f1-9ed1-51bcbc0e4a82
+  sha256: 84b92481bae15470696cedf1f2e9942f0051a4168fed0d4ef85321d55d690bb6
+  id: 6ed680ba-1706-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1'''
+    prerequisites:
+      method: rule
+      score: 0.736
+      decision: provisional
+      reasons:
+      - score 0.736 < 0.85 (residual_ratio 0.143)

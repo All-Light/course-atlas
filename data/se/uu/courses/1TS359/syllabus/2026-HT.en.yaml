@@ -1,0 +1,101 @@
+course: 1TS359
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Energy Market Analysis
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-10-29'
+prerequisites:
+  text: |-
+    Option 1: 120 credits in science/engineering. Introduction to Energy Systems or Energy System Physics. System Analysis with Energy Applications or Systems Analysis and Operations Research. Participation in Power Engineering. Option 2: A Bachelor's degree with 90 credits in electrical engineering. 15 credits within power systems.
+
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+        - kind: course
+          title: Energy System Physics
+          code: 1FA401
+        - kind: course
+          title: Systems Analysis and Operations Research
+          code: 1RT317
+      - any_of:
+        - kind: course
+          title: Power Engineering
+          code: 1TE655
+      - any_of:
+        - kind: degree
+          name: Bachelor's degree
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: electrical engineering
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: power systems
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Option 1: 120 credits in science/engineering. Introduction to Energy Systems or Energy System Physics. System Analysis with Energy Applications or Systems Analysis and Operations Research. Participation in Power Engineering. Option 2: A Bachelor's degree with 90 credits in electrical engineering. 15 credits within power systems.
+
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=937217b6-b4ea-11f0-bd83-743a3e5145ea
+  sha256: 32c3e63a247cbef9be9979a398871a35a5fa58667a78a3ef3ff943bb5129718f
+  id: 937217b6-b4ea-11f0-bd83-743a3e5145ea
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.497
+      decision: review
+      reasons:
+      - score 0.497 < 0.85 (residual_ratio 0.302)

@@ -1,0 +1,131 @@
+course: 1TS359
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Energimarknadsanalys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-10-29'
+learning_outcomes:
+- id: LO1
+  text: sammanfatta och diskutera hur energimarknader samt tillhörande styrmedel är uppbyggda
+- id: LO2
+  text: förklara och värdera vilka faktorer som styr handelsströmmar av bränslen och energi, såväl i en
+    nationell och regional, som global kontext
+- id: LO3
+  text: analysera och diskutera marknads- och affärsmodeller i relation till utveckling av olika energirelaterade
+    tekniker, energisystem, marknader, politiska styrmedel och olika användarperspektiv
+- id: LO4
+  text: genomföra en energimarknadsrelaterad analyserande studie med utgångspunkt i de tekniska systemen
+- id: LO5
+  text: skriftligt och muntligt presentera en teknisk studie, samt granska och opponera på en annan studie
+prerequisites:
+  text: |-
+    Alternativ 1: 120 hp inom teknik/naturvetenskap. Introduktion till energisystem eller Energisystemfysik. Systemanalys med energitillämpningar eller System- och operationsanalys. Genomgången kurs Elkraftteknik. Alternativ 2: Examen på grundnivå om minst 180 hp med 90 hp elektroteknik. 15 hp inom elkraftsystem.
+
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+        - kind: course
+          title: Energisystemfysik
+          code: 1FA401
+        - kind: course
+          title: System- och operationsanalys
+          code: 1RT317
+      - any_of:
+        - kind: course
+          title: Elkraftteknik
+          code: 1TE655
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 180.0
+          field: med 90 hp elektroteknik
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: elkraftsystem
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: |-
+    Alternativ 1: 120 hp inom teknik/naturvetenskap. Introduktion till energisystem eller Energisystemfysik. Systemanalys med energitillämpningar eller System- och operationsanalys. Genomgången kurs Elkraftteknik. Alternativ 2: Examen på grundnivå om minst 180 hp med 90 hp elektroteknik. 15 hp inom elkraftsystem.
+
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - sammanfatta och diskutera hur energimarknader samt tillhörande styrmedel är uppbyggda,
+    - förklara och värdera vilka faktorer som styr handelsströmmar av bränslen och energi, såväl i en nationell och regional, som global kontext,
+    - analysera och diskutera marknads- och affärsmodeller i relation till utveckling av olika energirelaterade tekniker, energisystem, marknader, politiska styrmedel och olika användarperspektiv,
+    - genomföra en energimarknadsrelaterad analyserande studie med utgångspunkt i de tekniska systemen,
+    - skriftligt och muntligt presentera en teknisk studie, samt granska och opponera på en annan studie.
+  content: Samband mellan teknik, ekonomi och samhälle för olika energimarknaders utveckling. Analys av
+    energimarknader och handel, särskilt marknader för olja, kol, naturgas, avfall, biobränslen, fjärrvärme
+    och el, med utgångspunkt i underliggande tekniska system.
+  instruction: Föreläsningar, seminarier och handledning av projektarbete.
+  assessment: |-
+    Skriftlig tentamen, aktivt deltagande i obligatoriska moment, skriftlig och muntlig redovisning av eget projektarbete samt opposition på annat projektarbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte tillgodoräknas i examen tillsammans med TN0351 Energimarknadsanalys
+    vid SLU.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=937217b6-b4ea-11f0-bd83-743a3e5145ea
+  sha256: 7a9c3f09de5d3e305ccdd4cd5d1d033d50594f563bb664e38d41e4fc0cccdd75
+  id: 937217b6-b4ea-11f0-bd83-743a3e5145ea
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.521
+      decision: review
+      reasons:
+      - score 0.521 < 0.85 (residual_ratio 0.286)

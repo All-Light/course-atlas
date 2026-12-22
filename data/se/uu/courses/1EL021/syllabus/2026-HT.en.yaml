@@ -1,0 +1,115 @@
+course: 1EL021
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: High Voltage Engineering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Renewable Electricity Production
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-01-26'
+learning_outcomes:
+- id: LO1
+  text: describe different high voltage sources, their function and analyze suitable areas of use
+- id: LO2
+  text: calculate and analyze electric fields for different material combinations and geometries with
+    software
+- id: LO3
+  text: analyze and explain electrical breakdowns in materials
+- id: LO4
+  text: describe electrical overvoltage and evaluate the risk of electrical breakdown in the event of
+    an overvoltage
+- id: LO5
+  text: calculate, construct and evaluate a high voltage construction with respect to electric fields
+    and materials based on an insulation coordination
+modules:
+- name: Written examination
+  credits: 3.0
+- name: Laboratory work with written lab report
+  credits: 1.0
+- name: Written design report High Voltage apparatus
+  credits: 1.0
+prerequisites:
+  text: 120 credits in science/engineering including Electromagnetism II. Proficiency in English equivalent
+    to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Electromagnetism II
+          code: 1TE626
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Electromagnetism II. Proficiency in
+    English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - describe different high voltage sources, their function and analyze suitable areas of use,
+    - calculate and analyze electric fields for different material combinations and geometries with software,
+    - analyze and explain electrical breakdowns in materials,
+    - describe electrical overvoltage and evaluate the risk of electrical breakdown in the event of an overvoltage,
+    - calculate, construct and evaluate a high voltage construction with respect to electric fields and materials based on an insulation coordination.
+  content: High voltage generation, calculation of electric fields and dimensioning with for example COMSOL
+    Multiphysics, electrical breakdown in gases, solid materials and dielectric fluids, electrical overvoltage
+    and insulation coordination. Measurement of electric resistance.
+  instruction: Lectures, seminars, laborative work and assignments.
+  assessment: |-
+    Written examination (3 credits), laboratory work with written lab report (1 credit), written design report High Voltage apparatus (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=bc47799e-1ec4-11f1-abbf-9ba878a14dbd
+  sha256: f7349e4f9c536520880acc9bc97d74a08d8fc58a09038e373419fe2a572e2368
+  id: bc47799e-1ec4-11f1-abbf-9ba878a14dbd
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.45
+      decision: review
+      reasons:
+      - score 0.45 < 0.85 (residual_ratio 0.333)

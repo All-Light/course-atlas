@@ -1,0 +1,128 @@
+course: 1KB484
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Organisk kemi IV – avancerad syntes
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Kemi
+    progression: A1F
+grading: U-G
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-16'
+modules:
+- name: Muntlig tentamen och obligatoriska seminarier
+  credits: 5.0
+prerequisites:
+  text: 120 hp med 60 hp kemi inklusive 30 hp organisk kemi varav 15 hp på avancerad nivå. Organisk kemi
+    III eller Organiska reaktioners principer. Genomgången koordinations- och metallorganisk kemi som
+    får läsas parallellt. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: med 60 hp kemi
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: organisk kemi
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: på avancerad nivå
+      - any_of:
+        - kind: course
+          title: Organisk kemi III
+          code: 1KB445
+          concurrent_ok: true
+        - kind: course
+          title: Organiska reaktioners principer
+          code: 1KB479
+          concurrent_ok: true
+      - any_of:
+        - kind: course
+          title: koordinations- och metallorganisk kemi
+          code: 1KB481
+          concurrent_ok: true
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp med 60 hp kemi inklusive 30 hp organisk kemi varav 15 hp på avancerad nivå.
+    Organisk kemi III eller Organiska reaktioners principer. Genomgången koordinations- och metallorganisk
+    kemi som får läsas parallellt. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Kursen behandlar teoretiska aspekter av avancerad organisk syntes och efter godkänd kurs ska studenten kunna:
+
+    -
+
+    använda sig av avancerad retrosyntetisk metodik för att föreslå effektiva syntesvägar för komplexa organiska molekyler från enklare startmaterial,
+
+    -
+
+    analysera och värdera olika syntesvägar för komplexa organiska molekyler genom att belysa deras fördelar och begränsningar med argument grundade i etablerade organ-kemiska principer,
+
+    -
+
+    kombinera muntlig argumentation med tydliga illustrationer av nyckeltransformationer och reaktionsmekanismer vid utvärderingen av möjliga syntesvägar.
+  content: Avancerad syntesteori och retrosyntetisk metodik, strategier för syntes av naturprodukter,
+    klassiska och moderna transformationer för framställning av komplexa föreningar, användandet av skyddsgrupper
+    och skyddsgruppslös kemi vid planering av synteser.
+  instruction: Föreläsningar och obligatoriska seminarier
+  assessment: |-
+    Muntlig tentamen och obligatoriska seminarier (5 hp)
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=c765d50b-1645-11f1-9ed1-51bcbc0e4a82
+  sha256: edda076dbe6d29363f14bdd3464fabaf616dfe58ec1b60760b80c12361ff53a4
+  id: c765d50b-1645-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.713
+      decision: provisional
+      reasons:
+      - score 0.713 < 0.85 (residual_ratio 0.158)

@@ -1,0 +1,130 @@
+course: 1TS321
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Artificiell intelligens för industriell analys
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Industriell teknik
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2025-11-03'
+learning_outcomes:
+- id: LO1
+  text: tillämpa grundläggande verktyg inom modern artificiell intelligens (AI) med fokus på intelligenta
+    agenter och system för industriell analys
+- id: LO2
+  text: redogöra för vilken roll och potential moderna AI-metoder har för tillämpning inom industriell
+    analys
+- id: LO3
+  text: förklara, välja bland och använda olika AI-metoder för tillämpningar inom industriell analys
+prerequisites:
+  text: 120 hp inom teknik/naturvetenskap, inklusive 20 hp matematik, vilket ska inkludera envariabelanalys,
+    linjär algebra och sannolikhetslära/statistik. Genomgången kurs Programmeringsteknik I eller Programmering.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: envariabelanalys
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: sannolikhetslära
+          code: 2ST080
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+        - kind: course
+          title: Programmering
+          code: 1DL042
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inom teknik/naturvetenskap, inklusive 20 hp matematik, vilket ska inkludera
+    envariabelanalys, linjär algebra och sannolikhetslära/statistik. Genomgången kurs Programmeringsteknik
+    I eller Programmering. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - tillämpa grundläggande verktyg inom modern artificiell intelligens (AI) med fokus på intelligenta agenter och system för industriell analys,
+    - redogöra för vilken roll och potential moderna AI-metoder har för tillämpning inom industriell analys,
+    - förklara, välja bland och använda olika AI-metoder för tillämpningar inom industriell analys.
+  content: Introduktion till artificiell intelligens (AI) och intelligenta agenter/system inom industriell
+    analys, inklusive cyberfysiska system (dvs blandning av hårdvara och mjukvara). Optimering baserad
+    på automatiserad differentiering och naturinspirerade metoder. Anpassning av prediktiva/intelligenta
+    modeller till insamlade data. Passiva lärandeagenter i form av artificiella neuronnät och gaussiska
+    processer för klassificerings- och regressionsproblem. Aktiva lärandeagenter och system som själva
+    väljer nya experiment/observationer, med tillämpningar inom global optimering och prediktiv modellering.
+    Förstärkningsinlärning där intelligenta agenter lär sig optimala beslutsstrategier (tex gällande styrning
+    eller underhåll av industriella processer) baserat på upprepade interaktioner med omgivningen. Industriella
+    tillämpningsexempel.
+  instruction: Föreläsningar, seminarier, laborationer och handledning av projektarbete.
+  assessment: |-
+    Skriftlig tentamen samt skriftlig och muntlig redovisning av projektarbete.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om riktat pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=412341fa-10c4-11f1-a595-2099b7b04bbf
+  sha256: 7be86e0e480ea6ac26eac630c77b1dc0a9b25fc780477a593e074fe9f37ccfea
+  id: 412341fa-10c4-11f1-a595-2099b7b04bbf
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.466
+      decision: review
+      reasons:
+      - score 0.466 < 0.85 (residual_ratio 0.323)

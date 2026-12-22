@@ -1,0 +1,126 @@
+course: 5SD820
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Skalbara spelvärldar i C++
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+  - field: Speldesign
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-09-10'
+learning_outcomes:
+- id: LO1
+  text: redogöra för ett urval av grundläggande arkitektoniska lösningar för större spelvärldar och utmaningar
+    vid deras tillämpning
+- id: LO2
+  text: förklara strategier för att hantera spelobjekt i storskaliga spel
+- id: LO3
+  text: programmera ett kamerasystem med grundläggande objektfiltrering (culling) och sortering
+- id: LO4
+  text: utveckla ett system för hantering av spelobjekt och deras inbördes relationer
+- id: LO5
+  text: tillämpa tekniker för kollisionsdetektion och kollisionshantering i ett fungerande system
+- id: LO6
+  text: motivera valet av datastrukturer och specifika C++-funktioner vid utveckling av ett större spel
+prerequisites:
+  text: 2D spelprogrammering med C++, 7,5 hp (5SD817) och Linjär algebra, trigonometri och geometri, 7,5
+    hp (5SD901)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 5SD817
+          unresolved: true
+      - any_of:
+        - kind: course
+          title: Linjär algebra, trigonometri och geometri
+          code: 5SD901
+      - any_of:
+        - kind: course
+          code: 5SD901
+sections:
+  entry_requirements: 2D spelprogrammering med C++, 7,5 hp (5SD817) och Linjär algebra, trigonometri och
+    geometri, 7,5 hp (5SD901)
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse ska studenten efter avslutad kurs kunna:
+
+    - redogöra för ett urval av grundläggande arkitektoniska lösningar för större spelvärldar och utmaningar vid deras tillämpning
+    - förklara strategier för att hantera spelobjekt i storskaliga spel.
+
+    Vad gäller färdighet och förmåga ska studenten efter avslutad kurs kunna:
+
+    - programmera ett kamerasystem med grundläggande objektfiltrering (culling) och sortering
+    - utveckla ett system för hantering av spelobjekt och deras inbördes relationer
+    - tillämpa tekniker för kollisionsdetektion och kollisionshantering i ett fungerande system.
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter avslutad kurs kunna:
+
+    - motivera valet av datastrukturer och specifika C++-funktioner vid utveckling av ett större spel.
+  content: Kursen ger studenter kunskap och praktiska färdigheter för att implementera centrala system
+    i större spelvärldar med hjälp av C++. Studenten lär sig om rumslig indelning (spatial partitioning),
+    kamerasystem och objekthantering, samt får praktisk erfarenhet av att välja och tillämpa lämpliga
+    C++-mönster för spelutveckling. Kursen berör koncept som är relevanta för både 2D- och 3D-spelutveckling,
+    vilket främjar en bredare förståelse för spelarkitektur.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier, workshops och laborationer
+  assessment: |-
+    Examination sker genom inlämningsuppgifter, muntlig examination och quiz.
+
+    *Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare*
+  other_directives: Kursen överlappar med 3.5 hp, 5SD814, Programmering med C++4 – datorspel i 2D, 7.5
+    hp
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=6751b031-a906-11f0-b7df-f9101f074b4e
+  sha256: bb3be10827d5add3cd25c17196d2ac8e9db14d7737692f9d427d57546faad9c8
+  id: 6751b031-a906-11f0-b7df-f9101f074b4e
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.785
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga ska studenten efter avslutad kurs kunna:'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter avslutad
+        k'
+      - score 0.785 < 0.85 (unexplained_ratio 0.207)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)

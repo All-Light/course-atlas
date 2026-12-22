@@ -1,0 +1,121 @@
+course: 1TE722
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Open Advanced Course in Embedded Systems
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Technology
+    progression: A1F
+grading: U-G
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-10-28'
+prerequisites:
+  text: 150 credits in science/engineering including 30 credits at Master's level within the specialisation
+    Embedded Systems in the Master Programme in Engineering Physics; or alternatively 30 credits at Master's
+    level within the specialisations Electrical System Control or Renewable Electrical Generation in the
+    Master Programme in Electrical Engineering, and Embedded Systems in the Master Programme in Information
+    Technology, or 30 credits at Master's level in Electrical Engineering within the Master Programme
+    in All-Electric Propulsion Systems. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 150.0
+          field: science/engineering
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level within the specialisation Embedded Systems in the Master Programme
+            in Engineering Physics
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 30.0
+          field: at Master's level within the specialisations Electrical System Control
+      - any_of:
+        - kind: course
+          title: Electric Propulsion Systems
+          code: 1TE692
+    equivalent_ok: true
+sections:
+  entry_requirements: 150 credits in science/engineering including 30 credits at Master's level within
+    the specialisation Embedded Systems in the Master Programme in Engineering Physics; or alternatively
+    30 credits at Master's level within the specialisations Electrical System Control or Renewable Electrical
+    Generation in the Master Programme in Electrical Engineering, and Embedded Systems in the Master Programme
+    in Information Technology, or 30 credits at Master's level in Electrical Engineering within the Master
+    Programme in All-Electric Propulsion Systems. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    The purpose of this course is to provide the opportunity for such knowledge in depth within embedded systems that is not covered by the regular course.
+
+    On completion of the course, the student should be able to:
+
+    propose appropriate solutions for applications, given a specification,
+
+    summarize and present independently acquired knowledge in a chosen special area within embedded systems,
+
+    discuss and evaluate the central theses, for example, in books or research reports in the chosen area,
+
+    where applicable, apply acquired knowledge through implementation or simulations of concrete examples,
+
+    present. in English both in writing and orally, the prerequisites, argue for the chosen solution methods and present the results.
+  content: Introductory lectures on possibilities with single capsule computers and embedded systems.
+    The student determines a special area within embedded systems in consultation with the teacher responsible
+    for the course and the supervisor appointed for the student. The student also has the opportunity
+    to choose a special area within embedded systems in collaboration with companies.
+  instruction: Lectures, self-studies, project supervision, and seminars.
+  assessment: |-
+    Written report in English as well as oral presentations and seminars in English. The report is assessed, not only from the technical/scientific point of view, but also linguistically and structurally.
+
+    If there are special reasons, the examiner may make exceptions to the specified examination methods and allow an individual student to be examined in a different way. Special reasons can, e.g., be notified of special educational support from the university's coordinator for students with disabilities.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=388abc5f-b4e2-11f0-bd83-743a3e5145ea
+  sha256: 6551ca46d26638600a849a7a91e6cc4571ae0e187fcaaab6e174224d22348a4a
+  id: 388abc5f-b4e2-11f0-bd83-743a3e5145ea
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.05
+      decision: review
+      reasons:
+      - 'outcomes_present: failed'
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.474
+      decision: review
+      reasons:
+      - score 0.474 < 0.85 (residual_ratio 0.318)

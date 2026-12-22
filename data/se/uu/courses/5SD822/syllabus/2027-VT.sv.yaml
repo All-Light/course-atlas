@@ -1,0 +1,111 @@
+course: 5SD822
+institution: uu
+lang: sv
+valid_from: 2027-VT
+title: AI för spel - praktisk tillämpning
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+  - field: Speldesign
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-09-10'
+learning_outcomes:
+- id: LO1
+  text: beskriva komponenterna i AI-arkitekturer för spel (t.ex. sense-decide-act-cykeln)
+- id: LO2
+  text: jämföra olika beslutsfattande system (t.ex. tillståndsmaskiner, beteendeträd, GOAP)
+- id: LO3
+  text: identifiera lämpliga AI-tekniker för specifika scenarier i spel
+- id: LO4
+  text: implementera algoritmer för navigering
+- id: LO5
+  text: skapa tillståndsmaskiner och beteendeträd
+- id: LO6
+  text: bygga kompletta AI-agenter som integrerar perception, beslutsfattande och handling
+prerequisites:
+  text: Skalbara spelvärldar i C++, 7,5 hp (5SD820)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Skalbara spelvärldar i C++
+          code: 5SD820
+      - any_of:
+        - kind: course
+          code: 5SD820
+sections:
+  entry_requirements: Skalbara spelvärldar i C++, 7,5 hp (5SD820)
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse ska studenten efter avslutad kurs kunna:
+
+    - beskriva komponenterna i AI-arkitekturer för spel (t.ex. sense-decide-act-cykeln)
+    - jämföra olika beslutsfattande system (t.ex. tillståndsmaskiner, beteendeträd, GOAP)
+    - identifiera lämpliga AI-tekniker för specifika scenarier i spel.
+
+    Vad gäller färdighet och förmåga ska studenten efter avslutad kurs kunna:
+
+    - implementera algoritmer för navigering
+    - skapa tillståndsmaskiner och beteendeträd
+    - bygga kompletta AI-agenter som integrerar perception, beslutsfattande och handling.
+  content: Den här kursen behandlar design och implementation av AI-system i spel. Studenterna utvecklar
+    AI-arkitekturer för icke-spelbara karaktärers (NPC) beteenden. Genom praktiska projekt implementerar
+    deltagarna sökalgoritmer, tillståndsmaskiner och beteendeträd i spel. Kursen lägger särskild vikt
+    vid praktiska tillämpningar av AI-beslutsfattande, med exempel från olika spelgenrer för att visa
+    hur olika AI-tekniker kan skapa engagerande spelupplevelser.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier, workshops och laborationer.
+  assessment: |-
+    Examination sker genom inlämningsuppgifter, muntlig examination, seminarier och quiz.
+
+    *Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan t ex vara besked om särskilt pedagogiskt stöd från universitetets samordnare.*
+  other_directives: Kursen överlappar 5SD806, AI Programming 1, 7,5 hp
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=b1023db0-a905-11f0-b7df-f9101f074b4e
+  sha256: 4b7529e9644aab8de952e680dd0deb9592b5b90a18a93c217b12c46db6565199
+  id: b1023db0-a905-11f0-b7df-f9101f074b4e
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.844
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga ska studenten efter avslutad kurs kunna:'
+      - score 0.844 < 0.85 (unexplained_ratio 0.133)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

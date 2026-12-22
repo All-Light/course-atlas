@@ -1,0 +1,113 @@
+course: 1TE759
+institution: uu
+lang: en
+valid_from: 2027-HT
+title: Electrical Measurement Methods
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Technology
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-10-08'
+learning_outcomes:
+- id: LO1
+  text: account for basic electrical concepts and perform basic electronic circuit analysis
+- id: LO2
+  text: choose electronic measurement systems and sensors as well as perform physical experiments to provide
+    a solution to a problem
+- id: LO3
+  text: handle the most common electrical measurement instruments
+- id: LO4
+  text: connect and analyse basic electric circuits based on a given circuit diagram
+- id: LO5
+  text: evaluate experiments based on estimated error sources and different measurement setups
+- id: LO6
+  text: analyse measurement data with Python
+modules:
+- name: Written exam
+  credits: 4.0
+- name: Practical laboratory examination
+  credits: 1.0
+prerequisites:
+  text: Participation in Linear Algebra for Engineers, Calculus I for Engineers and Calculus II for Engineers.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Calculus II for Engineers
+          code: 1MA354
+sections:
+  entry_requirements: Participation in Linear Algebra for Engineers, Calculus I for Engineers and Calculus
+    II for Engineers.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - account for basic electrical concepts and perform basic electronic circuit analysis,
+    - choose electronic measurement systems and sensors as well as perform physical experiments to provide a solution to a problem,
+    - handle the most common electrical measurement instruments,
+    - connect and analyse basic electric circuits based on a given circuit diagram,
+    - evaluate experiments based on estimated error sources and different measurement setups,
+    - analyse measurement data with Python.
+  content: |-
+    The basis of physical measurements, physical quantities and SI units are presented. The historical development of physical-technical measurements up to today's electronic measurement methods is presented. Electrical measurement instruments (digital multimeters, oscilloscopes) and other laboratory equipment.
+
+    *Basic electronic/electrical concepts and their application:* voltage, current, resistance/impedance, frequency.
+
+    *Passive linear electronic components*: resistor, capacitor, coil.
+
+    Basic circuit analysis with Ohms and Kirchhoff's laws. Application of electronic measurement methods in industry, science and technology, built-in and wireless systems. Different types of sensors, their physical operating principles and applications.
+
+    *Analysis of measurement data*: curve fitting for physical models, measurement uncertainty, sources of error.
+  instruction: Lectures and calculus lessons. Obligatory practical labs and computer labs.
+  assessment: |-
+    Written exam (4 credits). Practical laboratory examination (1 credit).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=3df1e4af-ced3-11f1-9881-1ec0179540ee
+  sha256: 342f5a84d102fd5e10852fc5223e88fcf29ccca0df7133f9995d961cf954c17e
+  id: 3df1e4af-ced3-11f1-9881-1ec0179540ee
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.15
+      decision: review
+      reasons:
+      - score 0.15 < 0.85 (residual_ratio 0.533)

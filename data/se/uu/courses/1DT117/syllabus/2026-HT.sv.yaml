@@ -1,0 +1,119 @@
+course: 1DT117
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Datakommunikation II
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Teknik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-06'
+learning_outcomes:
+- id: LO1
+  text: Designa, implementera och utvärdera nätverkssimuleringar och applikationer
+- id: LO2
+  text: Beskriva, resonera kring och föreslå designlösningar för typiska problem inom datornätverk
+- id: LO3
+  text: Använda modellerings-, simulerings- och mätmetoder för att analysera datornätverk
+- id: LO4
+  text: Integrera matematiska grunder för att utvärdera och designa effektiva nätverksprotokoll
+- id: LO5
+  text: Identifiera, analysera och presentera framsteg inom området datornätverk
+prerequisites:
+  text: 120 hp inklusive 90 hp datavetenskap och matematik med genomgången Datakommunikation I. Engelska
+    6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+      - any_of:
+        - kind: credits
+          min: 90.0
+          field: datavetenskap
+      - any_of:
+        - kind: course
+          title: Datakommunikation I
+          code: 1DT052
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp inklusive 90 hp datavetenskap och matematik med genomgången Datakommunikation
+    I. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Designa, implementera och utvärdera nätverkssimuleringar och applikationer.
+    - Beskriva, resonera kring och föreslå designlösningar för typiska problem inom datornätverk.
+    - Använda modellerings-, simulerings- och mätmetoder för att analysera datornätverk.
+    - Integrera matematiska grunder för att utvärdera och designa effektiva nätverksprotokoll.
+    - Identifiera, analysera och presentera framsteg inom området datornätverk.
+  content: |-
+    Kursen består av en teoretisk del, en praktisk del och fördjupande seminarier.
+
+    Den teoretiska delen av kursen fokuserar främst på trådbunden kommunikation och omfattar huvuddelen av Internetprotokollstacken samt metoder för analys av datorkommunikation. Kursinnehållet kan variera något från år till år för att spegla aktuella trender inom området. Följande ämnen ingår dock alltid: matematisk modellering av kommunikationsnät, protokolldesign, nätverkssimulering, mätmetoder och framtida arkitekturer.
+
+    Andra ämnen kan inkludera framsteg inom trådlös kommunikation, molnnätverk och nya nätverksprotokoll.
+
+    Den praktiska delen omfattar nätverksprogrammering samt simulering eller modellering av datornätverk.
+  instruction: Föreläsningar, seminarier, inlämningsuppgifter och datorlaborationer.
+  assessment: |-
+    Skriftlig tentamen. Seminarier och skriftlig och muntlig presentation av uppgifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte räknas tillsammans med 1DT074 Datakommunikation II i examen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=74ba24f3-18a6-11f1-84d1-4c27b6f345b5
+  sha256: b1b9caa63de590a8a17b575c0c48a5b25e0914fdf29abf5d37cbc2b188129234
+  id: 74ba24f3-18a6-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.555
+      decision: review
+      reasons:
+      - score 0.555 < 0.85 (residual_ratio 0.263)

@@ -1,0 +1,68 @@
+course: 4PE311
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Introductory Course for Studies at University
+credits: 7.5
+level:
+  cycle: first
+grading: U-G
+decision:
+  by: The Department Board
+  'on': '2026-03-05'
+prerequisites:
+  text: General entry requirements
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: basic_eligibility
+sections:
+  entry_requirements: General entry requirements
+source:
+  url: https://www.uu.se/en/study/syllabus?query=7153559c-1890-11f1-84d1-4c27b6f345b5
+  sha256: 10b3c889a906a1d492e652a1926453ef7572190e2b5ca48ef42b445c553710ba
+  id: 7153559c-1890-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: untranslated
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    modules:
+      method: source
+      score: 0.0
+      decision: absent
+      reasons:
+      - not in this language version
+    prerequisites:
+      method: rule
+      score: 0.95
+      decision: accept

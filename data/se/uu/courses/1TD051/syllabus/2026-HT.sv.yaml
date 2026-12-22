@@ -1,0 +1,126 @@
+course: 1TD051
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: PDE-baserad optimering
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1F
+  - field: Matematik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-27'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för grundläggande principer för PDE-begränsad optimering, inklusive lösbarhet, entydighet
+    och stabilitet
+- id: LO2
+  text: Formulera och analysera PDE-begränsade problem med elliptiska, paraboliska och hyperboliska ekvationer
+    som bivillkor
+- id: LO3
+  text: Använda ickelinjära optimeringsstrategier för att lösa PDE-begränsade problem
+- id: LO4
+  text: Utföra både designoptimering och detektion genom att välja lämplig numerisk metod och utnyttja
+    matematisk programvara och egen kod (Python)
+modules:
+- name: Muntlig och skriftlig redovisning av inlämningsuppgifter
+  credits: 2.0
+- name: Muntlig och skriftlig redovisning av projekt
+  credits: 3.0
+prerequisites:
+  text: 120 hp teknik/naturvetenskap. Beräkningsvetenskap för partiella differentialekvationer. Optimeringsmetoder.
+    Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Beräkningsvetenskap för partiella differentialekvationer
+          code: 1TD354
+      - any_of:
+        - kind: course
+          title: Optimeringsmetoder
+          code: 1TD184
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp teknik/naturvetenskap. Beräkningsvetenskap för partiella differentialekvationer.
+    Optimeringsmetoder. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Redogöra för grundläggande principer för PDE-begränsad optimering, inklusive lösbarhet, entydighet och stabilitet.
+    - Formulera och analysera PDE-begränsade problem med elliptiska, paraboliska och hyperboliska ekvationer som bivillkor.
+    - Använda ickelinjära optimeringsstrategier för att lösa PDE-begränsade problem.
+    - Utföra både designoptimering och detektion genom att välja lämplig numerisk metod och utnyttja matematisk programvara och egen kod (Python).
+  content: |-
+    Teknisk-naturvetenskapliga tillämpningar som designoptimering, detektion och tomografi. Elliptiska, paraboliska och hyperboliska PDE:er behandlas. Innehållet är indelat i tre huvudområden: analys, numeriska metoder, och problemlösning och programmering.
+
+    **Analys:** Lösbarhet, entydighet och stabilitet. Tolkning av Lippmann–Schwinger-ekvationerna för inversproblem för käll- och materialparametrar, inklusive applicering av Born-approximationen. Artefakter till följd av linjärisering. Känslighetsanalys med den adjungerade ekvationen.
+
+    **Numeriska metoder:** adjungerade gradientmetoden, relaxeringstekniker, ickelinjära optimeringsmetoder.
+
+    **Problemlösning och programmering:** Programmering i Python. Användande av avancerad programvara för numeriska problem (NumPy och SciPy).
+  instruction: Föreläsningar, problemlösningspass och projektarbete.
+  assessment: |-
+    Muntlig och skriftlig redovisning av inlämningsuppgifter (2 hp), muntlig och skriftlig redovisning av projekt (3 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=9ce5a467-16f5-11f1-9ed1-51bcbc0e4a82
+  sha256: 7611fcdbdd9489cf0c3841436a19927bed64bed3673b0009c769610585606f81
+  id: 9ce5a467-16f5-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.597
+      decision: review
+      reasons:
+      - score 0.597 < 0.85 (residual_ratio 0.235)

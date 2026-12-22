@@ -1,0 +1,111 @@
+course: 1EL066
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Elektromagnetisk störning och skydd
+credits: 5.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teknik
+    progression: G2F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-02-06'
+learning_outcomes:
+- id: LO1
+  text: beskriva och ge praktiska exempel på problem med elektromagnetisk störning och elektriskt sammanbrott
+- id: LO2
+  text: identifiera olika störkällor och kopplingsvägar för elektromagnetiska störningar, samt föreslå
+    lämpliga åtgärder för undvikande av störningar
+- id: LO3
+  text: tolka lagkrav, direktiv, och standarder gällande elsystem och elinstallationer
+modules:
+- name: Skriftlig tentamen
+  credits: 4.0
+- name: Inlämningsuppgifter
+  credits: 1.0
+prerequisites:
+  text: '60 hp teknik/naturvetenskap inklusive grundkurs i ellära och elektrisk mätteknik, till exempel
+    Elektronik, Elektriska mätmetoder eller Elektroteknikens grunder II: Kretsteori.'
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 60.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: elektrisk mätteknik
+          code: 1TE720
+      - any_of:
+        - kind: course
+          title: Elektronik
+          code: 1TM024
+      - any_of:
+        - kind: course
+          title: Elektriska mätmetoder
+          code: 1TE759
+sections:
+  entry_requirements: '60 hp teknik/naturvetenskap inklusive grundkurs i ellära och elektrisk mätteknik,
+    till exempel Elektronik, Elektriska mätmetoder eller Elektroteknikens grunder II: Kretsteori.'
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - beskriva och ge praktiska exempel på problem med elektromagnetisk störning och elektriskt sammanbrott,
+    - identifiera olika störkällor och kopplingsvägar för elektromagnetiska störningar, samt föreslå lämpliga åtgärder för undvikande av störningar,
+    - tolka lagkrav, direktiv, och standarder gällande elsystem och elinstallationer.
+  content: Lokala nätverk inklusive tre-, fyr- och femledare. Introduktion till elektromagnetisk interferens
+    (EMI) och elektromagnetisk kompatibilitet (EMC), störkällor, högfrekvensbeteende hos elektriska komponenter,
+    kopplingsvägar, skärmning, filtrering, jordning, elektrostatisk urladdning, standarder och direktiv
+    samt CE-märkning.
+  instruction: Föreläsningar, räkneövningar.
+  assessment: |-
+    Skriftlig tentamen (4 hp), och inlämningsuppgifter (1 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=f20c5bff-18a6-11f1-84d1-4c27b6f345b5
+  sha256: 7cc6327eb1630530e6d8b1651109485014bedf1d71dcc4643991f84ea7868ed5
+  id: f20c5bff-18a6-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.425
+      decision: review
+      reasons:
+      - score 0.425 < 0.85 (residual_ratio 0.35)

@@ -1,0 +1,119 @@
+course: 1TD452
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Numerical Linear Algebra
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1N
+  - field: Mathematics
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-01-27'
+learning_outcomes:
+- id: LO1
+  text: Explain the principles of numerical stability, condition numbers, convergence and error analysis
+    in linear algebra
+- id: LO2
+  text: Apply and compare direct and iterative methods for solving linear systems, including least squares
+    problems and regularization of intractable systems
+- id: LO3
+  text: Implement and use Krylov methods
+- id: LO4
+  text: Analyze and solve eigenvalue problems with iterative methods
+- id: LO5
+  text: Apply methods for calculating and approximating matrix functions. Solve applied problems within
+    the framework of the course and present the results in writing
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Oral and written presentation of assignments and project work
+  credits: 2.0
+prerequisites:
+  text: 120 credits in science/engineering including Introduction to Science Computing F/Introduction
+    to Science Computing and Linear Algebra II. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering including Introduction to Science Computing F/Introduction
+    to Science Computing and Linear Algebra II. Proficiency in English equivalent to the Swedish upper
+    secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to:
+
+    - Explain the principles of numerical stability, condition numbers, convergence and error analysis in linear algebra.
+    - Apply and compare direct and iterative methods for solving linear systems, including least squares problems and regularization of intractable systems.
+    - Implement and use Krylov methods.
+    - Analyze and solve eigenvalue problems with iterative methods
+    - Apply methods for calculating and approximating matrix functions. Solve applied problems within the framework of the course and present the results in writing.
+  content: |-
+    - Basic numerical linear algebra: stability, condition numbers, convergence, matrix factorizations and error analysis.
+    - Least squares problems (direct methods, regularization of intractable linear systems with application to image sharpening).
+    - Iterative (Krylov) methods for large sparse systems (Arnoldis method, GMRES, symmetric Lanczos, CG, LSQR) and block Krylov methods, preconditioners.
+    - Eigenvalue problems: polynomial Krylov, shift-invert and symbol-based methods.
+    - Matrix functions.
+    - Project involving implementation and application of selected methods to a practical problem.
+  instruction: Lectures, problem-solving sessions, computer-based exercises and project work.
+  assessment: |-
+    Written exam (3 credits), oral and written presentation of assignments and project work (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=0287f11c-1246-11f1-9568-fafecbe641a2
+  sha256: 7f65983e748a99398d3b0e74acedcc1443364dff4102743cc57a8391b5b33b56
+  id: 0287f11c-1246-11f1-9568-fafecbe641a2
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.329
+      decision: review
+      reasons:
+      - score 0.329 < 0.85 (residual_ratio 0.414)

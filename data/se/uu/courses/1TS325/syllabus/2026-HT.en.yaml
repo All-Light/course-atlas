@@ -1,0 +1,164 @@
+course: 1TS325
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Statistical Inference for Technological Applications
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Bioinformatics
+    progression: A1N
+  - field: Industrial Engineering and Management
+    progression: A1N
+  - field: Technology
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2025-11-04'
+learning_outcomes:
+- id: LO1
+  text: generate simulated univariate, multivariate and temporal data sets relevant to applications within
+    industrial analytics, bioinformatics and biotechnology
+- id: LO2
+  text: apply computer intensive statistical inference methods based on resampling and Bayesian based
+    methods for analysis of one and many variables, as alternatives to frequentistic methods, for problems
+    relevant in industrial analytics, bioinformatics and biotechnology
+- id: LO3
+  text: explain pros and cons regarding data modelling and algorithmic modelling (machine learning), respectively,
+    for statistical inference problems
+- id: LO4
+  text: explain about experimental design methods including active machine learning for problems relevant
+    in industrial analytics, bioinformatics and biotechnology
+prerequisites:
+  text: |-
+    Option 1: 120 credits whereof 60 credits in science/engineering, including 20 credits in mathematics, which should include single variable calculus, linear algebra and probability theory/statistics. Participation in Computer Programming I or Programming.
+
+    Option 2: 120 credits whereof 60 credits in science/engineering. Participation in 25 credits in mathematics/statistics/scientific computing, of which 15 credits should be completed. The 25 credits should include statistics. Participation in Computer Programming I or Programming.
+
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: whereof 60 credits in science/engineering
+      - any_of:
+        - kind: credits
+          min: 20.0
+          field: mathematics
+      - any_of:
+        - kind: course
+          title: single variable calculus
+          code: 1MA013
+      - any_of:
+        - kind: course
+          title: probability theory
+          code: 2ST080
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+        - kind: course
+          title: Programming
+          code: 1DL042
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: whereof 60 credits in science/engineering
+      - any_of:
+        - kind: credits
+          min: 25.0
+          field: mathematics/statistics/scientific computing
+      - any_of:
+        - kind: credits
+          min: 15.0
+          field: should be completed
+      - any_of:
+        - kind: credits
+          min: 25.0
+          field: should include statistics
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+        - kind: course
+          title: Programming
+          code: 1DL042
+    equivalent_ok: true
+sections:
+  entry_requirements: |-
+    Option 1: 120 credits whereof 60 credits in science/engineering, including 20 credits in mathematics, which should include single variable calculus, linear algebra and probability theory/statistics. Participation in Computer Programming I or Programming.
+
+    Option 2: 120 credits whereof 60 credits in science/engineering. Participation in 25 credits in mathematics/statistics/scientific computing, of which 15 credits should be completed. The 25 credits should include statistics. Participation in Computer Programming I or Programming.
+
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course the student shall be able to
+
+    - generate simulated univariate, multivariate and temporal data sets relevant to applications within industrial analytics, bioinformatics and biotechnology,
+    - apply computer intensive statistical inference methods based on resampling and Bayesian based methods for analysis of one and many variables, as alternatives to frequentistic methods, for problems relevant in industrial analytics, bioinformatics and biotechnology,
+    - explain pros and cons regarding data modelling and algorithmic modelling (machine learning), respectively, for statistical inference problems,
+    - explain about experimental design methods including active machine learning for problems relevant in industrial analytics, bioinformatics and biotechnology.
+  content: Statistical inference in a technological perspective. Simulation of data from urn models, mixtures
+    of probability distributions, multivariate distributions, linear and nonlinear regression models,
+    Markov models, Hidden Markov Models, including additive/multiplicative experimental noise. Resampling
+    based statistical inference in one and several variables for interval estimation and hypothesis testing.
+    Bayesian inference in one and several variables for parameter estimation and confidence intervals,
+    model family selection, as well as prediction. Practical and concetural comparison of data modelling
+    with algorithm modelling (machine learning) approaches to statistical inference. Experimental design
+    methodologies including optimal experimental design, practical approximations, and active machine
+    learning.
+  instruction: Lectures, seminars and laboratory sessions.
+  assessment: |-
+    Written examination (2 credits), and also active participation in seminars and presentation of laboratory work (3 cr).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding targeted pedagogical support from the disability coordinator of the university.
+  other_directives: The course may not be included in the same degree as 1TS322 Statistical Inference
+    for Industrial Analytics or 1MB459 Statistical Inference for Bioinformatics.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=f3babc1b-b957-11f0-9f99-58c54f714151
+  sha256: eaa2cfa97ec3984b7ed58fddcb483bab3f212ad37eedd9506d9876382eb21445
+  id: f3babc1b-b957-11f0-9f99-58c54f714151
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.52
+      decision: review
+      reasons:
+      - 'modules_sum_to_credits: 2.0 vs 5.0'
+    prerequisites:
+      method: rule
+      score: 0.585
+      decision: review
+      reasons:
+      - score 0.585 < 0.85 (residual_ratio 0.243)

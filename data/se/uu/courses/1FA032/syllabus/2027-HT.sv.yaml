@@ -1,0 +1,127 @@
+course: 1FA032
+institution: uu
+lang: sv
+valid_from: 2027-HT
+title: Kärnreaktorfysik
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Teknik
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-10-16'
+learning_outcomes:
+- id: LO1
+  text: förklara i detalj de kärnfysiska processer som sker i en kärnreaktor och egenskaperna hos neutronspektra
+    som observerats i olika kärnreaktortyper och de fysiska orsakerna till skillnaderna
+- id: LO2
+  text: modellera och beräkna tidsutvecklingen och den rumsliga fördelningen av neutronflödet i en reaktor
+    för olika förhållanden och geometrier, tillsammans med andra betydande reaktorfysiska fenomen, antingen
+    algebraiskt eller numeriskt
+- id: LO3
+  text: föra en vetenskaplig diskussion om kärnenergi och betona den roll som nuvarande och framtida reaktorteknik
+    spelar för att uppnå ett hållbart energisystem
+prerequisites:
+  text: 120 hp teknik/naturvetenskap. Programmeringsteknik I. Genomgången kurs Kärnfysik, Modern fysik
+    med tillämpningar eller Energifysik I. Dessutom krävs kunskaper i engelska motsvarande Engelska nivå
+    2/Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Programmeringsteknik I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Kärnfysik
+          code: 1FA346
+      - any_of:
+        - kind: course
+          title: Modern fysik
+          code: 1TE078
+        - kind: course
+          title: Energifysik I
+          code: 1FA404
+      - any_of:
+        - kind: school_course
+          name: Engelska nivå 2
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 hp teknik/naturvetenskap. Programmeringsteknik I. Genomgången kurs Kärnfysik,
+    Modern fysik med tillämpningar eller Energifysik I. Dessutom krävs kunskaper i engelska motsvarande
+    Engelska nivå 2/Engelska 6. (Med en svensk kandidatexamen uppfylls kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna
+
+    - förklara i detalj de kärnfysiska processer som sker i en kärnreaktor och egenskaperna hos neutronspektra som observerats i olika kärnreaktortyper och de fysiska orsakerna till skillnaderna.
+    - modellera och beräkna tidsutvecklingen och den rumsliga fördelningen av neutronflödet i en reaktor för olika förhållanden och geometrier, tillsammans med andra betydande reaktorfysiska fenomen, antingen algebraiskt eller numeriskt.
+    - föra en vetenskaplig diskussion om kärnenergi och betona den roll som nuvarande och framtida reaktorteknik spelar för att uppnå ett hållbart energisystem.
+  content: 'Denna kurs är en introduktion till kärnreaktorer med fokus på de underliggande fysikaliska
+    principerna. Den täcker grunderna för kärnklyvningsprocessen och dess tillämpbarhet på energiproduktion:
+    neutron-kärna interaktion och tvärsnitt; fyra- och fem-faktorformeln; kriticitet; neutronspektra;
+    reaktorkinetik och dynamik med reaktivitetsåterkoppling; neutrondiffusion för olika reaktorgeometrier;
+    tvågruppsdiffusion i reflektorer; begreppet kritisk massa; olika reaktortyper och Generation IV. I
+    kursen ingår även en datorsimulering om reaktorstyrning.'
+  instruction: Föreläsningar, inlämningsuppgifter, seminarier, datorlaboration, projektarbete.
+  assessment: |-
+    Muntlig tentamen. Inlämningsuppgifter. Aktivt deltagande i seminarier. Muntlig presentation av projektarbete. Skriftlig rapport av datorlaboration.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=653f5cdd-d2b9-11f1-a185-a0be66704fb6
+  sha256: 1d6c2cdad18b01ff4ffe0210f50e24576121ff03cc9a97679db3412284f9c1a8
+  id: 653f5cdd-d2b9-11f1-a185-a0be66704fb6
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.622
+      decision: provisional
+      reasons:
+      - score 0.622 < 0.85 (residual_ratio 0.219)

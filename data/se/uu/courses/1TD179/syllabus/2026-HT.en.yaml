@@ -1,0 +1,148 @@
+course: 1TD179
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: Machine Learning Theory
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Data Science
+    progression: A1F
+  - field: Mathematics
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-02-05'
+learning_outcomes:
+- id: LO1
+  text: Explain and compare classical (PAC/VC) versus algorithm-dependent (stability, PAC-Bayes, information-theoretic)
+    frameworks for generalization, and specify when each is applicable
+- id: LO2
+  text: Derive and manipulate PAC-Bayes bounds (KL-based bounds, Gibbs classifiers), and explain how these
+    can be optimized to produce non-vacuous bounds for deep networks
+- id: LO3
+  text: 'Formally link optimization geometry to generalization: define sharpness/flatness, derive intuitions
+    for why flat minima generalize, and implement/analyze Sharpness-Aware Minimization (SAM)'
+- id: LO4
+  text: Analyze modern phenomena such as double descent and benign overfitting; explain the roles of overparameterization
+    and data covariance structure
+- id: LO5
+  text: Utilize kernel/mean-field limits (Neural Tangent Kernel (NTK), infinite width regimes) to reason
+    about the training dynamics of wide networks
+- id: LO6
+  text: Conduct a small research study or a rigorous empirical project that synthesizes theory and experiment,
+    including evaluating modern theoretical papers
+modules:
+- name: Written exam
+  credits: 3.0
+- name: Oral and written presentation of assignments and project work
+  credits: 2.0
+prerequisites:
+  text: 120 credits in engineering/science including Computer Programming I, Probability and Statistics,
+    Linear Algebra II, Several Variable Calculus/Analysis in Several Variables. Participation in Statistical
+    Machine Learning. Proficiency in English equivalent to the Swedish upper secondary course English
+    6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: engineering/science
+      - any_of:
+        - kind: course
+          title: Computer Programming I
+          code: 1TD433
+      - any_of:
+        - kind: course
+          title: Probability and Statistics
+          code: 1MS005
+      - any_of:
+        - kind: course
+          title: Linear Algebra II
+          code: 1MA024
+      - any_of:
+        - kind: course
+          title: Several Variable Calculus
+          code: 1MA016
+        - kind: course
+          title: Statistical Machine Learning
+          code: 1RT700
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in engineering/science including Computer Programming I, Probability
+    and Statistics, Linear Algebra II, Several Variable Calculus/Analysis in Several Variables. Participation
+    in Statistical Machine Learning. Proficiency in English equivalent to the Swedish upper secondary
+    course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Explain and compare classical (PAC/VC) versus algorithm-dependent (stability, PAC-Bayes, information-theoretic) frameworks for generalization, and specify when each is applicable.
+    - Derive and manipulate PAC-Bayes bounds (KL-based bounds, Gibbs classifiers), and explain how these can be optimized to produce non-vacuous bounds for deep networks.
+    - Formally link optimization geometry to generalization: define sharpness/flatness, derive intuitions for why flat minima generalize, and implement/analyze Sharpness-Aware Minimization (SAM).
+    - Analyze modern phenomena such as double descent and benign overfitting; explain the roles of overparameterization and data covariance structure.
+    - Utilize kernel/mean-field limits (Neural Tangent Kernel (NTK), infinite width regimes) to reason about the training dynamics of wide networks.
+    - Conduct a small research study or a rigorous empirical project that synthesizes theory and experiment, including evaluating modern theoretical papers.
+  content: |-
+    A rigorous, concept-driven treatment of modern statistical learning theory, transitioning from classical PAC/VC and uniform convergence/Rademacher tools to algorithm-dependent perspectives. The course covers:
+
+    - Algorithmic stability and its relation to generalization.
+    - PAC-Bayes theory.
+    - The geometry of loss landscapes (sharpness/flatness, Hessian-based approximations) and Sharpness-Aware Minimization (SAM).
+    - Overparameterization phenomena, including the Neural Tangent Kernel (NTK) and implicit bias in gradient methods.
+    - Double descent and benign overfitting in linear models.
+    - Information-theoretic and compression perspectives linking the various frameworks.
+
+    The module concludes with a discussion on open problems and student project presentations that integrate theory and reproducible experiments.
+  instruction: Seminars and lectures.
+  assessment: |-
+    Written exam (3 credits). Oral and written presentation of assignments and project work (2 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=c65f9003-185e-11f1-84d1-4c27b6f345b5
+  sha256: 69a028bf0f3620f8c1990ee754a5c6f19cd40b0b76f41d3e3d917873b2dc11c6
+  id: c65f9003-185e-11f1-84d1-4c27b6f345b5
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.545
+      decision: review
+      reasons:
+      - score 0.545 < 0.85 (residual_ratio 0.27)

@@ -1,0 +1,121 @@
+course: 1TD051
+institution: uu
+lang: en
+valid_from: 2026-HT
+title: PDE Constrained Optimization
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Computer Science
+    progression: A1F
+  - field: Mathematics
+    progression: A1F
+  - field: Technology
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: The Faculty Board of Science and Technology
+  'on': '2026-01-27'
+learning_outcomes:
+- id: LO1
+  text: Describe fundamental principles of PDE-constrained optimisation, including existence, uniqueness
+    and stability
+- id: LO2
+  text: Formulate and analyse PDE-constrained problems with elliptic, parabolic and hyperbolic equations
+    as constraints
+- id: LO3
+  text: Use nonlinear optimisation strategies to solve PDE-constrained problems
+- id: LO4
+  text: Perform both design optimisation and detection by selecting an appropriate numerical method and
+    utilising mathematical software and writing code (Python)
+modules:
+- name: Oral and written presentation of assignments
+  credits: 2.0
+- name: Oral and written presentation of project
+  credits: 3.0
+prerequisites:
+  text: 120 credits in science/engineering. Science Computing for Partial Differential Equations. Optimisation.
+    Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: science/engineering
+      - any_of:
+        - kind: course
+          title: Partial Differential Equations
+          code: 1MA216
+      - any_of:
+        - kind: course
+          title: Optimisation
+          code: 1TD184
+    equivalent_ok: true
+sections:
+  entry_requirements: 120 credits in science/engineering. Science Computing for Partial Differential Equations.
+    Optimisation. Proficiency in English equivalent to the Swedish upper secondary course English 6.
+  learning_outcomes: |-
+    On completion of the course, the student should be able to:
+
+    - Describe fundamental principles of PDE-constrained optimisation, including existence, uniqueness and stability.
+    - Formulate and analyse PDE-constrained problems with elliptic, parabolic and hyperbolic equations as constraints.
+    - Use nonlinear optimisation strategies to solve PDE-constrained problems.
+    - Perform both design optimisation and detection by selecting an appropriate numerical method and utilising mathematical software and writing code (Python).
+  content: |-
+    Applications in science and technology, such as design optimisation, detection, and tomography. Elliptic, parabolic, and hyperbolic PDEs are covered. The content is divided into three main areas: analysis, numerical methods, and problem solving and programming.
+
+    **Analysis:** Existence, uniqueness and stability. Interpretation of the Lippmann–Schwinger-equations for inverse problems for source- and material parameters, including application of the Born approximation. Artifacts due to linearisation. Sensitivity analysis using the adjoint equation.
+
+    **Numerical methods:** The adjoint method for gradient computation, relaxation techniques, nonlinear optimisation methods.
+
+    **Problem solving and programming:** Programming in Python. Using advanced software for numerical problems (NumPy and SciPy).
+  instruction: Lectures, problem-solving sessions and a project work.
+  assessment: |-
+    Oral and written presentation of assignments (2 credits), oral and written presentation of project (3 credits).
+
+    If there are special reasons for doing so, an examiner may make an exception from the method of assessment indicated and allow a student to be assessed by another method. An example of special reasons might be a certificate regarding special pedagogical support from the disability coordinator of the university.
+source:
+  url: https://www.uu.se/en/study/syllabus?query=9ce5a467-16f5-11f1-9ed1-51bcbc0e4a82
+  sha256: cc6bb2ea8269eebc3170b9cf908147a8aa59f41c55b6cecd0bcfb780d76cb57e
+  id: 9ce5a467-16f5-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.336
+      decision: review
+      reasons:
+      - score 0.336 < 0.85 (residual_ratio 0.409)

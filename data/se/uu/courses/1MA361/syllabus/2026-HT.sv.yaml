@@ -1,0 +1,122 @@
+course: 1MA361
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Analys i flera variabler
+credits: 10.0
+level:
+  cycle: first
+  main_fields:
+  - field: Matematik
+    progression: G1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-28'
+learning_outcomes:
+- id: LO1
+  text: definiera, identifiera, förklara och exemplifiera de grundläggande begreppen i differential- och
+    integralkalkyl i flera variabler
+- id: LO2
+  text: redogöra för hur begreppen i föregående punkt teoretiskt hänger samman
+- id: LO3
+  text: formulera grundläggande satser i kursen och bevisa enklare påståenden
+- id: LO4
+  text: matematiskt beskriva och analysera kurvor och ytor i låga dimensioner
+- id: LO5
+  text: beräkna derivator och integraler av funktioner och vektorfält
+- id: LO6
+  text: analysera och lösa system av ODE:er och vissa enklare PDE:e
+- id: LO7
+  text: tillämpa kunskapen i ovanstående punkter vid lösning av konkreta räkneuppgifter och av elementära
+    abstrakta och teoretiska problem
+- id: LO8
+  text: muntligt och skriftligt presentera matematiska resonemang för andra
+modules:
+- name: Skriftligt prov vid kursens slut
+  credits: 8.0
+- name: Skriftliga redovisningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 5 hp matematik. Analys i en variabel genomgången. Linjär algebra I eller Algebra och geometri
+    genomgången.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 5.0
+          field: matematik
+      - any_of:
+        - kind: course
+          title: Linjär algebra I
+          code: 1MA350
+sections:
+  entry_requirements: 5 hp matematik. Analys i en variabel genomgången. Linjär algebra I eller Algebra
+    och geometri genomgången.
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - definiera, identifiera, förklara och exemplifiera de grundläggande begreppen i differential- och integralkalkyl i flera variabler;
+    - redogöra för hur begreppen i föregående punkt teoretiskt hänger samman;
+    - formulera grundläggande satser i kursen och bevisa enklare påståenden;
+    - matematiskt beskriva och analysera kurvor och ytor i låga dimensioner;
+    - beräkna derivator och integraler av funktioner och vektorfält;
+    - analysera och lösa system av ODE:er och vissa enklare PDE:e;
+    - tillämpa kunskapen i ovanstående punkter vid lösning av konkreta räkneuppgifter och av elementära abstrakta och teoretiska problem;
+    - muntligt och skriftligt presentera matematiska resonemang för andra.
+  content: |-
+    Topologi i flera dimensioner: öppna, slutna och kompakta mängder. Polära, cylindriska och sfäriska koordinater. Parameterframställning av kurvor och ytor. Båglängd. Skalära och vektorvärda funktioner av flera variabler. Nivåmängder och grafer. Kontinuitet, partiella derivator, deriverbarhet och linjarisering, gradient, riktningsderivata, differential. Derivatan som en linjär avbildning. Jacobianen. Derivator av högre ordning. Kedjeregeln. Taylors formel. Implicita funktionssatsen i allmän dimension. Optimeringsproblem: lokala och globala problem, problem med bivillkor i form av likheter, gradientflödesmetoden. Multipelintegralens definition. Itererad integration, variabelbyte. Generaliserade integraler. Tillämpningar av integraler till exempel beräkning av volym och tyngdpunkt. Kurv- och ytintegraler av skalära och vektorvärda funktioner. Vektorfält. Tvådimensionella system av ordinära differentialekvationer och linjarisering i jämviktspunkter. Divergens och rotation av vektorfält. Identiteter för grad, div och rot. Greens, Stokes och Gauss satser. Introduktion till partiella differentialekvationer och randvärden. Laplace-, värmelednings- och vågekvationen. Harmoniska funktioner.
+
+    Exempel från relevanta tillämpningsområden, t.ex. elektromagnetism, termodynamik och flödesmekanik.
+  instruction: Föreläsningar, lektioner och räkneövningar. Redovisningsuppgifter.
+  assessment: |-
+    Skriftligt prov vid kursens slut (8 hp). Skriftliga redovisningsuppgifter (2 hp).
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Kursen kan inte ingå i samma examen som någon av kurserna 1MA183 Flervariabelanalys
+    M, 1MA017 Flervariabelanalys allmän kurs, 1MA016 Flervariabelanalys, 1MA188 Geometri och analys II,
+    1MA212 Geometri och analys III.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=e53aff2a-05be-11f1-a756-4970631443e8
+  sha256: b9978e69b0ff8bbd9669df929833a9fe86f831d24e7241cc1a7c4655d6adb48f
+  id: e53aff2a-05be-11f1-a756-4970631443e8
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.55
+      decision: review
+      reasons:
+      - score 0.55 < 0.85 (residual_ratio 0.267)

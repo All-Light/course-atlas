@@ -1,0 +1,131 @@
+course: 1TD452
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Numerisk linjär algebra
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Datavetenskap
+    progression: A1N
+  - field: Matematik
+    progression: A1N
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-01-27'
+learning_outcomes:
+- id: LO1
+  text: Redogöra för principer för numerisk stabilitet, konditions-tal, konvergens och felanalys i linjär
+    algebra
+- id: LO2
+  text: Tillämpa och jämföra direkta och iterativa metoder för lösning av linjära system, inklusive minsta
+    kvadratproblem och regularisering av svårlösta system
+- id: LO3
+  text: Implementera och använda Krylov-metoder
+- id: LO4
+  text: Analysera och lösa egenvärdesproblem med iterativa metoder
+- id: LO5
+  text: Tillämpa metoder för beräkning och approximering av matrisfunktioner. Lösa tillämpat problem inom
+    kursens ram och presentera resultatet skriftligt
+modules:
+- name: Skriftlig tentamen
+  credits: 3.0
+- name: Muntlig och skriftlig presentation av projekt och inlämningsuppgifter
+  credits: 2.0
+prerequisites:
+  text: 120 hp teknik/naturvetenskap inklusive Introduktion till beräkningsvetenskap F/Introduktion till
+    Beräkningsvetenskap och Linjär algebra II. Engelska 6. (Med en svensk kandidatexamen uppfylls kravet
+    på engelska.)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: course
+          title: Introduktion till beräkningsvetenskap F
+          code: 1TD343
+        - kind: course
+          title: Introduktion till Beräkningsvetenskap
+          code: 1TD342
+      - any_of:
+        - kind: course
+          title: Linjär algebra II
+          code: 1MA024
+      - any_of:
+        - kind: school_course
+          name: Engelska 6
+      - any_of:
+        - kind: degree
+          name: kandidatexamen
+sections:
+  entry_requirements: 120 hp teknik/naturvetenskap inklusive Introduktion till beräkningsvetenskap F/Introduktion
+    till Beräkningsvetenskap och Linjär algebra II. Engelska 6. (Med en svensk kandidatexamen uppfylls
+    kravet på engelska.)
+  learning_outcomes: |-
+    Efter godkänd kurs ska studenten kunna:
+
+    - Redogöra för principer för numerisk stabilitet, konditions-tal, konvergens och felanalys i linjär algebra.
+    - Tillämpa och jämföra direkta och iterativa metoder för lösning av linjära system, inklusive minsta kvadratproblem och regularisering av svårlösta system.
+    - Implementera och använda Krylov-metoder.
+    - Analysera och lösa egenvärdesproblem med iterativa metoder
+    - Tillämpa metoder för beräkning och approximering av matrisfunktioner. Lösa tillämpat problem inom kursens ram och presentera resultatet skriftligt.
+  content: |-
+    - Grundläggande numerisk linjär algebra: stabilitet, konditions-tal, konvergens, matrisfaktoriseringar och felanalys.
+    - Minsta kvadratproblem (direkta metoder, regularisering av svårlösta linjära system med tillämpning på förstärka skärpa i bilder).
+    - Iterativa (Krylov) metoder för stora glesa system (Arnoldis metod, GMRES, symmetrisk Lanczos, CG, LSQR) och block Krylov-metoder, prekonditionerare.
+    - Egenvärdesproblem: polynomial Krylov, shift-invert och symbolbaserade metoder.
+    - Matrisfunktioner.
+    - Projekt som innefattar implementering och tillämpning av utvalda metoder på ett praktiskt problem.
+  instruction: Föreläsningar, problemlösningspass, datorbaserade övningar och projektarbete.
+  assessment: |-
+    Skriftlig tentamen (3 hp), muntlig och skriftlig presentation av projekt och inlämningsuppgifter (2 hp)
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=0287f11c-1246-11f1-9568-fafecbe641a2
+  sha256: 603986a5f1656f3b066d3ba3e24ee8d119e8379e4015be5ed1c9bb3ae6f8143e
+  id: 0287f11c-1246-11f1-9568-fafecbe641a2
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.92
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

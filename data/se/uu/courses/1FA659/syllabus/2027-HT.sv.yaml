@@ -1,0 +1,121 @@
+course: 1FA659
+institution: uu
+lang: sv
+valid_from: 2027-HT
+title: Täthetsfunktionalteori
+credits: 5.0
+level:
+  cycle: second
+  main_fields:
+  - field: Fysik
+    progression: A1F
+  - field: Materialvetenskap
+    progression: A1F
+grading: U-3-4-5
+decision:
+  by: Teknisk-naturvetenskapliga fakultetsnämnden
+  'on': '2026-10-06'
+learning_outcomes:
+- id: LO1
+  text: redogöra för den grundläggande bakgrunden för Density Functional Theory (DFT)
+- id: LO2
+  text: använda Hohenberg-Kohns satser för olika tillämpningar
+- id: LO3
+  text: använda Kohn-Sham-ekvationen för att beräkna egenskaper hos realistiska material
+- id: LO4
+  text: använda Local Density Approximation (LDA) och Generalized Gradient Approximation (GGA) för elektronutbyte
+    och korrelation och analysera konsekvenserna
+- id: LO5
+  text: identifiera var DFT i allmänhet fungerar bra och där teorin misslyckas med att förutsäga egenskaper
+    hos bulkmaterial eller molekyler, såsom underskattning av bandgap i halvledare
+prerequisites:
+  text: 120 hp i teknik/naturvetenskap. Antingen (1) Introduktion till materialvetenskap (10 hp) samt
+    Atom- och molekylfysik; eller (2) Fasta tillståndets fysik I samt Kvantmekanik och kemisk bindning
+    II.
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: credits
+          min: 120.0
+          field: teknik/naturvetenskap
+      - any_of:
+        - kind: credits
+          min: 10.0
+      - any_of:
+        - kind: course
+          title: Atom- och molekylfysik
+          code: 1FA681
+      - any_of:
+        - kind: course
+          title: Fasta tillståndets fysik I
+          code: 1TG300
+      - any_of:
+        - kind: course
+          title: Kvantmekanik och kemisk bindning II
+          code: 1KB502
+sections:
+  entry_requirements: 120 hp i teknik/naturvetenskap. Antingen (1) Introduktion till materialvetenskap
+    (10 hp) samt Atom- och molekylfysik; eller (2) Fasta tillståndets fysik I samt Kvantmekanik och kemisk
+    bindning II.
+  learning_outcomes: |-
+    Efter avslutad kurs ska studenten kunna:
+
+    - redogöra för den grundläggande bakgrunden för Density Functional Theory (DFT)
+    - använda Hohenberg-Kohns satser för olika tillämpningar
+    - använda Kohn-Sham-ekvationen för att beräkna egenskaper hos realistiska material
+    - använda Local Density Approximation (LDA) och Generalized Gradient Approximation (GGA) för elektronutbyte och korrelation och analysera konsekvenserna
+    - identifiera var DFT i allmänhet fungerar bra och där teorin misslyckas med att förutsäga egenskaper hos bulkmaterial eller molekyler, såsom underskattning av bandgap i halvledare
+  content: Hohenberg-Kohns teorem, Kohn-Shams ekvationer, utbytes- och korrelationsfunktioner, adiabatiska
+    koppling, "exchange correlation hole", utbytesväxelverkan , självväxelverkan, Janaks teorem, "transition
+    state theory", metoder för behandling av starkt korrelerade system (Hubbard korrektion (DFT+U), dynamisk
+    medelfältsteori (DMFT)), bandgap i halvledare (hybridfunktionaler, GW), tidsberoende täthetsfunktionalteori,
+    tillämpningar av täthetsfunktionalteori.
+  instruction: Föreläsningar. Handledning vid projektarbete.
+  assessment: |-
+    Projekt med skriftlig rapport och muntlig presentation.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en enskild student examineras på annat sätt. Särskilda skäl kan t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=d653aff5-d2b8-11f1-a185-a0be66704fb6
+  sha256: 4dc5890432e953e7c33e0ddc1c65a2d88d88f8611b7edb3136b96189a181fab7
+  id: d653aff5-d2b8-11f1-a185-a0be66704fb6
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.95
+      decision: accept
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.7
+      decision: provisional
+      reasons:
+      - score 0.7 < 0.85 (residual_ratio 0.167)

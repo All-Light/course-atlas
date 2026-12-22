@@ -1,0 +1,110 @@
+course: 5FT013
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Teoretisk filosofi C
+credits: 30.0
+level:
+  cycle: first
+  main_fields:
+  - field: Teoretisk filosofi
+    progression: G2E
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2026-03-02'
+learning_outcomes:
+- id: LO1
+  text: en första erfarenhet av att bedriva egen forskning, redovisad i form av en självständigt författad
+    uppsats
+- id: LO2
+  text: fördjupad kännedom om två olika områden inom filosofin
+prerequisites:
+  text: 52,5 hp från Teoretisk filosofi A, inkl. delkursen Kritiskt tänkande, och Teoretisk filosofi B
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi A
+          code: 5FT017
+      - any_of:
+        - kind: course
+          title: Kritiskt tänkande
+          code: 5FP018
+      - any_of:
+        - kind: course
+          title: Teoretisk filosofi B
+          code: 5FT012
+sections:
+  entry_requirements: 52,5 hp från Teoretisk filosofi A, inkl. delkursen Kritiskt tänkande, och Teoretisk
+    filosofi B
+  learning_outcomes: |-
+    Efter genomgången kurs förväntas studenten ha fått:
+
+    - en första erfarenhet av att bedriva egen forskning, redovisad i form av en självständigt författad uppsats
+    - fördjupad kännedom om två olika områden inom filosofin.
+  content: |-
+    Kursen består av tre delar:
+
+    - Delkurs 1 (7,5 hp)
+    - Delkurs 2 (7,5 hp)
+    - Delkurs 3: C-uppsats (15 hp) (ett examensarbete för kandidatexamen)
+
+    Delkurserna 1 och 2 kan variera från termin till termin.
+  instruction: För undervisning på delkurserna, se under Övriga föreskrifter.
+  assessment: |-
+    För examination på delkurserna, se under Övriga föreskrifter.
+
+    Om särskilda skäl finns får examinator göra undantag från det angivna examinationssättet och medge att en student examineras på annat sätt. Särskilda skäl kan. t.ex. vara besked om särskilt pedagogiskt stöd från universitetets samordnare för studenter med funktionsnedsättning.
+  other_directives: Delkurserna 1 och 2 finns som separata kurser med egna kursplaner. Se dessa kursplaner
+    för föreskrifter gällande delkurserna 1 och 2. Uppsatsdelkursen finns också som en separat kurs, 5FT099
+    C-uppsats i teoretisk filosofi, 15 hp, med en egen kursplan. Se denna kursplan för föreskrifter gällande
+    uppsatsdelkursen.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=097d1ae5-1712-11f1-9ed1-51bcbc0e4a82
+  sha256: ce53f97048c6d1b6f6452df5a2c7048e66e0d86f1148e90609544202464ff0f0
+  id: 097d1ae5-1712-11f1-9ed1-51bcbc0e4a82
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: needs_review
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.75
+      decision: provisional
+      reasons:
+      - score 0.75 < 0.85
+    modules:
+      method: rule
+      score: 0.92
+      decision: review
+      reasons:
+      - 'module_names_grounded: not in source: ''Delkurs 1'''
+    prerequisites:
+      method: rule
+      score: 0.719
+      decision: provisional
+      reasons:
+      - score 0.719 < 0.85 (residual_ratio 0.154)

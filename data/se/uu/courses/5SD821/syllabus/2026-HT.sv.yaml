@@ -1,0 +1,124 @@
+course: 5SD821
+institution: uu
+lang: sv
+valid_from: 2026-HT
+title: Datadriven grafik och spelprogrammering
+credits: 7.5
+level:
+  cycle: first
+  main_fields:
+  - field: Programvaruteknik
+    progression: G1F
+  - field: Speldesign
+    progression: G1F
+grading: U-G-VG
+decision:
+  by: Institutionsstyrelsen
+  'on': '2025-09-10'
+learning_outcomes:
+- id: LO1
+  text: förklara tekniker för input-hantering och nyckelbindningar i spel
+- id: LO2
+  text: beskriva lösningar för serialisering och deserialisering av speldata
+- id: LO3
+  text: designa och implementera filhanteringssystem för spelkonfigurationer och nivådata
+- id: LO4
+  text: utveckla system för resurshantering och hot-reloading i spel
+- id: LO5
+  text: utveckla grundläggande system för procedurgenererat innehåll
+- id: LO6
+  text: bedöma och motivera valet av tredjepartsbibliotek för specifika utvecklingsbehov
+prerequisites:
+  text: 2D spelprogrammering med C++, 7,5 hp (5SD817) och Linjär algebra, trigonometri och geometri, 7,5
+    hp (5SD901)
+  requirements:
+    alternatives:
+    - all_of:
+      - any_of:
+        - kind: course
+          code: 5SD817
+          unresolved: true
+      - any_of:
+        - kind: course
+          title: Linjär algebra, trigonometri och geometri
+          code: 5SD901
+      - any_of:
+        - kind: course
+          code: 5SD901
+sections:
+  entry_requirements: 2D spelprogrammering med C++, 7,5 hp (5SD817) och Linjär algebra, trigonometri och
+    geometri, 7,5 hp (5SD901)
+  learning_outcomes: |-
+    Vad gäller kunskap och förståelse ska studenten efter avslutad kurs kunna:
+
+    - förklara tekniker för input-hantering och nyckelbindningar i spel
+    - beskriva lösningar för serialisering och deserialisering av speldata.
+
+    Vad gäller färdighet och förmåga ska studenten efter avslutad kurs kunna:
+
+    - designa och implementera filhanteringssystem för spelkonfigurationer och nivådata
+    - utveckla system för resurshantering och hot-reloading i spel
+    - utveckla grundläggande system för procedurgenererat innehåll.
+
+    Vad gäller värderingsförmåga och förhållningssätt ska studenten efter avslutad kurs kunna:
+
+    - bedöma och motivera valet av tredjepartsbibliotek för specifika utvecklingsbehov.
+  content: Kursen behandlar tekniker för spelutveckling med fokus på data-drivna arkitekturer och effektiva
+    arbetsflöden i C++. Studenterna bygger system som möjliggör snabb iteration och innehållsskapande,
+    såsom konfigurerbar input, omladdningsbara resurser och dataserialisering för spelinnehåll. Kursen
+    omfattar även arbete med externa bibliotek och verktyg samt procedurellt genererat innehåll. Särskild
+    vikt läggs vid att möjliggöra effektivt samarbete mellan spelprogrammerare och övriga teammedlemmar,
+    samt på att bygga system som stödjer en bred variation av innehållstyper, inklusive resurser och datastrukturer
+    relevanta för både 2D- och 3D-spelutveckling.
+  instruction: Undervisningen sker i form av föreläsningar, seminarier, workshops och laborationer.
+  assessment: Examination sker genom inlämningsuppgifter, muntlig examination och quiz.
+  other_directives: Kursen överlappar med 3.5 hp 5SD814, Programmering med C++ 4 – datorspel i 2D, 7.5
+    hp.
+source:
+  url: https://www.uu.se/utbildning/kursplan?query=0d7a07e3-aa97-11f0-b7df-f9101f074b4e
+  sha256: 3e072c5221b65d53e758148d96aabf9b865148222d6a81a2082a10b65d1a70ec
+  id: 0d7a07e3-aa97-11f0-b7df-f9101f074b4e
+extraction:
+  pipeline: 0.2.0
+  structure: structured
+  status: provisional
+  fields:
+    valid_from:
+      method: rule
+      score: 0.97
+      decision: accept
+    credits:
+      method: rule
+      score: 0.97
+      decision: accept
+    level:
+      method: rule
+      score: 0.95
+      decision: accept
+    grading:
+      method: rule
+      score: 0.95
+      decision: accept
+    decision:
+      method: rule
+      score: 0.95
+      decision: accept
+    learning_outcomes:
+      method: rule
+      score: 0.754
+      decision: provisional
+      reasons:
+      - 'unparsed line: Vad gäller färdighet och förmåga ska studenten efter avslutad kurs kunna:'
+      - 'unparsed line: Vad gäller värderingsförmåga och förhållningssätt ska studenten efter avslutad
+        k'
+      - score 0.754 < 0.85 (unexplained_ratio 0.245)
+    modules:
+      method: rule
+      score: 0.9
+      decision: accept
+    prerequisites:
+      method: rule
+      score: 0.843
+      decision: provisional
+      reasons:
+      - score 0.843 < 0.85 (residual_ratio 0.071)
