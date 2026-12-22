@@ -62,6 +62,20 @@ def _cmd_syllabi(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_curricula(args: argparse.Namespace) -> int:
+    from .curricula import refresh
+
+    report = refresh(
+        load_config(),
+        offline=args.offline,
+        progress=lambda message: print(message, file=sys.stderr, flush=True),
+    )
+    print(report.summary())
+    for error in report.errors:
+        print(f"  error: {error}", file=sys.stderr)
+    return 0
+
+
 def _cmd_review(args: argparse.Namespace) -> int:
     from .store import read_yaml
 
@@ -126,6 +140,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("sources", help="list the registered sources and what they write")
     p.set_defaults(func=_cmd_sources)
+
+    p = sub.add_parser("curricula", help="refresh UU study plans, packages and missing courses")
+    p.add_argument("--offline", action="store_true", help="use cached snapshots only")
+    p.set_defaults(func=_cmd_curricula)
 
     p = sub.add_parser("syllabi", help="fetch and extract syllabi for one institution")
     p.add_argument("institution")

@@ -25,6 +25,16 @@ CREATE TABLE syllabi (institution TEXT, code TEXT, valid_from TEXT, variant INTE
   PRIMARY KEY (institution, code, valid_from, variant, lang));
 CREATE TABLE outcomes (institution TEXT, code TEXT, valid_from TEXT, lang TEXT, id TEXT,
   category TEXT, text TEXT);
+CREATE TABLE curricula (id INTEGER PRIMARY KEY, institution TEXT, code TEXT, kind TEXT,
+  source_type TEXT, source_id TEXT, valid_from TEXT, variant INTEGER, snapshot TEXT,
+  status TEXT, track TEXT, record TEXT);
+CREATE INDEX curriculum_lookup ON curricula(institution, code, track, valid_from, variant);
+CREATE TABLE curriculum_groups (curriculum INTEGER REFERENCES curricula, position INTEGER,
+  semester TEXT, period TEXT, track TEXT, record TEXT, PRIMARY KEY (curriculum, position));
+CREATE TABLE curriculum_entries (curriculum INTEGER REFERENCES curricula, group_position INTEGER,
+  position INTEGER, code TEXT, kind TEXT, status TEXT, ref TEXT, record TEXT,
+  PRIMARY KEY (curriculum, group_position, position));
+CREATE INDEX curriculum_members ON curriculum_entries(code);
 CREATE TABLE school_syllabi (ref TEXT PRIMARY KEY, country TEXT, authority TEXT,
   code TEXT, kind TEXT, name TEXT, record TEXT);
 CREATE VIRTUAL TABLE search USING fts5(
@@ -39,6 +49,7 @@ def build(cfg: Config, out: Path) -> dict[str, Any]:
     db = sqlite3.connect(tmp)
     db.executescript(SCHEMA)
     counts = {"institutions": 0, "courses": 0, "syllabi": 0, "school_syllabi": 0}
+    counts.update(curricula=0, curriculum_groups=0, curriculum_entries=0)
     data = cfg.data_dir
 
     for inst_dir in iter_institutions(data):
@@ -73,6 +84,8 @@ def build(cfg: Config, out: Path) -> dict[str, Any]:
                 (f"se/{inst['id']}/{c['code']}", c.get("kind"), " / ".join(title.values()), body),
             )
             counts["courses"] += 1
+        for path in sorted(inst_dir.glob("programs/*/curriculum/*.yaml")):
+            _curriculum(db, read_yaml(path), counts)
         for path in sorted(inst_dir.glob("courses/*/syllabus/*.yaml")):
             s = read_yaml(path)
             db.execute(
@@ -154,6 +167,58 @@ def build(cfg: Config, out: Path) -> dict[str, Any]:
     manifest = {"file": out.name, "sha256": digest, "atlas_version": __version__, **counts}
     out.with_suffix(".json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return manifest
+
+
+def _curriculum(db: sqlite3.Connection, doc: dict[str, Any], counts: dict[str, int]) -> None:
+    source = doc["source"]
+    track = (doc.get("track") or {}).get("code")
+    key = db.execute(
+        "INSERT INTO curricula VALUES (NULL,?,?,?,?,?,?,?,?,?,?,?)",
+        (
+            doc["institution"],
+            doc["code"],
+            doc["kind"],
+            source.get("type"),
+            source.get("id"),
+            doc.get("valid_from"),
+            doc.get("variant"),
+            doc.get("snapshot"),
+            doc.get("status", "structured"),
+            track,
+            _j(doc),
+        ),
+    ).lastrowid
+    counts["curricula"] += 1
+    # Position zero is reserved for the flat package list.
+    for index, group in enumerate([{"entries": doc.get("entries", [])}] + doc.get("groups", [])):
+        if index:
+            db.execute(
+                "INSERT INTO curriculum_groups VALUES (?,?,?,?,?,?)",
+                (
+                    key,
+                    index,
+                    group.get("semester"),
+                    group.get("period"),
+                    group.get("track"),
+                    _j({k: v for k, v in group.items() if k != "entries"}),
+                ),
+            )
+            counts["curriculum_groups"] += 1
+        for row in group["entries"]:
+            db.execute(
+                "INSERT INTO curriculum_entries VALUES (?,?,?,?,?,?,?,?)",
+                (
+                    key,
+                    index,
+                    row["order"],
+                    row["code"],
+                    row.get("kind"),
+                    row["status"],
+                    row.get("ref"),
+                    _j(row),
+                ),
+            )
+            counts["curriculum_entries"] += 1
 
 
 def _national(rel: Path) -> tuple[str, str]:

@@ -49,7 +49,9 @@ class PoliteClient:
         self.max_retries = max_retries
         self.min_interval = 1.0 / cfg.requests_per_second if cfg.requests_per_second > 0 else 0
         self._last: dict[str, float] = {}
+        self.requests = 0
         self._http = httpx.Client(
+            event_hooks={"request": [self._before_request]},
             headers={"User-Agent": cfg.user_agent, "Accept-Language": "sv,en;q=0.8"},
             timeout=httpx.Timeout(60.0, connect=15.0),
             follow_redirects=True,
@@ -126,6 +128,11 @@ class PoliteClient:
         host = urlsplit(full_url).netloc or "local"
         return self.snapshot_dir / host / digest[:2] / f"{digest}.json"
 
+    def _before_request(self, request: httpx.Request) -> None:
+        # HTTPX also calls this for redirects. Each hop counts towards the host limit.
+        self._throttle(request.url.host)
+        self.requests += 1
+
     def _throttle(self, host: str) -> None:
         wait = self._last.get(host, 0) + self.min_interval - time.monotonic()
         if wait > 0:
@@ -133,10 +140,8 @@ class PoliteClient:
         self._last[host] = time.monotonic()
 
     def _request(self, url: str, headers: dict[str, str]) -> httpx.Response:
-        host = urlsplit(url).netloc
         delay = 2.0
         for attempt in range(self.max_retries + 1):
-            self._throttle(host)
             try:
                 resp = self._http.get(url, headers=headers)
             except httpx.TransportError:

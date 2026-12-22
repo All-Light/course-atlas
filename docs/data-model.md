@@ -17,6 +17,8 @@ data/<country>/
       course.yaml                   course.schema.json   (catalogue facts)
       syllabus/<term>[.vN].<lang>.yaml   syllabus.schema.json (one version, one language)
     programs/<CODE>/program.yaml    program.schema.json  (programmes and course packages)
+      curriculum/<type>-<id>.yaml   curriculum.schema.json (programme documents)
+      curriculum/<date>.yaml        curriculum.schema.json (package snapshots)
 ```
 
 - **Country**: ISO 3166-1 alpha-2, lower case (`se`).
@@ -77,6 +79,63 @@ revalidation fails.
 first snapshot showing the current value, not the effective date of discontinuation.
 UU supplies the flag in the course listing, including when there are no syllabus links.
 A syllabus can supply it when no course observation exists.
+
+## UU programme curricula and packages
+
+Run `uv run atlas curricula` for the whole UU catalogue, or add `--offline` to
+replay HTTP snapshots. The weekly refresh uses the same command. It follows the
+bare programme code and the catalogue specialisation URL, then follows the
+revision indices in each document. The extraction uses rules only.
+
+Each document belongs to a catalogue `code`. Its `source` gives the official
+URL, content hash, document type and opaque publisher ID. The optional
+`english_source` records the corresponding English page. Text and titles use
+language keys and retain UU's wording with HTML converted to Markdown.
+
+- `studieplan` gives the study plan. Its optional `track` has the publisher's
+  code and name. UU still lists discontinued tracks. Their last published
+  revision is retained with `track.discontinued` when supplied. An outline
+  without a track can describe a shared pool.
+- `utbildningsplan` gives the programme syllabus and curriculum prose. Its
+  revision sequence is independent of the study plans. Keep the two selectors
+  separate. Prefer the study plan for the course list when both are present.
+- `catalogue` holds the official programme overview when there is no versioned
+  document. Its ID is the programme code. No effective term is inferred.
+
+For each document type and track, refresh keeps the latest effective term up
+to the refresh term and all future terms, including every same-term variant.
+Earlier saved files stay on disk. For a requested start term, select the greatest
+`valid_from` at or before it using `atlas.terms.sort_key` (spring precedes autumn),
+then the highest `variant`. Keep other variants selectable. Use the current term
+by default. The refresh uses calendar half-years for discovery. A decision date
+(`decided_on`) is separate from the effective term.
+
+`status: course_list_not_available` means that this document has curriculum
+`text` and no structured membership. Link to the official source. A structured
+study plan stores ordered `groups` with semester, period, track, heading and
+choice requirement where supplied. Within each group, `entries` retain the
+one-based order, code, title, credits and system (including weeks), optional
+period allocations and membership status. Entries may repeat across groups.
+For a split Selma course, `allocated` is the part taken in this group and
+`credits.value` is the full course total. Ladok can supply an array of
+`allocations` with a period and value per item. These use the course unit.
+Ladok choices need explicit wording to classify them. Only an affirmative
+Selma marker on a plan using markers establishes compulsory status. An unmarked
+course remains `unspecified` absent an explicit statement. Codes in text alone
+never create entries. Each entry's `location` identifies its source JSON path
+(zero-based) or package card link (one-based).
+
+Packages have a flat `entries` list per UTC snapshot date. The date comes from
+the Swedish fetch, so offline replay preserves the date. Weekly snapshots are
+retained even when membership is unchanged. Repeating the same day updates that
+date's file.
+
+A resolved member has `kind: course` or `kind: package` and a stable `ref`.
+Missing courses enter the ordinary catalogue from UU's course pages with
+`sources.uu` provenance. The bilingual syllabus backfill populates their version
+inventories. Entries without a matching local record retain `unresolved: true`
+and have no reference. The refresh reports entry counts before and after import,
+counting repeated occurrences, and counts imported courses once per code.
 
 ## Stable references for consumers
 
@@ -141,3 +200,10 @@ lists codes when a title is ambiguous.
 `outcomes`, `school_syllabi` and an FTS5 `search` index) plus `dist/atlas.json` with its
 sha256. Publish both as a release asset; consumers such as the LearnHarness plugin
 download the snapshot instead of cloning the repository.
+
+
+The snapshot also contains `curricula` (one full JSON record per document or
+snapshot), `curriculum_groups` and `curriculum_entries`. Join the latter tables
+to `curricula.id` on `curriculum`. Group positions start at 1. Package entries
+use group position 0 and need no group row. Join a resolved member to
+`courses` by institution and code. SQLite row IDs are local to the build.

@@ -24,6 +24,7 @@ uv run atlas sync susa -i uu       # catalogue for one institution
 uv run atlas sync skolverket -t GY # national school syllabi
 uv run atlas syllabi uu -c 1MA013  # syllabi of one course
 uv run atlas syllabi uu --backfill # missing versions in Swedish and English
+uv run atlas curricula             # UU study plans, package snapshots and missing members
 uv run atlas review                # records that need a human
 uv run atlas validate              # check data against the schemas
 uv run atlas build                 # dist/atlas.sqlite with full-text search

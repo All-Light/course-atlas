@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 from collections.abc import Callable
-from contextlib import closing
+from contextlib import closing, nullcontext
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -84,6 +84,7 @@ def sync_institution(
     force: bool = False,
     changed_since: str | None = None,
     backfill: bool = False,
+    client: PoliteClient | None = None,
     progress: Callable[[str], None] | None = None,
 ) -> SyllabiReport:
     report = SyllabiReport()
@@ -113,7 +114,7 @@ def sync_institution(
         course_files = course_files[:limit]
 
     with (
-        PoliteClient(cfg, offline=offline) as client,
+        nullcontext(client) if client is not None else PoliteClient(cfg, offline=offline) as client,
         closing(DecisionLog(cfg.cache / "decisions.jsonl")) as log,
     ):
         for path in course_files:

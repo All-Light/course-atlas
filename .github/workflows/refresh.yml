@@ -51,6 +51,9 @@ jobs:
       - name: Check every UU listing and fill missing versions in both languages
         if: hashFiles('data/se/uu/institution.yaml') != ''
         run: uv run atlas syllabi uu --backfill
+      - name: Refresh UU programme plans, package snapshots and missing members
+        if: hashFiles('data/se/uu/institution.yaml') != ''
+        run: uv run atlas curricula
       - name: Validate
         run: uv run atlas validate
       - name: Open pull request

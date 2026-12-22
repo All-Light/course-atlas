@@ -18,8 +18,13 @@ from jsonschema import Draft202012Validator
 
 from .adapters.uu import SOURCE_ID
 from .config import Config
+from .curricula import filename
 from .sources import Output, all_sources
 from .store import read_yaml, syllabus_path
+
+CURRICULUM = Output(
+    "*/*/programs/*/curriculum/*.yaml", "curriculum.schema.json", "curriculum", id_field=None
+)
 
 # Written by `atlas syllabi` (institution adapters), not by a source.
 SYLLABUS = Output(
@@ -38,7 +43,7 @@ class ValidationReport:
 
 
 def declared_outputs() -> list[Output]:
-    return [out for cls in all_sources() for out in cls.outputs] + [SYLLABUS]
+    return [out for cls in all_sources() for out in cls.outputs] + [SYLLABUS, CURRICULUM]
 
 
 def output_for(rel: str, outputs: list[Output]) -> Output | None:
@@ -81,6 +86,8 @@ def validate_all(cfg: Config) -> ValidationReport:
                         rel.parent, version["valid_from"], lang, version["variant"]
                     )
                     listed[file] = (version["id"], state.get("available"))
+        elif out == CURRICULUM:
+            report.errors.extend(f"{rel}: {msg}" for msg in _curriculum(path, doc))
         elif out == SYLLABUS:
             local[rel] = (doc["source"].get("id"), doc["extraction"]["status"] != "untranslated")
     for file, (source_id, available) in listed.items():
@@ -134,3 +141,45 @@ def _consistency(out: Output, rel: Path, doc: dict[str, Any]) -> list[str]:
         if doc["institution"] == "uu" and source_id and not re.fullmatch(SOURCE_ID, source_id):
             errs.append(f"invalid UU syllabus id {source_id!r}")
     return errs
+
+
+def _curriculum(path: Path, doc: dict[str, Any]) -> list[str]:
+    errors = []
+    directory = path.parent.parent
+    inst = directory.parent.parent
+    if (
+        doc["institution"] != inst.name
+        or doc["code"] != directory.name
+        or filename(doc) != path.name
+    ):
+        errors.append("curriculum identity does not match path")
+    owner = directory / "program.yaml"
+    if not owner.exists() or read_yaml(owner).get("kind") != doc["kind"]:
+        errors.append("missing or inconsistent catalogue owner")
+    for key in ("snapshot", "decided_on"):
+        if key in doc:
+            try:
+                date.fromisoformat(doc[key])
+            except ValueError:
+                errors.append(f"invalid {key}")
+    if doc["source"].get("type") in ("studieplan", "utbildningsplan"):
+        if not re.fullmatch(SOURCE_ID, doc["source"]["id"]):
+            errors.append("invalid UU document id")
+    for group in doc.get("groups", [doc]):
+        if group is not doc and group.get("track") != doc.get("track", {}).get("code"):
+            errors.append("inconsistent group track")
+        for pos, row in enumerate(group.get("entries", []), 1):
+            if row["order"] != pos:
+                errors.append(f"incorrect entry position {pos}")
+            if row.get("unresolved"):
+                continue
+            code = row["code"]
+            if row["ref"] != f"{inst.parent.name}/{inst.name}/{code}":
+                errors.append(f"incorrect ref for {code}")
+            if row["kind"] == "package":
+                target = inst / "programs" / code / "program.yaml"
+                if not target.exists() or read_yaml(target).get("kind") != "package":
+                    errors.append(f"unknown package {code}")
+            elif not (inst / "courses" / code / "course.yaml").exists():
+                errors.append(f"unknown course {code}")
+    return errors
